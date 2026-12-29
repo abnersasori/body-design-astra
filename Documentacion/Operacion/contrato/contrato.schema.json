@@ -1,0 +1,8020 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Anatomy Astra · Contrato docente de Operación y Conexiones",
+  "description": "Edición 1.3.0. Cuarenta y cinco vistas de bypass, quince lecturas interactivas en F5 y F6 y tres lecciones de 33, 37 y 32 frases. La tercera es una comparación respiratoria independiente. El generador comprueba los datos de origen y el calendario de cada vista. El lector C mantiene separados los registros de cada publicación, la fotografía opcional y los esquemas de apoyo. El contraste opcional de grupos de Halfwerk y REQUEST conserva la muestra y el estadístico de cada medida.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "$schema",
+    "version",
+    "revision_recorrido",
+    "procedimiento",
+    "variante",
+    "alcance",
+    "navegacion",
+    "calculo",
+    "calculo_f6",
+    "conexiones",
+    "practica",
+    "vinculo",
+    "abdomen",
+    "medios",
+    "pasos",
+    "casos",
+    "comparacion"
+  ],
+  "properties": {
+    "$schema": {
+      "const": "./contrato.schema.json"
+    },
+    "version": {
+      "const": "1.3.0"
+    },
+    "revision_recorrido": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "procedimiento": {
+      "const": "bypass"
+    },
+    "variante": {
+      "type": "string",
+      "minLength": 1
+    },
+    "alcance": {
+      "type": "string",
+      "minLength": 1
+    },
+    "navegacion": {
+      "$ref": "#/$defs/navegacion"
+    },
+    "calculo": {
+      "$ref": "#/$defs/calculo"
+    },
+    "calculo_f6": {
+      "$ref": "#/$defs/calculo_f6"
+    },
+    "conexiones": {
+      "$ref": "#/$defs/conexiones"
+    },
+    "practica": {
+      "$ref": "#/$defs/practica"
+    },
+    "vinculo": {
+      "$ref": "#/$defs/vinculo"
+    },
+    "abdomen": {
+      "$ref": "#/$defs/abdomen"
+    },
+    "medios": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/medio"
+      },
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    "pasos": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/paso"
+      },
+      "minItems": 45,
+      "maxItems": 45,
+      "uniqueItems": true
+    },
+    "casos": {
+      "$ref": "#/$defs/casos"
+    },
+    "comparacion": {
+      "$ref": "#/$defs/comparacion"
+    }
+  },
+  "$defs": {
+    "id": {
+      "type": "string",
+      "enum": [
+        "cuerpo",
+        "territorio",
+        "preparacion",
+        "via",
+        "sonda",
+        "plano",
+        "latido",
+        "linea",
+        "incision",
+        "esternon",
+        "separador",
+        "mamaria",
+        "pericardio",
+        "conducto",
+        "heparina",
+        "estabilizador",
+        "encuentro",
+        "union",
+        "dos_vias",
+        "sensor",
+        "lectura",
+        "control",
+        "balance",
+        "cierre",
+        "vigilancia",
+        "recuperacion",
+        "ventana",
+        "segmento",
+        "registro",
+        "origen",
+        "competencia",
+        "resistencia",
+        "mediciones",
+        "externa",
+        "inversion",
+        "relectura",
+        "espasmo",
+        "capa_media",
+        "moleculas",
+        "distension",
+        "nitrato",
+        "reevaluacion",
+        "aporte",
+        "pulmon",
+        "rinon"
+      ]
+    },
+    "clave": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^[a-z][a-z0-9_]*$"
+    },
+    "url": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^https://[^ ]+$"
+    },
+    "unidad": {
+      "type": "string",
+      "enum": [
+        "1",
+        "%",
+        "mmHg",
+        "mL/min",
+        "mL/min/mmHg",
+        "mL/mmHg",
+        "mL/latido",
+        "L/min",
+        "latidos/min",
+        "mmHg·min/L",
+        "g/dL",
+        "mL O₂/dL",
+        "mL O₂/min",
+        "s",
+        "días",
+        "personas",
+        "injertos",
+        "mL"
+      ]
+    },
+    "desvio": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "ruta",
+        "nombre",
+        "desde",
+        "entrada",
+        "pasos",
+        "pregunta",
+        "abrir",
+        "regresar",
+        "regreso_directo",
+        "continuar"
+      ],
+      "properties": {
+        "ruta": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 10
+        },
+        "nombre": {
+          "type": "string",
+          "minLength": 1
+        },
+        "desde": {
+          "$ref": "#/$defs/id"
+        },
+        "entrada": {
+          "$ref": "#/$defs/id"
+        },
+        "pasos": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/id"
+          },
+          "minItems": 1,
+          "maxItems": 6,
+          "uniqueItems": true
+        },
+        "pregunta": {
+          "type": "string",
+          "minLength": 1
+        },
+        "abrir": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^op[.]ir[.][a-z0-9_]+$"
+        },
+        "regresar": {
+          "const": "op.volver"
+        },
+        "regreso_directo": {
+          "$ref": "#/$defs/id"
+        },
+        "continuar": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/id"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      }
+    },
+    "estado": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "alcance",
+        "registro",
+        "guardar",
+        "volver",
+        "visitar",
+        "conexion",
+        "repetir",
+        "fuente"
+      ],
+      "properties": {
+        "alcance": {
+          "type": "string",
+          "minLength": 1
+        },
+        "registro": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "guardar": {
+          "type": "string",
+          "minLength": 1
+        },
+        "volver": {
+          "type": "string",
+          "minLength": 1
+        },
+        "visitar": {
+          "type": "string",
+          "minLength": 1
+        },
+        "conexion": {
+          "type": "string",
+          "minLength": 1
+        },
+        "repetir": {
+          "type": "string",
+          "minLength": 1
+        },
+        "fuente": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "navegacion": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "principal",
+        "desvios",
+        "orden_documental",
+        "siguiente",
+        "anterior",
+        "mapa",
+        "buscar",
+        "referencias",
+        "atlas",
+        "estado"
+      ],
+      "properties": {
+        "principal": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/id"
+          },
+          "minItems": 26,
+          "maxItems": 26,
+          "uniqueItems": true
+        },
+        "desvios": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/desvio"
+          },
+          "minItems": 10,
+          "maxItems": 10,
+          "uniqueItems": true
+        },
+        "orden_documental": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/id"
+          },
+          "minItems": 45,
+          "maxItems": 45,
+          "uniqueItems": true
+        },
+        "siguiente": {
+          "const": "op.sig"
+        },
+        "anterior": {
+          "const": "op.ant"
+        },
+        "mapa": {
+          "const": "op.mapa"
+        },
+        "buscar": {
+          "const": "op.buscar"
+        },
+        "referencias": {
+          "const": "op.fuentes"
+        },
+        "atlas": {
+          "const": "op.anatomia"
+        },
+        "estado": {
+          "$ref": "#/$defs/estado"
+        }
+      }
+    },
+    "mando": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "magnitud",
+        "unidad",
+        "valor",
+        "minimo",
+        "maximo",
+        "comando",
+        "conversion",
+        "fuente"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/clave"
+        },
+        "magnitud": {
+          "type": "string",
+          "minLength": 1
+        },
+        "unidad": {
+          "$ref": "#/$defs/unidad"
+        },
+        "valor": {
+          "type": "number"
+        },
+        "minimo": {
+          "type": "number"
+        },
+        "maximo": {
+          "type": "number"
+        },
+        "comando": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^op[.]var[.][a-z_]+$"
+        },
+        "conversion": {
+          "type": "string",
+          "minLength": 1
+        },
+        "fuente": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "constante": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "magnitud",
+        "unidad",
+        "valor",
+        "fuente"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/clave"
+        },
+        "magnitud": {
+          "type": "string",
+          "minLength": 1
+        },
+        "unidad": {
+          "$ref": "#/$defs/unidad"
+        },
+        "valor": {
+          "type": "number"
+        },
+        "fuente": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "salida": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "unidad"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/clave"
+        },
+        "unidad": {
+          "$ref": "#/$defs/unidad"
+        }
+      }
+    },
+    "bloque": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "lee",
+        "produce",
+        "regla",
+        "fuente"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/clave"
+        },
+        "lee": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/clave"
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "produce": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/salida"
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "regla": {
+          "type": "string",
+          "minLength": 1
+        },
+        "fuente": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "calculo": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "alcance",
+        "entrada_normalizada",
+        "entradas",
+        "constantes",
+        "bloques",
+        "memoria",
+        "medida",
+        "referencias"
+      ],
+      "properties": {
+        "alcance": {
+          "type": "string",
+          "minLength": 1
+        },
+        "entrada_normalizada": {
+          "type": "string",
+          "minLength": 1
+        },
+        "entradas": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/mando"
+          },
+          "minItems": 8,
+          "maxItems": 8,
+          "uniqueItems": true
+        },
+        "constantes": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/constante"
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "bloques": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/bloque"
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "memoria": {
+          "type": "string",
+          "minLength": 1
+        },
+        "medida": {
+          "type": "string",
+          "minLength": 1
+        },
+        "referencias": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/url"
+          },
+          "minItems": 6,
+          "maxItems": 6,
+          "uniqueItems": true
+        }
+      }
+    },
+    "medio": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "archivo",
+        "nodos",
+        "autor",
+        "caso",
+        "figura",
+        "licencia",
+        "condiciones",
+        "url",
+        "original",
+        "huella_original",
+        "cambio",
+        "sha256",
+        "recurso"
+      ],
+      "properties": {
+        "archivo": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^[a-zA-Z0-9_]+[.](png|jpg)$"
+        },
+        "nodos": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/id"
+          },
+          "minItems": 0,
+          "uniqueItems": true
+        },
+        "autor": {
+          "type": "string",
+          "minLength": 1
+        },
+        "caso": {
+          "type": "string",
+          "minLength": 1
+        },
+        "figura": {
+          "type": "string",
+          "minLength": 1
+        },
+        "licencia": {
+          "type": "string",
+          "minLength": 1
+        },
+        "condiciones": {
+          "$ref": "#/$defs/url"
+        },
+        "url": {
+          "$ref": "#/$defs/url"
+        },
+        "original": {
+          "type": "string",
+          "minLength": 1
+        },
+        "huella_original": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "cambio": {
+          "type": "string",
+          "minLength": 1
+        },
+        "sha256": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "recurso": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/url"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      }
+    },
+    "fuente": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "titulo",
+        "url",
+        "copiar"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/clave"
+        },
+        "titulo": {
+          "type": "string",
+          "minLength": 1
+        },
+        "url": {
+          "$ref": "#/$defs/url"
+        },
+        "copiar": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^op[.]fuente[.][0-9]+$"
+        }
+      }
+    },
+    "entrada": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "estado",
+        "variables",
+        "alcance"
+      ],
+      "properties": {
+        "estado": {
+          "type": "string",
+          "enum": [
+            "desconocido",
+            "supuesto",
+            "simulado"
+          ]
+        },
+        "variables": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/clave"
+          },
+          "minItems": 0,
+          "uniqueItems": true
+        },
+        "alcance": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "estado": {
+                "const": "desconocido"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "variables": {
+                "maxItems": 0
+              }
+            }
+          },
+          "else": {
+            "properties": {
+              "variables": {
+                "minItems": 1
+              }
+            }
+          }
+        }
+      ]
+    },
+    "observacion": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "tipo",
+        "sujeto",
+        "momento",
+        "caso",
+        "lectura",
+        "medios"
+      ],
+      "properties": {
+        "tipo": {
+          "type": "string",
+          "enum": [
+            "simulada",
+            "publicada",
+            "esquema",
+            "mixta"
+          ]
+        },
+        "sujeto": {
+          "type": "string",
+          "minLength": 1
+        },
+        "momento": {
+          "type": "string",
+          "minLength": 1
+        },
+        "caso": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "lectura": {
+          "type": "string",
+          "minLength": 1
+        },
+        "medios": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 0,
+          "uniqueItems": true
+        }
+      }
+    },
+    "intervalo": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "tipo",
+        "inferior",
+        "superior"
+      ],
+      "properties": {
+        "tipo": {
+          "type": "string",
+          "enum": [
+            "cuartiles",
+            "aproximado"
+          ]
+        },
+        "inferior": {
+          "type": "number"
+        },
+        "superior": {
+          "type": "number"
+        }
+      }
+    },
+    "dato": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "unidad",
+        "valor",
+        "tipo",
+        "condicion",
+        "fuente",
+        "intervalo"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/clave"
+        },
+        "unidad": {
+          "$ref": "#/$defs/unidad"
+        },
+        "valor": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "tipo": {
+          "type": "string",
+          "enum": [
+            "publicado",
+            "supuesto",
+            "calculado",
+            "desconocido",
+            "indefinido"
+          ]
+        },
+        "condicion": {
+          "type": "string",
+          "minLength": 1
+        },
+        "fuente": {
+          "type": "string",
+          "minLength": 1
+        },
+        "intervalo": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/intervalo"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "tipo": {
+                "enum": [
+                  "desconocido",
+                  "indefinido"
+                ]
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "valor": {
+                "type": "null"
+              },
+              "intervalo": {
+                "type": "null"
+              }
+            }
+          },
+          "else": {
+            "anyOf": [
+              {
+                "properties": {
+                  "valor": {
+                    "type": "number"
+                  }
+                }
+              },
+              {
+                "properties": {
+                  "intervalo": {
+                    "$ref": "#/$defs/intervalo"
+                  }
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "ancla": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "nombre",
+        "abrir"
+      ],
+      "properties": {
+        "id": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "nombre": {
+          "type": "string",
+          "minLength": 1
+        },
+        "abrir": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^op[.]atlas[.][0-9]+$"
+        }
+      }
+    },
+    "escena": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "capitulo",
+        "modelo",
+        "fase",
+        "modos_visibles",
+        "panel",
+        "anclas"
+      ],
+      "properties": {
+        "capitulo": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^by_[a-z0-9_]+$"
+        },
+        "modelo": {
+          "type": "string",
+          "enum": [
+            "cuerpo",
+            "injerto",
+            "torax",
+            "via",
+            "organos",
+            "tono"
+          ]
+        },
+        "fase": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "modos_visibles": {
+          "type": "array",
+          "items": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "minItems": 1,
+          "maxItems": 2,
+          "uniqueItems": true
+        },
+        "panel": {
+          "$ref": "#/$defs/clave"
+        },
+        "anclas": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/ancla"
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        }
+      }
+    },
+    "opcion": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "abrir",
+        "pregunta"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/id"
+        },
+        "abrir": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^op[.]ir[.][a-z0-9_]+$"
+        },
+        "pregunta": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "ruta": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "ruta",
+        "posicion",
+        "tramo",
+        "anterior",
+        "siguiente",
+        "origen",
+        "opciones",
+        "al_terminar",
+        "abrir",
+        "controles"
+      ],
+      "properties": {
+        "ruta": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 10
+        },
+        "posicion": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 25
+        },
+        "tramo": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "anterior": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/id"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "siguiente": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/id"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "origen": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/id"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "opciones": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/opcion"
+          },
+          "minItems": 0,
+          "uniqueItems": true
+        },
+        "al_terminar": {
+          "type": "string",
+          "enum": [
+            "siguiente",
+            "mapa",
+            "volver"
+          ]
+        },
+        "abrir": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^op[.]ir[.][a-z0-9_]+$"
+        },
+        "controles": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "^op[.][a-zA-Z0-9_.]+$"
+          },
+          "minItems": 0,
+          "uniqueItems": true
+        }
+      }
+    },
+    "paso": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "orden",
+        "grupo",
+        "etapa",
+        "titulo",
+        "pregunta",
+        "comando",
+        "escena",
+        "referencia",
+        "entrada",
+        "accion",
+        "instrumento",
+        "observacion",
+        "limite",
+        "pendiente",
+        "vinculo",
+        "datos_fisicos",
+        "bloques_calculo",
+        "navegacion",
+        "estado_guardado",
+        "conexiones",
+        "fuentes"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/id"
+        },
+        "orden": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 44
+        },
+        "grupo": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 5
+        },
+        "etapa": {
+          "type": "string",
+          "enum": [
+            "Localizar",
+            "Examinar",
+            "Acceder",
+            "Reconectar",
+            "Comprobar",
+            "Recuperar"
+          ]
+        },
+        "titulo": {
+          "type": "string",
+          "minLength": 1
+        },
+        "pregunta": {
+          "type": "string",
+          "minLength": 1
+        },
+        "comando": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^bypass [a-z0-9_]+$"
+        },
+        "escena": {
+          "$ref": "#/$defs/escena"
+        },
+        "referencia": {
+          "type": "string",
+          "minLength": 1
+        },
+        "entrada": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "contexto",
+            "local",
+            "sistemica"
+          ],
+          "properties": {
+            "contexto": {
+              "type": "string",
+              "minLength": 1
+            },
+            "local": {
+              "$ref": "#/$defs/entrada"
+            },
+            "sistemica": {
+              "$ref": "#/$defs/entrada"
+            }
+          }
+        },
+        "accion": {
+          "type": "string",
+          "minLength": 1
+        },
+        "instrumento": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "nombre",
+            "senal"
+          ],
+          "properties": {
+            "nombre": {
+              "type": "string",
+              "minLength": 1
+            },
+            "senal": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        },
+        "observacion": {
+          "$ref": "#/$defs/observacion"
+        },
+        "limite": {
+          "type": "string",
+          "minLength": 1
+        },
+        "pendiente": {
+          "type": "string",
+          "minLength": 1
+        },
+        "vinculo": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "destino",
+            "abrir",
+            "volver"
+          ],
+          "properties": {
+            "destino": {
+              "type": "string",
+              "minLength": 1,
+              "pattern": "^(corazon|red) [a-z0-9_]+$"
+            },
+            "abrir": {
+              "const": "op.fisio"
+            },
+            "volver": {
+              "const": "op.retorno"
+            }
+          }
+        },
+        "datos_fisicos": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/dato"
+          },
+          "minItems": 0,
+          "uniqueItems": true
+        },
+        "bloques_calculo": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/clave"
+          },
+          "minItems": 0,
+          "uniqueItems": true
+        },
+        "navegacion": {
+          "$ref": "#/$defs/ruta"
+        },
+        "estado_guardado": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "vista",
+            "referencia",
+            "volver",
+            "sin_historial",
+            "rebobinar"
+          ],
+          "properties": {
+            "vista": {
+              "$ref": "#/$defs/id"
+            },
+            "referencia": {
+              "$ref": "#/$defs/id"
+            },
+            "volver": {
+              "const": "op.volver"
+            },
+            "sin_historial": {
+              "type": "string",
+              "enum": [
+                "inicio",
+                "cuerpo",
+                "territorio",
+                "preparacion",
+                "via",
+                "sonda",
+                "plano",
+                "latido",
+                "linea",
+                "incision",
+                "esternon",
+                "separador",
+                "mamaria",
+                "pericardio",
+                "conducto",
+                "heparina",
+                "estabilizador",
+                "encuentro",
+                "union",
+                "dos_vias",
+                "sensor",
+                "lectura",
+                "control",
+                "balance",
+                "cierre",
+                "vigilancia",
+                "recuperacion",
+                "ventana",
+                "segmento",
+                "registro",
+                "origen",
+                "competencia",
+                "resistencia",
+                "mediciones",
+                "externa",
+                "inversion",
+                "relectura",
+                "espasmo",
+                "capa_media",
+                "moleculas",
+                "distension",
+                "nitrato",
+                "reevaluacion",
+                "aporte",
+                "pulmon",
+                "rinon"
+              ]
+            },
+            "rebobinar": {
+              "const": "op.rebobinar"
+            }
+          }
+        },
+        "conexiones": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "abrir",
+            "panel",
+            "entrada"
+          ],
+          "properties": {
+            "abrir": {
+              "const": "op.red"
+            },
+            "panel": {
+              "type": "string",
+              "minLength": 1,
+              "pattern": "^op[.]red[.]ver[.][0-5]$"
+            },
+            "entrada": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        },
+        "fuentes": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/fuente"
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        }
+      }
+    },
+    "texto": {
+      "type": "string",
+      "minLength": 1
+    },
+    "fraccion": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1
+    },
+    "segundos": {
+      "type": "number",
+      "minimum": 0
+    },
+    "huella": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "indice_frase": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 32
+    },
+    "foco": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 5
+    },
+    "vista": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^op[.]red[.]ver[.][0-5]$"
+    },
+    "mandos_f5": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "pam",
+        "delta",
+        "gn",
+        "gp",
+        "tono",
+        "vs",
+        "pai",
+        "pvc"
+      ],
+      "properties": {
+        "pam": {
+          "type": "number"
+        },
+        "delta": {
+          "type": "number"
+        },
+        "gn": {
+          "type": "number"
+        },
+        "gp": {
+          "type": "number"
+        },
+        "tono": {
+          "type": "number"
+        },
+        "vs": {
+          "type": "number"
+        },
+        "pai": {
+          "type": "number"
+        },
+        "pvc": {
+          "type": "number"
+        }
+      }
+    },
+    "barras_f5": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "pam",
+        "delta",
+        "gn",
+        "gp",
+        "tono",
+        "vs",
+        "pai",
+        "pvc"
+      ],
+      "properties": {
+        "pam": {
+          "$ref": "#/$defs/fraccion"
+        },
+        "delta": {
+          "$ref": "#/$defs/fraccion"
+        },
+        "gn": {
+          "$ref": "#/$defs/fraccion"
+        },
+        "gp": {
+          "$ref": "#/$defs/fraccion"
+        },
+        "tono": {
+          "$ref": "#/$defs/fraccion"
+        },
+        "vs": {
+          "$ref": "#/$defs/fraccion"
+        },
+        "pai": {
+          "$ref": "#/$defs/fraccion"
+        },
+        "pvc": {
+          "$ref": "#/$defs/fraccion"
+        }
+      }
+    },
+    "mandos_f6": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "perdida",
+        "carga",
+        "delta",
+        "gn",
+        "gp",
+        "tono"
+      ],
+      "properties": {
+        "perdida": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 0.58
+        },
+        "carga": {
+          "type": "number",
+          "minimum": 0.86,
+          "maximum": 1.18
+        },
+        "delta": {
+          "type": "number",
+          "minimum": -45,
+          "maximum": 30
+        },
+        "gn": {
+          "$ref": "#/$defs/fraccion"
+        },
+        "gp": {
+          "$ref": "#/$defs/fraccion"
+        },
+        "tono": {
+          "$ref": "#/$defs/fraccion"
+        }
+      }
+    },
+    "salidas_f5": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "papm",
+        "radio_rel",
+        "g_local",
+        "gp_efectiva",
+        "po",
+        "cao2",
+        "gc",
+        "do2",
+        "gradiente",
+        "media_puente",
+        "media_nativa",
+        "media_region",
+        "pi",
+        "diastolica",
+        "retrogrado",
+        "error_balance"
+      ],
+      "properties": {
+        "papm": {
+          "type": "number"
+        },
+        "radio_rel": {
+          "type": "number"
+        },
+        "g_local": {
+          "type": "number"
+        },
+        "gp_efectiva": {
+          "type": "number"
+        },
+        "po": {
+          "type": "number"
+        },
+        "cao2": {
+          "type": "number"
+        },
+        "gc": {
+          "type": "number"
+        },
+        "do2": {
+          "type": "number"
+        },
+        "gradiente": {
+          "type": "number"
+        },
+        "media_puente": {
+          "type": "number"
+        },
+        "media_nativa": {
+          "type": "number"
+        },
+        "media_region": {
+          "type": "number"
+        },
+        "pi": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "diastolica": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "retrogrado": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "error_balance": {
+          "type": "number"
+        }
+      }
+    },
+    "salidas_f6": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "pam",
+        "pvc",
+        "pai",
+        "vs",
+        "fe",
+        "flujo_pulmonar",
+        "rvp",
+        "papm",
+        "radio_rel",
+        "g_local",
+        "gp_efectiva",
+        "po",
+        "cao2",
+        "gc",
+        "do2",
+        "gradiente",
+        "media_puente",
+        "media_nativa",
+        "media_region",
+        "pi",
+        "diastolica",
+        "retrogrado",
+        "vtd",
+        "vts"
+      ],
+      "properties": {
+        "pam": {
+          "type": "number"
+        },
+        "pvc": {
+          "type": "number"
+        },
+        "pai": {
+          "type": "number"
+        },
+        "vs": {
+          "type": "number"
+        },
+        "fe": {
+          "type": "number"
+        },
+        "flujo_pulmonar": {
+          "type": "number"
+        },
+        "rvp": {
+          "type": "number"
+        },
+        "papm": {
+          "type": "number"
+        },
+        "radio_rel": {
+          "type": "number"
+        },
+        "g_local": {
+          "type": "number"
+        },
+        "gp_efectiva": {
+          "type": "number"
+        },
+        "po": {
+          "type": "number"
+        },
+        "cao2": {
+          "type": "number"
+        },
+        "gc": {
+          "type": "number"
+        },
+        "do2": {
+          "type": "number"
+        },
+        "gradiente": {
+          "type": "number"
+        },
+        "media_puente": {
+          "type": "number"
+        },
+        "media_nativa": {
+          "type": "number"
+        },
+        "media_region": {
+          "type": "number"
+        },
+        "pi": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "diastolica": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "retrogrado": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "vtd": {
+          "type": "number",
+          "minimum": 0
+        },
+        "vts": {
+          "type": "number",
+          "minimum": 0
+        }
+      }
+    },
+    "ejemplo_f6": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "mandos",
+        "salidas",
+        "residuos_menores_que"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/clave"
+        },
+        "mandos": {
+          "$ref": "#/$defs/mandos_f6"
+        },
+        "salidas": {
+          "$ref": "#/$defs/salidas_f6"
+        },
+        "residuos_menores_que": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "deriva",
+            "cierre",
+            "error_balance"
+          ],
+          "properties": {
+            "deriva": {
+              "type": "number",
+              "minimum": 0
+            },
+            "cierre": {
+              "type": "number",
+              "minimum": 0
+            },
+            "error_balance": {
+              "type": "number",
+              "minimum": 0
+            }
+          }
+        }
+      }
+    },
+    "acoplamiento": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "sentido",
+        "mandos_globales",
+        "mandos_locales",
+        "antes_editables",
+        "transferencia",
+        "retorno",
+        "limite",
+        "presiones",
+        "oxigeno"
+      ],
+      "properties": {
+        "sentido": {
+          "const": "circulacion_a_coronaria"
+        },
+        "mandos_globales": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/clave"
+          },
+          "minItems": 2,
+          "maxItems": 2,
+          "uniqueItems": true
+        },
+        "mandos_locales": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/clave"
+          },
+          "minItems": 4,
+          "maxItems": 4,
+          "uniqueItems": true
+        },
+        "antes_editables": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/clave"
+          },
+          "minItems": 4,
+          "maxItems": 4,
+          "uniqueItems": true
+        },
+        "transferencia": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/clave"
+          },
+          "minItems": 4,
+          "maxItems": 4,
+          "uniqueItems": true
+        },
+        "retorno": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/clave"
+          },
+          "minItems": 0,
+          "maxItems": 0,
+          "uniqueItems": true
+        },
+        "limite": {
+          "$ref": "#/$defs/texto"
+        },
+        "presiones": {
+          "$ref": "#/$defs/texto"
+        },
+        "oxigeno": {
+          "$ref": "#/$defs/texto"
+        }
+      }
+    },
+    "integracion": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "compartimentos",
+        "volumen_inicial_mL",
+        "salidas_valvulares",
+        "periodo_s",
+        "ciclos",
+        "paso_s",
+        "muestras_ciclo",
+        "muestras_onda",
+        "paso_onda_s",
+        "metodo",
+        "control",
+        "onda",
+        "errores"
+      ],
+      "properties": {
+        "compartimentos": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/texto"
+          },
+          "minItems": 8,
+          "maxItems": 8,
+          "uniqueItems": true
+        },
+        "volumen_inicial_mL": {
+          "type": "array",
+          "items": {
+            "type": "number",
+            "minimum": 0
+          },
+          "minItems": 8,
+          "maxItems": 8
+        },
+        "salidas_valvulares": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/texto"
+          },
+          "minItems": 4,
+          "maxItems": 4,
+          "uniqueItems": true
+        },
+        "periodo_s": {
+          "const": 0.8
+        },
+        "ciclos": {
+          "const": 56
+        },
+        "paso_s": {
+          "const": 0.00025
+        },
+        "muestras_ciclo": {
+          "const": 800
+        },
+        "muestras_onda": {
+          "const": 200
+        },
+        "paso_onda_s": {
+          "const": 0.004
+        },
+        "metodo": {
+          "$ref": "#/$defs/texto"
+        },
+        "control": {
+          "$ref": "#/$defs/texto"
+        },
+        "onda": {
+          "$ref": "#/$defs/texto"
+        },
+        "errores": {
+          "$ref": "#/$defs/texto"
+        }
+      }
+    },
+    "calculo_f6": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "alcance",
+        "entrada_normalizada",
+        "entradas",
+        "constantes",
+        "bloques",
+        "acoplamiento",
+        "integracion",
+        "ejemplos",
+        "fuentes",
+        "referencias"
+      ],
+      "properties": {
+        "alcance": {
+          "$ref": "#/$defs/texto"
+        },
+        "entrada_normalizada": {
+          "$ref": "#/$defs/texto"
+        },
+        "entradas": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/mando"
+          },
+          "minItems": 6,
+          "maxItems": 6,
+          "uniqueItems": true
+        },
+        "constantes": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/constante"
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "bloques": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/bloque"
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "acoplamiento": {
+          "$ref": "#/$defs/acoplamiento"
+        },
+        "integracion": {
+          "$ref": "#/$defs/integracion"
+        },
+        "ejemplos": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/ejemplo_f6"
+          },
+          "minItems": 5,
+          "maxItems": 5,
+          "uniqueItems": true
+        },
+        "fuentes": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/texto"
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "referencias": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/url"
+          },
+          "minItems": 6,
+          "maxItems": 6,
+          "uniqueItems": true
+        }
+      }
+    },
+    "panel_red": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "foco",
+        "nombre",
+        "vista",
+        "modelo",
+        "fase",
+        "u"
+      ],
+      "properties": {
+        "foco": {
+          "$ref": "#/$defs/foco"
+        },
+        "nombre": {
+          "$ref": "#/$defs/texto"
+        },
+        "vista": {
+          "$ref": "#/$defs/vista"
+        },
+        "modelo": {
+          "$ref": "#/$defs/texto"
+        },
+        "fase": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 4
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "u": {
+          "$ref": "#/$defs/texto"
+        }
+      }
+    },
+    "celda": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "etiqueta",
+        "columna",
+        "fila",
+        "foco",
+        "vista",
+        "lee",
+        "decimales_cambio"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/clave"
+        },
+        "etiqueta": {
+          "$ref": "#/$defs/texto"
+        },
+        "columna": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 2
+        },
+        "fila": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 4
+        },
+        "foco": {
+          "$ref": "#/$defs/foco"
+        },
+        "vista": {
+          "$ref": "#/$defs/vista"
+        },
+        "lee": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/clave"
+          },
+          "minItems": 1,
+          "maxItems": 2,
+          "uniqueItems": true
+        },
+        "decimales_cambio": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 2
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      }
+    },
+    "control_red": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "comando",
+        "efecto"
+      ],
+      "properties": {
+        "comando": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^op[.](red([.][a-z_]+)?|var[.]guia)$"
+        },
+        "efecto": {
+          "$ref": "#/$defs/texto"
+        }
+      }
+    },
+    "alternancia": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "inicio",
+        "marcas",
+        "memoria",
+        "duracion_retorno_s",
+        "avance"
+      ],
+      "properties": {
+        "inicio": {
+          "$ref": "#/$defs/texto"
+        },
+        "marcas": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/texto"
+          },
+          "minItems": 12,
+          "maxItems": 12,
+          "uniqueItems": true
+        },
+        "memoria": {
+          "$ref": "#/$defs/texto"
+        },
+        "duracion_retorno_s": {
+          "const": 1.46
+        },
+        "avance": {
+          "$ref": "#/$defs/texto"
+        }
+      }
+    },
+    "asignacion_f5": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "expresion"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/clave"
+        },
+        "expresion": {
+          "$ref": "#/$defs/texto"
+        }
+      }
+    },
+    "regla_f5": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "etapas",
+        "asignaciones"
+      ],
+      "properties": {
+        "etapas": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/id"
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "asignaciones": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/asignacion_f5"
+          },
+          "minItems": 1,
+          "maxItems": 3,
+          "uniqueItems": true
+        }
+      }
+    },
+    "entrada_f5": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "fuente",
+        "base",
+        "coordenadas",
+        "reglas",
+        "referencia"
+      ],
+      "properties": {
+        "fuente": {
+          "$ref": "#/$defs/texto"
+        },
+        "base": {
+          "$ref": "#/$defs/texto"
+        },
+        "coordenadas": {
+          "$ref": "#/$defs/texto"
+        },
+        "reglas": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/regla_f5"
+          },
+          "minItems": 8,
+          "maxItems": 8,
+          "uniqueItems": true
+        },
+        "referencia": {
+          "$ref": "#/$defs/texto"
+        }
+      }
+    },
+    "conexiones": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "entrada_f5",
+        "abrir",
+        "alternar",
+        "reproducir",
+        "explorar",
+        "orden_f5",
+        "orden_f6",
+        "vistas",
+        "celdas",
+        "lectura",
+        "pulso",
+        "libre",
+        "guiada",
+        "alternancia",
+        "fuentes",
+        "puntero"
+      ],
+      "properties": {
+        "entrada_f5": {
+          "$ref": "#/$defs/entrada_f5"
+        },
+        "abrir": {
+          "const": "op.red"
+        },
+        "alternar": {
+          "const": "op.red.modo"
+        },
+        "reproducir": {
+          "const": "op.red.demo"
+        },
+        "explorar": {
+          "const": "op.red.tomar"
+        },
+        "orden_f5": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/clave"
+          },
+          "minItems": 8,
+          "maxItems": 8,
+          "uniqueItems": true
+        },
+        "orden_f6": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/clave"
+          },
+          "minItems": 6,
+          "maxItems": 6,
+          "uniqueItems": true
+        },
+        "vistas": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/panel_red"
+          },
+          "minItems": 6,
+          "maxItems": 6,
+          "uniqueItems": true
+        },
+        "celdas": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/celda"
+          },
+          "minItems": 15,
+          "maxItems": 15,
+          "uniqueItems": true
+        },
+        "lectura": {
+          "$ref": "#/$defs/texto"
+        },
+        "pulso": {
+          "$ref": "#/$defs/texto"
+        },
+        "libre": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/control_red"
+          },
+          "minItems": 10,
+          "maxItems": 10,
+          "uniqueItems": true
+        },
+        "guiada": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/control_red"
+          },
+          "minItems": 7,
+          "maxItems": 7,
+          "uniqueItems": true
+        },
+        "alternancia": {
+          "$ref": "#/$defs/alternancia"
+        },
+        "fuentes": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/texto"
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "puntero": {
+          "$ref": "#/$defs/puntero"
+        }
+      }
+    },
+    "reloj_practica": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "duracion_s",
+        "cuadros",
+        "cuadros_s",
+        "muestras_s",
+        "muestras_s_aplicacion",
+        "voz",
+        "aplicacion",
+        "intervalo",
+        "puntos",
+        "interpolacion",
+        "fase",
+        "trayectoria"
+      ],
+      "properties": {
+        "duracion_s": {
+          "$ref": "#/$defs/segundos"
+        },
+        "cuadros": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "cuadros_s": {
+          "const": 24
+        },
+        "muestras_s": {
+          "const": 24000
+        },
+        "muestras_s_aplicacion": {
+          "const": 22050
+        },
+        "voz": {
+          "$ref": "#/$defs/huella"
+        },
+        "aplicacion": {
+          "$ref": "#/$defs/huella"
+        },
+        "intervalo": {
+          "$ref": "#/$defs/texto"
+        },
+        "puntos": {
+          "$ref": "#/$defs/texto"
+        },
+        "interpolacion": {
+          "$ref": "#/$defs/texto"
+        },
+        "fase": {
+          "$ref": "#/$defs/texto"
+        },
+        "trayectoria": {
+          "$ref": "#/$defs/texto"
+        }
+      }
+    },
+    "grupo_practica": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "grupo",
+        "primero",
+        "ultimo",
+        "retorno",
+        "inicio_s",
+        "fin_avance_s"
+      ],
+      "properties": {
+        "grupo": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 4
+        },
+        "primero": {
+          "$ref": "#/$defs/indice_frase"
+        },
+        "ultimo": {
+          "$ref": "#/$defs/indice_frase"
+        },
+        "retorno": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/indice_frase"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "inicio_s": {
+          "$ref": "#/$defs/segundos"
+        },
+        "fin_avance_s": {
+          "$ref": "#/$defs/segundos"
+        }
+      }
+    },
+    "senal_practica": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "frase_cambio",
+        "umbral",
+        "intervalo_desde_s",
+        "intervalo_hasta_s",
+        "sin_senal_despues_s",
+        "vuelve_s",
+        "regla"
+      ],
+      "properties": {
+        "frase_cambio": {
+          "const": 3
+        },
+        "umbral": {
+          "const": 0.88
+        },
+        "intervalo_desde_s": {
+          "$ref": "#/$defs/segundos"
+        },
+        "intervalo_hasta_s": {
+          "$ref": "#/$defs/segundos"
+        },
+        "sin_senal_despues_s": {
+          "$ref": "#/$defs/segundos"
+        },
+        "vuelve_s": {
+          "$ref": "#/$defs/segundos"
+        },
+        "regla": {
+          "$ref": "#/$defs/texto"
+        }
+      }
+    },
+    "encuadre_inicial": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "desde_s",
+        "cambio_s",
+        "hasta_s",
+        "regla"
+      ],
+      "properties": {
+        "desde_s": {
+          "const": 2.63
+        },
+        "cambio_s": {
+          "const": 3.83
+        },
+        "hasta_s": {
+          "const": 4.99
+        },
+        "regla": {
+          "$ref": "#/$defs/texto"
+        }
+      }
+    },
+    "retorno_practica": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "fraccion_inicio",
+        "fraccion_fin",
+        "umbral_en_retorno",
+        "umbral_comparacion",
+        "regla"
+      ],
+      "properties": {
+        "fraccion_inicio": {
+          "const": 0.03
+        },
+        "fraccion_fin": {
+          "const": 0.57
+        },
+        "umbral_en_retorno": {
+          "const": 0.001
+        },
+        "umbral_comparacion": {
+          "const": 0.999
+        },
+        "regla": {
+          "$ref": "#/$defs/texto"
+        }
+      }
+    },
+    "estado_practica": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "mandos",
+        "barras",
+        "salidas"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^e[0-9]+$"
+        },
+        "mandos": {
+          "$ref": "#/$defs/mandos_f5"
+        },
+        "barras": {
+          "$ref": "#/$defs/barras_f5"
+        },
+        "salidas": {
+          "$ref": "#/$defs/salidas_f5"
+        }
+      }
+    },
+    "muestras_red": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "q_puente",
+        "q_nativa",
+        "q_region",
+        "q_salida",
+        "p_distal",
+        "p_reservorio"
+      ],
+      "properties": {
+        "q_puente": {
+          "type": "number"
+        },
+        "q_nativa": {
+          "type": "number"
+        },
+        "q_region": {
+          "type": "number"
+        },
+        "q_salida": {
+          "type": "number"
+        },
+        "p_distal": {
+          "type": "number"
+        },
+        "p_reservorio": {
+          "type": "number"
+        }
+      }
+    },
+    "punto_practica": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "tiempo_s",
+        "foco",
+        "vista",
+        "u_guia",
+        "u_manual",
+        "reloj_s",
+        "fase_s",
+        "viaje",
+        "pulso_visual",
+        "sensor_mL_min",
+        "en_retorno",
+        "comparando_con_ensayo",
+        "muestras",
+        "estado"
+      ],
+      "properties": {
+        "tiempo_s": {
+          "$ref": "#/$defs/segundos"
+        },
+        "foco": {
+          "$ref": "#/$defs/foco"
+        },
+        "vista": {
+          "$ref": "#/$defs/vista"
+        },
+        "u_guia": {
+          "$ref": "#/$defs/fraccion"
+        },
+        "u_manual": {
+          "$ref": "#/$defs/fraccion"
+        },
+        "reloj_s": {
+          "$ref": "#/$defs/segundos"
+        },
+        "fase_s": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 0.8
+        },
+        "viaje": {
+          "type": "array",
+          "items": {
+            "type": "number"
+          },
+          "minItems": 3,
+          "maxItems": 3
+        },
+        "pulso_visual": {
+          "$ref": "#/$defs/fraccion"
+        },
+        "sensor_mL_min": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "en_retorno": {
+          "type": "boolean"
+        },
+        "comparando_con_ensayo": {
+          "type": "boolean"
+        },
+        "muestras": {
+          "$ref": "#/$defs/muestras_red"
+        },
+        "estado": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^e[0-9]+$"
+        }
+      }
+    },
+    "tramo_vista": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "inicio_s",
+        "fin_s",
+        "foco",
+        "vista"
+      ],
+      "properties": {
+        "inicio_s": {
+          "$ref": "#/$defs/segundos"
+        },
+        "fin_s": {
+          "$ref": "#/$defs/segundos"
+        },
+        "foco": {
+          "$ref": "#/$defs/foco"
+        },
+        "vista": {
+          "$ref": "#/$defs/vista"
+        }
+      }
+    },
+    "cambio_practica": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "comando",
+        "inicio_s",
+        "fin_s",
+        "desde",
+        "hasta",
+        "f_desde",
+        "f_hasta"
+      ],
+      "properties": {
+        "id": {
+          "enum": [
+            "tono",
+            "gn",
+            "vs",
+            "pai",
+            "pvc"
+          ]
+        },
+        "comando": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^op[.]var[.][a-z_]+$"
+        },
+        "inicio_s": {
+          "$ref": "#/$defs/segundos"
+        },
+        "fin_s": {
+          "$ref": "#/$defs/segundos"
+        },
+        "desde": {
+          "type": "number"
+        },
+        "hasta": {
+          "type": "number"
+        },
+        "f_desde": {
+          "$ref": "#/$defs/fraccion"
+        },
+        "f_hasta": {
+          "$ref": "#/$defs/fraccion"
+        }
+      }
+    },
+    "frase_practica": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "indice",
+        "numero",
+        "grupo",
+        "titulo",
+        "pista",
+        "locucion",
+        "huella",
+        "inicio_s",
+        "fin_s",
+        "muestra_inicio",
+        "muestra_fin",
+        "cuadro_inicio",
+        "cuadro_fin",
+        "vistas",
+        "resaltadas",
+        "retorno",
+        "cambios",
+        "puntos"
+      ],
+      "properties": {
+        "indice": {
+          "$ref": "#/$defs/indice_frase"
+        },
+        "numero": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 33
+        },
+        "grupo": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 4
+        },
+        "titulo": {
+          "$ref": "#/$defs/texto"
+        },
+        "pista": {
+          "$ref": "#/$defs/texto"
+        },
+        "locucion": {
+          "$ref": "#/$defs/texto"
+        },
+        "huella": {
+          "$ref": "#/$defs/huella"
+        },
+        "inicio_s": {
+          "$ref": "#/$defs/segundos"
+        },
+        "fin_s": {
+          "$ref": "#/$defs/segundos"
+        },
+        "muestra_inicio": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "muestra_fin": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "cuadro_inicio": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "cuadro_fin": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "vistas": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/tramo_vista"
+          },
+          "minItems": 1,
+          "maxItems": 2,
+          "uniqueItems": true
+        },
+        "resaltadas": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/clave"
+          },
+          "minItems": 1,
+          "maxItems": 4,
+          "uniqueItems": true
+        },
+        "retorno": {
+          "type": "boolean"
+        },
+        "cambios": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/cambio_practica"
+          },
+          "minItems": 0,
+          "maxItems": 2,
+          "uniqueItems": true
+        },
+        "puntos": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/punto_practica"
+          },
+          "minItems": 2,
+          "maxItems": 5,
+          "uniqueItems": true
+        }
+      }
+    },
+    "practica": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "titulo",
+        "capitulo",
+        "comando",
+        "modo",
+        "provisional",
+        "fuentes",
+        "reloj",
+        "grupos",
+        "sensor",
+        "encuadre_inicial",
+        "retorno",
+        "referencia",
+        "estados",
+        "pasos"
+      ],
+      "properties": {
+        "id": {
+          "const": "laboratorio"
+        },
+        "titulo": {
+          "$ref": "#/$defs/texto"
+        },
+        "capitulo": {
+          "const": "by_laboratorio"
+        },
+        "comando": {
+          "const": "bypass laboratorio"
+        },
+        "modo": {
+          "const": "F5"
+        },
+        "provisional": {
+          "type": "boolean",
+          "const": false
+        },
+        "fuentes": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/texto"
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "reloj": {
+          "$ref": "#/$defs/reloj_practica"
+        },
+        "grupos": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/grupo_practica"
+          },
+          "minItems": 5,
+          "maxItems": 5,
+          "uniqueItems": true
+        },
+        "sensor": {
+          "$ref": "#/$defs/senal_practica"
+        },
+        "encuadre_inicial": {
+          "$ref": "#/$defs/encuadre_inicial"
+        },
+        "retorno": {
+          "$ref": "#/$defs/retorno_practica"
+        },
+        "referencia": {
+          "$ref": "#/$defs/texto"
+        },
+        "estados": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/estado_practica"
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "pasos": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/frase_practica"
+          },
+          "minItems": 33,
+          "maxItems": 33,
+          "uniqueItems": true
+        }
+      }
+    },
+    "indice_vinculo": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 36
+    },
+    "grupo_vinculo": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "grupo",
+        "primero",
+        "ultimo",
+        "retorno",
+        "inicio_s",
+        "fin_avance_s"
+      ],
+      "properties": {
+        "grupo": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 2
+        },
+        "primero": {
+          "$ref": "#/$defs/indice_vinculo"
+        },
+        "ultimo": {
+          "$ref": "#/$defs/indice_vinculo"
+        },
+        "retorno": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/indice_vinculo"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "inicio_s": {
+          "$ref": "#/$defs/segundos"
+        },
+        "fin_avance_s": {
+          "$ref": "#/$defs/segundos"
+        }
+      }
+    },
+    "barras_f6": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "perdida",
+        "carga",
+        "delta",
+        "gn",
+        "gp",
+        "tono"
+      ],
+      "properties": {
+        "perdida": {
+          "$ref": "#/$defs/fraccion"
+        },
+        "carga": {
+          "$ref": "#/$defs/fraccion"
+        },
+        "delta": {
+          "$ref": "#/$defs/fraccion"
+        },
+        "gn": {
+          "$ref": "#/$defs/fraccion"
+        },
+        "gp": {
+          "$ref": "#/$defs/fraccion"
+        },
+        "tono": {
+          "$ref": "#/$defs/fraccion"
+        }
+      }
+    },
+    "estado_vinculo": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "mandos",
+        "salidas",
+        "residuos_menores_que",
+        "barras",
+        "fuerza_activa_pct",
+        "curva_vi_mL"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^v[0-9]+$"
+        },
+        "mandos": {
+          "$ref": "#/$defs/mandos_f6"
+        },
+        "salidas": {
+          "$ref": "#/$defs/salidas_f6"
+        },
+        "residuos_menores_que": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "deriva",
+            "cierre",
+            "error_balance"
+          ],
+          "properties": {
+            "deriva": {
+              "type": "number",
+              "minimum": 0
+            },
+            "cierre": {
+              "type": "number",
+              "minimum": 0
+            },
+            "error_balance": {
+              "type": "number",
+              "minimum": 0
+            }
+          }
+        },
+        "barras": {
+          "$ref": "#/$defs/barras_f6"
+        },
+        "fuerza_activa_pct": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 100
+        },
+        "curva_vi_mL": {
+          "type": "array",
+          "items": {
+            "type": "number",
+            "minimum": 0
+          },
+          "minItems": 200,
+          "maxItems": 200
+        }
+      }
+    },
+    "diferencia_vinculo": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "cambio"
+      ],
+      "properties": {
+        "id": {
+          "enum": [
+            "pam",
+            "radio_rel",
+            "pvc",
+            "vs",
+            "pai",
+            "media_nativa",
+            "media_puente",
+            "gc",
+            "media_region",
+            "gradiente",
+            "do2",
+            "papm"
+          ]
+        },
+        "cambio": {
+          "type": "number"
+        }
+      }
+    },
+    "punto_vinculo": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "tiempo_s",
+        "foco",
+        "vista",
+        "u_guia",
+        "u_manual",
+        "reloj_s",
+        "fase_s",
+        "viaje",
+        "pulso_visual",
+        "sensor_mL_min",
+        "en_retorno",
+        "comparando_con_ensayo",
+        "muestras",
+        "estado",
+        "seleccion",
+        "corte",
+        "referencia",
+        "diferencias_visibles",
+        "volumen_vi_mL",
+        "rotulo_vi_mL"
+      ],
+      "properties": {
+        "tiempo_s": {
+          "$ref": "#/$defs/segundos"
+        },
+        "foco": {
+          "$ref": "#/$defs/foco"
+        },
+        "vista": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^op[.]red[.](ver[.][0-5]|corte)$"
+        },
+        "u_guia": {
+          "$ref": "#/$defs/fraccion"
+        },
+        "u_manual": {
+          "$ref": "#/$defs/fraccion"
+        },
+        "reloj_s": {
+          "$ref": "#/$defs/segundos"
+        },
+        "fase_s": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 0.8
+        },
+        "viaje": {
+          "type": "array",
+          "items": {
+            "type": "number"
+          },
+          "minItems": 3,
+          "maxItems": 3
+        },
+        "pulso_visual": {
+          "$ref": "#/$defs/fraccion"
+        },
+        "sensor_mL_min": {
+          "type": "number"
+        },
+        "en_retorno": {
+          "type": "boolean"
+        },
+        "comparando_con_ensayo": {
+          "type": "boolean"
+        },
+        "muestras": {
+          "$ref": "#/$defs/muestras_red"
+        },
+        "estado": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^v[0-9]+$"
+        },
+        "seleccion": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 6
+        },
+        "corte": {
+          "type": "boolean"
+        },
+        "referencia": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^v[0-9]+$"
+        },
+        "diferencias_visibles": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/diferencia_vinculo"
+          },
+          "minItems": 0,
+          "maxItems": 12,
+          "uniqueItems": true
+        },
+        "volumen_vi_mL": {
+          "type": "number",
+          "minimum": 0
+        },
+        "rotulo_vi_mL": {
+          "type": "integer",
+          "minimum": 0
+        }
+      },
+      "if": {
+        "properties": {
+          "seleccion": {
+            "const": 6
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "foco": {
+            "const": 2
+          },
+          "corte": {
+            "const": true
+          },
+          "vista": {
+            "const": "op.red.corte"
+          }
+        }
+      },
+      "else": {
+        "properties": {
+          "corte": {
+            "const": false
+          },
+          "vista": {
+            "$ref": "#/$defs/vista"
+          }
+        }
+      }
+    },
+    "cambio_vinculo": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "comando",
+        "inicio_s",
+        "fin_s",
+        "desde",
+        "hasta",
+        "f_desde",
+        "f_hasta",
+        "fraccion_inicio",
+        "fraccion_fin"
+      ],
+      "properties": {
+        "id": {
+          "enum": [
+            "perdida",
+            "carga",
+            "tono"
+          ]
+        },
+        "comando": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^op[.]var[.][a-z_]+$"
+        },
+        "inicio_s": {
+          "$ref": "#/$defs/segundos"
+        },
+        "fin_s": {
+          "$ref": "#/$defs/segundos"
+        },
+        "desde": {
+          "type": "number"
+        },
+        "hasta": {
+          "type": "number"
+        },
+        "f_desde": {
+          "$ref": "#/$defs/fraccion"
+        },
+        "f_hasta": {
+          "$ref": "#/$defs/fraccion"
+        },
+        "fraccion_inicio": {
+          "$ref": "#/$defs/fraccion"
+        },
+        "fraccion_fin": {
+          "$ref": "#/$defs/fraccion"
+        }
+      }
+    },
+    "frase_vinculo": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "indice",
+        "numero",
+        "grupo",
+        "titulo",
+        "pista",
+        "locucion",
+        "huella",
+        "inicio_s",
+        "fin_s",
+        "muestra_inicio",
+        "muestra_fin",
+        "cuadro_inicio",
+        "cuadro_fin",
+        "resaltadas",
+        "retorno",
+        "cambios",
+        "puntos",
+        "seleccion",
+        "foco",
+        "corte",
+        "vista"
+      ],
+      "properties": {
+        "indice": {
+          "$ref": "#/$defs/indice_vinculo"
+        },
+        "numero": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 37
+        },
+        "grupo": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 2
+        },
+        "titulo": {
+          "$ref": "#/$defs/texto"
+        },
+        "pista": {
+          "$ref": "#/$defs/texto"
+        },
+        "locucion": {
+          "$ref": "#/$defs/texto"
+        },
+        "huella": {
+          "$ref": "#/$defs/huella"
+        },
+        "inicio_s": {
+          "$ref": "#/$defs/segundos"
+        },
+        "fin_s": {
+          "$ref": "#/$defs/segundos"
+        },
+        "muestra_inicio": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "muestra_fin": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "cuadro_inicio": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "cuadro_fin": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "resaltadas": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/clave"
+          },
+          "minItems": 1,
+          "maxItems": 5,
+          "uniqueItems": true
+        },
+        "retorno": {
+          "type": "boolean"
+        },
+        "cambios": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/cambio_vinculo"
+          },
+          "minItems": 0,
+          "maxItems": 2,
+          "uniqueItems": true
+        },
+        "puntos": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/punto_vinculo"
+          },
+          "minItems": 2,
+          "maxItems": 5,
+          "uniqueItems": true
+        },
+        "seleccion": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 6
+        },
+        "foco": {
+          "$ref": "#/$defs/foco"
+        },
+        "corte": {
+          "type": "boolean"
+        },
+        "vista": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^op[.]red[.](ver[.][0-5]|corte)$"
+        }
+      },
+      "if": {
+        "properties": {
+          "seleccion": {
+            "const": 6
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "foco": {
+            "const": 2
+          },
+          "corte": {
+            "const": true
+          },
+          "vista": {
+            "const": "op.red.corte"
+          }
+        }
+      },
+      "else": {
+        "properties": {
+          "corte": {
+            "const": false
+          },
+          "vista": {
+            "$ref": "#/$defs/vista"
+          }
+        }
+      }
+    },
+    "corte_vinculo": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "seleccion",
+        "foco",
+        "vista",
+        "salir",
+        "modelo",
+        "fase",
+        "u",
+        "indices",
+        "regla"
+      ],
+      "properties": {
+        "seleccion": {
+          "const": 6
+        },
+        "foco": {
+          "const": 2
+        },
+        "vista": {
+          "const": "op.red.corte"
+        },
+        "salir": {
+          "const": "op.red.ver.2"
+        },
+        "modelo": {
+          "const": "AstraInjerto::Caudal"
+        },
+        "fase": {
+          "const": 10
+        },
+        "u": {
+          "const": 0.5
+        },
+        "indices": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/indice_vinculo"
+          },
+          "minItems": 7,
+          "maxItems": 7,
+          "uniqueItems": true
+        },
+        "regla": {
+          "$ref": "#/$defs/texto"
+        }
+      }
+    },
+    "inicio_vinculo": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "estado",
+        "reloj_s",
+        "viaje",
+        "sensor_disponible",
+        "regla",
+        "comparacion",
+        "diferencias"
+      ],
+      "properties": {
+        "estado": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^v[0-9]+$"
+        },
+        "reloj_s": {
+          "const": 0
+        },
+        "viaje": {
+          "type": "array",
+          "items": {
+            "const": 0
+          },
+          "minItems": 3,
+          "maxItems": 3
+        },
+        "sensor_disponible": {
+          "type": "boolean",
+          "const": true
+        },
+        "regla": {
+          "$ref": "#/$defs/texto"
+        },
+        "comparacion": {
+          "$ref": "#/$defs/texto"
+        },
+        "diferencias": {
+          "$ref": "#/$defs/texto"
+        }
+      }
+    },
+    "manual_vinculo": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "abrir",
+        "explorar",
+        "alternar",
+        "entrada",
+        "pausa",
+        "memoria",
+        "limite"
+      ],
+      "properties": {
+        "abrir": {
+          "const": "op.red.demo"
+        },
+        "explorar": {
+          "const": "op.red.tomar"
+        },
+        "alternar": {
+          "const": "op.red.modo"
+        },
+        "entrada": {
+          "$ref": "#/$defs/texto"
+        },
+        "pausa": {
+          "$ref": "#/$defs/texto"
+        },
+        "memoria": {
+          "$ref": "#/$defs/texto"
+        },
+        "limite": {
+          "$ref": "#/$defs/texto"
+        }
+      }
+    },
+    "vinculo": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "titulo",
+        "capitulo",
+        "comando",
+        "modo",
+        "acoplar",
+        "provisional",
+        "fuentes",
+        "reloj",
+        "grupos",
+        "corte",
+        "referencia",
+        "manual",
+        "estados",
+        "pasos",
+        "volumen"
+      ],
+      "properties": {
+        "id": {
+          "const": "vinculo"
+        },
+        "titulo": {
+          "$ref": "#/$defs/texto"
+        },
+        "capitulo": {
+          "const": "by_vinculo"
+        },
+        "comando": {
+          "const": "bypass vinculo"
+        },
+        "modo": {
+          "const": "F6"
+        },
+        "acoplar": {
+          "type": "boolean",
+          "const": true
+        },
+        "provisional": {
+          "type": "boolean",
+          "const": false
+        },
+        "fuentes": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/texto"
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "reloj": {
+          "$ref": "#/$defs/reloj_practica"
+        },
+        "grupos": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/grupo_vinculo"
+          },
+          "minItems": 3,
+          "maxItems": 3,
+          "uniqueItems": true
+        },
+        "corte": {
+          "$ref": "#/$defs/corte_vinculo"
+        },
+        "referencia": {
+          "$ref": "#/$defs/inicio_vinculo"
+        },
+        "manual": {
+          "$ref": "#/$defs/manual_vinculo"
+        },
+        "estados": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/estado_vinculo"
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "pasos": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/frase_vinculo"
+          },
+          "minItems": 37,
+          "maxItems": 37,
+          "uniqueItems": true
+        },
+        "volumen": {
+          "$ref": "#/$defs/volumen_vinculo"
+        }
+      }
+    },
+    "volumen_vinculo": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "unidad",
+        "periodo_s",
+        "muestras",
+        "paso_s",
+        "origen",
+        "lectura"
+      ],
+      "properties": {
+        "unidad": {
+          "const": "mL"
+        },
+        "periodo_s": {
+          "const": 0.8
+        },
+        "muestras": {
+          "const": 200
+        },
+        "paso_s": {
+          "const": 0.004
+        },
+        "origen": {
+          "$ref": "#/$defs/texto"
+        },
+        "lectura": {
+          "$ref": "#/$defs/texto"
+        }
+      }
+    },
+    "celda_puntero": {
+      "enum": [
+        "pam",
+        "radio_rel",
+        "pvc",
+        "vs",
+        "pai",
+        "media_nativa",
+        "media_puente",
+        "resta_renal",
+        "gc",
+        "condiciones_pulmonares",
+        "media_region",
+        "sensor",
+        "gradiente",
+        "do2",
+        "papm"
+      ]
+    },
+    "cuenta_puntero": {
+      "enum": [
+        "origen",
+        "conductancia",
+        "renal",
+        "gasto",
+        "pulmon_F5",
+        "pulmon_F6",
+        "suma",
+        "sensor",
+        "sin_senal",
+        "aporte"
+      ]
+    },
+    "operacion_puntero": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "opera",
+        "resultado",
+        "unidad",
+        "expresion"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/cuenta_puntero"
+        },
+        "opera": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/clave"
+          },
+          "minItems": 0,
+          "maxItems": 3,
+          "uniqueItems": true
+        },
+        "resultado": {
+          "$ref": "#/$defs/clave"
+        },
+        "unidad": {
+          "$ref": "#/$defs/texto"
+        },
+        "expresion": {
+          "$ref": "#/$defs/texto"
+        }
+      }
+    },
+    "perfil_puntero": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "modo",
+        "falta_registro",
+        "procedencia",
+        "cuenta",
+        "variable",
+        "significado",
+        "alcance"
+      ],
+      "properties": {
+        "modo": {
+          "enum": [
+            "F5",
+            "F6"
+          ]
+        },
+        "falta_registro": {
+          "type": "boolean"
+        },
+        "procedencia": {
+          "enum": [
+            "mando",
+            "geometria",
+            "circuito",
+            "operandos",
+            "calculo",
+            "resistencia_fija",
+            "sensor",
+            "ciclo",
+            "resistencia_efectiva",
+            "desconocido"
+          ]
+        },
+        "cuenta": {
+          "$ref": "#/$defs/cuenta_puntero"
+        },
+        "variable": {
+          "$ref": "#/$defs/texto"
+        },
+        "significado": {
+          "$ref": "#/$defs/texto"
+        },
+        "alcance": {
+          "$ref": "#/$defs/texto"
+        }
+      }
+    },
+    "ficha_puntero": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "indice",
+        "id",
+        "fijar",
+        "plano",
+        "mover",
+        "opciones",
+        "respaldo"
+      ],
+      "properties": {
+        "indice": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 14
+        },
+        "id": {
+          "$ref": "#/$defs/celda_puntero"
+        },
+        "fijar": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^op\\.red\\.cifra\\.(?:[0-9]|1[0-4])$"
+        },
+        "plano": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 5
+        },
+        "mover": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "izquierda",
+            "derecha",
+            "arriba",
+            "abajo"
+          ],
+          "properties": {
+            "izquierda": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 14
+            },
+            "derecha": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 14
+            },
+            "arriba": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 14
+            },
+            "abajo": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 14
+            }
+          }
+        },
+        "opciones": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/perfil_puntero"
+          },
+          "minItems": 2,
+          "maxItems": 4,
+          "uniqueItems": true
+        },
+        "respaldo": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^motor/AstraExplicarCifra\\.inl#case(?:[0-9]|1[0-4])$"
+        }
+      }
+    },
+    "flecha_puntero": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "de",
+        "a",
+        "auxiliar",
+        "grupo"
+      ],
+      "properties": {
+        "de": {
+          "$ref": "#/$defs/celda_puntero"
+        },
+        "a": {
+          "$ref": "#/$defs/celda_puntero"
+        },
+        "auxiliar": {
+          "type": "boolean"
+        },
+        "grupo": {
+          "enum": [
+            "arterial",
+            "injerto",
+            "sensor"
+          ]
+        }
+      }
+    },
+    "red_puntero": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "modo",
+        "falta_registro",
+        "flechas"
+      ],
+      "properties": {
+        "modo": {
+          "enum": [
+            "F5",
+            "F6"
+          ]
+        },
+        "falta_registro": {
+          "type": "boolean"
+        },
+        "flechas": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/flecha_puntero"
+          },
+          "minItems": 15,
+          "maxItems": 17,
+          "uniqueItems": true
+        }
+      }
+    },
+    "puntero": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "fuentes",
+        "uso",
+        "alcance",
+        "pulmon",
+        "sensor",
+        "colores",
+        "seleccion",
+        "redes",
+        "cuentas",
+        "cifras"
+      ],
+      "properties": {
+        "fuentes": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/texto"
+          },
+          "minItems": 6,
+          "maxItems": 6,
+          "uniqueItems": true
+        },
+        "uso": {
+          "$ref": "#/$defs/texto"
+        },
+        "alcance": {
+          "$ref": "#/$defs/texto"
+        },
+        "pulmon": {
+          "$ref": "#/$defs/texto"
+        },
+        "sensor": {
+          "$ref": "#/$defs/texto"
+        },
+        "colores": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "cifra",
+            "antecedentes",
+            "consecuencias"
+          ],
+          "properties": {
+            "cifra": {
+              "const": "ámbar"
+            },
+            "antecedentes": {
+              "const": "azul"
+            },
+            "consecuencias": {
+              "const": "agua"
+            }
+          }
+        },
+        "seleccion": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "soltar",
+            "primera",
+            "raton",
+            "teclado",
+            "flechas",
+            "camara",
+            "vistas",
+            "modos"
+          ],
+          "properties": {
+            "soltar": {
+              "const": "op.red.soltar"
+            },
+            "primera": {
+              "const": 0
+            },
+            "raton": {
+              "$ref": "#/$defs/texto"
+            },
+            "teclado": {
+              "$ref": "#/$defs/texto"
+            },
+            "flechas": {
+              "$ref": "#/$defs/texto"
+            },
+            "camara": {
+              "$ref": "#/$defs/texto"
+            },
+            "vistas": {
+              "$ref": "#/$defs/texto"
+            },
+            "modos": {
+              "$ref": "#/$defs/texto"
+            }
+          }
+        },
+        "redes": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/red_puntero"
+          },
+          "minItems": 4,
+          "maxItems": 4,
+          "uniqueItems": true
+        },
+        "cuentas": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/operacion_puntero"
+          },
+          "minItems": 10,
+          "maxItems": 10,
+          "uniqueItems": true
+        },
+        "cifras": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/ficha_puntero"
+          },
+          "minItems": 15,
+          "maxItems": 15,
+          "uniqueItems": true
+        }
+      },
+      "description": "La ruta de lectura visual no sustituye al grafo de cálculo. Señalar no recalcula ni modifica los mandos."
+    },
+    "indice_abdomen": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 31
+    },
+    "plano_abdomen": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 4
+    },
+    "toma_abdomen": {
+      "enum": [
+        "T1",
+        "T2",
+        "T3",
+        "T4"
+      ]
+    },
+    "variable_abdomen": {
+      "enum": [
+        "PIP",
+        "Pplateau",
+        "PaCO2",
+        "PIP_menos_Pplateau"
+      ]
+    },
+    "clave_abdomen": {
+      "enum": [
+        "T1",
+        "T2",
+        "T3",
+        "T4",
+        "inicio_desde_T1",
+        "cambio_bajo_flujo",
+        "cambio_de_meseta",
+        "reparto"
+      ]
+    },
+    "panel_abdomen": {
+      "enum": [
+        "perfil",
+        "seguimiento",
+        "medias_gasometria",
+        "medias_via_aerea",
+        "curva"
+      ]
+    },
+    "origen_abdomen": {
+      "enum": [
+        "media",
+        "simulacion"
+      ]
+    },
+    "fuente_abdomen": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "ruta",
+        "sha256"
+      ],
+      "properties": {
+        "ruta": {
+          "enum": [
+            "operacion/abdomen.json",
+            "documentacion/abdomen.py",
+            "abdomen/contraste.json",
+            "abdomen/relojes.json",
+            "abdomen/cotejar_motor.py",
+            "abdomen/grupo_c.csv",
+            "abdomen/verificar.py",
+            "motor/AstraPresionAbdominal.h",
+            "motor/AstraOperacionAbdomen.cpp",
+            "motor/AstraAbdomenRespira.cpp",
+            "operacion/toracoabdomen.bin"
+          ]
+        },
+        "sha256": {
+          "$ref": "#/$defs/huella"
+        }
+      }
+    },
+    "variable_publicada": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "etiqueta",
+        "unidad",
+        "tabla",
+        "dispersion",
+        "origen"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/variable_abdomen"
+        },
+        "etiqueta": {
+          "$ref": "#/$defs/texto"
+        },
+        "unidad": {
+          "enum": [
+            "cmH2O",
+            "mmHg"
+          ]
+        },
+        "tabla": {
+          "anyOf": [
+            {
+              "enum": [
+                2,
+                3
+              ]
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "dispersion": {
+          "anyOf": [
+            {
+              "const": "DE"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "origen": {
+          "enum": [
+            "media",
+            "resta"
+          ]
+        }
+      }
+    },
+    "tabla_abdomen": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "doi",
+        "pmcid",
+        "grupo",
+        "n",
+        "poblacion",
+        "estadistico",
+        "momento",
+        "variables",
+        "tomas",
+        "ubicacion",
+        "calculo",
+        "hipotesis",
+        "bibliografia",
+        "regla",
+        "limite"
+      ],
+      "properties": {
+        "id": {
+          "const": "abdomen_presiones"
+        },
+        "doi": {
+          "const": "10.1007/s11695-020-04551-y"
+        },
+        "pmcid": {
+          "const": "PMC7224081"
+        },
+        "grupo": {
+          "const": "C"
+        },
+        "n": {
+          "const": 30
+        },
+        "poblacion": {
+          "$ref": "#/$defs/texto"
+        },
+        "estadistico": {
+          "$ref": "#/$defs/texto"
+        },
+        "momento": {
+          "$ref": "#/$defs/texto"
+        },
+        "variables": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/variable_publicada"
+          },
+          "minItems": 4,
+          "maxItems": 4,
+          "uniqueItems": true
+        },
+        "tomas": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/toma_abdomen"
+          },
+          "minItems": 4,
+          "maxItems": 4,
+          "uniqueItems": true
+        },
+        "ubicacion": {
+          "const": "abdomen/contraste.json#/estudio/datos_publicados"
+        },
+        "calculo": {
+          "const": "abdomen/contraste.json#/calculo_descriptivo"
+        },
+        "hipotesis": {
+          "const": "abdomen/contraste.json#/ejemplo_idealizado"
+        },
+        "bibliografia": {
+          "const": "abdomen/contraste.json#/fuentes"
+        },
+        "regla": {
+          "$ref": "#/$defs/texto"
+        },
+        "limite": {
+          "$ref": "#/$defs/texto"
+        }
+      }
+    },
+    "verificacion_abdomen": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "transcripcion",
+        "control",
+        "tablas",
+        "informe",
+        "comparador",
+        "muestras",
+        "regla",
+        "nativo"
+      ],
+      "properties": {
+        "transcripcion": {
+          "const": "abdomen/grupo_c.csv"
+        },
+        "control": {
+          "const": "abdomen/verificar.py"
+        },
+        "tablas": {
+          "const": "abdomen/contraste.json"
+        },
+        "informe": {
+          "const": "abdomen/relojes.json"
+        },
+        "comparador": {
+          "const": "abdomen/cotejar_motor.py"
+        },
+        "muestras": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 100000000
+        },
+        "regla": {
+          "$ref": "#/$defs/texto"
+        },
+        "nativo": {
+          "$ref": "#/$defs/texto"
+        }
+      }
+    },
+    "reloj_abdomen": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "duracion_s",
+        "cuadros",
+        "cuadros_s",
+        "muestras_s",
+        "muestras_s_aplicacion",
+        "voz",
+        "aplicacion",
+        "intervalo",
+        "lectura",
+        "puntos",
+        "interpolacion"
+      ],
+      "properties": {
+        "duracion_s": {
+          "$ref": "#/$defs/segundos"
+        },
+        "cuadros": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 100000000
+        },
+        "cuadros_s": {
+          "const": 24
+        },
+        "muestras_s": {
+          "const": 24000
+        },
+        "muestras_s_aplicacion": {
+          "const": 22050
+        },
+        "voz": {
+          "$ref": "#/$defs/huella"
+        },
+        "aplicacion": {
+          "$ref": "#/$defs/huella"
+        },
+        "intervalo": {
+          "$ref": "#/$defs/texto"
+        },
+        "lectura": {
+          "$ref": "#/$defs/texto"
+        },
+        "puntos": {
+          "$ref": "#/$defs/texto"
+        },
+        "interpolacion": {
+          "$ref": "#/$defs/texto"
+        }
+      }
+    },
+    "camara_abdomen": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "foco",
+        "nombre",
+        "rotulos"
+      ],
+      "properties": {
+        "foco": {
+          "$ref": "#/$defs/plano_abdomen"
+        },
+        "nombre": {
+          "$ref": "#/$defs/texto"
+        },
+        "rotulos": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/texto"
+          },
+          "minItems": 2,
+          "maxItems": 4,
+          "uniqueItems": true
+        }
+      }
+    },
+    "grupo_abdomen": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "grupo",
+        "plano",
+        "desde",
+        "hasta",
+        "inicio_s",
+        "fin_s"
+      ],
+      "properties": {
+        "grupo": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 8
+        },
+        "plano": {
+          "$ref": "#/$defs/plano_abdomen"
+        },
+        "desde": {
+          "$ref": "#/$defs/indice_abdomen"
+        },
+        "hasta": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 32
+        },
+        "inicio_s": {
+          "$ref": "#/$defs/segundos"
+        },
+        "fin_s": {
+          "$ref": "#/$defs/segundos"
+        }
+      },
+      "description": "Intervalo [desde, hasta) de frases contiguas que comparten el mismo foco de cámara."
+    },
+    "orden_abdomen": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "orden",
+        "contexto",
+        "efecto"
+      ],
+      "properties": {
+        "orden": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^(?:op\\.(?:red\\.|var\\.|gas\\.)?[a-z.]+[0-3]?|atras)$"
+        },
+        "contexto": {
+          "enum": [
+            "F5_F6",
+            "libre",
+            "guia",
+            "ambos",
+            "fuentes"
+          ]
+        },
+        "efecto": {
+          "$ref": "#/$defs/texto"
+        }
+      }
+    },
+    "manual_abdomen": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "acciones",
+        "teclas",
+        "entrada",
+        "retorno",
+        "guardado",
+        "enlaces",
+        "seleccion_toma",
+        "ensayo",
+        "rebobinado",
+        "al_explorar"
+      ],
+      "properties": {
+        "acciones": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/orden_abdomen"
+          },
+          "minItems": 28,
+          "maxItems": 28,
+          "uniqueItems": true
+        },
+        "teclas": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "tecla",
+              "orden"
+            ],
+            "properties": {
+              "tecla": {
+                "$ref": "#/$defs/texto"
+              },
+              "orden": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "^(?:op\\.(?:red\\.|var\\.|gas\\.)?[a-z.]+[0-3]?|atras)$"
+              }
+            }
+          },
+          "minItems": 7,
+          "maxItems": 7,
+          "uniqueItems": true
+        },
+        "entrada": {
+          "$ref": "#/$defs/texto"
+        },
+        "retorno": {
+          "$ref": "#/$defs/texto"
+        },
+        "guardado": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/texto"
+          },
+          "minItems": 10,
+          "maxItems": 10,
+          "uniqueItems": true
+        },
+        "enlaces": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "orden",
+              "url"
+            ],
+            "properties": {
+              "orden": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "^op\\.gas\\.enlace\\.[0-3]$"
+              },
+              "url": {
+                "$ref": "#/$defs/url"
+              }
+            }
+          },
+          "minItems": 4,
+          "maxItems": 4,
+          "uniqueItems": true
+        },
+        "seleccion_toma": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "plano",
+            "vista",
+            "ajuste_carga_s",
+            "inicio"
+          ],
+          "properties": {
+            "plano": {
+              "const": 4
+            },
+            "vista": {
+              "const": 0.54
+            },
+            "ajuste_carga_s": {
+              "const": 0.72
+            },
+            "inicio": {
+              "const": "inmediato"
+            }
+          }
+        },
+        "ensayo": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "plano",
+            "vista",
+            "aumento",
+            "mezcla_min",
+            "mezcla_max",
+            "parte"
+          ],
+          "properties": {
+            "plano": {
+              "const": 3
+            },
+            "vista": {
+              "const": 0.61
+            },
+            "aumento": {
+              "const": 1.0
+            },
+            "mezcla_min": {
+              "const": 0.0
+            },
+            "mezcla_max": {
+              "const": 1.0
+            },
+            "parte": {
+              "$ref": "#/$defs/texto"
+            }
+          }
+        },
+        "rebobinado": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "duracion_s",
+            "pausa_final",
+            "regla"
+          ],
+          "properties": {
+            "duracion_s": {
+              "const": 2.0
+            },
+            "pausa_final": {
+              "const": true
+            },
+            "regla": {
+              "$ref": "#/$defs/texto"
+            }
+          }
+        },
+        "al_explorar": {
+          "$ref": "#/$defs/texto"
+        }
+      }
+    },
+    "calculo_abdomen": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "bloques",
+        "supuestos",
+        "limites",
+        "regla",
+        "incremento",
+        "pico",
+        "meseta",
+        "separacion",
+        "unidad",
+        "origen",
+        "periodo_visual_s",
+        "base_grafica_cmH2O",
+        "inicio_pausa",
+        "inicio_salida",
+        "fase",
+        "expansion",
+        "carga",
+        "traza",
+        "implementacion"
+      ],
+      "properties": {
+        "bloques": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "id",
+              "depende",
+              "funcion"
+            ],
+            "properties": {
+              "id": {
+                "$ref": "#/$defs/clave"
+              },
+              "depende": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/$defs/clave"
+                },
+                "minItems": 0,
+                "maxItems": 5,
+                "uniqueItems": true
+              },
+              "funcion": {
+                "$ref": "#/$defs/texto"
+              }
+            }
+          },
+          "minItems": 11,
+          "maxItems": 11,
+          "uniqueItems": true
+        },
+        "supuestos": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/texto"
+          },
+          "minItems": 3,
+          "maxItems": 3,
+          "uniqueItems": true
+        },
+        "limites": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/texto"
+          },
+          "minItems": 4,
+          "maxItems": 4,
+          "uniqueItems": true
+        },
+        "regla": {
+          "$ref": "#/$defs/texto"
+        },
+        "incremento": {
+          "$ref": "#/$defs/texto"
+        },
+        "pico": {
+          "$ref": "#/$defs/texto"
+        },
+        "meseta": {
+          "$ref": "#/$defs/texto"
+        },
+        "separacion": {
+          "$ref": "#/$defs/texto"
+        },
+        "unidad": {
+          "const": "cmH2O"
+        },
+        "origen": {
+          "$ref": "#/$defs/texto"
+        },
+        "periodo_visual_s": {
+          "const": 4.5
+        },
+        "base_grafica_cmH2O": {
+          "const": 8.0
+        },
+        "inicio_pausa": {
+          "const": 0.42
+        },
+        "inicio_salida": {
+          "const": 0.59
+        },
+        "fase": {
+          "$ref": "#/$defs/texto"
+        },
+        "expansion": {
+          "$ref": "#/$defs/texto"
+        },
+        "carga": {
+          "$ref": "#/$defs/texto"
+        },
+        "traza": {
+          "$ref": "#/$defs/texto"
+        },
+        "implementacion": {
+          "const": "motor/AstraPresionAbdominal.h#Curva"
+        }
+      }
+    },
+    "estado_abdomen": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "origen",
+        "evento",
+        "min_desde_evento",
+        "registro",
+        "separacion",
+        "mezcla",
+        "mando"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/clave_abdomen"
+        },
+        "origen": {
+          "$ref": "#/$defs/origen_abdomen"
+        },
+        "evento": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/texto"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "min_desde_evento": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 60
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "registro": {
+          "anyOf": [
+            {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "minLength": 1,
+                  "pattern": "^abdomen/contraste\\.json#/estudio/datos_publicados/[0-3]$"
+                },
+                {
+                  "type": "string",
+                  "minLength": 1,
+                  "pattern": "^abdomen/contraste\\.json#/ejemplo_idealizado/(?:inicio_desde_T1|extremos_simulados/[01])$"
+                }
+              ]
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "separacion": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1,
+              "pattern": "^abdomen/contraste\\.json#/calculo_descriptivo/datos_derivados/[0-3]$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "mezcla": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/fraccion"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "mando": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1,
+              "pattern": "^(?:op\\.(?:red\\.|var\\.|gas\\.)?[a-z.]+[0-3]?|atras)$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "description": "Los dos extremos se identifican por su familia. El valor instantáneo depende del aumento normalizado.",
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "origen": {
+                "const": "media"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "id": {
+                "$ref": "#/$defs/toma_abdomen"
+              },
+              "evento": {
+                "$ref": "#/$defs/texto"
+              },
+              "min_desde_evento": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 100000000
+              },
+              "registro": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "^abdomen/contraste\\.json#/estudio/datos_publicados/[0-3]$"
+              },
+              "separacion": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "^abdomen/contraste\\.json#/calculo_descriptivo/datos_derivados/[0-3]$"
+              },
+              "mezcla": {
+                "const": null
+              },
+              "mando": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "^op\\.gas\\.toma\\.[0-3]$"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "origen": {
+                "const": "simulacion"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "evento": {
+                "const": null
+              },
+              "min_desde_evento": {
+                "const": null
+              },
+              "separacion": {
+                "const": null
+              },
+              "registro": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "minLength": 1,
+                    "pattern": "^abdomen/contraste\\.json#/ejemplo_idealizado/(?:inicio_desde_T1|extremos_simulados/[01])$"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              }
+            }
+          }
+        }
+      ]
+    },
+    "entrada_abdomen": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "contexto",
+        "argumentos",
+        "estados_motor",
+        "origen_motor",
+        "tablas_base"
+      ],
+      "properties": {
+        "contexto": {
+          "enum": [
+            "anatomia",
+            "seguimiento",
+            "hipotesis",
+            "grupo"
+          ]
+        },
+        "argumentos": {
+          "type": "array",
+          "items": {
+            "enum": [
+              "tiempo",
+              "foco",
+              "carga_ilustrativa",
+              "aumento",
+              "mezcla",
+              "toma"
+            ]
+          },
+          "minItems": 3,
+          "maxItems": 4,
+          "uniqueItems": true
+        },
+        "estados_motor": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/clave_abdomen"
+          },
+          "minItems": 1,
+          "maxItems": 2,
+          "uniqueItems": true
+        },
+        "origen_motor": {
+          "$ref": "#/$defs/origen_abdomen"
+        },
+        "tablas_base": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/toma_abdomen"
+          },
+          "minItems": 0,
+          "maxItems": 4,
+          "uniqueItems": true
+        }
+      },
+      "description": "Los estados internos de la guía pueden estar ocultos. Para explicar la imagen se debe usar la salida visible."
+    },
+    "salida_abdomen": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "panel",
+        "visibles",
+        "ocultas",
+        "serie",
+        "con_DE",
+        "estado_final",
+        "al_explorar",
+        "transferencia",
+        "calculadas"
+      ],
+      "properties": {
+        "panel": {
+          "$ref": "#/$defs/panel_abdomen"
+        },
+        "visibles": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/variable_abdomen"
+          },
+          "minItems": 0,
+          "maxItems": 3,
+          "uniqueItems": true
+        },
+        "ocultas": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/variable_abdomen"
+          },
+          "minItems": 0,
+          "maxItems": 2,
+          "uniqueItems": true
+        },
+        "serie": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/variable_abdomen"
+          },
+          "minItems": 0,
+          "maxItems": 2,
+          "uniqueItems": true
+        },
+        "con_DE": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/variable_abdomen"
+          },
+          "minItems": 0,
+          "maxItems": 3,
+          "uniqueItems": true
+        },
+        "estado_final": {
+          "$ref": "#/$defs/clave_abdomen"
+        },
+        "al_explorar": {
+          "$ref": "#/$defs/panel_abdomen"
+        },
+        "transferencia": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/texto"
+          },
+          "minItems": 0,
+          "maxItems": 0,
+          "uniqueItems": true
+        },
+        "calculadas": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/variable_abdomen"
+          },
+          "minItems": 3,
+          "maxItems": 4,
+          "uniqueItems": true
+        }
+      }
+    },
+    "estado_panel_abdomen": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "panel",
+        "perfil",
+        "visibles",
+        "ocultas",
+        "con_DE",
+        "serie",
+        "tomas",
+        "referencia",
+        "curva_hasta_fase",
+        "transicion_visual",
+        "rotulos",
+        "cursor_visible"
+      ],
+      "properties": {
+        "panel": {
+          "$ref": "#/$defs/panel_abdomen"
+        },
+        "perfil": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/texto"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "visibles": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/variable_abdomen"
+          },
+          "minItems": 0,
+          "maxItems": 3,
+          "uniqueItems": true
+        },
+        "ocultas": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/variable_abdomen"
+          },
+          "minItems": 0,
+          "maxItems": 2,
+          "uniqueItems": true
+        },
+        "con_DE": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/variable_abdomen"
+          },
+          "minItems": 0,
+          "maxItems": 3,
+          "uniqueItems": true
+        },
+        "serie": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/variable_abdomen"
+          },
+          "minItems": 0,
+          "maxItems": 2,
+          "uniqueItems": true
+        },
+        "tomas": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/toma_abdomen"
+          },
+          "minItems": 0,
+          "maxItems": 4,
+          "uniqueItems": true
+        },
+        "referencia": {
+          "anyOf": [
+            {
+              "enum": [
+                "T1",
+                "cambio_bajo_flujo"
+              ]
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "curva_hasta_fase": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/fraccion"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "transicion_visual": {
+          "type": "boolean"
+        },
+        "rotulos": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/texto"
+          },
+          "minItems": 2,
+          "maxItems": 5,
+          "uniqueItems": true
+        },
+        "cursor_visible": {
+          "type": "boolean"
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "panel": {
+                "const": "perfil"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "visibles": {
+                "const": []
+              },
+              "ocultas": {
+                "const": []
+              },
+              "con_DE": {
+                "const": []
+              },
+              "serie": {
+                "const": []
+              },
+              "tomas": {
+                "const": []
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "panel": {
+                "const": "seguimiento"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "visibles": {
+                "const": []
+              },
+              "ocultas": {
+                "const": []
+              },
+              "con_DE": {
+                "const": []
+              },
+              "serie": {
+                "const": []
+              },
+              "tomas": {
+                "const": []
+              }
+            }
+          }
+        }
+      ]
+    },
+    "punto_abdomen": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "posicion",
+        "tiempo_s",
+        "estado",
+        "toma",
+        "u_guia",
+        "u_frase",
+        "reloj_s",
+        "fase_visual",
+        "expansion",
+        "carga_ilustrativa",
+        "mezcla",
+        "aumento",
+        "en_retorno",
+        "panel",
+        "estado_manual",
+        "plano_manual",
+        "u_manual",
+        "panel_manual",
+        "referencia"
+      ],
+      "properties": {
+        "posicion": {
+          "enum": [
+            "inicio",
+            "mitad",
+            "limite"
+          ]
+        },
+        "tiempo_s": {
+          "$ref": "#/$defs/segundos"
+        },
+        "estado": {
+          "$ref": "#/$defs/clave_abdomen"
+        },
+        "toma": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/toma_abdomen"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "u_guia": {
+          "$ref": "#/$defs/fraccion"
+        },
+        "u_frase": {
+          "$ref": "#/$defs/fraccion"
+        },
+        "reloj_s": {
+          "$ref": "#/$defs/segundos"
+        },
+        "fase_visual": {
+          "$ref": "#/$defs/fraccion"
+        },
+        "expansion": {
+          "$ref": "#/$defs/fraccion"
+        },
+        "carga_ilustrativa": {
+          "$ref": "#/$defs/fraccion"
+        },
+        "mezcla": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/fraccion"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "aumento": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/fraccion"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "en_retorno": {
+          "type": "boolean"
+        },
+        "panel": {
+          "$ref": "#/$defs/estado_panel_abdomen"
+        },
+        "estado_manual": {
+          "$ref": "#/$defs/clave_abdomen"
+        },
+        "plano_manual": {
+          "$ref": "#/$defs/plano_abdomen"
+        },
+        "u_manual": {
+          "$ref": "#/$defs/fraccion"
+        },
+        "panel_manual": {
+          "$ref": "#/$defs/panel_abdomen"
+        },
+        "referencia": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^abdomen/relojes\\.json#/frases/[0-9]{1,2}/puntos/(?:inicio|mitad|limite)$"
+        }
+      },
+      "description": "Los tiempos de guía, fase y muestra pertenecen a relojes distintos. Un límite se evalúa por la izquierda.",
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "toma": {
+                "const": null
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "mezcla": {
+                "$ref": "#/$defs/fraccion"
+              },
+              "aumento": {
+                "$ref": "#/$defs/fraccion"
+              },
+              "panel": {
+                "properties": {
+                  "con_DE": {
+                    "const": []
+                  },
+                  "visibles": {
+                    "const": [
+                      "PIP",
+                      "Pplateau",
+                      "PIP_menos_Pplateau"
+                    ]
+                  }
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "cambio_abdomen": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "tipo",
+        "campo",
+        "desde",
+        "hasta",
+        "inicio_u",
+        "fin_u",
+        "inicio_s",
+        "fin_s",
+        "primer_instante_s",
+        "primer_cuadro"
+      ],
+      "properties": {
+        "tipo": {
+          "enum": [
+            "rampa",
+            "seleccion"
+          ]
+        },
+        "campo": {
+          "enum": [
+            "carga",
+            "aumento",
+            "toma"
+          ]
+        },
+        "desde": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/toma_abdomen"
+            },
+            {
+              "$ref": "#/$defs/fraccion"
+            }
+          ]
+        },
+        "hasta": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/toma_abdomen"
+            },
+            {
+              "$ref": "#/$defs/fraccion"
+            }
+          ]
+        },
+        "inicio_u": {
+          "$ref": "#/$defs/fraccion"
+        },
+        "fin_u": {
+          "$ref": "#/$defs/fraccion"
+        },
+        "inicio_s": {
+          "$ref": "#/$defs/segundos"
+        },
+        "fin_s": {
+          "$ref": "#/$defs/segundos"
+        },
+        "primer_instante_s": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/segundos"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "primer_cuadro": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 100000000
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "tipo": {
+                "const": "rampa"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "campo": {
+                "enum": [
+                  "carga",
+                  "aumento"
+                ]
+              },
+              "desde": {
+                "$ref": "#/$defs/fraccion"
+              },
+              "hasta": {
+                "$ref": "#/$defs/fraccion"
+              },
+              "primer_instante_s": {
+                "const": null
+              },
+              "primer_cuadro": {
+                "const": null
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "tipo": {
+                "const": "seleccion"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "campo": {
+                "const": "toma"
+              },
+              "desde": {
+                "$ref": "#/$defs/toma_abdomen"
+              },
+              "hasta": {
+                "$ref": "#/$defs/toma_abdomen"
+              },
+              "primer_instante_s": {
+                "$ref": "#/$defs/segundos"
+              },
+              "primer_cuadro": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 100000000
+              }
+            }
+          }
+        }
+      ]
+    },
+    "frase_abdomen": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "indice",
+        "numero",
+        "titulo",
+        "plano",
+        "inicio_s",
+        "fin_s",
+        "muestra_inicio",
+        "muestra_fin",
+        "cuadro_inicio",
+        "cuadro_fin",
+        "huella",
+        "grupo",
+        "foco",
+        "pista",
+        "locucion",
+        "accion",
+        "mecanismo",
+        "limite",
+        "entrada",
+        "salida",
+        "referencias",
+        "guion",
+        "cotejo",
+        "retorno",
+        "cambios",
+        "puntos"
+      ],
+      "properties": {
+        "indice": {
+          "$ref": "#/$defs/indice_abdomen"
+        },
+        "numero": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 32
+        },
+        "titulo": {
+          "$ref": "#/$defs/texto"
+        },
+        "plano": {
+          "$ref": "#/$defs/plano_abdomen"
+        },
+        "inicio_s": {
+          "$ref": "#/$defs/segundos"
+        },
+        "fin_s": {
+          "$ref": "#/$defs/segundos"
+        },
+        "muestra_inicio": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 100000000
+        },
+        "muestra_fin": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 100000000
+        },
+        "cuadro_inicio": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 100000000
+        },
+        "cuadro_fin": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 100000000
+        },
+        "huella": {
+          "$ref": "#/$defs/huella"
+        },
+        "grupo": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 8
+        },
+        "foco": {
+          "$ref": "#/$defs/plano_abdomen"
+        },
+        "pista": {
+          "$ref": "#/$defs/texto"
+        },
+        "locucion": {
+          "$ref": "#/$defs/texto"
+        },
+        "accion": {
+          "$ref": "#/$defs/texto"
+        },
+        "mecanismo": {
+          "$ref": "#/$defs/texto"
+        },
+        "limite": {
+          "$ref": "#/$defs/texto"
+        },
+        "entrada": {
+          "$ref": "#/$defs/entrada_abdomen"
+        },
+        "salida": {
+          "$ref": "#/$defs/salida_abdomen"
+        },
+        "referencias": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/texto"
+          },
+          "minItems": 1,
+          "maxItems": 6,
+          "uniqueItems": true
+        },
+        "guion": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^operacion/abdomen\\.json#/frases/[0-9]{1,2}$"
+        },
+        "cotejo": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^abdomen/relojes\\.json#/frases/[0-9]{1,2}$"
+        },
+        "retorno": {
+          "type": "boolean"
+        },
+        "cambios": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/cambio_abdomen"
+          },
+          "minItems": 0,
+          "maxItems": 2,
+          "uniqueItems": true
+        },
+        "puntos": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/punto_abdomen"
+          },
+          "minItems": 3,
+          "maxItems": 3,
+          "uniqueItems": true
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "indice": {
+                "const": 11
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "salida": {
+                "properties": {
+                  "visibles": {
+                    "const": [
+                      "PIP"
+                    ]
+                  },
+                  "ocultas": {
+                    "const": [
+                      "Pplateau",
+                      "PaCO2"
+                    ]
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "indice": {
+                "const": 30
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "salida": {
+                "properties": {
+                  "panel": {
+                    "const": "seguimiento"
+                  },
+                  "visibles": {
+                    "const": []
+                  }
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "abdomen": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "titulo",
+        "capitulo",
+        "comando",
+        "modo",
+        "provisional",
+        "independiente",
+        "alcance",
+        "fuentes",
+        "tabla",
+        "verificacion",
+        "reloj",
+        "planos",
+        "grupos",
+        "manual",
+        "calculo",
+        "estados",
+        "pasos"
+      ],
+      "properties": {
+        "id": {
+          "const": "abdomen"
+        },
+        "titulo": {
+          "$ref": "#/$defs/texto"
+        },
+        "capitulo": {
+          "const": "by_abdomen"
+        },
+        "comando": {
+          "const": "bypass abdomen"
+        },
+        "modo": {
+          "const": "F7"
+        },
+        "provisional": {
+          "const": false
+        },
+        "independiente": {
+          "const": true
+        },
+        "alcance": {
+          "$ref": "#/$defs/texto"
+        },
+        "fuentes": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/fuente_abdomen"
+          },
+          "minItems": 11,
+          "maxItems": 11,
+          "uniqueItems": true
+        },
+        "tabla": {
+          "$ref": "#/$defs/tabla_abdomen"
+        },
+        "verificacion": {
+          "$ref": "#/$defs/verificacion_abdomen"
+        },
+        "reloj": {
+          "$ref": "#/$defs/reloj_abdomen"
+        },
+        "planos": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/camara_abdomen"
+          },
+          "minItems": 5,
+          "maxItems": 5,
+          "uniqueItems": true
+        },
+        "grupos": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/grupo_abdomen"
+          },
+          "minItems": 9,
+          "maxItems": 9,
+          "uniqueItems": true
+        },
+        "manual": {
+          "$ref": "#/$defs/manual_abdomen"
+        },
+        "calculo": {
+          "$ref": "#/$defs/calculo_abdomen"
+        },
+        "estados": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/estado_abdomen"
+          },
+          "minItems": 8,
+          "maxItems": 8,
+          "uniqueItems": true
+        },
+        "pasos": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/frase_abdomen"
+          },
+          "minItems": 32,
+          "maxItems": 32,
+          "uniqueItems": true
+        }
+      },
+      "description": "Lección independiente de las 45 fichas de bypass. Los valores de la tabla se resuelven por referencia al contraste local."
+    },
+    "caso_acceso": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "comando",
+        "lector",
+        "paso_por_frase",
+        "pared"
+      ],
+      "properties": {
+        "id": {
+          "enum": [
+            "inversion",
+            "relectura",
+            "espasmo",
+            "capa_media",
+            "moleculas",
+            "distension",
+            "nitrato",
+            "reevaluacion"
+          ]
+        },
+        "comando": {
+          "type": "string",
+          "pattern": "^bypass [a-z0-9_]+$"
+        },
+        "lector": {
+          "enum": [
+            "gong",
+            "vyas"
+          ]
+        },
+        "paso_por_frase": {
+          "type": "array",
+          "items": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 3
+          },
+          "minItems": 1,
+          "maxItems": 40
+        },
+        "pared": {
+          "type": "boolean"
+        }
+      }
+    },
+    "caso_trazo": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "paso",
+        "boton",
+        "abrir",
+        "titulo",
+        "pregunta",
+        "conducto",
+        "serie",
+        "despues",
+        "media_publicada",
+        "media_del_dibujo",
+        "diferencia",
+        "columnas",
+        "sin_tinta",
+        "px_por_100",
+        "x0",
+        "y_cero",
+        "datos"
+      ],
+      "properties": {
+        "paso": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 3
+        },
+        "boton": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 4
+        },
+        "abrir": {
+          "type": "string",
+          "pattern": "^op\\.estudio\\.paso\\.[0-3]$"
+        },
+        "titulo": {
+          "type": "string",
+          "minLength": 1
+        },
+        "pregunta": {
+          "type": "string",
+          "minLength": 1
+        },
+        "conducto": {
+          "type": "string",
+          "minLength": 1
+        },
+        "serie": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 3
+        },
+        "despues": {
+          "type": "boolean"
+        },
+        "media_publicada": {
+          "enum": [
+            -15,
+            49,
+            107,
+            72
+          ]
+        },
+        "media_del_dibujo": {
+          "type": "number"
+        },
+        "diferencia": {
+          "type": "number"
+        },
+        "columnas": {
+          "const": 757
+        },
+        "sin_tinta": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 757
+        },
+        "px_por_100": {
+          "const": 46.4
+        },
+        "x0": {
+          "enum": [
+            121,
+            1070
+          ]
+        },
+        "y_cero": {
+          "enum": [
+            478.5,
+            954
+          ]
+        },
+        "datos": {
+          "type": "string",
+          "pattern": "^operacion/ttfm_lectura\\.json#/series/[0-3]$"
+        }
+      }
+    },
+    "caso_registros": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "archivo",
+        "unidad",
+        "metodo",
+        "eje_x",
+        "lector",
+        "limite",
+        "esquema",
+        "figura4_desde_inversion",
+        "figura4_hasta_relectura_excluida",
+        "rebobinar"
+      ],
+      "properties": {
+        "archivo": {
+          "const": "gong_01.png"
+        },
+        "unidad": {
+          "const": "mL/min"
+        },
+        "metodo": {
+          "type": "string",
+          "minLength": 1
+        },
+        "eje_x": {
+          "const": "orden de lectura, sin tiempo asignado"
+        },
+        "lector": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/caso_trazo"
+          },
+          "minItems": 4,
+          "maxItems": 4,
+          "uniqueItems": true
+        },
+        "limite": {
+          "type": "string",
+          "minLength": 1
+        },
+        "esquema": {
+          "type": "string",
+          "minLength": 1
+        },
+        "figura4_desde_inversion": {
+          "const": 6
+        },
+        "figura4_hasta_relectura_excluida": {
+          "const": 4
+        },
+        "rebobinar": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "caso_foto": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "archivo",
+        "ficha",
+        "figura",
+        "autor",
+        "licencia",
+        "condiciones",
+        "fuente",
+        "conversion",
+        "comando",
+        "pasos_permitidos",
+        "al_entrar",
+        "en_pelicula",
+        "exige_eleccion",
+        "limite"
+      ],
+      "properties": {
+        "archivo": {
+          "const": "gong_02.png"
+        },
+        "ficha": {
+          "const": "operacion/caso_gong.json"
+        },
+        "figura": {
+          "const": "Figura 2"
+        },
+        "autor": {
+          "type": "string",
+          "minLength": 1
+        },
+        "licencia": {
+          "const": "CC BY 4.0"
+        },
+        "condiciones": {
+          "$ref": "#/$defs/url"
+        },
+        "fuente": {
+          "$ref": "#/$defs/url"
+        },
+        "conversion": {
+          "type": "string",
+          "minLength": 1
+        },
+        "comando": {
+          "const": "op.estudio.foto"
+        },
+        "pasos_permitidos": {
+          "const": [
+            2,
+            3
+          ]
+        },
+        "al_entrar": {
+          "const": false
+        },
+        "en_pelicula": {
+          "const": false
+        },
+        "exige_eleccion": {
+          "const": true
+        },
+        "limite": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "caso_vyas": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "lector",
+        "rebobinar",
+        "limite"
+      ],
+      "properties": {
+        "lector": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "paso",
+              "boton",
+              "abrir",
+              "titulo",
+              "pregunta",
+              "archivo",
+              "admite_pared",
+              "fuente_visual"
+            ],
+            "properties": {
+              "paso": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 3
+              },
+              "boton": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 4
+              },
+              "abrir": {
+                "type": "string",
+                "pattern": "^op\\.estudio\\.paso\\.[0-3]$"
+              },
+              "titulo": {
+                "type": "string",
+                "minLength": 1
+              },
+              "pregunta": {
+                "type": "string",
+                "minLength": 1
+              },
+              "archivo": {
+                "enum": [
+                  "Vyas2.jpg",
+                  "Vyas3.jpg",
+                  "Vyas4.jpg"
+                ]
+              },
+              "admite_pared": {
+                "type": "boolean"
+              },
+              "fuente_visual": {
+                "type": "string",
+                "minLength": 1
+              }
+            }
+          },
+          "minItems": 4,
+          "maxItems": 4,
+          "uniqueItems": true
+        },
+        "rebobinar": {
+          "type": "string",
+          "minLength": 1
+        },
+        "limite": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "caso_estructura": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "archivo",
+        "resolucion_A",
+        "estatica",
+        "limite"
+      ],
+      "properties": {
+        "id": {
+          "const": "1TB6"
+        },
+        "archivo": {
+          "const": "operacion/antitrombina.bin"
+        },
+        "resolucion_A": {
+          "const": 2.5
+        },
+        "estatica": {
+          "const": true
+        },
+        "limite": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "caso_anticoagulacion": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "fuente",
+        "intervalos",
+        "vistas",
+        "estructura",
+        "muestra"
+      ],
+      "properties": {
+        "id": {
+          "const": "heparina"
+        },
+        "fuente": {
+          "const": "operacion/anticoagulacion.json"
+        },
+        "intervalos": {
+          "type": "string",
+          "minLength": 1
+        },
+        "vistas": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "desde",
+              "hasta_excluida",
+              "tipo",
+              "descripcion",
+              "referencia",
+              "material"
+            ],
+            "properties": {
+              "desde": {
+                "enum": [
+                  2,
+                  4
+                ]
+              },
+              "hasta_excluida": {
+                "enum": [
+                  4,
+                  7
+                ]
+              },
+              "tipo": {
+                "type": "string",
+                "minLength": 1
+              },
+              "descripcion": {
+                "type": "string",
+                "minLength": 1
+              },
+              "referencia": {
+                "$ref": "#/$defs/url"
+              },
+              "material": {
+                "enum": [
+                  "pdb_1tb6",
+                  "act_magnetico"
+                ]
+              }
+            }
+          },
+          "minItems": 2,
+          "maxItems": 2,
+          "uniqueItems": true
+        },
+        "estructura": {
+          "$ref": "#/$defs/caso_estructura"
+        },
+        "muestra": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "magnitud",
+            "unidad",
+            "resultado",
+            "limite"
+          ],
+          "properties": {
+            "magnitud": {
+              "const": "Tiempo de coagulación activado"
+            },
+            "unidad": {
+              "const": "s"
+            },
+            "resultado": {
+              "const": null
+            },
+            "limite": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        }
+      }
+    },
+    "caso_mandos": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "abrir",
+        "salir",
+        "siguiente",
+        "anterior",
+        "pausa",
+        "volver",
+        "fuente",
+        "ampliar",
+        "pared",
+        "laboratorio",
+        "cursor",
+        "entrada",
+        "retorno",
+        "transferencia"
+      ],
+      "properties": {
+        "abrir": {
+          "const": "op.estudio.abrir"
+        },
+        "salir": {
+          "const": "op.estudio.salir"
+        },
+        "siguiente": {
+          "const": "op.estudio.siguiente"
+        },
+        "anterior": {
+          "const": "op.estudio.anterior"
+        },
+        "pausa": {
+          "const": "op.estudio.pausa"
+        },
+        "volver": {
+          "const": "op.estudio.volver"
+        },
+        "fuente": {
+          "const": "op.estudio.copiar"
+        },
+        "ampliar": {
+          "const": "op.estudio.detalle"
+        },
+        "pared": {
+          "const": "op.estudio.pared"
+        },
+        "laboratorio": {
+          "const": "op.estudio.red"
+        },
+        "cursor": {
+          "const": "op.var.secuencia"
+        },
+        "entrada": {
+          "type": "string",
+          "minLength": 1
+        },
+        "retorno": {
+          "type": "string",
+          "minLength": 1
+        },
+        "transferencia": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "caso_material": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "titulo",
+        "referencia",
+        "url",
+        "archivo",
+        "sha256",
+        "indice"
+      ],
+      "properties": {
+        "id": {
+          "enum": [
+            "pdb_1tb6",
+            "act_magnetico",
+            "gong_2026_fig1",
+            "gong_2026_trazo",
+            "gong_2026_fig2",
+            "gong_2026_fig4",
+            "vyas_fig2",
+            "vyas_fig3",
+            "vyas_fig4"
+          ]
+        },
+        "titulo": {
+          "type": "string",
+          "minLength": 1
+        },
+        "referencia": {
+          "type": "string",
+          "minLength": 1
+        },
+        "url": {
+          "$ref": "#/$defs/url"
+        },
+        "archivo": {
+          "type": "string",
+          "pattern": "^operacion/[A-Za-z0-9_]+\\.(png|jpg|json|bin)$"
+        },
+        "sha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "indice": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 8
+        }
+      }
+    },
+    "caso_epigrafe": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "material",
+        "paso",
+        "comando",
+        "frase",
+        "localizador"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9_]+$"
+        },
+        "material": {
+          "enum": [
+            "pdb_1tb6",
+            "act_magnetico",
+            "gong_2026_fig1",
+            "gong_2026_trazo",
+            "gong_2026_fig2",
+            "gong_2026_fig4",
+            "vyas_fig2",
+            "vyas_fig3",
+            "vyas_fig4"
+          ]
+        },
+        "paso": {
+          "enum": [
+            "heparina",
+            "inversion",
+            "relectura",
+            "espasmo",
+            "capa_media",
+            "moleculas",
+            "distension",
+            "nitrato",
+            "reevaluacion"
+          ]
+        },
+        "comando": {
+          "type": "string",
+          "pattern": "^bypass [a-z0-9_]+$"
+        },
+        "frase": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 40
+        },
+        "localizador": {
+          "type": "string",
+          "pattern": "^casos/fuentes\\.json#/[0-8]/fragmentos/[0-9]+$"
+        }
+      }
+    },
+    "casos": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "revision",
+        "proposito",
+        "indices",
+        "accesos",
+        "registros",
+        "fotografia",
+        "imagenes_vyas",
+        "anticoagulacion",
+        "navegacion",
+        "catalogo",
+        "materiales",
+        "epigrafes",
+        "respaldo"
+      ],
+      "properties": {
+        "revision": {
+          "const": 1
+        },
+        "proposito": {
+          "type": "string",
+          "minLength": 1
+        },
+        "indices": {
+          "type": "string",
+          "minLength": 1
+        },
+        "accesos": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/caso_acceso"
+          },
+          "minItems": 8,
+          "maxItems": 8,
+          "uniqueItems": true
+        },
+        "registros": {
+          "$ref": "#/$defs/caso_registros"
+        },
+        "fotografia": {
+          "$ref": "#/$defs/caso_foto"
+        },
+        "imagenes_vyas": {
+          "$ref": "#/$defs/caso_vyas"
+        },
+        "anticoagulacion": {
+          "$ref": "#/$defs/caso_anticoagulacion"
+        },
+        "navegacion": {
+          "$ref": "#/$defs/caso_mandos"
+        },
+        "catalogo": {
+          "const": "casos/fuentes.json"
+        },
+        "materiales": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/caso_material"
+          },
+          "minItems": 9,
+          "maxItems": 9,
+          "uniqueItems": true
+        },
+        "epigrafes": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/caso_epigrafe"
+          },
+          "minItems": 27,
+          "maxItems": 27,
+          "uniqueItems": true
+        },
+        "respaldo": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "ruta",
+              "sha256"
+            ],
+            "properties": {
+              "ruta": {
+                "type": "string",
+                "minLength": 1
+              },
+              "sha256": {
+                "type": "string",
+                "pattern": "^[a-f0-9]{64}$"
+              }
+            }
+          },
+          "minItems": 5,
+          "maxItems": 5,
+          "uniqueItems": true
+        }
+      }
+    },
+    "comp_apertura": {
+      "type": "object",
+      "required": [
+        "id",
+        "comando",
+        "condicion"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string",
+          "enum": [
+            "mediciones",
+            "externa"
+          ]
+        },
+        "comando": {
+          "type": "string",
+          "enum": [
+            "bypass mediciones",
+            "bypass externa"
+          ]
+        },
+        "condicion": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 2
+        }
+      }
+    },
+    "comp_navegacion": {
+      "type": "object",
+      "required": [
+        "entradas",
+        "abrir",
+        "salir",
+        "anterior",
+        "siguiente",
+        "detalle",
+        "pausa",
+        "reloj",
+        "restaurar",
+        "doi",
+        "laboratorio",
+        "variante_inicial",
+        "plano_inicial",
+        "planos",
+        "fase_inicial",
+        "pausa_inicial",
+        "medida_inicial",
+        "rebobinado_s",
+        "reinicio_directo_si_fase_menor",
+        "foco_f5",
+        "reglas"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "entradas": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/comp_apertura"
+          },
+          "minItems": 2,
+          "maxItems": 2,
+          "uniqueItems": true
+        },
+        "abrir": {
+          "type": "string",
+          "const": "op.estudio.abrir"
+        },
+        "salir": {
+          "type": "string",
+          "const": "op.estudio.salir"
+        },
+        "anterior": {
+          "type": "string",
+          "const": "op.estudio.anterior"
+        },
+        "siguiente": {
+          "type": "string",
+          "const": "op.estudio.siguiente"
+        },
+        "detalle": {
+          "type": "string",
+          "const": "op.estudio.detalle"
+        },
+        "pausa": {
+          "type": "string",
+          "const": "op.estudio.pausa"
+        },
+        "reloj": {
+          "type": "string",
+          "const": "op.var.secuencia"
+        },
+        "restaurar": {
+          "type": "string",
+          "const": "op.estudio.volver"
+        },
+        "doi": {
+          "type": "string",
+          "const": "op.estudio.copiar"
+        },
+        "laboratorio": {
+          "type": "string",
+          "const": "op.estudio.red"
+        },
+        "variante_inicial": {
+          "type": "integer",
+          "const": 1
+        },
+        "plano_inicial": {
+          "type": "string",
+          "const": "Dos vías"
+        },
+        "planos": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "enum": [
+              "Dos vías",
+              "Sonda"
+            ]
+          },
+          "minItems": 2,
+          "maxItems": 2,
+          "uniqueItems": true
+        },
+        "fase_inicial": {
+          "type": "number",
+          "const": 0.0
+        },
+        "pausa_inicial": {
+          "type": "boolean",
+          "const": false
+        },
+        "medida_inicial": {
+          "type": "string",
+          "const": "Q"
+        },
+        "rebobinado_s": {
+          "type": "number",
+          "const": 0.85
+        },
+        "reinicio_directo_si_fase_menor": {
+          "type": "number",
+          "const": 0.005
+        },
+        "foco_f5": {
+          "type": "string",
+          "const": "Sensor"
+        },
+        "reglas": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 5,
+          "maxItems": 5,
+          "uniqueItems": true
+        }
+      }
+    },
+    "comp_magnitud": {
+      "type": "object",
+      "required": [
+        "id",
+        "orden",
+        "nombre",
+        "unidad",
+        "unidad_diferencia",
+        "calculo"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string",
+          "enum": [
+            "Q",
+            "PI",
+            "DF"
+          ]
+        },
+        "orden": {
+          "type": "string",
+          "pattern": "^op\\.estudio\\.medida\\.[012]$"
+        },
+        "nombre": {
+          "type": "string",
+          "minLength": 1
+        },
+        "unidad": {
+          "type": "string",
+          "enum": [
+            "mL/min",
+            "1",
+            "%"
+          ]
+        },
+        "unidad_diferencia": {
+          "type": "string",
+          "enum": [
+            "mL/min",
+            "1",
+            "puntos porcentuales"
+          ]
+        },
+        "calculo": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "comp_reloj": {
+      "type": "object",
+      "required": [
+        "pam_mmHg",
+        "fc_latidos_min",
+        "periodo_s",
+        "muestras",
+        "paso_s",
+        "velocidad",
+        "duracion_en_pantalla_s",
+        "cierre_mitral_s",
+        "cierre_aortico_s",
+        "fuente",
+        "criterio"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "pam_mmHg": {
+          "type": "number",
+          "const": 66.0
+        },
+        "fc_latidos_min": {
+          "type": "number",
+          "const": 63.0
+        },
+        "periodo_s": {
+          "type": "number",
+          "minimum": 0
+        },
+        "muestras": {
+          "type": "integer",
+          "const": 200
+        },
+        "paso_s": {
+          "type": "number",
+          "minimum": 0
+        },
+        "velocidad": {
+          "type": "number",
+          "minimum": 0
+        },
+        "duracion_en_pantalla_s": {
+          "type": "number",
+          "minimum": 0
+        },
+        "cierre_mitral_s": {
+          "type": "number",
+          "minimum": 0
+        },
+        "cierre_aortico_s": {
+          "type": "number",
+          "minimum": 0
+        },
+        "fuente": {
+          "type": "string",
+          "const": "calibracion/contexto.csv"
+        },
+        "criterio": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "comp_ajuste": {
+      "type": "object",
+      "required": [
+        "objetivos",
+        "medida",
+        "conductancia_unidad",
+        "definicion",
+        "compresion",
+        "externa"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "objetivos": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "enum": [
+              "halfwerk_ocluida",
+              "halfwerk_abierta"
+            ]
+          },
+          "minItems": 2,
+          "maxItems": 2,
+          "uniqueItems": true
+        },
+        "medida": {
+          "type": "string",
+          "const": "Q"
+        },
+        "conductancia_unidad": {
+          "type": "string",
+          "const": "mL/min/mmHg"
+        },
+        "definicion": {
+          "type": "string",
+          "minLength": 1
+        },
+        "compresion": {
+          "type": "string",
+          "minLength": 1
+        },
+        "externa": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "comp_par50": {
+      "type": "object",
+      "required": [
+        "estadistico",
+        "n",
+        "valor",
+        "p25",
+        "p75"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "estadistico": {
+          "type": "string",
+          "const": "mediana"
+        },
+        "n": {
+          "type": "integer",
+          "const": 50
+        },
+        "valor": {
+          "type": "number",
+          "minimum": 0
+        },
+        "p25": {
+          "type": "number",
+          "minimum": 0
+        },
+        "p75": {
+          "type": "number",
+          "minimum": 0
+        }
+      }
+    },
+    "comp_par212": {
+      "type": "object",
+      "required": [
+        "estadistico",
+        "n",
+        "valor",
+        "p25",
+        "p75"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "estadistico": {
+          "type": "string",
+          "const": "mediana"
+        },
+        "n": {
+          "type": "integer",
+          "const": 212
+        },
+        "valor": {
+          "type": "number",
+          "minimum": 0
+        },
+        "p25": {
+          "type": "number",
+          "minimum": 0
+        },
+        "p75": {
+          "type": "number",
+          "minimum": 0
+        }
+      }
+    },
+    "comp_df193": {
+      "type": "object",
+      "required": [
+        "estadistico",
+        "n",
+        "valor",
+        "p25",
+        "p75"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "estadistico": {
+          "type": "string",
+          "const": "mediana"
+        },
+        "n": {
+          "type": "integer",
+          "const": 193
+        },
+        "valor": {
+          "type": "number",
+          "minimum": 0
+        },
+        "p25": {
+          "type": "number",
+          "minimum": 0
+        },
+        "p75": {
+          "type": "number",
+          "minimum": 0
+        }
+      }
+    },
+    "comp_df50": {
+      "type": "object",
+      "required": [
+        "estadistico",
+        "n",
+        "valor",
+        "de"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "estadistico": {
+          "type": "string",
+          "const": "media"
+        },
+        "n": {
+          "type": "integer",
+          "const": 50
+        },
+        "valor": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 100
+        },
+        "de": {
+          "type": "number",
+          "minimum": 0
+        }
+      }
+    },
+    "comp_interno": {
+      "type": "object",
+      "required": [
+        "Q",
+        "PI",
+        "DF"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "Q": {
+          "$ref": "#/$defs/comp_par50"
+        },
+        "PI": {
+          "$ref": "#/$defs/comp_par50"
+        },
+        "DF": {
+          "$ref": "#/$defs/comp_df50"
+        }
+      }
+    },
+    "comp_externo": {
+      "type": "object",
+      "required": [
+        "Q",
+        "PI",
+        "DF"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "Q": {
+          "$ref": "#/$defs/comp_par212"
+        },
+        "PI": {
+          "$ref": "#/$defs/comp_par212"
+        },
+        "DF": {
+          "$ref": "#/$defs/comp_df193"
+        }
+      }
+    },
+    "comp_grupo": {
+      "type": "object",
+      "required": [
+        "indice",
+        "boton",
+        "orden",
+        "serie",
+        "etiqueta",
+        "grupo",
+        "etapa",
+        "unidad_muestral",
+        "orden_medicion",
+        "via_modelo",
+        "uso",
+        "publicado",
+        "doi",
+        "url",
+        "tabla",
+        "fuente"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "indice": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 2
+        },
+        "boton": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 3
+        },
+        "orden": {
+          "type": "string",
+          "pattern": "^op\\.estudio\\.paso\\.[012]$"
+        },
+        "serie": {
+          "type": "string",
+          "enum": [
+            "halfwerk_ocluida",
+            "halfwerk_abierta",
+            "leviner_request"
+          ]
+        },
+        "etiqueta": {
+          "type": "string",
+          "enum": [
+            "Halfwerk · vía interrumpida",
+            "Halfwerk · vía abierta",
+            "REQUEST · comparación externa"
+          ]
+        },
+        "grupo": {
+          "type": "string",
+          "enum": [
+            "Halfwerk",
+            "Leviner · REQUEST"
+          ]
+        },
+        "etapa": {
+          "type": "string",
+          "enum": [
+            "mediciones",
+            "externa"
+          ]
+        },
+        "unidad_muestral": {
+          "type": "string",
+          "enum": [
+            "personas",
+            "injertos"
+          ]
+        },
+        "orden_medicion": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 2
+            },
+            {
+              "type": "null",
+              "const": null
+            }
+          ]
+        },
+        "via_modelo": {
+          "type": "string",
+          "enum": [
+            "abierta",
+            "ocluida"
+          ]
+        },
+        "uso": {
+          "type": "string",
+          "enum": [
+            "objetivo de Q",
+            "comprobación externa"
+          ]
+        },
+        "publicado": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/comp_interno"
+            },
+            {
+              "$ref": "#/$defs/comp_externo"
+            }
+          ]
+        },
+        "doi": {
+          "type": "string",
+          "enum": [
+            "10.1111/jocs.16103",
+            "10.1016/j.xjtc.2022.05.002"
+          ]
+        },
+        "url": {
+          "type": "string",
+          "pattern": "^https://doi\\.org/10\\..+$"
+        },
+        "tabla": {
+          "type": "integer",
+          "minimum": 2,
+          "maximum": 3
+        },
+        "fuente": {
+          "type": "string",
+          "pattern": "^calibracion/datos_(ajuste|externos)\\.csv#([a-z_]+)$"
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "indice": {
+                "type": "integer",
+                "const": 0
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "boton": {
+                "type": "integer",
+                "const": 1
+              },
+              "orden": {
+                "type": "string",
+                "const": "op.estudio.paso.0"
+              },
+              "serie": {
+                "type": "string",
+                "const": "halfwerk_ocluida"
+              },
+              "etiqueta": {
+                "type": "string",
+                "const": "Halfwerk · vía interrumpida"
+              },
+              "publicado": {
+                "$ref": "#/$defs/comp_interno"
+              },
+              "tabla": {
+                "type": "integer",
+                "const": 2
+              },
+              "via_modelo": {
+                "type": "string",
+                "const": "ocluida"
+              },
+              "orden_medicion": {
+                "type": "integer",
+                "const": 1
+              },
+              "etapa": {
+                "type": "string",
+                "const": "mediciones"
+              },
+              "unidad_muestral": {
+                "type": "string",
+                "const": "personas"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "indice": {
+                "type": "integer",
+                "const": 1
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "boton": {
+                "type": "integer",
+                "const": 2
+              },
+              "orden": {
+                "type": "string",
+                "const": "op.estudio.paso.1"
+              },
+              "serie": {
+                "type": "string",
+                "const": "halfwerk_abierta"
+              },
+              "etiqueta": {
+                "type": "string",
+                "const": "Halfwerk · vía abierta"
+              },
+              "publicado": {
+                "$ref": "#/$defs/comp_interno"
+              },
+              "tabla": {
+                "type": "integer",
+                "const": 2
+              },
+              "via_modelo": {
+                "type": "string",
+                "const": "abierta"
+              },
+              "orden_medicion": {
+                "type": "integer",
+                "const": 2
+              },
+              "etapa": {
+                "type": "string",
+                "const": "mediciones"
+              },
+              "unidad_muestral": {
+                "type": "string",
+                "const": "personas"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "indice": {
+                "type": "integer",
+                "const": 2
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "boton": {
+                "type": "integer",
+                "const": 3
+              },
+              "orden": {
+                "type": "string",
+                "const": "op.estudio.paso.2"
+              },
+              "serie": {
+                "type": "string",
+                "const": "leviner_request"
+              },
+              "etiqueta": {
+                "type": "string",
+                "const": "REQUEST · comparación externa"
+              },
+              "publicado": {
+                "$ref": "#/$defs/comp_externo"
+              },
+              "tabla": {
+                "type": "integer",
+                "const": 3
+              },
+              "via_modelo": {
+                "type": "string",
+                "const": "abierta"
+              },
+              "orden_medicion": {
+                "type": "null",
+                "const": null
+              },
+              "etapa": {
+                "type": "string",
+                "const": "externa"
+              },
+              "unidad_muestral": {
+                "type": "string",
+                "const": "injertos"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "comp_variante": {
+      "type": "object",
+      "required": [
+        "indice",
+        "orden",
+        "modelo",
+        "etiqueta",
+        "gp",
+        "gn_abierta",
+        "transmural",
+        "origen_conductancias",
+        "fuente"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "indice": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 2
+        },
+        "orden": {
+          "type": "string",
+          "pattern": "^op\\.estudio\\.variante\\.[012]$"
+        },
+        "modelo": {
+          "type": "string",
+          "enum": [
+            "condiciones",
+            "ajuste",
+            "transmural"
+          ]
+        },
+        "etiqueta": {
+          "type": "string",
+          "enum": [
+            "Sin ajuste",
+            "Ajuste de caudal",
+            "Con compresión"
+          ]
+        },
+        "gp": {
+          "type": "number",
+          "minimum": 0
+        },
+        "gn_abierta": {
+          "type": "number",
+          "minimum": 0
+        },
+        "transmural": {
+          "type": "boolean"
+        },
+        "origen_conductancias": {
+          "type": "string",
+          "enum": [
+            "iniciales",
+            "ajuste"
+          ]
+        },
+        "fuente": {
+          "type": "string",
+          "pattern": "^calibracion/parametros\\.csv#[a-z]+$"
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "indice": {
+                "type": "integer",
+                "const": 0
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "orden": {
+                "type": "string",
+                "const": "op.estudio.variante.0"
+              },
+              "modelo": {
+                "type": "string",
+                "const": "condiciones"
+              },
+              "etiqueta": {
+                "type": "string",
+                "const": "Sin ajuste"
+              },
+              "transmural": {
+                "type": "boolean",
+                "const": false
+              },
+              "origen_conductancias": {
+                "type": "string",
+                "const": "iniciales"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "indice": {
+                "type": "integer",
+                "const": 1
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "orden": {
+                "type": "string",
+                "const": "op.estudio.variante.1"
+              },
+              "modelo": {
+                "type": "string",
+                "const": "ajuste"
+              },
+              "etiqueta": {
+                "type": "string",
+                "const": "Ajuste de caudal"
+              },
+              "transmural": {
+                "type": "boolean",
+                "const": false
+              },
+              "origen_conductancias": {
+                "type": "string",
+                "const": "ajuste"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "indice": {
+                "type": "integer",
+                "const": 2
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "orden": {
+                "type": "string",
+                "const": "op.estudio.variante.2"
+              },
+              "modelo": {
+                "type": "string",
+                "const": "transmural"
+              },
+              "etiqueta": {
+                "type": "string",
+                "const": "Con compresión"
+              },
+              "transmural": {
+                "type": "boolean",
+                "const": true
+              },
+              "origen_conductancias": {
+                "type": "string",
+                "const": "ajuste"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "comp_resultado": {
+      "type": "object",
+      "required": [
+        "condicion",
+        "variante",
+        "calculado",
+        "diferencia",
+        "nativa_mL_min",
+        "lecho_mL_min",
+        "fuente",
+        "ciclo"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "condicion": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 2
+        },
+        "variante": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 2
+        },
+        "calculado": {
+          "type": "object",
+          "required": [
+            "Q",
+            "PI",
+            "DF"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "Q": {
+              "type": "number",
+              "minimum": 0
+            },
+            "PI": {
+              "type": "number",
+              "minimum": 0
+            },
+            "DF": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 100
+            }
+          }
+        },
+        "diferencia": {
+          "type": "object",
+          "required": [
+            "Q",
+            "PI",
+            "DF"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "Q": {
+              "type": "number"
+            },
+            "PI": {
+              "type": "number"
+            },
+            "DF": {
+              "type": "number"
+            }
+          }
+        },
+        "nativa_mL_min": {
+          "type": "number"
+        },
+        "lecho_mL_min": {
+          "type": "number"
+        },
+        "fuente": {
+          "type": "string",
+          "pattern": "^calibracion/resultados\\.csv#(condiciones|ajuste|transmural)/(halfwerk_ocluida|halfwerk_abierta|leviner_request)$"
+        },
+        "ciclo": {
+          "type": "string",
+          "pattern": "^calibracion/ciclos_simulados\\.csv#(condiciones|ajuste|transmural)/(abierta|ocluida)$"
+        }
+      }
+    },
+    "comp_pares": {
+      "type": "object",
+      "required": [
+        "orden",
+        "diferencia_de_medianas",
+        "diferencias_simuladas",
+        "limite"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "orden": {
+          "type": "string",
+          "minLength": 1
+        },
+        "diferencia_de_medianas": {
+          "type": "object",
+          "required": [
+            "Q",
+            "PI"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "Q": {
+              "type": "number"
+            },
+            "PI": {
+              "type": "number"
+            }
+          }
+        },
+        "diferencias_simuladas": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "variante",
+              "calculado",
+              "fuente"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "variante": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 2
+              },
+              "calculado": {
+                "type": "object",
+                "required": [
+                  "Q",
+                  "PI"
+                ],
+                "additionalProperties": false,
+                "properties": {
+                  "Q": {
+                    "type": "number"
+                  },
+                  "PI": {
+                    "type": "number"
+                  }
+                }
+              },
+              "fuente": {
+                "type": "string",
+                "pattern": "^calibracion/cambios\\.csv#(condiciones|ajuste|transmural)$"
+              }
+            }
+          },
+          "minItems": 3,
+          "maxItems": 3,
+          "uniqueItems": true
+        },
+        "limite": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "comparacion": {
+      "type": "object",
+      "required": [
+        "narracion",
+        "revision",
+        "proposito",
+        "navegacion",
+        "magnitudes",
+        "reloj",
+        "ajuste",
+        "condiciones",
+        "variantes",
+        "resultados",
+        "pares",
+        "limites",
+        "tablas"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "narracion": {
+          "$ref": "#/$defs/comp_narracion"
+        },
+        "revision": {
+          "type": "integer",
+          "const": 1
+        },
+        "proposito": {
+          "type": "string",
+          "minLength": 1
+        },
+        "navegacion": {
+          "$ref": "#/$defs/comp_navegacion"
+        },
+        "magnitudes": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/comp_magnitud"
+          },
+          "minItems": 3,
+          "maxItems": 3,
+          "uniqueItems": true
+        },
+        "reloj": {
+          "$ref": "#/$defs/comp_reloj"
+        },
+        "ajuste": {
+          "$ref": "#/$defs/comp_ajuste"
+        },
+        "condiciones": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/comp_grupo"
+          },
+          "minItems": 3,
+          "maxItems": 3,
+          "uniqueItems": true
+        },
+        "variantes": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/comp_variante"
+          },
+          "minItems": 3,
+          "maxItems": 3,
+          "uniqueItems": true
+        },
+        "resultados": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/comp_resultado"
+          },
+          "minItems": 9,
+          "maxItems": 9,
+          "uniqueItems": true
+        },
+        "pares": {
+          "$ref": "#/$defs/comp_pares"
+        },
+        "limites": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 5,
+          "maxItems": 5,
+          "uniqueItems": true
+        },
+        "tablas": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "ruta",
+              "sha256"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "ruta": {
+                "type": "string",
+                "enum": [
+                  "calibracion/datos_ajuste.csv",
+                  "calibracion/datos_externos.csv",
+                  "calibracion/contexto.csv",
+                  "calibracion/parametros.csv",
+                  "calibracion/ciclos_simulados.csv",
+                  "calibracion/resultados.csv",
+                  "calibracion/cambios.csv"
+                ]
+              },
+              "sha256": {
+                "type": "string",
+                "pattern": "^[0-9a-f]{64}$"
+              }
+            }
+          },
+          "minItems": 7,
+          "maxItems": 7,
+          "uniqueItems": true
+        }
+      }
+    },
+    "comp_tramo": {
+      "type": "object",
+      "required": [
+        "id",
+        "desde_local",
+        "hasta_local_excluido",
+        "condicion",
+        "variante",
+        "medida",
+        "plano"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string",
+          "enum": [
+            "mediciones",
+            "externa"
+          ]
+        },
+        "desde_local": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 7
+        },
+        "hasta_local_excluido": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 8
+        },
+        "condicion": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 2
+        },
+        "variante": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "medida": {
+          "type": "string",
+          "enum": [
+            "Q",
+            "PI"
+          ]
+        },
+        "plano": {
+          "type": "string",
+          "enum": [
+            "Dos vías",
+            "Sonda"
+          ]
+        }
+      }
+    },
+    "comp_narracion": {
+      "type": "object",
+      "required": [
+        "tramos",
+        "reglas",
+        "fuente"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "tramos": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/comp_tramo"
+          },
+          "minItems": 7,
+          "maxItems": 7,
+          "uniqueItems": true
+        },
+        "reglas": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 3,
+          "maxItems": 3,
+          "uniqueItems": true
+        },
+        "fuente": {
+          "type": "string",
+          "const": "motor/AstraOperacionEstudio.cpp#SincronizarEstudio"
+        }
+      }
+    }
+  }
+}

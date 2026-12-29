@@ -1,0 +1,116 @@
+[
+  {
+    "id": "r_glucosuria",
+    "titulo": "Glucosa en la orina",
+    "subtitulo": "La carga filtrada y el límite del túbulo proximal",
+    "tipo": "comparación funcional",
+    "grupo": "Riñón",
+    "seccion": "patologias",
+    "frases": [
+      "¿Encontrar glucosa en la orina significa siempre que hay demasiada en la sangre? Sigamos el trayecto de las partículas doradas.",
+      "La cantidad de glucosa que llega al túbulo cada minuto depende de dos cosas. Cuánto plasma se filtra y cuánta glucosa contiene.",
+      "En el túbulo proximal, una proteína introduce glucosa junto con sodio. Por la cara opuesta, otra proteína deja salir la glucosa hacia la sangre.",
+      "Ahora aumentemos la glucemia sin cambiar el volumen filtrado. Llega más glucosa y los transportadores tienen una capacidad limitada.",
+      "Cuando la carga supera esa capacidad, parte de la glucosa sigue por el túbulo y termina en la orina. A esto se le llama glucosuria.",
+      "Si queda mucha glucosa en el líquido tubular, retiene agua por ósmosis. Puede aumentar la producción de orina y aparecer sed.",
+      "Volvamos a una glucemia normal. Esta vez reduzcamos la capacidad del transportador de sodio y glucosa de tipo dos.",
+      "En algunas formas de glucosuria renal familiar, el túbulo deja escapar glucosa aunque la concentración en sangre sea normal.",
+      "¿Cómo se comprobó? En un estudio de ocho personas con esta alteración, se midieron la glucosa en sangre y la que se eliminaba por orina después de una comida.",
+      "Al comparar ambas mediciones, los investigadores estimaron a qué nivel empezaba a perderse glucosa. Una muestra de orina aislada no distingue los dos mecanismos."
+    ],
+    "fuentes": [
+      [
+        "NCBI · Filtración y reabsorción de glucosa",
+        "https://www.ncbi.nlm.nih.gov/books/NBK557441/"
+      ],
+      [
+        "Nephron, 2015 · Umbral de excreción en la glucosuria familiar",
+        "https://pubmed.ncbi.nlm.nih.gov/25896487/"
+      ],
+      [
+        "Manual MSD · Glucosuria renal sin hiperglucemia",
+        "https://www.msdmanuals.com/es/professional/nefrolog%C3%ADa/anomal%C3%ADas-del-transporte-renal/glucosuria-renal"
+      ],
+      [
+        "Manual MSD · Hiperglucemia y diuresis osmótica",
+        "https://www.msdmanuals.com/professional/endocrine-and-metabolic-disorders/diabetes-mellitus-and-hypoglycemia/type-2-diabetes-mellitus"
+      ]
+    ]
+  },
+  {
+    "id": "r_concentracion",
+    "titulo": "Resistencia a vasopresina",
+    "subtitulo": "Por qué puede salir tanta orina diluida",
+    "tipo": "comparación funcional",
+    "grupo": "Riñón",
+    "seccion": "patologias",
+    "frases": [
+      "El asa de Henle ayuda a concentrar la médula del riñón. Para aprovechar esa diferencia de concentración, el agua debe poder cruzar la pared del conducto colector.",
+      "Cuando hace falta conservar agua, el cerebro libera vasopresina a la sangre a través de la hipófisis posterior.",
+      "En la cara de la célula que mira hacia la sangre, la hormona se une a un receptor llamado uve dos. Esa señal actúa dentro de la célula.",
+      "Unas vesículas llevan canales de agua a la membrana que mira a la orina en formación. Esos canales se llaman acuaporinas de tipo dos.",
+      "El agua entra por los canales siguiendo el gradiente osmótico y sale por la cara opuesta hacia el tejido y la sangre. La orina se concentra.",
+      "En mil novecientos noventa y cinco, un equipo estudió conductos colectores de rata. Usó microscopía electrónica para localizar los canales y midió el paso de agua.",
+      "Al aumentar las marcas de canales en la membrana, también aumentó el paso de agua. Los dos efectos se redujeron al retirar la señal.",
+      "Ahora fijate en el receptor. En una forma de resistencia renal a la vasopresina, la hormona llega pero el receptor responde mal.",
+      "Quedan menos canales disponibles. Aunque la médula conserve su gradiente, más agua sigue por el conducto y sale como orina diluida.",
+      "Este trastorno también se llama diabetes insípida nefrógena. La pérdida de agua puede provocar mucha sed y deshidratación sin que aumente la glucosa."
+    ],
+    "fuentes": [
+      [
+        "NIDDK · Diabetes insípida y balance de agua",
+        "https://www.niddk.nih.gov/health-information/kidney-disease/diabetes-insipidus"
+      ],
+      [
+        "Nielsen y cols., 1995 · Localización de los canales y paso de agua",
+        "https://pubmed.ncbi.nlm.nih.gov/7532304/"
+      ],
+      [
+        "Deen y cols., 1994 · Acuaporina 2 y concentración de la orina humana",
+        "https://pubmed.ncbi.nlm.nih.gov/8140421/"
+      ],
+      [
+        "GeneReviews · Resistencia renal a la vasopresina",
+        "https://www.ncbi.nlm.nih.gov/books/NBK1177/"
+      ]
+    ]
+  },
+  {
+    "id": "r_acidosis",
+    "titulo": "Acidosis tubular distal",
+    "subtitulo": "Un defecto del riñón cambia la respiración",
+    "tipo": "comparación funcional",
+    "grupo": "Riñón",
+    "seccion": "patologias",
+    "frases": [
+      "Al final de la nefrona hay células especializadas en eliminar ácido. Acerquémonos a una célula intercalada de tipo alfa del conducto colector.",
+      "En la cara que mira hacia la orina, unas bombas consumen energía para expulsar protones. El fosfato puede captar parte de esos protones.",
+      "Por la cara opuesta, el bicarbonato pasa hacia la sangre. La eliminación neta de ácido ayuda a reponer el bicarbonato que el organismo utiliza cada día.",
+      "Veamos una causa de acidosis tubular renal distal, también llamada de tipo uno. En este ejemplo fallan las bombas que secretan protones.",
+      "En un estudio de dos personas afectadas, se buscó la proteína de la bomba en tejido renal. Las células de comparación mostraron una marca que faltaba en las muestras afectadas.",
+      "Con menos capacidad para secretar protones, el riñón no consigue acidificar la orina tanto como haría falta, incluso cuando aumenta la acidez de la sangre.",
+      "Al retener ácido se consume bicarbonato. En la forma completa del trastorno disminuye el bicarbonato en sangre y aparece acidosis metabólica.",
+      "Los sensores químicos de las arterias detectan el aumento de acidez. El centro respiratorio responde aumentando la ventilación de los alvéolos.",
+      "Al expulsar más dióxido de carbono, su concentración en la sangre disminuye. Eso reduce parte de la acidez.",
+      "El pulmón compensa parte del cambio, pero no repara la bomba renal. El ácido que debía eliminar el riñón sigue siendo un problema."
+    ],
+    "fuentes": [
+      [
+        "NIDDK · Acidosis tubular renal de tipo uno",
+        "https://www.niddk.nih.gov/health-information/kidney-disease/renal-tubular-acidosis"
+      ],
+      [
+        "Estudio de tejido renal, 1998 · Bomba de protones y células intercaladas",
+        "https://pubmed.ncbi.nlm.nih.gov/9582552/"
+      ],
+      [
+        "Nature Reviews Nephrology, 2023 · Mecanismos de la acidosis tubular distal",
+        "https://pubmed.ncbi.nlm.nih.gov/37016093/"
+      ],
+      [
+        "Manual MSD · Equilibrio ácido-base y compensación respiratoria",
+        "https://www.msdmanuals.com/professional/nephrology/acid-base-regulation-and-disorders/acid-base-regulation"
+      ]
+    ]
+  }
+]

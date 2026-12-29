@@ -1,0 +1,73 @@
+{
+  "inl_sha256": "820874539ee63df372f284134ac73c192bafd193b9dfe5a8f2d4fdbedef01b7e",
+  "trayectos": [
+    {
+      "seleccion": 0,
+      "vena": 1549,
+      "rama": 1560,
+      "lobulo": 2245,
+      "paso_max_cm": 0.05,
+      "muestras_pulmon_cuello": 211,
+      "muestras_cuello_auricula": 102,
+      "margen_vena_muestreado_cm": 0.1334457710632671,
+      "margen_pared_muestreado_cm": 0.15795421971100054,
+      "margen_bronquio_muestreado_cm": 0.7552860591916833,
+      "margen_arteria_muestreado_cm": 0.2872385687621652,
+      "profundidad_inicial_en_lobulo_cm": 0.817021818485248,
+      "profundidad_final_en_cavidad_cm": 0.4214197225402394,
+      "distancia_final_a_valvas_cm": 0.6158880499493368,
+      "error_plano_anillo_rms_cm": 0.03129245152765786
+    },
+    {
+      "seleccion": 1,
+      "vena": 1579,
+      "rama": 1580,
+      "lobulo": 2246,
+      "paso_max_cm": 0.05,
+      "muestras_pulmon_cuello": 246,
+      "muestras_cuello_auricula": 102,
+      "margen_vena_muestreado_cm": 0.09023892927564013,
+      "margen_pared_muestreado_cm": 0.1441504097440179,
+      "margen_bronquio_muestreado_cm": 1.0656525136638544,
+      "margen_arteria_muestreado_cm": 2.1208554937200406,
+      "profundidad_inicial_en_lobulo_cm": 1.5209176197159688,
+      "profundidad_final_en_cavidad_cm": 0.4214197225402394,
+      "distancia_final_a_valvas_cm": 0.6158880499493368,
+      "error_plano_anillo_rms_cm": 0.03298451521185486
+    },
+    {
+      "seleccion": 2,
+      "vena": 1590,
+      "rama": 1601,
+      "lobulo": 2242,
+      "paso_max_cm": 0.05,
+      "muestras_pulmon_cuello": 96,
+      "muestras_cuello_auricula": 99,
+      "margen_vena_muestreado_cm": 0.19223617561045006,
+      "margen_pared_muestreado_cm": 0.21639611003272893,
+      "margen_bronquio_muestreado_cm": 0.5500667598498287,
+      "margen_arteria_muestreado_cm": 0.490202197927961,
+      "profundidad_inicial_en_lobulo_cm": 0.22388215794170843,
+      "profundidad_final_en_cavidad_cm": 0.4214197225402394,
+      "distancia_final_a_valvas_cm": 0.6158880499493368,
+      "error_plano_anillo_rms_cm": 0.015181248475674916
+    },
+    {
+      "seleccion": 3,
+      "vena": 1610,
+      "rama": 1629,
+      "lobulo": 2244,
+      "paso_max_cm": 0.05,
+      "muestras_pulmon_cuello": 187,
+      "muestras_cuello_auricula": 101,
+      "margen_vena_muestreado_cm": 0.09725653878357064,
+      "margen_pared_muestreado_cm": 0.1646998323089683,
+      "margen_bronquio_muestreado_cm": 0.7349176794276542,
+      "margen_arteria_muestreado_cm": 2.1950292795838746,
+      "profundidad_inicial_en_lobulo_cm": 0.8256538010498171,
+      "profundidad_final_en_cavidad_cm": 0.4214197225402394,
+      "distancia_final_a_valvas_cm": 0.6158880499493368,
+      "error_plano_anillo_rms_cm": 0.045552878293222174
+    }
+  ]
+}

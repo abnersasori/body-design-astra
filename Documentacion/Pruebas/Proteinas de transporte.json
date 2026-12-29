@@ -1,0 +1,78 @@
+{
+ "estructura": "Yuan y col. · GLUT4 humano con citocalasina B, PDB 7WSM",
+ "estudio": "https://doi.org/10.1038/s41467-022-30235-5",
+ "origenPDB": "https://www.rcsb.org/structure/7WSM",
+ "mapa": "https://www.ebi.ac.uk/emdb/EMD-32760",
+ "licencia": "CC0 1.0",
+ "politica": "https://www.ebi.ac.uk/pdbe/about/public-data-access-statement",
+ "tamano_mapa": [
+  192,
+  192,
+  192
+ ],
+ "paso_A": 1.0825,
+ "resolucion_global_A": 3.3,
+ "nivel_autores": 0.5,
+ "centro_A": [
+  99.02074285714286,
+  103.74908571428573,
+  106.46871428571428
+ ],
+ "rotaciones": [
+  [
+   -0.38774303375182234,
+   -0.02067718584907726,
+   -0.9215355629395405
+  ],
+  [
+   -0.061649514438968114,
+   -0.9969281033852995,
+   0.04830832278219839
+  ],
+  [
+   0.9197035811316452,
+   -0.0755434356244957,
+   -0.38527718877150646
+  ]
+ ],
+ "escala_UE_por_A": 0.158,
+ "alfa": 464,
+ "atomos_inhibidor": 35,
+ "fraccion_CA_sobre_umbral": 0.9892241379310345,
+ "transformacion": "Isosuperficies simplificadas sin reorientación diferencial. Se muestra el esqueleto de carbonos alfa de los residuos resueltos sin unir tramos ausentes. El inhibidor se distingue del sustrato. El mecanismo de acceso alternante se ilustra por separado.",
+ "superficies": [
+  {
+   "nivel": 0.4,
+   "original": 126758,
+   "vertices": 10088,
+   "caras": 19000
+  },
+  {
+   "nivel": 0.5,
+   "original": 85056,
+   "vertices": 9951,
+   "caras": 19000
+  },
+  {
+   "nivel": 0.65,
+   "original": 61618,
+   "vertices": 9631,
+   "caras": 19000
+  }
+ ],
+ "tramos": [
+  [
+   21,
+   249
+  ],
+  [
+   250,
+   484
+  ]
+ ],
+ "cortes": {
+  "formato": "61 planos 111 × 111, cada uno con posición, orientación y rejilla comunes con la isosuperficie. Interpolación trilineal en pasos de 1 Å, intervalo de contraste de −0,2 a 1,65.",
+  "plano_central": 30
+ },
+ "sha256": "fe55ad6a59f1314a3487060f326ada90f0851f6c7709206616cbd2157772ae14"
+}

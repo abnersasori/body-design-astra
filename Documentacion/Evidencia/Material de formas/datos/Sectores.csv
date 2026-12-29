@@ -1,0 +1,169 @@
+﻿id_atlas,estructura,id_tc,tc,ajuste,desde,sector,muestras,fraccion_area,media_mm,p95_mm
+2242,"Pulmón derecho, lóbulo superior",1,lung_upper_lobe_right,centros,atlas,derecha,39233,0.149662,9.97786,12.76932
+2242,"Pulmón derecho, lóbulo superior",1,lung_upper_lobe_right,centros,atlas,izquierda,34730,0.1324844,3.91386,10.23594
+2242,"Pulmón derecho, lóbulo superior",1,lung_upper_lobe_right,centros,atlas,posterior,50755,0.193615,9.63643,18.15276
+2242,"Pulmón derecho, lóbulo superior",1,lung_upper_lobe_right,centros,atlas,anterior,58576,0.2234497,4.23083,10.04433
+2242,"Pulmón derecho, lóbulo superior",1,lung_upper_lobe_right,centros,atlas,inferior,33357,0.1272469,6.18284,10.08241
+2242,"Pulmón derecho, lóbulo superior",1,lung_upper_lobe_right,centros,atlas,superior,45493,0.173542,14.52321,24.54275
+2242,"Pulmón derecho, lóbulo superior",1,lung_upper_lobe_right,centros,tc,derecha,40425,0.1542091,12.01149,21.93758
+2242,"Pulmón derecho, lóbulo superior",1,lung_upper_lobe_right,centros,tc,izquierda,26463,0.1009483,5.26138,15.13008
+2242,"Pulmón derecho, lóbulo superior",1,lung_upper_lobe_right,centros,tc,posterior,50040,0.1908875,11.39391,19.61806
+2242,"Pulmón derecho, lóbulo superior",1,lung_upper_lobe_right,centros,tc,anterior,47015,0.179348,6.61133,20.11472
+2242,"Pulmón derecho, lóbulo superior",1,lung_upper_lobe_right,centros,tc,inferior,46460,0.1772308,13.15192,35.33221
+2242,"Pulmón derecho, lóbulo superior",1,lung_upper_lobe_right,centros,tc,superior,51741,0.1973763,16.76181,25.67856
+2242,"Pulmón derecho, lóbulo superior",1,lung_upper_lobe_right,igual_volumen,atlas,derecha,39233,0.149662,2.11276,5.82172
+2242,"Pulmón derecho, lóbulo superior",1,lung_upper_lobe_right,igual_volumen,atlas,izquierda,34730,0.1324844,5.17909,12.51487
+2242,"Pulmón derecho, lóbulo superior",1,lung_upper_lobe_right,igual_volumen,atlas,posterior,50755,0.193615,4.17414,10.53507
+2242,"Pulmón derecho, lóbulo superior",1,lung_upper_lobe_right,igual_volumen,atlas,anterior,58576,0.2234497,7.98312,17.81989
+2242,"Pulmón derecho, lóbulo superior",1,lung_upper_lobe_right,igual_volumen,atlas,inferior,33357,0.1272469,3.10287,7.75047
+2242,"Pulmón derecho, lóbulo superior",1,lung_upper_lobe_right,igual_volumen,atlas,superior,45493,0.173542,7.61414,17.08977
+2242,"Pulmón derecho, lóbulo superior",1,lung_upper_lobe_right,igual_volumen,tc,derecha,40425,0.1542091,2.75592,9.35182
+2242,"Pulmón derecho, lóbulo superior",1,lung_upper_lobe_right,igual_volumen,tc,izquierda,26463,0.1009483,3.89759,8.78074
+2242,"Pulmón derecho, lóbulo superior",1,lung_upper_lobe_right,igual_volumen,tc,posterior,50040,0.1908875,4.49155,11.15562
+2242,"Pulmón derecho, lóbulo superior",1,lung_upper_lobe_right,igual_volumen,tc,anterior,47015,0.179348,6.3477,14.69499
+2242,"Pulmón derecho, lóbulo superior",1,lung_upper_lobe_right,igual_volumen,tc,inferior,46460,0.1772308,6.49978,21.71323
+2242,"Pulmón derecho, lóbulo superior",1,lung_upper_lobe_right,igual_volumen,tc,superior,51741,0.1973763,8.3086,16.82688
+2243,"Pulmón derecho, lóbulo medio",2,lung_middle_lobe_right,centros,atlas,derecha,49651,0.1894035,4.48118,10.82024
+2243,"Pulmón derecho, lóbulo medio",2,lung_middle_lobe_right,centros,atlas,izquierda,46229,0.1763496,5.15642,12.19628
+2243,"Pulmón derecho, lóbulo medio",2,lung_middle_lobe_right,centros,atlas,posterior,60764,0.2317963,7.60378,17.86286
+2243,"Pulmón derecho, lóbulo medio",2,lung_middle_lobe_right,centros,atlas,anterior,56417,0.2152138,9.43011,16.01274
+2243,"Pulmón derecho, lóbulo medio",2,lung_middle_lobe_right,centros,atlas,inferior,23119,0.088192,5.93921,12.38812
+2243,"Pulmón derecho, lóbulo medio",2,lung_middle_lobe_right,centros,atlas,superior,25964,0.0990448,8.84551,13.73062
+2243,"Pulmón derecho, lóbulo medio",2,lung_middle_lobe_right,centros,tc,derecha,52014,0.1984177,5.36393,12.28847
+2243,"Pulmón derecho, lóbulo medio",2,lung_middle_lobe_right,centros,tc,izquierda,52469,0.2001534,6.67679,14.84249
+2243,"Pulmón derecho, lóbulo medio",2,lung_middle_lobe_right,centros,tc,posterior,47257,0.1802711,6.89504,16.37006
+2243,"Pulmón derecho, lóbulo medio",2,lung_middle_lobe_right,centros,tc,anterior,29804,0.1136932,7.88182,13.88893
+2243,"Pulmón derecho, lóbulo medio",2,lung_middle_lobe_right,centros,tc,inferior,45624,0.1740417,13.77992,26.82604
+2243,"Pulmón derecho, lóbulo medio",2,lung_middle_lobe_right,centros,tc,superior,34976,0.1334229,9.55444,15.91917
+2243,"Pulmón derecho, lóbulo medio",2,lung_middle_lobe_right,igual_volumen,atlas,derecha,49651,0.1894035,4.39506,10.79782
+2243,"Pulmón derecho, lóbulo medio",2,lung_middle_lobe_right,igual_volumen,atlas,izquierda,46229,0.1763496,5.291,12.58877
+2243,"Pulmón derecho, lóbulo medio",2,lung_middle_lobe_right,igual_volumen,atlas,posterior,60764,0.2317963,7.83292,18.22795
+2243,"Pulmón derecho, lóbulo medio",2,lung_middle_lobe_right,igual_volumen,atlas,anterior,56417,0.2152138,9.8725,16.68994
+2243,"Pulmón derecho, lóbulo medio",2,lung_middle_lobe_right,igual_volumen,atlas,inferior,23119,0.088192,5.94365,12.38571
+2243,"Pulmón derecho, lóbulo medio",2,lung_middle_lobe_right,igual_volumen,atlas,superior,25964,0.0990448,8.59731,13.48401
+2243,"Pulmón derecho, lóbulo medio",2,lung_middle_lobe_right,igual_volumen,tc,derecha,52014,0.1984177,5.20406,12.20084
+2243,"Pulmón derecho, lóbulo medio",2,lung_middle_lobe_right,igual_volumen,tc,izquierda,52469,0.2001534,6.64644,14.69325
+2243,"Pulmón derecho, lóbulo medio",2,lung_middle_lobe_right,igual_volumen,tc,posterior,47257,0.1802711,6.88227,16.18597
+2243,"Pulmón derecho, lóbulo medio",2,lung_middle_lobe_right,igual_volumen,tc,anterior,29804,0.1136932,8.16941,14.40823
+2243,"Pulmón derecho, lóbulo medio",2,lung_middle_lobe_right,igual_volumen,tc,inferior,45624,0.1740417,13.55163,26.55839
+2243,"Pulmón derecho, lóbulo medio",2,lung_middle_lobe_right,igual_volumen,tc,superior,34976,0.1334229,9.28599,15.61637
+2244,"Pulmón derecho, lóbulo inferior",3,lung_lower_lobe_right,centros,atlas,derecha,44791,0.1708641,7.73505,17.87106
+2244,"Pulmón derecho, lóbulo inferior",3,lung_lower_lobe_right,centros,atlas,izquierda,39304,0.1499329,7.7032,17.96676
+2244,"Pulmón derecho, lóbulo inferior",3,lung_lower_lobe_right,centros,atlas,posterior,26573,0.101368,17.88749,26.48204
+2244,"Pulmón derecho, lóbulo inferior",3,lung_lower_lobe_right,centros,atlas,anterior,31814,0.1213608,7.06156,14.34684
+2244,"Pulmón derecho, lóbulo inferior",3,lung_lower_lobe_right,centros,atlas,inferior,56207,0.2144127,9.64439,23.74501
+2244,"Pulmón derecho, lóbulo inferior",3,lung_lower_lobe_right,centros,atlas,superior,63455,0.2420616,10.34508,24.29238
+2244,"Pulmón derecho, lóbulo inferior",3,lung_lower_lobe_right,centros,tc,derecha,41279,0.1574669,10.58001,23.56718
+2244,"Pulmón derecho, lóbulo inferior",3,lung_lower_lobe_right,centros,tc,izquierda,41236,0.1573029,11.76311,23.82669
+2244,"Pulmón derecho, lóbulo inferior",3,lung_lower_lobe_right,centros,tc,posterior,30491,0.1163139,18.41712,24.79154
+2244,"Pulmón derecho, lóbulo inferior",3,lung_lower_lobe_right,centros,tc,anterior,37382,0.142601,16.29683,42.42916
+2244,"Pulmón derecho, lóbulo inferior",3,lung_lower_lobe_right,centros,tc,inferior,49018,0.1869888,14.70505,38.06452
+2244,"Pulmón derecho, lóbulo inferior",3,lung_lower_lobe_right,centros,tc,superior,62738,0.2393265,13.5828,25.89258
+2244,"Pulmón derecho, lóbulo inferior",3,lung_lower_lobe_right,igual_volumen,atlas,derecha,44791,0.1708641,4.73382,10.83564
+2244,"Pulmón derecho, lóbulo inferior",3,lung_lower_lobe_right,igual_volumen,atlas,izquierda,39304,0.1499329,5.94936,17.13685
+2244,"Pulmón derecho, lóbulo inferior",3,lung_lower_lobe_right,igual_volumen,atlas,posterior,26573,0.101368,9.1439,18.12753
+2244,"Pulmón derecho, lóbulo inferior",3,lung_lower_lobe_right,igual_volumen,atlas,anterior,31814,0.1213608,6.53267,20.36039
+2244,"Pulmón derecho, lóbulo inferior",3,lung_lower_lobe_right,igual_volumen,atlas,inferior,56207,0.2144127,12.59345,30.25268
+2244,"Pulmón derecho, lóbulo inferior",3,lung_lower_lobe_right,igual_volumen,atlas,superior,63455,0.2420616,6.29185,16.90653
+2244,"Pulmón derecho, lóbulo inferior",3,lung_lower_lobe_right,igual_volumen,tc,derecha,41279,0.1574669,5.47114,14.08759
+2244,"Pulmón derecho, lóbulo inferior",3,lung_lower_lobe_right,igual_volumen,tc,izquierda,41236,0.1573029,7.09819,18.3171
+2244,"Pulmón derecho, lóbulo inferior",3,lung_lower_lobe_right,igual_volumen,tc,posterior,30491,0.1163139,9.39159,17.02004
+2244,"Pulmón derecho, lóbulo inferior",3,lung_lower_lobe_right,igual_volumen,tc,anterior,37382,0.142601,10.07112,31.30145
+2244,"Pulmón derecho, lóbulo inferior",3,lung_lower_lobe_right,igual_volumen,tc,inferior,49018,0.1869888,10.77515,24.39135
+2244,"Pulmón derecho, lóbulo inferior",3,lung_lower_lobe_right,igual_volumen,tc,superior,62738,0.2393265,7.44269,19.38713
+2245,"Pulmón izquierdo, lóbulo superior",4,lung_upper_lobe_left,centros,atlas,derecha,25470,0.0971603,10.70643,21.79049
+2245,"Pulmón izquierdo, lóbulo superior",4,lung_upper_lobe_left,centros,atlas,izquierda,28984,0.1105652,17.42455,30.64079
+2245,"Pulmón izquierdo, lóbulo superior",4,lung_upper_lobe_left,centros,atlas,posterior,37908,0.1446075,9.59315,21.21522
+2245,"Pulmón izquierdo, lóbulo superior",4,lung_upper_lobe_left,centros,atlas,anterior,31668,0.1208038,9.99455,23.61564
+2245,"Pulmón izquierdo, lóbulo superior",4,lung_upper_lobe_left,centros,atlas,inferior,72129,0.2751503,10.25675,23.4189
+2245,"Pulmón izquierdo, lóbulo superior",4,lung_upper_lobe_left,centros,atlas,superior,65985,0.2517128,14.88254,29.43801
+2245,"Pulmón izquierdo, lóbulo superior",4,lung_upper_lobe_left,centros,tc,derecha,28299,0.1079521,24.25844,53.96614
+2245,"Pulmón izquierdo, lóbulo superior",4,lung_upper_lobe_left,centros,tc,izquierda,25493,0.0972481,15.23942,21.11537
+2245,"Pulmón izquierdo, lóbulo superior",4,lung_upper_lobe_left,centros,tc,posterior,37578,0.1433487,13.26644,24.78106
+2245,"Pulmón izquierdo, lóbulo superior",4,lung_upper_lobe_left,centros,tc,anterior,26414,0.1007614,13.94855,37.17271
+2245,"Pulmón izquierdo, lóbulo superior",4,lung_upper_lobe_left,centros,tc,inferior,74670,0.2848434,22.01956,51.19795
+2245,"Pulmón izquierdo, lóbulo superior",4,lung_upper_lobe_left,centros,tc,superior,69690,0.2658463,21.05585,38.75451
+2245,"Pulmón izquierdo, lóbulo superior",4,lung_upper_lobe_left,igual_volumen,atlas,derecha,25470,0.0971603,17.54772,39.88414
+2245,"Pulmón izquierdo, lóbulo superior",4,lung_upper_lobe_left,igual_volumen,atlas,izquierda,28984,0.1105652,8.17849,26.10154
+2245,"Pulmón izquierdo, lóbulo superior",4,lung_upper_lobe_left,igual_volumen,atlas,posterior,37908,0.1446075,7.17852,19.92034
+2245,"Pulmón izquierdo, lóbulo superior",4,lung_upper_lobe_left,igual_volumen,atlas,anterior,31668,0.1208038,11.08571,22.86366
+2245,"Pulmón izquierdo, lóbulo superior",4,lung_upper_lobe_left,igual_volumen,atlas,inferior,72129,0.2751503,14.29593,43.45117
+2245,"Pulmón izquierdo, lóbulo superior",4,lung_upper_lobe_left,igual_volumen,atlas,superior,65985,0.2517128,10.67822,24.90343
+2245,"Pulmón izquierdo, lóbulo superior",4,lung_upper_lobe_left,igual_volumen,tc,derecha,28299,0.1079521,20.3834,48.44862
+2245,"Pulmón izquierdo, lóbulo superior",4,lung_upper_lobe_left,igual_volumen,tc,izquierda,25493,0.0972481,4.38077,9.09178
+2245,"Pulmón izquierdo, lóbulo superior",4,lung_upper_lobe_left,igual_volumen,tc,posterior,37578,0.1433487,5.29072,12.71981
+2245,"Pulmón izquierdo, lóbulo superior",4,lung_upper_lobe_left,igual_volumen,tc,anterior,26414,0.1007614,10.49404,31.62323
+2245,"Pulmón izquierdo, lóbulo superior",4,lung_upper_lobe_left,igual_volumen,tc,inferior,74670,0.2848434,15.26808,42.81651
+2245,"Pulmón izquierdo, lóbulo superior",4,lung_upper_lobe_left,igual_volumen,tc,superior,69690,0.2658463,9.39334,19.42471
+2246,"Pulmón izquierdo, lóbulo inferior",5,lung_lower_lobe_left,centros,atlas,derecha,32291,0.1231804,3.98155,9.0651
+2246,"Pulmón izquierdo, lóbulo inferior",5,lung_lower_lobe_left,centros,atlas,izquierda,30052,0.1146393,2.54766,8.84872
+2246,"Pulmón izquierdo, lóbulo inferior",5,lung_lower_lobe_left,centros,atlas,posterior,30055,0.1146507,4.52721,9.55054
+2246,"Pulmón izquierdo, lóbulo inferior",5,lung_lower_lobe_left,centros,atlas,anterior,42109,0.1606331,6.76423,21.58017
+2246,"Pulmón izquierdo, lóbulo inferior",5,lung_lower_lobe_left,centros,atlas,inferior,59319,0.226284,5.63222,11.49301
+2246,"Pulmón izquierdo, lóbulo inferior",5,lung_lower_lobe_left,centros,atlas,superior,68318,0.2606125,6.32287,15.06979
+2246,"Pulmón izquierdo, lóbulo inferior",5,lung_lower_lobe_left,centros,tc,derecha,28355,0.1081657,5.16585,13.50304
+2246,"Pulmón izquierdo, lóbulo inferior",5,lung_lower_lobe_left,centros,tc,izquierda,27384,0.1044617,3.46624,11.50266
+2246,"Pulmón izquierdo, lóbulo inferior",5,lung_lower_lobe_left,centros,tc,posterior,26541,0.1012459,4.69123,9.47088
+2246,"Pulmón izquierdo, lóbulo inferior",5,lung_lower_lobe_left,centros,tc,anterior,29778,0.1135941,5.45107,14.62804
+2246,"Pulmón izquierdo, lóbulo inferior",5,lung_lower_lobe_left,centros,tc,inferior,74729,0.2850685,8.51457,18.67599
+2246,"Pulmón izquierdo, lóbulo inferior",5,lung_lower_lobe_left,centros,tc,superior,75357,0.2874641,8.4091,17.66478
+2246,"Pulmón izquierdo, lóbulo inferior",5,lung_lower_lobe_left,igual_volumen,atlas,derecha,32291,0.1231804,5.05423,11.84077
+2246,"Pulmón izquierdo, lóbulo inferior",5,lung_lower_lobe_left,igual_volumen,atlas,izquierda,30052,0.1146393,2.84279,6.64917
+2246,"Pulmón izquierdo, lóbulo inferior",5,lung_lower_lobe_left,igual_volumen,atlas,posterior,30055,0.1146507,2.48827,6.45421
+2246,"Pulmón izquierdo, lóbulo inferior",5,lung_lower_lobe_left,igual_volumen,atlas,anterior,42109,0.1606331,8.52004,25.2241
+2246,"Pulmón izquierdo, lóbulo inferior",5,lung_lower_lobe_left,igual_volumen,atlas,inferior,59319,0.226284,5.59975,13.41701
+2246,"Pulmón izquierdo, lóbulo inferior",5,lung_lower_lobe_left,igual_volumen,atlas,superior,68318,0.2606125,5.68681,13.8236
+2246,"Pulmón izquierdo, lóbulo inferior",5,lung_lower_lobe_left,igual_volumen,tc,derecha,28355,0.1081657,5.54849,13.54309
+2246,"Pulmón izquierdo, lóbulo inferior",5,lung_lower_lobe_left,igual_volumen,tc,izquierda,27384,0.1044617,3.35105,9.71089
+2246,"Pulmón izquierdo, lóbulo inferior",5,lung_lower_lobe_left,igual_volumen,tc,posterior,26541,0.1012459,2.54789,6.52205
+2246,"Pulmón izquierdo, lóbulo inferior",5,lung_lower_lobe_left,igual_volumen,tc,anterior,29778,0.1135941,5.66371,13.54037
+2246,"Pulmón izquierdo, lóbulo inferior",5,lung_lower_lobe_left,igual_volumen,tc,inferior,74729,0.2850685,7.05807,14.98221
+2246,"Pulmón izquierdo, lóbulo inferior",5,lung_lower_lobe_left,igual_volumen,tc,superior,75357,0.2874641,7.38243,16.14757
+2172,Riñón izquierdo,15,kidney_left,centros,atlas,derecha,26760,0.1020813,3.5251,7.87318
+2172,Riñón izquierdo,15,kidney_left,centros,atlas,izquierda,32554,0.1241837,2.73436,7.3672
+2172,Riñón izquierdo,15,kidney_left,centros,atlas,posterior,20040,0.0764465,6.35258,8.79887
+2172,Riñón izquierdo,15,kidney_left,centros,atlas,anterior,20741,0.0791206,3.73188,7.23765
+2172,Riñón izquierdo,15,kidney_left,centros,atlas,inferior,84120,0.3208923,2.89531,5.90414
+2172,Riñón izquierdo,15,kidney_left,centros,atlas,superior,77929,0.2972755,3.22478,6.88302
+2172,Riñón izquierdo,15,kidney_left,centros,tc,derecha,18610,0.0709915,4.0042,11.1315
+2172,Riñón izquierdo,15,kidney_left,centros,tc,izquierda,27392,0.1044922,3.18484,8.13018
+2172,Riñón izquierdo,15,kidney_left,centros,tc,posterior,32360,0.1234436,9.24957,12.87442
+2172,Riñón izquierdo,15,kidney_left,centros,tc,anterior,40964,0.1562653,9.51029,17.62885
+2172,Riñón izquierdo,15,kidney_left,centros,tc,inferior,68617,0.2617531,4.07304,10.31113
+2172,Riñón izquierdo,15,kidney_left,centros,tc,superior,74201,0.2830544,5.43371,12.69667
+2172,Riñón izquierdo,15,kidney_left,igual_volumen,atlas,derecha,26760,0.1020813,3.73849,8.71307
+2172,Riñón izquierdo,15,kidney_left,igual_volumen,atlas,izquierda,32554,0.1241837,2.0933,4.90827
+2172,Riñón izquierdo,15,kidney_left,igual_volumen,atlas,posterior,20040,0.0764465,5.61922,7.89255
+2172,Riñón izquierdo,15,kidney_left,igual_volumen,atlas,anterior,20741,0.0791206,3.32169,6.55556
+2172,Riñón izquierdo,15,kidney_left,igual_volumen,atlas,inferior,84120,0.3208923,4.20988,9.49274
+2172,Riñón izquierdo,15,kidney_left,igual_volumen,atlas,superior,77929,0.2972755,5.04281,10.42776
+2172,Riñón izquierdo,15,kidney_left,igual_volumen,tc,derecha,18610,0.0709915,3.3081,9.91916
+2172,Riñón izquierdo,15,kidney_left,igual_volumen,tc,izquierda,27392,0.1044922,2.20852,5.46337
+2172,Riñón izquierdo,15,kidney_left,igual_volumen,tc,posterior,32360,0.1234436,7.26904,10.65048
+2172,Riñón izquierdo,15,kidney_left,igual_volumen,tc,anterior,40964,0.1562653,7.95726,16.10849
+2172,Riñón izquierdo,15,kidney_left,igual_volumen,tc,inferior,68617,0.2617531,4.0729,9.51638
+2172,Riñón izquierdo,15,kidney_left,igual_volumen,tc,superior,74201,0.2830544,5.96769,12.7385
+2174,Riñón derecho,16,kidney_right,centros,atlas,derecha,34029,0.1298103,4.02497,7.22578
+2174,Riñón derecho,16,kidney_right,centros,atlas,izquierda,27888,0.1063843,4.1175,8.24536
+2174,Riñón derecho,16,kidney_right,centros,atlas,posterior,23246,0.0886765,5.11817,8.45012
+2174,Riñón derecho,16,kidney_right,centros,atlas,anterior,21638,0.0825424,3.31609,7.193
+2174,Riñón derecho,16,kidney_right,centros,atlas,inferior,74969,0.285984,3.94156,7.91929
+2174,Riñón derecho,16,kidney_right,centros,atlas,superior,80374,0.3066025,3.56969,7.73853
+2174,Riñón derecho,16,kidney_right,centros,tc,derecha,29305,0.1117897,4.8862,10.09895
+2174,Riñón derecho,16,kidney_right,centros,tc,izquierda,21641,0.0825539,6.50193,12.94236
+2174,Riñón derecho,16,kidney_right,centros,tc,posterior,32422,0.1236801,8.27006,13.49923
+2174,Riñón derecho,16,kidney_right,centros,tc,anterior,35062,0.1337509,8.3056,14.08619
+2174,Riñón derecho,16,kidney_right,centros,tc,inferior,71989,0.2746162,6.05412,12.93473
+2174,Riñón derecho,16,kidney_right,centros,tc,superior,71725,0.2736092,5.38399,11.89771
+2174,Riñón derecho,16,kidney_right,igual_volumen,atlas,derecha,34029,0.1298103,1.92543,4.41017
+2174,Riñón derecho,16,kidney_right,igual_volumen,atlas,izquierda,27888,0.1063843,5.09797,11.64528
+2174,Riñón derecho,16,kidney_right,igual_volumen,atlas,posterior,23246,0.0886765,3.73871,8.32985
+2174,Riñón derecho,16,kidney_right,igual_volumen,atlas,anterior,21638,0.0825424,4.305,7.09566
+2174,Riñón derecho,16,kidney_right,igual_volumen,atlas,inferior,74969,0.285984,4.52268,11.31202
+2174,Riñón derecho,16,kidney_right,igual_volumen,atlas,superior,80374,0.3066025,4.05497,8.62748
+2174,Riñón derecho,16,kidney_right,igual_volumen,tc,derecha,29305,0.1117897,2.53715,6.92269
+2174,Riñón derecho,16,kidney_right,igual_volumen,tc,izquierda,21641,0.0825539,5.14604,10.3021
+2174,Riñón derecho,16,kidney_right,igual_volumen,tc,posterior,32422,0.1236801,6.12545,11.38981
+2174,Riñón derecho,16,kidney_right,igual_volumen,tc,anterior,35062,0.1337509,6.46596,11.00614
+2174,Riñón derecho,16,kidney_right,igual_volumen,tc,inferior,71989,0.2746162,5.71941,13.88129
+2174,Riñón derecho,16,kidney_right,igual_volumen,tc,superior,71725,0.2736092,5.13257,12.74934

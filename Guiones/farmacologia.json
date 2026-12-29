@@ -1,0 +1,1350 @@
+[
+ {
+  "id": "k_deficit",
+  "celula": "Neurona y mitocondria cerebral",
+  "mecanismo": "En el déficit primario de piruvato deshidrogenasa, la neurona convierte menos piruvato en acetil-CoA. Parte del piruvato se desvía a lactato y el cerebro obtiene menos energía de la glucosa.",
+  "intervencion": "Dieta cetogénica y tiamina en casos concretos",
+  "diana": "La terapia nutricional especializada aporta al cerebro cuerpos cetónicos que pueden convertirse en acetil-CoA por otra vía. La tiamina origina un cofactor que necesita la primera enzima del complejo, llamada E1.",
+  "observacion": "El laboratorio mide lactato y bicarbonato para vigilar el equilibrio ácido-base. El seguimiento del desarrollo y de las crisis epilépticas, si aparecen, ayuda a valorar la evolución neurológica.",
+  "limite": "Solo una parte de los pacientes responde a la tiamina. El resultado depende de la alteración genética y del daño previo. Un valor de lactato aislado no confirma la causa ni demuestra una mejoría cerebral.",
+  "fuentes": [
+   [
+    "GeneReviews · Déficit primario y seguimiento",
+    "https://www.ncbi.nlm.nih.gov/books/NBK571223/"
+   ],
+   [
+    "Revisión · Cetonas y cofactor de la enzima",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC4003492/"
+   ],
+   [
+    "Sofou y cols. · Evolución de 19 pacientes",
+    "https://pubmed.ncbi.nlm.nih.gov/28101805/"
+   ],
+   [
+    "Lactato en sangre  ·  Sofou y col., 2017",
+    "https://onlinelibrary.wiley.com/doi/full/10.1007/s10545-016-0011-5"
+   ]
+  ]
+ },
+ {
+  "id": "k_bombeo",
+  "celula": "Cardiomiocito y fibra muscular activa",
+  "mecanismo": "Si el corazón bombea menos sangre de la necesaria durante el esfuerzo, el músculo recibe menos oxígeno por minuto aunque la saturación arterial sea alta. Extraer una fracción mayor de lo recibido puede compensarlo en parte.",
+  "intervencion": "Carvedilol en insuficiencia cardíaca estable",
+  "diana": "En la insuficiencia cardíaca estable con fracción de eyección reducida, el carvedilol bloquea receptores beta del corazón y alfa uno de los vasos. Puede bajar la frecuencia y reducir la resistencia vascular.",
+  "observacion": "El ecocardiograma estima la fracción de eyección. Una prueba de esfuerzo con análisis de gases mide el consumo de oxígeno según la carga. La frecuencia cardíaca y la presión ayudan a interpretar la respuesta.",
+  "limite": "La fatiga por sí sola no identifica la causa. El carvedilol puede enlentecer demasiado el pulso y está contraindicado en el choque cardiogénico. La animación ilustra cómo el aporte de oxígeno limita la producción de energía muscular.",
+  "fuentes": [
+   [
+    "Entrega de oxígeno en el esfuerzo · Revisión",
+    "https://pubmed.ncbi.nlm.nih.gov/28679061/"
+   ],
+   [
+    "American Heart Association · Fármacos",
+    "https://www.heart.org/en/health-topics/heart-failure/treatment-options-for-heart-failure/medications-used-to-treat-heart-failure"
+   ],
+   [
+    "DailyMed · Carvedilol, efecto y límites",
+    "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=07c619c6-4a0c-445e-94fa-664a54f68a39"
+   ],
+   [
+    "AHA · Fracción de eyección",
+    "https://www.heart.org/en/health-topics/heart-failure/diagnosing-heart-failure/ejection-fraction-heart-failure-measurement"
+   ],
+   [
+    "AHA · Prueba de esfuerzo con análisis de gases",
+    "https://professional.heart.org/en/science-news/2016-Focused-Update-Clinical-Recommendations-for-Cardiopulmonary-Exercise-Testing-Data-Assessment/commentary"
+   ],
+   [
+    "Esfuerzo y carvedilol  ·  Castro y col., 2005",
+    "https://onlinelibrary.wiley.com/doi/full/10.1016/j.ejheart.2004.11.009"
+   ]
+  ]
+ },
+ {
+  "id": "k_miopatia",
+  "celula": "Mitocondria de la fibra muscular",
+  "mecanismo": "En ciertas miopatías, la sangre aporta oxígeno pero las mitocondrias musculares aprovechan menos del que llega. La extracción puede disminuir durante el esfuerzo y la fatiga aparecer antes.",
+  "intervencion": "Coenzima Q10 en la deficiencia primaria",
+  "diana": "La coenzima Q10 lleva electrones desde los complejos uno y dos al tres de la cadena respiratoria. Cuando una alteración genética impide fabricar suficiente coenzima, la reposición intenta suplir ese déficit.",
+  "observacion": "En el estudio se midieron el consumo de oxígeno y el gasto cardíaco para estimar la diferencia de contenido de oxígeno entre sangre arterial y venosa. El diagnóstico integra la capacidad funcional y la investigación genética.",
+  "limite": "La diferencia baja de oxígeno entre arterias y venas no identifica un déficit de coenzima Q10. La respuesta a la reposición varía según la causa genética. Las barras comparan la extracción de oxígeno al esfuerzo máximo en los dos grupos.",
+  "fuentes": [
+   [
+    "Taivassalo y cols. · Respuesta al ejercicio",
+    "https://pubmed.ncbi.nlm.nih.gov/12538407/"
+   ],
+   [
+    "GeneReviews · Deficiencia primaria de Q10",
+    "https://www.ncbi.nlm.nih.gov/books/NBK410087/"
+   ],
+   [
+    "Revisión sistemática · Q10 y respuesta variable",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC9443948/"
+   ],
+   [
+    "Evaluación de las miopatías mitocondriales",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC10903095/"
+   ],
+   [
+    "Oxígeno y miopatía  ·  Taivassalo y col., 2003",
+    "https://doi.org/10.1093/brain/awg028"
+   ]
+  ]
+ },
+ {
+  "id": "r_proteina",
+  "celula": "Podocito de la barrera glomerular",
+  "mecanismo": "Al desorganizarse los pedicelos de los podocitos, puede pasar más albúmina al filtrado. Si la pérdida supera la recuperación tubular, aumenta la albúmina urinaria y, en casos intensos, puede aparecer edema.",
+  "intervencion": "Losartán en casos de albuminuria persistente",
+  "diana": "En algunas enfermedades renales con albuminuria, el losartán bloquea los receptores AT1 de la angiotensina II. Al bajar la presión dentro del glomérulo puede reducir la pérdida de proteínas por la orina.",
+  "observacion": "La relación entre albúmina y creatinina en orina permite seguir la pérdida. La creatinina en sangre ayuda a estimar la filtración. También se observan el potasio sanguíneo y la presión arterial.",
+  "limite": "Una reducción de la albuminuria no demuestra que se hayan reparado los podocitos. El potasio puede subir y la filtración cambiar. El tratamiento de la causa depende de la enfermedad glomerular concreta.",
+  "fuentes": [
+   [
+    "NIDDK · Enfermedad glomerular y edema",
+    "https://www.niddk.nih.gov/health-information/kidney-disease/glomerular-disease"
+   ],
+   [
+    "Podocitos y barrera glomerular",
+    "https://doi.org/10.3389/fcell.2025.1564847"
+   ],
+   [
+    "National Kidney Foundation · Efectos y límites",
+    "https://www.kidney.org/kidney-topics/ace-inhibitors-and-arbs"
+   ],
+   [
+    "DailyMed · Losartán y receptor de angiotensina",
+    "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9949448f-c3b9-44ee-94ed-c1aca8c90f39"
+   ],
+   [
+    "Proteínas en la orina  ·  Webb y col., 2010",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC2827569/"
+   ]
+  ]
+ },
+ {
+  "id": "r_perfusion",
+  "celula": "Célula de la rama ascendente gruesa del asa",
+  "mecanismo": "Si disminuye el gasto cardíaco, puede caer la presión de perfusión del riñón. El organismo retiene sodio y agua. Cuando aparece congestión, el aumento de la presión venosa también puede dificultar el filtrado.",
+  "intervencion": "Furosemida cuando hay congestión",
+  "diana": "La furosemida bloquea el transportador de sodio, potasio y cloruro llamado NKCC2 en el asa de Henle. Así se reabsorbe menos sal y se elimina más agua. El propósito en este contexto es aliviar la sobrecarga de líquido.",
+  "observacion": "La cantidad de orina y el cambio de peso ayudan a seguir la pérdida de líquido. La presión arterial, la creatinina y los electrolitos se interpretan junto con la evolución de la congestión.",
+  "limite": "Orinar más no demuestra que haya mejorado la capacidad de bombeo del corazón. Si falta volumen circulante, una pérdida adicional de agua y sales puede agravar la deshidratación y reducir la perfusión.",
+  "fuentes": [
+   [
+    "Interacción entre perfusión renal y congestión",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC7280015/"
+   ],
+   [
+    "AHA, ACC y HFSA · Manejo de la congestión",
+    "https://www.heart.org/-/media/832EA0F4E73948848612F228F7FA2D35.pdf#page=68"
+   ],
+   [
+    "NCBI Bookshelf · Furosemida, NKCC2 y seguridad",
+    "https://www.ncbi.nlm.nih.gov/books/NBK499921/"
+   ],
+   [
+    "ACC · Diuresis y creatinina en la congestión",
+    "https://www.acc.org/Latest-in-Cardiology/ten-points-to-remember/2020/03/09/15/28/Diuretic-Therapy-for-Patients-With-Heart-Failure"
+   ],
+   [
+    "DOSE  ·  Felker y col., 2011",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC3412356/"
+   ]
+  ]
+ },
+ {
+  "id": "r_anemia",
+  "celula": "Célula intersticial renal y precursor eritroide",
+  "mecanismo": "En la enfermedad renal crónica puede bajar la producción de eritropoyetina por las células del intersticio renal. La médula ósea recibe menos señal para fabricar glóbulos rojos. También puede faltar hierro.",
+  "intervencion": "Epoetina alfa en algunos casos de anemia renal",
+  "diana": "La epoetina alfa imita la señal de la eritropoyetina. Activa receptores de las células precursoras de glóbulos rojos en la médula ósea y favorece su maduración. El hierro disponible condiciona la respuesta.",
+  "observacion": "El hemograma permite seguir el cambio de hemoglobina con el tiempo. La ferritina y la saturación de transferrina ayudan a estudiar el hierro disponible. La presión arterial aporta información de seguridad.",
+  "limite": "La epoetina no resuelve todas las causas de anemia. Buscar valores de hemoglobina demasiado altos con estos fármacos aumenta el riesgo de trombosis y de accidente cerebrovascular.",
+  "fuentes": [
+   [
+    "NIDDK · Anemia y enfermedad renal crónica",
+    "https://www.niddk.nih.gov/health-information/kidney-disease/anemia"
+   ],
+   [
+    "NCBI · Intersticio renal y eritropoyesis",
+    "https://www.ncbi.nlm.nih.gov/books/NBK539871/"
+   ],
+   [
+    "Eritropoyetina · Receptores en médula ósea",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC3579209/"
+   ],
+   [
+    "DailyMed · Epoetina alfa, vigilancia y riesgos",
+    "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1f2d0b28-9cc5-4523-80b8-637fdaf3f7a5"
+   ],
+   [
+    "CHOIR  ·  Singh y col., 2006",
+    "https://pubmed.ncbi.nlm.nih.gov/17108343/"
+   ]
+  ]
+ },
+ {
+  "id": "r_glucosuria",
+  "celula": "Célula epitelial del túbulo proximal",
+  "mecanismo": "Con glucemia elevada, la carga filtrada puede superar la capacidad de reabsorción del túbulo. En ciertas formas hereditarias, el transportador SGLT2 recupera menos glucosa incluso con glucemia normal.",
+  "intervencion": "Empagliflozina como ejemplo de bloqueo de SGLT2",
+  "diana": "En algunas personas con diabetes de tipo dos, la empagliflozina inhibe SGLT2, que recupera glucosa junto con sodio en el túbulo proximal. De ese modo pasa más glucosa a la orina y puede bajar la glucemia.",
+  "observacion": "El laboratorio puede comparar la glucosa en sangre con la eliminada en orina. Durante el bloqueo de SGLT2, la prueba de orina puede ser positiva aun cuando la glucosa sanguínea haya disminuido.",
+  "limite": "La glucosuria renal aislada suele ser benigna y no requiere un fármaco para corregirla. El ejemplo de la empagliflozina explica otra causa de glucosuria. La orina por sí sola no mide el control de la diabetes.",
+  "fuentes": [
+   [
+    "NCBI Bookshelf · Transporte de glucosa",
+    "https://www.ncbi.nlm.nih.gov/books/NBK557441/"
+   ],
+   [
+    "Nephron · Glucosuria familiar en ocho personas",
+    "https://pubmed.ncbi.nlm.nih.gov/25896487/"
+   ],
+   [
+    "Manual MSD · Glucosuria renal aislada",
+    "https://www.msdmanuals.com/es/professional/nefrolog%C3%ADa/anomal%C3%ADas-del-transporte-renal/glucosuria-renal"
+   ],
+   [
+    "DailyMed · Empagliflozina y pruebas en orina",
+    "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=942a82a4-cbbd-4e44-9965-8d03f767912b"
+   ]
+  ]
+ },
+ {
+  "id": "r_concentracion",
+  "celula": "Célula principal del conducto colector",
+  "mecanismo": "En algunas formas de resistencia renal a la vasopresina, el receptor V2 responde poco y llegan menos canales de acuaporina 2 a la superficie de la célula. Se recupera menos agua y sale mucha orina diluida.",
+  "intervencion": "Reposición de agua y, en ocasiones, tiazidas",
+  "diana": "Las tiazidas bloquean un transportador de sodio y cloruro del túbulo distal. Parte de su efecto paradójico se atribuye a que el túbulo proximal recupera más agua y llega menos líquido al colector.",
+  "observacion": "El volumen urinario de un día permite comparar las pérdidas antes y después. La concentración de la orina y el sodio en sangre informan sobre el manejo del agua. También se vigila el potasio.",
+  "limite": "El acceso al agua y la atención a la causa son fundamentales. Una tiazida puede reducir el volumen de orina sin reparar el receptor V2. La pérdida de potasio es uno de los riesgos del tratamiento.",
+  "fuentes": [
+   [
+    "NIDDK · Diabetes insípida y balance de agua",
+    "https://www.niddk.nih.gov/health-information/kidney-disease/diabetes-insipidus"
+   ],
+   [
+    "GeneReviews · Resistencia a la vasopresina",
+    "https://www.ncbi.nlm.nih.gov/books/NBK1177/"
+   ],
+   [
+    "Mecanismo propuesto para las tiazidas",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC5210200/"
+   ],
+   [
+    "Nielsen y cols. · Acuaporinas y agua",
+    "https://pubmed.ncbi.nlm.nih.gov/7532304/"
+   ],
+   [
+    "Agua y orina  ·  Caletti y col., 2014",
+    "https://pubmed.ncbi.nlm.nih.gov/24337364/"
+   ]
+  ]
+ },
+ {
+  "id": "r_acidosis",
+  "celula": "Célula intercalada alfa del conducto colector",
+  "mecanismo": "En una forma de acidosis tubular distal, fallan las bombas de protones de la célula intercalada. El ácido retenido consume bicarbonato. Al aumentar la ventilación, el pulmón elimina más dióxido de carbono.",
+  "intervencion": "Reposición de base con bicarbonato o citrato",
+  "diana": "El bicarbonato aporta base y el organismo puede convertir el citrato en bicarbonato. El tratamiento ayuda a contrarrestar el ácido retenido y puede reducir el riesgo de cálculos renales.",
+  "observacion": "El bicarbonato y el potasio en sangre permiten seguir el trastorno. La gasometría muestra el pH y la presión de dióxido de carbono, que ayudan a distinguir el cambio metabólico de la compensación respiratoria.",
+  "limite": "La ventilación puede compensar parte de la acidez y la reposición de base puede mejorar los análisis. Ninguna de las dos demuestra que la bomba de protones haya recuperado su función.",
+  "fuentes": [
+   [
+    "NIDDK · Acidosis tubular y reposición de base",
+    "https://www.niddk.nih.gov/health-information/kidney-disease/renal-tubular-acidosis"
+   ],
+   [
+    "Nature Reviews Nephrology · Defecto distal",
+    "https://pubmed.ncbi.nlm.nih.gov/37016093/"
+   ],
+   [
+    "ERKNet y ESPN · Acidosis tubular distal",
+    "https://pubmed.ncbi.nlm.nih.gov/33914889/"
+   ],
+   [
+    "Manual MSD · Compensaciones ácido-base",
+    "https://www.msdmanuals.com/professional/multimedia/table/primary-changes-and-compensations-in-simple-acid-base-disorders"
+   ],
+   [
+    "AEMPS · Metabolismo del citrato y bicarbonato, sección 5.2",
+    "https://cima.aemps.es/cima/dochtml/ft/1201517001/FT_1201517001.html"
+   ],
+   [
+    "Acidosis tubular  ·  Bertholet-Thomas y col., 2021",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC7701073/"
+   ]
+  ]
+ },
+ {
+  "id": "v_digestivo_celiaquia",
+  "celula": "Enterocito de las vellosidades del duodeno",
+  "mecanismo": "En la celiaquía, la respuesta inmunitaria al gluten puede acortar las vellosidades y reducir la absorción de hierro. Si se agotan las reservas, la médula ósea tiene menos hierro para fabricar hemoglobina.",
+  "intervencion": "Dieta sin gluten y reposición de hierro",
+  "diana": "Retirar el gluten evita el estímulo que mantiene la lesión de la mucosa. Cuando se confirma una carencia de hierro, la reposición puede ayudar a recuperar las reservas y la producción de hemoglobina.",
+  "observacion": "El hemograma muestra la evolución de la anemia y la ferritina orienta sobre las reservas de hierro. Los anticuerpos contra la transglutaminasa ayudan al seguimiento de la respuesta al cambio de alimentación.",
+  "limite": "La mejoría de la anemia y la recuperación de las vellosidades pueden seguir ritmos distintos. Un resultado negativo de anticuerpos durante el tratamiento no garantiza que la mucosa haya sanado.",
+  "fuentes": [
+   [
+    "NIDDK · Tratamiento de la enfermedad celíaca",
+    "https://www.niddk.nih.gov/health-information/digestive-diseases/celiac-disease/treatment"
+   ],
+   [
+    "NHLBI · Deficiencia de hierro y anemia",
+    "https://www.nhlbi.nih.gov/health/anemia/iron-deficiency-anemia"
+   ],
+   [
+    "Stefanelli y cols. · Vellosidades y hierro",
+    "https://www.mdpi.com/2072-6643/12/8/2176"
+   ],
+   [
+    "AGA · Seguimiento y límites de los anticuerpos",
+    "https://pubmed.ncbi.nlm.nih.gov/30578783/"
+   ],
+   [
+    "Celiaquía y hierro  ·  Annibale y col., 2001",
+    "https://pubmed.ncbi.nlm.nih.gov/11197242/"
+   ]
+  ]
+ },
+ {
+  "id": "v_digestivo_diabetes",
+  "celula": "Hepatocito y fibra muscular",
+  "mecanismo": "Cuando el músculo responde menos a la insulina, capta menos glucosa. El hígado puede seguir liberándola aunque ya abunde en la sangre. Si el páncreas no consigue compensar, la glucemia se mantiene elevada.",
+  "intervencion": "Metformina en la diabetes de tipo dos",
+  "diana": "La metformina reduce la producción hepática de glucosa y mejora la respuesta de los tejidos a la insulina. Esto puede bajar la glucemia en ayunas y después de comer sin aumentar directamente la secreción de insulina.",
+  "observacion": "La glucemia es una medición puntual. La hemoglobina glucosilada estima la exposición media a la glucosa durante unos tres meses. La estimación del filtrado renal aporta información sobre la seguridad del fármaco.",
+  "limite": "La metformina se elimina por el riñón y está contraindicada cuando la función renal está gravemente reducida. Una anemia por falta de hierro puede elevar la hemoglobina glucosilada sin que suba la glucemia en igual medida.",
+  "fuentes": [
+   [
+    "NIDDK · Resistencia a la insulina",
+    "https://www.niddk.nih.gov/health-information/diabetes/overview/what-is-diabetes/prediabetes-insulin-resistance"
+   ],
+   [
+    "DailyMed · Metformina y función renal",
+    "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e1ebb146-acfd-4301-a79c-f5bb243f8575"
+   ],
+   [
+    "NIDDK · Hemoglobina glucosilada y sus límites",
+    "https://www.niddk.nih.gov/health-information/diagnostic-tests/a1c-test"
+   ],
+   [
+    "Glucosa y metformina  ·  Hundal y col., 2000",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC2995498/"
+   ]
+  ]
+ },
+ {
+  "id": "v_endocrino_hipo",
+  "celula": "Célula folicular de la tiroides",
+  "mecanismo": "En la tiroiditis de Hashimoto, el sistema inmunitario puede dañar los folículos. Si baja la producción de tiroxina, la hipófisis suele aumentar la tirotropina para estimular el tejido tiroideo restante.",
+  "intervencion": "Levotiroxina en el hipotiroidismo manifiesto",
+  "diana": "La levotiroxina repone la tiroxina o T4. Parte de ella se transforma en T3 en los tejidos. Esta hormona se une a receptores del núcleo que regulan la actividad de genes relacionados con el metabolismo.",
+  "observacion": "La tirotropina y la tiroxina libre en sangre ayudan a valorar la función tiroidea. La evolución de la tirotropina, junto con los síntomas, permite seguir la respuesta a la reposición hormonal.",
+  "limite": "Los anticuerpos contra la peroxidasa orientan sobre el origen autoinmunitario. Su presencia con función tiroidea normal no basta para indicar la reposición. La hormona sustituye la señal que falta.",
+  "fuentes": [
+   [
+    "NIDDK · Tiroiditis de Hashimoto",
+    "https://www.niddk.nih.gov/health-information/endocrine-diseases/hashimotos-disease"
+   ],
+   [
+    "NIDDK · Pruebas tiroideas",
+    "https://www.niddk.nih.gov/health-information/diagnostic-tests/thyroid"
+   ],
+   [
+    "DailyMed · Tiroxina y receptores nucleares",
+    "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=87333260-fe57-4d99-886c-7c66cb063898"
+   ],
+   [
+    "American Thyroid Association · Anticuerpos",
+    "https://www.thyroid.org/hashimotos-thyroiditis/"
+   ],
+   [
+    "Ruíz-Pacheco y col., 2023  ·  Tabla 5",
+    "https://www.mdpi.com/2227-9059/11/3/811"
+   ]
+  ]
+ },
+ {
+  "id": "v_reproductor_hipo",
+  "celula": "Célula de Leydig del testículo",
+  "mecanismo": "En el hipogonadismo primario, las células de Leydig pueden producir poca testosterona pese al estímulo de la hipófisis. Al disminuir la señal de retorno, suele aumentar la hormona luteinizante.",
+  "intervencion": "Testosterona cuando el déficit se confirma",
+  "diana": "En personas con síntomas y testosterona baja confirmada, la reposición puede restaurar parte de la señal androgénica. La testosterona se une a receptores que regulan la actividad de genes en tejidos como el músculo.",
+  "observacion": "Mediciones matutinas repetidas ayudan a confirmar el déficit. Durante el seguimiento se comparan los síntomas y la testosterona en sangre. El hematocrito permite detectar un aumento excesivo de glóbulos rojos.",
+  "limite": "La testosterona administrada desde fuera puede reducir la producción de espermatozoides. Recuperar la concentración en sangre no equivale a recuperar la fertilidad. Los objetivos reproductivos cambian la decisión.",
+  "fuentes": [
+   [
+    "Endocrine Society · Diagnóstico y fertilidad",
+    "https://www.endocrine.org/clinical-practice-guidelines/testosterone-therapy"
+   ],
+   [
+    "Endotext · Leydig y receptor androgénico",
+    "https://www.ncbi.nlm.nih.gov/books/NBK279000/"
+   ],
+   [
+    "Endocrine Society · Vigilancia del hematocrito",
+    "https://pubmed.ncbi.nlm.nih.gov/29562364/"
+   ],
+   [
+    "DailyMed · Testosterona y espermatogénesis",
+    "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0d84e5a6-11e9-4940-8991-21c611c4c32f"
+   ],
+   [
+    "TRAVERSE  ·  Pencina y col., 2023",
+    "https://pubmed.ncbi.nlm.nih.gov/37889486/"
+   ]
+  ]
+ },
+ {
+  "id": "v_reproductor_insuf",
+  "celula": "Célula de la granulosa del folículo ovárico",
+  "mecanismo": "En la insuficiencia ovárica primaria, la actividad de los folículos puede fluctuar antes de los cuarenta años. Si disminuye el estradiol, suele elevarse la hormona foliculoestimulante y puede acelerarse la pérdida ósea.",
+  "intervencion": "Reposición hormonal y protección del endometrio",
+  "diana": "El estrógeno actúa sobre receptores que ayudan a limitar la pérdida de hueso. Cuando se conserva el útero, se combina el estrógeno sistémico con un progestágeno para reducir el riesgo de crecimiento excesivo del endometrio.",
+  "observacion": "La densitometría de doble energía estima la densidad mineral ósea. La necesidad de repetirla depende del resultado inicial y del riesgo individual. El seguimiento también considera los síntomas y el patrón de sangrado.",
+  "limite": "La reposición hormonal no actúa como anticonceptivo ni garantiza recuperar la fertilidad. En formas no quirúrgicas puede reaparecer actividad ovárica. La elección depende también de las contraindicaciones.",
+  "fuentes": [
+   [
+    "ASRM y ESHRE · Insuficiencia ovárica primaria",
+    "https://www.asrm.org/practice-guidance/practice-committee-documents/evidence-based-guideline-premature-ovarian-insufficiency--2024/"
+   ],
+   [
+    "Endotext · Granulosa y producción de estradiol",
+    "https://www.ncbi.nlm.nih.gov/books/NBK278951/"
+   ],
+   [
+    "Receptores de estrógeno y resorción ósea",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC7669703/"
+   ],
+   [
+    "Popat y col., 2014  ·  Figura 3B",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC4154086/"
+   ]
+  ]
+ },
+ {
+  "id": "v_digestivo_reflujo",
+  "celula": "Célula parietal de la glándula gástrica",
+  "mecanismo": "Cuando falla la barrera entre estómago y esófago, parte del contenido puede ascender. Si la exposición causa síntomas molestos o complicaciones, hablamos de enfermedad por reflujo.",
+  "intervencion": "Omeprazol e inhibición de la bomba de protones",
+  "diana": "En el canalículo ácido de la célula parietal, el omeprazol se convierte en una forma reactiva. Al unirse a la bomba que intercambia protones y potasio, reduce la secreción de ácido.",
+  "observacion": "La sonda gástrica permite comparar la acidez antes y después de la intervención. La impedancia esofágica permite detectar el ascenso de líquido, incluso si es poco ácido.",
+  "limite": "Reducir la acidez no corrige por sí solo la barrera mecánica. Pueden persistir episodios de reflujo. Los síntomas y el estado de la mucosa se valoran por separado.",
+  "fuentes": [
+   [
+    "NIDDK · Tratamiento del reflujo gastroesofágico",
+    "https://www.niddk.nih.gov/health-information/digestive-diseases/acid-reflux-ger-gerd-adults/treatment"
+   ],
+   [
+    "Farmacocinética y farmacodinámica de los inhibidores de la bomba",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC3548122/"
+   ],
+   [
+    "Impedancia y reflujo durante la inhibición de ácido",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC4991531/"
+   ],
+   [
+    "Ensayo en voluntarios · registro de pH durante 24 horas",
+    "https://pubmed.ncbi.nlm.nih.gov/9305485/"
+   ],
+   [
+    "Bomba gástrica por cristalografía · variante porcina sin omeprazol",
+    "https://www.rcsb.org/structure/6JXH"
+   ]
+  ]
+ },
+ {
+  "id": "m_distrofia",
+  "celula": "Fibra muscular del diafragma",
+  "mecanismo": "La distrofina enlaza la estructura interna de la fibra con su entorno. En Duchenne, su déficit hace más frágil la membrana al contraerse. La debilidad del diafragma puede reducir la ventilación nocturna.",
+  "intervencion": "Eteplirsén y salto del exón 51",
+  "diana": "En ciertas variantes del gen DMD, el eteplirsén se une al ARN precursor y permite omitir el exón 51 al procesarlo. Así puede producirse una distrofina más corta. La variante genética determina si esto es posible.",
+  "observacion": "Una biopsia permite cuantificar la distrofina muscular. Para seguir la función respiratoria se comparan la capacidad vital forzada por espirometría y el dióxido de carbono registrado durante el sueño.",
+  "limite": "La aprobación acelerada de la FDA se basó en un aumento de distrofina en algunos pacientes. Ese cambio molecular por sí solo no demuestra que mejoren la ventilación o la fuerza del diafragma.",
+  "fuentes": [
+   [
+    "Duan y colaboradores · Distrofia de Duchenne",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC10557455/"
+   ],
+   [
+    "FDA · Eteplirsén y datos de biopsia muscular",
+    "https://www.accessdata.fda.gov/drugsatfda_docs/label/2024/206488s035lbl.pdf"
+   ],
+   [
+    "Birnkrant y colaboradores · Seguimiento respiratorio en Duchenne",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC5889091/"
+   ],
+   [
+    "Thorax · Guía británica de atención respiratoria en Duchenne",
+    "https://pubmed.ncbi.nlm.nih.gov/38123347/"
+   ],
+   [
+    "FDA · Seguimiento de la autorización acelerada de eteplirsén",
+    "https://www.fda.gov/drugs/accelerated-approval-program/ongoing-non-malignant-hematological-neurological-and-other-disorder-indications-accelerated"
+   ],
+   [
+    "Eteplirsén  ·  Estudio 3 de la ficha técnica",
+    "https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?audience=professional&setid=33bff678-7829-479e-9110-b8e33a0bc0aa"
+   ]
+  ]
+ },
+ {
+  "id": "m_bomba",
+  "celula": "Cardiomiocito del ventrículo izquierdo",
+  "mecanismo": "Si el corazón no puede aumentar bastante su bombeo durante el esfuerzo, llega menos oxígeno al músculo. Extraer más de la sangre puede compensarlo en parte. También influyen los vasos y las propias fibras.",
+  "intervencion": "Metoprolol de liberación prolongada",
+  "diana": "En la insuficiencia cardíaca estable con fracción de eyección reducida, el succinato de metoprolol bloquea de preferencia los receptores beta uno del corazón y atenúa la aceleración causada por la adrenalina.",
+  "observacion": "El ecocardiograma estima qué fracción de sangre expulsa el ventrículo en cada latido. La prueba de esfuerzo con análisis de los gases respiratorios mide el consumo de oxígeno al aumentar la carga.",
+  "limite": "El beneficio demostrado en este contexto incluye menos muertes e ingresos por insuficiencia cardíaca. Una frecuencia cardíaca más baja por sí sola no permite saber cuánto oxígeno usa el músculo.",
+  "fuentes": [
+   [
+    "AHA, ACC y HFSA · Guía de insuficiencia cardíaca de 2022, sección sobre betabloqueantes",
+    "https://professional.heart.org/en/science-news/2022-%20guideline-for-the-management-of%20heart-failure/-/media/832EA0F4E73948848612F228F7FA2D35.ashx"
+   ],
+   [
+    "DailyMed · Succinato de metoprolol y estudio MERIT-HF",
+    "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4f59e872-8dab-8c35-e063-6294a90a15d5"
+   ],
+   [
+    "NHLBI · Diagnóstico de insuficiencia cardíaca",
+    "https://www.nhlbi.nih.gov/health/heart-failure/diagnosis"
+   ],
+   [
+    "Revisión sistemática sobre el consumo de oxígeno de la pierna",
+    "https://pubmed.ncbi.nlm.nih.gov/38482572/"
+   ],
+   [
+    "Prueba de ejercicio cardiopulmonar en insuficiencia cardíaca",
+    "https://pubmed.ncbi.nlm.nih.gov/29933148/"
+   ],
+   [
+    "MERIT-HF  ·  Grupo de estudio, 1999",
+    "https://pubmed.ncbi.nlm.nih.gov/10376614/"
+   ]
+  ]
+ },
+ {
+  "id": "m_anemia",
+  "celula": "Eritroblasto de la médula ósea",
+  "mecanismo": "El eritroblasto es la célula que dará lugar al glóbulo rojo. Si le falta hierro, fabrica menos hemoglobina. Con menos hemoglobina por volumen de sangre viaja menos oxígeno, aunque la saturación siga alta.",
+  "intervencion": "Reposición de hierro si hay deficiencia",
+  "diana": "Cuando se confirma falta de hierro, los suplementos aportan material para formar el grupo hemo, la parte de la hemoglobina que une el oxígeno. También se investiga el origen de la carencia, como una pérdida de sangre.",
+  "observacion": "El hemograma permite seguir la concentración de hemoglobina. La ferritina orienta sobre las reservas de hierro. El oxímetro estima qué proporción de los sitios disponibles para el oxígeno está ocupada.",
+  "limite": "Hay anemias por otras causas en las que reponer hierro no corrige el problema. La inflamación puede elevar la ferritina y dificultar la interpretación de las reservas si se considera ese dato de forma aislada.",
+  "fuentes": [
+   [
+    "NHLBI · Anemia por deficiencia de hierro",
+    "https://www.nhlbi.nih.gov/es/salud/anemia/anemia-ferropenica"
+   ],
+   [
+    "Revisión del metabolismo del hierro y la formación de eritrocitos",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC10425177/"
+   ],
+   [
+    "British Thoracic Society · Interpretación de la saturación en anemia",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC5531304/"
+   ],
+   [
+    "OMS · Ferritina e inflamación",
+    "https://www.who.int/publications/i/item/9789240008526"
+   ],
+   [
+    "Vanobberghen y col., 2021  ·  Tanzania",
+    "https://pubmed.ncbi.nlm.nih.gov/33245866/"
+   ]
+  ]
+ },
+ {
+  "id": "m_ictus",
+  "celula": "Neurona de la región isquémica",
+  "mecanismo": "Un coágulo obstruye una arteria cerebral. La neurona recibe menos oxígeno y glucosa, genera menos ATP y pierde capacidad para expulsar sodio. Se acumulan iones, entra agua y la célula se hincha.",
+  "intervencion": "Tenecteplasa o extracción del coágulo",
+  "diana": "En adultos seleccionados, la tenecteplasa se une a la fibrina del coágulo y convierte plasminógeno en plasmina, que degrada esa red. En algunas obstrucciones de grandes vasos, la trombectomía permite extraer el coágulo.",
+  "observacion": "La tomografía inicial ayuda a descartar una hemorragia. La angiografía localiza el bloqueo y permite verificar si la arteria vuelve a abrirse. La resonancia de difusión muestra cambios en el movimiento del agua.",
+  "limite": "Abrir la arteria no garantiza recuperar todas las neuronas. El fármaco puede causar sangrado y exige valoración urgente. La debilidad súbita de un lado o la dificultad repentina para hablar requieren atención de emergencia.",
+  "fuentes": [
+   [
+    "FDA · Tenecteplasa en ictus isquémico agudo",
+    "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/103909s5197lbl.pdf"
+   ],
+   [
+    "AHA y ASA · Guía de atención del ictus isquémico agudo de 2026",
+    "https://www.ahajournals.org/doi/10.1161/STR.0000000000000513"
+   ],
+   [
+    "RadiologyInfo · Imagen y tratamiento del ictus",
+    "https://www.radiologyinfo.org/es/info/stroke"
+   ],
+   [
+    "Revisión del fallo de bombas iónicas y edema cerebral",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC4817841/"
+   ],
+   [
+    "Imágenes del ictus isquémico y reperfusión",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC5898964/"
+   ],
+   [
+    "CDC · Signos de alarma del ictus",
+    "https://www.cdc.gov/stroke/es/signs-symptoms/signos-y-sintomas-de-accidente-cerebrovascular.html"
+   ],
+   [
+    "EXTEND-IA TNK  ·  Campbell y col., 2018",
+    "https://pubmed.ncbi.nlm.nih.gov/29694815/"
+   ]
+  ]
+ },
+ {
+  "id": "m_encefalo",
+  "celula": "Astrocito cerebral y hepatocito",
+  "mecanismo": "Si el hígado procesa menos amoníaco o parte de la sangre circula por venas que evitan el hígado, llega más amoníaco al cerebro. Los astrocitos lo incorporan a la glutamina. Su acumulación altera el equilibrio de agua celular.",
+  "intervencion": "Lactulosa en la encefalopatía hepática",
+  "diana": "La lactulosa actúa en el colon. Las bacterias la transforman en ácidos que favorecen el paso del amoníaco a su forma de ion amonio, menos absorbible. Así puede disminuir la cantidad que alcanza la sangre.",
+  "observacion": "La escala de West Haven permite registrar cambios de orientación y conciencia. Cuando la alteración es más sutil, las pruebas psicométricas miden aspectos como la atención y la velocidad de respuesta.",
+  "limite": "Una cifra de amoníaco aislada no confirma el diagnóstico ni mide bien la respuesta. El equipo también busca desencadenantes como infección o sangrado digestivo y evalúa otras causas de confusión.",
+  "fuentes": [
+   [
+    "AASLD · Evaluación clínica y tratamiento de la encefalopatía hepática",
+    "https://www.aasld.org/liver-fellow-network/core-series/back-basics/back-basics-decoding-hepatic-encephalopathy"
+   ],
+   [
+    "DailyMed · Mecanismo intestinal de la lactulosa",
+    "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2d90e2a4-334f-ab68-e063-6294a90affa6"
+   ],
+   [
+    "Revisión de la encefalopatía mínima y pruebas psicométricas",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC3317375/"
+   ],
+   [
+    "Sharma y col., 2009  ·  Prevención de recaídas",
+    "https://pubmed.ncbi.nlm.nih.gov/19501587/"
+   ]
+  ]
+ },
+ {
+  "id": "m_miastenia",
+  "celula": "Fibra muscular en la placa motora",
+  "mecanismo": "En una forma común de miastenia, los anticuerpos reducen los receptores de acetilcolina disponibles en la fibra. Con estímulos repetidos, cada vez más fibras pueden quedar por debajo del umbral para contraerse.",
+  "intervencion": "Piridostigmina para aliviar la debilidad",
+  "diana": "La piridostigmina inhibe la acetilcolinesterasa, enzima encargada de degradar la acetilcolina. El mensajero permanece más tiempo en la unión neuromuscular y tiene más oportunidades de activar los receptores disponibles.",
+  "observacion": "La estimulación repetitiva registra si disminuye la respuesta eléctrica del músculo. En un estudio de diez pacientes se compararon ese descenso, la fuerza y la capacidad vital antes y después de la piridostigmina.",
+  "limite": "Mejorar la transmisión no elimina los anticuerpos. La fatiga de los músculos respiratorios puede reducir la ventilación y causar una crisis miasténica. Una dificultad respiratoria aguda exige atención de emergencia.",
+  "fuentes": [
+   [
+    "NINDS · Miastenia grave y crisis respiratoria",
+    "https://www.ninds.nih.gov/health-information/disorders/myasthenia-gravis"
+   ],
+   [
+    "DailyMed · Acción de la piridostigmina en la placa motora",
+    "https://www.dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=a851795e-b7a8-40c3-9922-5e79d3eb4d92&type=display"
+   ],
+   [
+    "NCBI Bookshelf · Estimulación nerviosa repetitiva",
+    "https://www.ncbi.nlm.nih.gov/sites/books/NBK594249/?report=printable"
+   ],
+   [
+    "Milner-Brown y colaboradores · Función neuromuscular y piridostigmina",
+    "https://pubmed.ncbi.nlm.nih.gov/3574680/"
+   ],
+   [
+    "Goti y col., 1995  ·  Capacidad vital",
+    "https://pubmed.ncbi.nlm.nih.gov/7491557/"
+   ]
+  ]
+ },
+ {
+  "id": "m_miopatia",
+  "celula": "Fibra muscular y sus mitocondrias",
+  "mecanismo": "La sangre puede aportar suficiente oxígeno y la fibra aprovechar poco. Si falla la cadena respiratoria, las mitocondrias regeneran menos ATP por la vía aeróbica. En el esfuerzo puede quedar más oxígeno en la sangre venosa.",
+  "intervencion": "Rehabilitación según la causa y la función",
+  "diana": "Este patrón puede tener distintas causas genéticas. Una opción en pacientes seleccionados es el entrenamiento aeróbico supervisado. Busca mejorar la capacidad oxidativa disponible y exige valorar el estado cardíaco.",
+  "observacion": "El análisis de gases durante el esfuerzo mide el consumo máximo de oxígeno. En veinte personas con alteraciones del ADN mitocondrial, el consumo máximo aumentó un 26 % en promedio tras doce semanas de entrenamiento.",
+  "limite": "El resultado de ese grupo no predice la respuesta individual. La capacidad de esfuerzo mejoró sin corregir la mutación. Una extracción baja de oxígeno por sí sola tampoco permite elegir un fármaco.",
+  "fuentes": [
+   [
+    "Taivassalo y colaboradores · Extracción de oxígeno en cuarenta pacientes",
+    "https://pubmed.ncbi.nlm.nih.gov/12538407/"
+   ],
+   [
+    "Jeppesen y colaboradores · Capacidad oxidativa antes y después del entrenamiento",
+    "https://pubmed.ncbi.nlm.nih.gov/16815877/"
+   ],
+   [
+    "Mitochondrial Medicine Society · Seguimiento de enfermedades mitocondriales",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC7804217/"
+   ],
+   [
+    "Revisión clínica de diagnóstico y manejo de las miopatías mitocondriales",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC10903095/"
+   ]
+  ]
+ },
+ {
+  "id": "n_nervio_esclerosis",
+  "celula": "Oligodendrocito, axón y linfocito B",
+  "mecanismo": "El oligodendrocito forma la mielina que aísla los axones del sistema nervioso central. Cuando se daña esa cubierta, el impulso puede retrasarse o bloquearse. En el nervio óptico, esto puede alterar la visión.",
+  "intervencion": "Ocrelizumab en esclerosis múltiple con brotes",
+  "diana": "El ocrelizumab es un anticuerpo que reconoce la proteína CD20 de muchos linfocitos B y reduce su número. Estas células participan en la respuesta inmunitaria que daña el sistema nervioso.",
+  "observacion": "En ambos ensayos OPERA, el grupo con ocrelizumab tuvo menos brotes y menos lesiones que captaban contraste en la resonancia que el grupo con interferón beta-1a. El contraste ayuda a detectar lesiones activas.",
+  "limite": "La reducción de lesiones activas no demuestra que los axones hayan recuperado su mielina. La evaluación incluye la función neurológica y el riesgo de infecciones ligado al efecto sobre las defensas.",
+  "fuentes": [
+   [
+    "NINDS · Síntomas y diagnóstico de esclerosis múltiple",
+    "https://www.ninds.nih.gov/health-information/disorders/multiple-sclerosis-ms"
+   ],
+   [
+    "National Academies · Bases celulares de la esclerosis múltiple",
+    "https://www.ncbi.nlm.nih.gov/books/NBK222386/?report=printable"
+   ],
+   [
+    "FDA · Ocrelizumab, mecanismo y riesgos",
+    "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761053s036lbl.pdf"
+   ],
+   [
+    "Hauser y colaboradores · Ensayos OPERA I y II",
+    "https://pubmed.ncbi.nlm.nih.gov/28002679/"
+   ],
+   [
+    "Revisión de los límites de la imagen para medir remielinización",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC4335693/"
+   ]
+  ]
+ },
+ {
+  "id": "n_ojo_edema",
+  "celula": "Célula endotelial del capilar retiniano",
+  "mecanismo": "La diabetes puede dañar la barrera de los capilares de la retina. El exceso de una señal llamada VEGF aumenta su permeabilidad. Si el líquido se acumula en el centro de la mácula, puede dificultar la lectura.",
+  "intervencion": "Aflibercept ante edema con pérdida visual",
+  "diana": "Cuando el edema afecta el centro de la mácula y disminuye la agudeza visual, una opción es el aflibercept. Capta la señal VEGF antes de que alcance sus receptores en el endotelio y puede reducir la fuga de líquido.",
+  "observacion": "La tomografía de coherencia óptica muestra el grosor de la mácula y los espacios con líquido. Una prueba de lectura de letras mide cuánta visión de detalle conserva o recupera la persona. Ambas medidas pueden cambiar de forma distinta.",
+  "limite": "En ojos con buena visión inicial, el ensayo Protocolo V no detectó diferencias significativas de pérdida visual a dos años entre tratar de entrada y vigilar con controles, usando el fármaco si empeoraba la visión.",
+  "fuentes": [
+   [
+    "National Eye Institute · Retinopatía y evaluación de la mácula",
+    "https://www.nei.nih.gov/sites/default/files/2026-10/La-retinopatia-diabetica-lo-que-usted-debe-saber_0.pdf"
+   ],
+   [
+    "National Eye Institute · Tratamientos que bloquean VEGF",
+    "https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/diabetic-retinopathy/injections-treat-eye-conditions"
+   ],
+   [
+    "FDA · Aflibercept y receptores del endotelio",
+    "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/761355s005lbl.pdf"
+   ],
+   [
+    "DRCR Retina Network · Protocolo V y agudeza conservada",
+    "https://pubmed.ncbi.nlm.nih.gov/31037289/"
+   ],
+   [
+    "Revisión de grosor macular y agudeza visual tras el tratamiento",
+    "https://pubmed.ncbi.nlm.nih.gov/37008395/"
+   ],
+   [
+    "NEI · Visión inicial y Protocolo V",
+    "https://www.nei.nih.gov/research-and-training/research-news/watchful-waiting-reasonable-patients-diabetic-macular-edema-and-good-vision"
+   ]
+  ]
+ },
+ {
+  "id": "n_hueso_osteoporosis",
+  "celula": "Osteoclasto de la superficie ósea",
+  "mecanismo": "Los osteoclastos retiran tejido óseo y los osteoblastos lo reponen. Si durante años se retira más de lo que se forma, las trabéculas pueden adelgazar y perder conexiones. Una caída leve puede provocar una fractura.",
+  "intervencion": "Alendronato ante riesgo de fractura",
+  "diana": "El alendronato es un bisfosfonato. Se une a la hidroxiapatita, un mineral del hueso, y reduce la actividad de los osteoclastos. En la osteoporosis posmenopáusica puede disminuir la aparición de nuevas fracturas.",
+  "observacion": "La densitometría por rayos X estima la densidad mineral. En el ensayo FIT, las radiografías a tres años detectaron nuevas fracturas vertebrales en el 8 % del grupo con alendronato y el 15 % del grupo con placebo.",
+  "limite": "Las participantes ya tenían una fractura vertebral. Esos porcentajes no predicen el resultado de otra persona. La densitometría se interpreta junto con las fracturas previas, la edad y el riesgo de caídas.",
+  "fuentes": [
+   [
+    "NIAMS · Lectura de la densitometría ósea",
+    "https://www.niams.nih.gov/es/informacion-de-salud/pruebas-de-densidad-mineral-osea-lo-que-significan-los-numeros"
+   ],
+   [
+    "Guía clínica de prevención y tratamiento de la osteoporosis",
+    "https://pmc.ncbi.nlm.nih.gov/articles/pmid/35478046/"
+   ],
+   [
+    "DailyMed · Alendronato y resorción ósea",
+    "https://www.dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=e2fac28d-ad91-4cdc-a003-9fdeac073f76&type=display"
+   ],
+   [
+    "Black y colaboradores · Estudio FIT en mujeres con fractura vertebral previa",
+    "https://pubmed.ncbi.nlm.nih.gov/8950879/"
+   ]
+  ]
+ },
+ {
+  "id": "n_piel_calor_extremo",
+  "celula": "Célula secretora de la glándula sudorípara",
+  "mecanismo": "El sudor enfría la piel al evaporarse. En aire muy húmedo, parte puede gotear sin retirar tanto calor. La pérdida de agua reduce el volumen de sangre disponible y el corazón puede expulsar menos en cada latido.",
+  "intervencion": "Enfriamiento activo en el golpe de calor",
+  "diana": "Ante un golpe de calor, el objetivo urgente es extraer calor del cuerpo. Los equipos de emergencia emplean enfriamiento activo. La guía de cuidados críticos desaconseja usar antitérmicos de rutina para bajar la temperatura.",
+  "observacion": "En el estudio de corredores se registraron tanto la temperatura interna como la de la piel. En una emergencia, seguir la temperatura central permite evaluar el enfriamiento, junto con el nivel de conciencia.",
+  "limite": "Aún puede haber sudor abundante durante un golpe de calor. La confusión o la pérdida de conciencia tras exposición intensa requieren ayuda de emergencia inmediata, incluso sin una medición de temperatura.",
+  "fuentes": [
+   [
+    "CDC · Signos y gravedad del golpe de calor",
+    "https://www.cdc.gov/niosh/heat-stress/about/illnesses.html"
+   ],
+   [
+    "Society of Critical Care Medicine · Guía de tratamiento del golpe de calor",
+    "https://www.sccm.org/clinical-resources/guidelines/guidelines/guideline-for-the-treatment-of-heat-stroke"
+   ],
+   [
+    "Regulación de la temperatura humana y evaporación del sudor",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC9394784/"
+   ],
+   [
+    "Estudio de humedad, temperatura y circulación en corredores",
+    "https://pubmed.ncbi.nlm.nih.gov/28349085/"
+   ],
+   [
+    "National Athletic Trainers’ Association · Enfermedades por calor durante el esfuerzo",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC4639891/"
+   ],
+   [
+    "González-Alonso y colaboradores · Deshidratación y volumen expulsado por latido",
+    "https://pubmed.ncbi.nlm.nih.gov/9104860/"
+   ],
+   [
+    "Armstrong y col., 1996  ·  Estudio en corredores",
+    "https://pubmed.ncbi.nlm.nih.gov/8768154/"
+   ]
+  ]
+ },
+ {
+  "id": "n_piel_quemadura",
+  "celula": "Célula endotelial del capilar dérmico",
+  "mecanismo": "Una quemadura extensa desencadena inflamación y aumenta la permeabilidad de los capilares. El líquido se acumula entre las células, pero queda menos en la circulación. Así puede caer el flujo de sangre hacia el riñón.",
+  "intervencion": "Reposición de volumen con cristaloides",
+  "diana": "En adultos con quemaduras extensas y riesgo de choque, los equipos hospitalarios usan soluciones de agua y sales como el Ringer con lactato. Buscan recuperar volumen circulante para sostener el riego de los órganos.",
+  "observacion": "Medir la orina producida a lo largo del tiempo ayuda a valorar la respuesta renal. El equipo la interpreta con la presión arterial y otros signos de circulación, porque el riñón también puede sufrir una lesión propia.",
+  "limite": "Un aporte insuficiente puede dejar los tejidos con poco riego. El exceso de líquido puede aumentar el edema y elevar la presión dentro de espacios cerrados. Una quemadura extensa requiere atención urgente.",
+  "fuentes": [
+   [
+    "American Burn Association · Guía de reanimación del choque por quemaduras",
+    "https://pubmed.ncbi.nlm.nih.gov/38051821/"
+   ],
+   [
+    "Manual MSD · Consecuencias y evaluación de quemaduras graves",
+    "https://www.msdmanuals.com/es/professional/lesiones-y-envenenamientos/quemaduras/quemaduras"
+   ],
+   [
+    "NCBI Bookshelf · Pérdida de volumen y seguimiento de la reposición",
+    "https://www.ncbi.nlm.nih.gov/books/NBK537190/"
+   ],
+   [
+    "Revisión de la inflamación y lesión vascular en quemaduras extensas",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC5627559/"
+   ],
+   [
+    "Mosier y col., 2010  ·  Tabla 5",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC3045668/"
+   ]
+  ]
+ },
+ {
+  "id": "v_linfa_asplenia",
+  "celula": "Macrófago del bazo y linfocito B",
+  "mecanismo": "Los anticuerpos ayudan a los macrófagos del bazo a reconocer y retirar bacterias con cápsula, como el neumococo. Sin un bazo funcional aumenta el riesgo de que una infección invada la sangre.",
+  "intervencion": "Prevención con vacuna antineumocócica conjugada",
+  "diana": "La vacuna une azúcares de la cápsula a una proteína. Esto facilita la respuesta de los linfocitos B y la formación de anticuerpos que marcan los tipos de neumococo incluidos para que otras células los eliminen.",
+  "observacion": "En estudios de vacunas se mide si los anticuerpos facilitan que células defensivas eliminen el neumococo. El frotis del capítulo muestra restos de material nuclear dentro de algunos glóbulos rojos.",
+  "limite": "Esos restos orientan sobre el filtrado del bazo. No miden la protección de una vacuna. La vacunación disminuye riesgos específicos, pero no sustituye todas las funciones del bazo ni evita todas las infecciones.",
+  "fuentes": [
+   [
+    "CDC · Condiciones de riesgo y vacunación antineumocócica",
+    "https://www.cdc.gov/pneumococcal/hcp/vaccine-recommendations/risk-indications.html"
+   ],
+   [
+    "CDC y ACIP · Vacunas conjugadas y función de los anticuerpos",
+    "https://www.cdc.gov/mmwr/volumes/72/rr/rr7203a1.htm"
+   ],
+   [
+    "American Society of Hematology · Prevención de infecciones en la asplenia",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC7727556/"
+   ],
+   [
+    "Revisión de las pruebas de función esplénica",
+    "https://pubmed.ncbi.nlm.nih.gov/20853172/"
+   ],
+   [
+    "DREVAC  ·  Melica y col., 2023",
+    "https://academic.oup.com/cid/article/76/11/1949/7006790"
+   ]
+  ]
+ },
+ {
+  "id": "v_linfa_edema",
+  "celula": "Célula endotelial del vaso linfático",
+  "mecanismo": "Las células del endotelio revisten los vasos linfáticos que recogen líquido y proteínas de los tejidos. Si una cirugía daña los colectores, se dificulta el retorno de la linfa y puede hincharse la extremidad.",
+  "intervencion": "Compresión y terapia descongestiva",
+  "diana": "En el linfedema secundario, la compresión adaptada limita la acumulación de líquido y favorece su desplazamiento. Puede combinarse con movimiento muscular y cuidado de la piel para reducir hinchazón y complicaciones.",
+  "observacion": "Medir el perímetro de la extremidad siempre en los mismos puntos permite seguir los cambios de volumen. La linfogammagrafía aporta otra información al mostrar por dónde avanza un trazador hacia los ganglios.",
+  "limite": "Los diuréticos aumentan la salida de agua por la orina, pero no reparan los colectores ni retiran las proteínas acumuladas. Su uso rutinario para el linfedema aislado tiene escasa utilidad.",
+  "fuentes": [
+   [
+    "Instituto Nacional del Cáncer · Linfedema y terapia descongestiva",
+    "https://www.cancer.gov/espanol/cancer/tratamiento/efectos-secundarios/linfedema"
+   ],
+   [
+    "Instituto Nacional del Cáncer · Mediciones del linfedema",
+    "https://www.cancer.gov/about-cancer/treatment/side-effects/lymphedema/lymphedema-hp-pdq"
+   ],
+   [
+    "RadiologyInfo · Linfogammagrafía",
+    "https://www.radiologyinfo.org/es/info/lympho"
+   ],
+   [
+    "Revisión clínica del linfedema y los límites de los diuréticos",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC7755442/"
+   ],
+   [
+    "Revisión de los vasos linfáticos y el linfedema secundario",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC5497342/"
+   ],
+   [
+    "Dayes y col., 2013  ·  Linfedema del brazo",
+    "https://pubmed.ncbi.nlm.nih.gov/24043733/"
+   ]
+  ]
+ },
+ {
+  "id": "p_virus",
+  "celula": "Célula ciliada del bronquio",
+  "mecanismo": "Los cilios empujan el moco hacia la garganta. Tras una infección viral, parte del epitelio puede perder ese movimiento. La tos ayuda a expulsar las secreciones que quedan retenidas.",
+  "intervencion": "Alivio de síntomas en la bronquitis viral",
+  "diana": "Los cuidados de apoyo buscan aliviar las molestias mientras se recupera el epitelio. Los antibióticos actúan sobre las bacterias y carecen de una diana útil frente al virus que muestra la escena.",
+  "observacion": "La evolución de la tos y del esfuerzo respiratorio ayuda a valorar la mejoría. El pulsioxímetro estima la saturación de oxígeno de la sangre, pero no mide la recuperación de los cilios.",
+  "limite": "Esta explicación corresponde a una bronquitis viral sin complicaciones. Una tos parecida puede acompañar a una neumonía o a la tos ferina, que requieren otra valoración clínica.",
+  "fuentes": [
+   [
+    "Epitelio respiratorio · Infección y pérdida de cilios",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC12424396/"
+   ],
+   [
+    "CDC · Bronquitis aguda y antibióticos",
+    "https://www.cdc.gov/acute-bronchitis/about/"
+   ],
+   [
+    "NHLBI · Evolución y síntomas de la bronquitis",
+    "https://www.nhlbi.nih.gov/es/salud/bronquitis"
+   ],
+   [
+    "MedlinePlus · Qué mide la pulsioximetría",
+    "https://medlineplus.gov/spanish/pruebas-de-laboratorio/pulsioximetria/"
+   ],
+   [
+    "AAFP · Diagnósticos que pueden parecer bronquitis",
+    "https://www.aafp.org/pubs/afp/issues/2016/1001/p560.html"
+   ],
+   [
+    "Bronquitis aguda  ·  Llor y col., 2013",
+    "https://pubmed.ncbi.nlm.nih.gov/24097128/"
+   ]
+  ]
+ },
+ {
+  "id": "p_bronquio",
+  "celula": "Célula de músculo liso bronquial",
+  "mecanismo": "En la imagen, el moco y la hinchazón dejan menos espacio para el aire. Si además se contrae el músculo que rodea el bronquio, el paso se estrecha aún más. Esa contracción se llama broncoespasmo.",
+  "intervencion": "Salbutamol ante broncoespasmo reversible",
+  "diana": "El salbutamol activa receptores beta dos en el músculo liso. La señal eleva un mensajero celular llamado AMP cíclico y favorece la relajación. Así puede aumentar el calibre de la vía aérea.",
+  "observacion": "La espirometría permite comparar cuánto aire sale en el primer segundo de una espiración forzada antes y después de un broncodilatador. Una mejoría clara muestra una respuesta al broncodilatador. Puede persistir la obstrucción.",
+  "limite": "Relajar el músculo deja pendiente el problema del moco y la hinchazón. En la bronquitis aguda sin una enfermedad de la vía aérea como el asma, los broncodilatadores no se indican de rutina.",
+  "fuentes": [
+   [
+    "NHLBI · Inflamación y secreciones bronquiales",
+    "https://www.nhlbi.nih.gov/es/salud/bronquitis"
+   ],
+   [
+    "DailyMed · Albuterol o salbutamol y receptor beta dos",
+    "https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?audience=professional&setid=e31d8d13-ac19-4738-97d4-d7790ce2e8e3"
+   ],
+   [
+    "NHLBI · Espirometría y respuesta broncodilatadora",
+    "https://www.nhlbi.nih.gov/es/salud/asma/diagnostico"
+   ],
+   [
+    "MedlinePlus · Volumen espiratorio del primer segundo",
+    "https://medlineplus.gov/spanish/ency/article/003853.htm"
+   ],
+   [
+    "NICE · Límites del broncodilatador en la tos aguda",
+    "https://www.nice.org.uk/guidance/ng120/chapter/recommendations"
+   ],
+   [
+    "MSD · Hinchazón, broncoespasmo y estrechamiento",
+    "https://www.msdmanuals.com/es/professional/trastornos-pulmonares/s%C3%ADntomas-de-los-trastornos-pulmonares/sibilancias"
+   ],
+   [
+    "PDB 7DHI · Receptor β2 humano modificado con salbutamol, crio-ME a 3,26 Å",
+    "https://www.rcsb.org/structure/7DHI"
+   ],
+   [
+    "PDB 68H · Identidad del (R)-salbutamol modelado",
+    "https://www.rcsb.org/ligand/68H"
+   ],
+   [
+    "EMDB · Mapa tridimensional EMD-30681",
+    "https://www.ebi.ac.uk/emdb/EMD-30681"
+   ],
+   [
+    "Yang y colaboradores · Agonista parcial, receptor β2 y proteína Gs",
+    "https://pubmed.ncbi.nlm.nih.gov/39040950/"
+   ],
+   [
+    "GOLD y GLI · Respuesta broncodilatadora y reversibilidad en espirometría",
+    "https://doi.org/10.1183/13993003.02574-2025"
+   ],
+   [
+    "Cochrane  ·  Becker y col., 2015",
+    "https://pubmed.ncbi.nlm.nih.gov/26333656/"
+   ]
+  ]
+ },
+ {
+  "id": "p_edema",
+  "celula": "Célula endotelial del capilar pulmonar",
+  "mecanismo": "La presión alta en las venas del pulmón hace que salga más líquido a través del endotelio capilar. Si la filtración supera el drenaje linfático, el líquido puede ocupar alvéolos que aún reciben sangre.",
+  "intervencion": "Oxígeno cuando hay hipoxemia",
+  "diana": "El oxígeno suplementario eleva la presión de oxígeno en los alvéolos que aún reciben aire. Eso favorece su paso a la sangre. En un alvéolo inundado y sin ventilación, el efecto es mucho menor.",
+  "observacion": "El pulsioxímetro estima la saturación y la gasometría mide la presión de oxígeno en sangre arterial. Junto con el esfuerzo respiratorio, permiten valorar la respuesta al soporte de oxígeno.",
+  "limite": "Una saturación mejor puede coexistir con líquido en el pulmón. El edema pulmonar agudo es una urgencia y también requiere valorar la causa cardíaca y la necesidad de apoyo ventilatorio.",
+  "fuentes": [
+   [
+    "Edema cardiogénico · Presión y barrera capilar",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC10604083/"
+   ],
+   [
+    "ESC · Insuficiencia cardíaca aguda y oxígeno",
+    "https://academic.oup.com/eurheartj/article/47/38/5346/8766302"
+   ],
+   [
+    "MSD · Ventilación, cortocircuito e intercambio gaseoso",
+    "https://www.msdmanuals.com/es/professional/trastornos-pulmonares/pruebas-de-la-funci%C3%B3n-pulmonar-pfp/medici%C3%B3n-del-intercambio-gaseoso"
+   ],
+   [
+    "MedlinePlus · Gasometría y oxígeno arterial",
+    "https://medlineplus.gov/spanish/pruebas-de-laboratorio/prueba-de-gasometria-arterial/"
+   ],
+   [
+    "MedlinePlus · Pulsioximetría",
+    "https://medlineplus.gov/spanish/pruebas-de-laboratorio/pulsioximetria/"
+   ],
+   [
+    "3CPO  ·  Gray y col., 2008",
+    "https://pubmed.ncbi.nlm.nih.gov/18614781/"
+   ]
+  ]
+ },
+ {
+  "id": "p_clinica",
+  "celula": "Célula caliciforme del epitelio bronquial",
+  "mecanismo": "Las células caliciformes producen moco. Al moverse las secreciones en un bronquio puede oírse un ruido grave que cambia al toser. Un silbido también puede aparecer cuando la vía se estrecha.",
+  "intervencion": "Evaluar la causa antes de usar antibióticos",
+  "diana": "La indicación depende de la causa. En una neumonía bacteriana, el antibiótico actúa sobre las bacterias. Un ruido producido por secreciones en una bronquitis viral no justifica ese tratamiento.",
+  "observacion": "Se comparan ambos pulmones y se relacionan los sonidos con la temperatura, la frecuencia respiratoria y la saturación. Si se sospecha neumonía, una radiografía puede mostrar zonas de inflamación pulmonar.",
+  "limite": "Ni el color del esputo ni un sonido aislado identifican el germen. Incluso una radiografía compatible con neumonía se interpreta junto con la historia clínica y las demás pruebas disponibles.",
+  "fuentes": [
+   [
+    "Fisiología · Células secretoras y moco",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC9665957/"
+   ],
+   [
+    "AAFP · Auscultación y sospecha de neumonía",
+    "https://www.aafp.org/pubs/afp/issues/2016/1001/p560.html"
+   ],
+   [
+    "CDC · Signos vitales y color del esputo",
+    "https://www.cdc.gov/antibiotic-use/hcp/clinical-care/adult-outpatient.html"
+   ],
+   [
+    "NHLBI · Antibióticos en neumonía bacteriana",
+    "https://www.nhlbi.nih.gov/es/salud/neumonia/tratamiento"
+   ],
+   [
+    "NHLBI · Radiografía y oxígeno en la neumonía",
+    "https://www.nhlbi.nih.gov/es/salud/neumonia/diagnostico"
+   ],
+   [
+    "MSD · Sibilancias y estrechamiento de la vía aérea",
+    "https://www.msdmanuals.com/es/professional/trastornos-pulmonares/s%C3%ADntomas-de-los-trastornos-pulmonares/sibilancias"
+   ],
+   [
+    "Color del esputo  ·  Altiner y col., 2009",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC3410464/"
+   ]
+  ]
+ },
+ {
+  "id": "c_isquemia",
+  "celula": "Plaqueta y cardiomiocito",
+  "mecanismo": "Al romperse una placa coronaria, se activan plaquetas y una red de fibrina estabiliza el trombo. Si el paso de sangre se interrumpe, las células musculares del corazón pierden su aporte de oxígeno.",
+  "intervencion": "Reperfusión urgente y antiagregación",
+  "diana": "En una oclusión coronaria aguda, la angioplastia puede restablecer el paso de sangre. El ticagrelor bloquea el receptor P2Y12 de las plaquetas y debilita una señal que favorece su agrupación.",
+  "observacion": "La angiografía permite ver la obstrucción y el paso del contraste tras la intervención. El electrocardiograma aporta señales de isquemia y los cambios de troponina ayudan a detectar lesión muscular.",
+  "limite": "Un antiagregante limita la participación de las plaquetas, pero no disuelve directamente la red de fibrina. La elección médica depende del tipo de síndrome coronario y del riesgo de sangrado.",
+  "fuentes": [
+   [
+    "NHLBI · Rotura de placa y falta de riego",
+    "https://www.nhlbi.nih.gov/health/heart-attack/causes"
+   ],
+   [
+    "Silvain y colaboradores · Fibrina y plaquetas en trombos coronarios",
+    "https://pubmed.ncbi.nlm.nih.gov/21414532/"
+   ],
+   [
+    "AHA y ACC · Síndrome coronario agudo y antiagregación",
+    "https://professional.heart.org/en/science-news/2025-guideline-for-the-management-of-patients-with-acute-coronary-syndromes/top-things-to-know"
+   ],
+   [
+    "DailyMed · Ticagrelor, P2Y12 y sangrado",
+    "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f7b3f443-e83d-4bf2-0e96-023448fed9a8"
+   ],
+   [
+    "NHLBI · Cateterismo y contraste coronario",
+    "https://www.nhlbi.nih.gov/es/salud/cateterismo-cardiaco"
+   ],
+   [
+    "NHLBI · Electrocardiograma y troponina",
+    "https://www.nhlbi.nih.gov/es/salud/ataque-cardiaco/diagnostico"
+   ],
+   [
+    "NHLBI · Restablecer el riego coronario",
+    "https://www.nhlbi.nih.gov/es/salud/ataque-cardiaco/tratamiento"
+   ],
+   [
+    "PLATO  ·  Wallentin y col., 2009",
+    "https://pubmed.ncbi.nlm.nih.gov/19717846/"
+   ]
+  ]
+ },
+ {
+  "id": "c_estenosis",
+  "celula": "Célula intersticial de la válvula aórtica",
+  "mecanismo": "Las células intersticiales mantienen el tejido de las hojas de la válvula. Algunas pueden favorecer depósitos minerales. Las hojas rígidas se abren menos y el ventrículo debe generar más presión para expulsar sangre.",
+  "intervencion": "Reemplazo valvular en casos graves",
+  "diana": "En una estenosis grave con síntomas atribuibles a la válvula, el equipo puede sustituirla mediante cirugía o por catéter. La prótesis ofrece una abertura que reduce la resistencia a la salida de sangre.",
+  "observacion": "La ecografía Doppler mide la velocidad del chorro y estima la diferencia media de presión a través de la válvula. Se comparan estos datos con el área de apertura y el flujo que genera el ventrículo.",
+  "limite": "Los fármacos pueden tratar problemas asociados, como la presión arterial alta, pero no revierten la obstrucción calcificada. Si el corazón expulsa poca sangre, incluso una estrechez grave puede dar un gradiente bajo.",
+  "fuentes": [
+   [
+    "Células valvulares humanas · Mineralización de la válvula",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC6256176/"
+   ],
+   [
+    "AHA · Consecuencias de la estenosis aórtica",
+    "https://www.heart.org/en/health-topics/heart-valve-problems-and-disease/heart-valve-problems-and-causes/problem-aortic-valve-stenosis"
+   ],
+   [
+    "ESC y EACTS · Indicaciones, opciones y límites de los fármacos",
+    "https://academic.oup.com/ejcts/article/67/8/ezaf276/8242828"
+   ],
+   [
+    "BSE · Doppler, flujo y gradiente aórtico",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC8115410/"
+   ],
+   [
+    "PARTNER, cohorte B  ·  Leon y col., 2010",
+    "https://pubmed.ncbi.nlm.nih.gov/20961243/"
+   ]
+  ]
+ },
+ {
+  "id": "c_congestion",
+  "celula": "Célula tubular del asa de Henle",
+  "mecanismo": "Si el corazón izquierdo trabaja con presiones de llenado altas, puede acumularse líquido en el pulmón. Cuando además hay sobrecarga de volumen, el manejo renal de la sal y el agua influye en la congestión.",
+  "intervencion": "Furosemida en la sobrecarga de líquido",
+  "diana": "La furosemida bloquea el transportador NKCC2 en la rama ascendente gruesa del asa de Henle, en el riñón. Así se recupera menos sal de la orina en formación y se eliminan más sodio y agua.",
+  "observacion": "La cantidad de orina, el peso y la evolución de la falta de aire ayudan a valorar la descongestión. Los análisis de creatinina y potasio permiten vigilar el efecto sobre el riñón y el equilibrio de sales.",
+  "limite": "El líquido también puede redistribuirse hacia el pulmón sin que aumente mucho el volumen total. La causa y la presión arterial importan, porque una pérdida excesiva de agua y sales puede reducir la perfusión.",
+  "fuentes": [
+   [
+    "Insuficiencia cardíaca aguda · Presión y redistribución de líquido",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC10132568/"
+   ],
+   [
+    "ESC · Diuréticos en la sobrecarga de volumen",
+    "https://academic.oup.com/eurheartj/article/47/38/5346/8766302"
+   ],
+   [
+    "DailyMed · Furosemida, pérdida de líquido y electrolitos",
+    "https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d5b9f12e-d1e9-42de-90f2-c9ba33a86457"
+   ],
+   [
+    "CJASN · Diuréticos del asa y transportador NKCC2",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC6682831/"
+   ],
+   [
+    "NICE · Diuresis, peso y función renal",
+    "https://www.nice.org.uk/guidance/cg187/chapter/recommendations"
+   ],
+   [
+    "DOSE  ·  Felker y col., 2011",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC3412356/"
+   ]
+  ]
+ },
+ {
+  "id": "c_bloqueo",
+  "celula": "Célula del sistema de conducción cardíaca",
+  "mecanismo": "En el bloqueo dos a uno, solo uno de cada dos impulsos auriculares activa los ventrículos. En la escena, ochenta activaciones auriculares producen cuarenta ventriculares por minuto y puede bajar el flujo al cerebro.",
+  "intervencion": "Marcapasos en bloqueos seleccionados",
+  "diana": "El marcapasos envía impulsos eléctricos que activan el músculo cardíaco cuando hace falta. La estimulación ventricular puede mantener la frecuencia aunque algunas señales de las aurículas se interrumpan.",
+  "observacion": "En el electrocardiograma se ven dos ondas P por cada complejo QRS. La P marca la activación auricular. Si se usa un marcapasos, el registro permite comprobar si el ventrículo responde a cada estímulo.",
+  "limite": "El patrón dos a uno no localiza el bloqueo. Importan el nivel de la interrupción, los síntomas y las causas reversibles. Algunos medicamentos, como los betabloqueantes, pueden enlentecer la conducción.",
+  "fuentes": [
+   [
+    "Barold · Localización y patrón dos a uno",
+    "https://pubmed.ncbi.nlm.nih.gov/23224264/"
+   ],
+   [
+    "MSD · Causas, electrocardiograma y medicamentos",
+    "https://www.msdmanuals.com/es/professional/trastornos-cardiovasculares/arritmias-card%C3%ADacas-espec%C3%ADficas/bloqueo-auriculoventricular"
+   ],
+   [
+    "ESC · Bloqueos e indicaciones de estimulación",
+    "https://academic.oup.com/eurheartj/article/42/35/3427/6358547"
+   ],
+   [
+    "NHLBI · Funcionamiento del marcapasos",
+    "https://www.nhlbi.nih.gov/es/salud/marcapasos/como-funciona"
+   ],
+   [
+    "ESC · Respuesta eléctrica al estímulo",
+    "https://www.escardio.org/communities/councils/cardiology-practice/education/cardiopractice/clinical-troubleshooting-of-cardiac-implantable-electronic-devices-a-practical-bedside-approach-for-the-general-cardiologist/"
+   ],
+   [
+    "BLOCK HF  ·  Curtis y col., 2013",
+    "https://pubmed.ncbi.nlm.nih.gov/23614585/"
+   ]
+  ]
+ },
+ {
+  "id": "c_embolia",
+  "celula": "Cardiomiocito del ventrículo derecho",
+  "mecanismo": "Un coágulo en una arteria pulmonar reduce el riego de alvéolos que aún reciben aire. El ventrículo derecho debe vencer más resistencia y sus células musculares pueden quedar sometidas a una sobrecarga brusca.",
+  "intervencion": "Anticoagulación en la embolia pulmonar",
+  "diana": "En personas seleccionadas, el apixabán inhibe el factor Xa de la coagulación y reduce la generación de trombina. Así limita el crecimiento del coágulo y la aparición de otros, sin disolver directamente el que ya existe.",
+  "observacion": "La gammagrafía compara ventilación y perfusión. La ecografía permite valorar la carga sobre el ventrículo derecho. Estas imágenes muestran consecuencias de la obstrucción, sin medir cuánto factor Xa se ha inhibido.",
+  "limite": "La anticoagulación puede causar sangrado. Una embolia con presión arterial muy baja o fallo circulatorio es una urgencia que puede requerir otras intervenciones para recuperar el flujo.",
+  "fuentes": [
+   [
+    "NHLBI · Gammagrafía y embolia pulmonar",
+    "https://www.nhlbi.nih.gov/es/salud/embolia-pulmonar"
+   ],
+   [
+    "Fisiología · Sobrecarga del ventrículo derecho",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC4278597/"
+   ],
+   [
+    "ACC · Evaluación ecográfica del riesgo",
+    "https://www.acc.org/latest-in-cardiology/ten-points-to-remember/2024/10/07/15/41/international-clinical-practice"
+   ],
+   [
+    "DailyMed · Apixabán, factor Xa, sangrado e inestabilidad",
+    "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7be1f4c1-bb2f-4ded-ae9a-515d2a22f93e"
+   ],
+   [
+    "NHLBI · Qué hacen los anticoagulantes",
+    "https://www.nhlbi.nih.gov/es/salud/tromboembolia-venosa/tratamiento"
+   ],
+   [
+    "AHA y ACC · Riesgo y tratamiento de la embolia pulmonar",
+    "https://professional.heart.org/en/science-news/2026-guideline-for-the-evaluation-and-management-of-acute-pulmonary-embolism-in-adults/top-things-to-know"
+   ],
+   [
+    "PDB 2P16 · Apixabán unido al factor Xa humano, rayos X a 2,30 Å",
+    "https://www.rcsb.org/structure/2P16"
+   ],
+   [
+    "PDB GG2 · Identidad del apixabán modelado",
+    "https://www.rcsb.org/ligand/GG2"
+   ],
+   [
+    "PDBe · Estructura y densidad electrónica de 2P16",
+    "https://www.ebi.ac.uk/pdbe/entry/pdb/2p16"
+   ],
+   [
+    "Pinto y colaboradores · Apixabán e inhibición del factor Xa",
+    "https://pubmed.ncbi.nlm.nih.gov/17914785/"
+   ],
+   [
+    "AMPLIFY  ·  Agnelli y col., 2013",
+    "https://pubmed.ncbi.nlm.nih.gov/23808982/"
+   ]
+  ]
+ },
+ {
+  "id": "c_regurgitacion",
+  "celula": "Cardiomiocito del músculo papilar",
+  "mecanismo": "Al contraerse, los músculos papilares tensan las cuerdas que sostienen la mitral. Si el ventrículo se dilata, esos músculos pueden desplazarse y dejar una abertura entre las hojas. La sangre vuelve a la aurícula.",
+  "intervencion": "Reparación mitral según la causa",
+  "diana": "Cuando el defecto está en las propias hojas y la fuga es grave, una reparación duradera puede recuperar el contacto de sus bordes. Así se reduce la sangre que regresa a la aurícula en cada contracción.",
+  "observacion": "El Doppler en color localiza el chorro. Para valorar la fuga antes y después de una reparación se integran el ancho de su parte más estrecha, el volumen que regresa y la respuesta de las cavidades.",
+  "limite": "Si la fuga se debe a cambios en el ventrículo, primero se valora el tratamiento de la insuficiencia cardíaca. La dirección del chorro y los ajustes del equipo pueden alterar el tamaño de la mancha de color.",
+  "fuentes": [
+   [
+    "AHA · Flujo hacia la aurícula y consecuencias",
+    "https://www.heart.org/en/health-topics/heart-valve-problems-and-disease/heart-valve-problems-and-causes/problem-mitral-valve-regurgitation/"
+   ],
+   [
+    "NCBI · Músculos papilares y tensión de las cuerdas",
+    "https://www.ncbi.nlm.nih.gov/books/NBK567730/"
+   ],
+   [
+    "Regurgitación secundaria · Geometría y músculos papilares",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC10236886/"
+   ],
+   [
+    "ESC y EACTS · Reparación primaria y tratamiento de la causa ventricular",
+    "https://academic.oup.com/ejcts/article/67/8/ezaf276/8242828"
+   ],
+   [
+    "BSE · Doppler, volumen y zona estrecha del chorro",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC8495880/"
+   ],
+   [
+    "COAPT  ·  Stone y col., 2018",
+    "https://pubmed.ncbi.nlm.nih.gov/30280640/"
+   ]
+  ]
+ },
+ {
+  "id": "c_reserva",
+  "celula": "Precursor del glóbulo rojo en la médula ósea",
+  "mecanismo": "Una saturación alta indica que muchos sitios de la hemoglobina están ocupados. Si hay menos hemoglobina, cada decilitro transporta menos oxígeno. Si baja el bombeo, circulan menos decilitros cada minuto.",
+  "intervencion": "Hierro si se confirma su deficiencia",
+  "diana": "Los precursores de los glóbulos rojos utilizan hierro para fabricar hemoglobina. Corregir una deficiencia favorece esa producción. Una reducción del bombeo cardíaco tiene otro mecanismo y requiere una evaluación distinta.",
+  "observacion": "El hemograma mide la hemoglobina y la ferritina orienta sobre las reservas de hierro. La ecografía Doppler permite estimar el volumen expulsado por latido y, con la frecuencia, el gasto cardíaco.",
+  "limite": "La anemia tiene distintas causas. La inflamación puede elevar la ferritina y dificultar la interpretación de las reservas. Cuando falta hierro, también importa investigar la causa, como una pérdida de sangre.",
+  "fuentes": [
+   [
+    "Transporte de oxígeno · Hemoglobina y gasto cardíaco",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC1114207/"
+   ],
+   [
+    "Fisiología · Hierro y producción de glóbulos rojos",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC10425177/"
+   ],
+   [
+    "NHLBI · Anemia ferropénica, evaluación y tratamiento",
+    "https://www.nhlbi.nih.gov/es/salud/anemia/anemia-ferropenica"
+   ],
+   [
+    "NIH · Ferritina, inflamación y reservas de hierro",
+    "https://ods.od.nih.gov/factsheets/Iron-HealthProfessional/"
+   ],
+   [
+    "Ecocardiografía · Estimación del gasto cardíaco",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC9885988/"
+   ],
+   [
+    "FAIR-HF  ·  Anker y col., 2009",
+    "https://pubmed.ncbi.nlm.nih.gov/19920054/"
+   ]
+  ]
+ }
+]

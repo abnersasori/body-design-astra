@@ -1,0 +1,12 @@
+{
+  "titulo": "Conexiones · Un experimento en el corazón",
+  "sha256": "960129c702738674669d791550058606a0d2aef16fab2a59beeb07f8c94ffa0e",
+  "fuente": "8c187c5e735605fdc002b59b021a904d22b7f7ab679557ab49aeb805b72de2b1",
+  "cuadros": 6766,
+  "audio": "45677fee8befc0911468f7556215d56798d1f680fa89725302241aa298f70158",
+  "frases": 33,
+  "capitulos": 7,
+  "vacios": 0,
+  "error_maximo_cuadros": 0,
+  "menor_correlacion_voz": 0.999734
+}

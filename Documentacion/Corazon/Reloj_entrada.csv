@@ -1,0 +1,57 @@
+﻿Frase,Escena,Título,Comando,Aparece (s),Termina (s),Fotograma a 24 fps desde cero,Reloj,Página,Texto
+1,1,Del pulmón al corazón,corazon pulmon,0.0,5.7683,69,00:00:02,2,Imaginá que podés seguir el oxígeno desde el pulmón hasta el músculo del corazón.
+2,1,Del pulmón al corazón,corazon pulmon,5.7683,10.40145,194,00:00:08,2,"Para entender qué camino toma, primero necesitamos orientarnos."
+3,1,Del pulmón al corazón,corazon pulmon,10.40145,13.79537,290,00:00:12,2,Estás mirando a la persona desde la espalda.
+4,1,Del pulmón al corazón,corazon pulmon,13.79537,18.21002,384,00:00:16,2,El pulmón que ves a tu izquierda también es su pulmón izquierdo.
+5,1,Del pulmón al corazón,corazon pulmon,18.21002,24.03297,506,00:00:21,2,Localizá la tráquea en el centro y seguí la dirección de sus dos ramas principales.
+6,1,Del pulmón al corazón,corazon pulmon,24.03297,27.42454,617,00:00:25,2,Una de ellas lleva aire al pulmón izquierdo.
+7,1,Del pulmón al corazón,corazon pulmon,27.42454,31.8283,711,00:00:29,2,"Por dentro del pulmón, esas vías se dividen una y otra vez."
+8,1,Del pulmón al corazón,corazon pulmon,31.8283,39.31905,853,00:00:35,2,El aire alcanza regiones donde las paredes de unos pequeños espacios se relacionan con capilares sanguíneos.
+9,1,Del pulmón al corazón,corazon pulmon,39.31905,42.24889,978,00:00:40,2,Esos espacios se llaman alvéolos.
+10,1,Del pulmón al corazón,corazon pulmon,42.24889,48.3171,1086,00:00:45,2,"Del lado del aire, la presión parcial de oxígeno supera a la de la sangre que llega al pulmón."
+11,1,Del pulmón al corazón,corazon pulmon,48.3171,53.97415,1227,00:00:51,2,Esa diferencia favorece el paso neto de moléculas de oxígeno hacia la sangre.
+12,1,Del pulmón al corazón,corazon pulmon,53.97415,58.30549,1347,00:00:56,2,Una gran parte se une a la hemoglobina de los glóbulos rojos.
+13,1,Del pulmón al corazón,corazon pulmon,58.30549,64.95202,1479,00:01:01,2,"La sangre deja los capilares a través de vasos pequeños, que se reúnen en ramas cada vez mayores."
+14,1,Del pulmón al corazón,corazon pulmon,64.95202,69.73868,1616,00:01:07,2,Buscá la rama que destacamos en la parte baja del pulmón izquierdo.
+15,1,Del pulmón al corazón,corazon pulmon,69.73868,72.96499,1712,00:01:11,2,Vamos a seguirla hasta el corazón.
+16,2,Cuatro entradas,corazon entradas,72.96499,78.53188,1817,00:01:15,3,La figura que ocupa el centro es la parte posterior de la aurícula izquierda.
+17,2,Cuatro entradas,corazon entradas,78.53188,83.59202,1945,00:01:21,3,Una aurícula es una de las dos cámaras del corazón que reciben la sangre.
+18,2,Cuatro entradas,corazon entradas,83.59202,88.96358,2070,00:01:26,3,A ambos lados de esa cámara podés ver los vasos que regresan de los pulmones.
+19,2,Cuatro entradas,corazon entradas,88.96358,92.13243,2173,00:01:30,3,Contemos primero los del lado izquierdo.
+20,2,Cuatro entradas,corazon entradas,92.13243,95.47646,2251,00:01:33,3,Uno llega desde arriba y otro desde abajo.
+21,2,Cuatro entradas,corazon entradas,95.47646,98.54317,2328,00:01:37,3,Ahora hacé lo mismo del lado derecho.
+22,2,Cuatro entradas,corazon entradas,98.54317,103.34073,2422,00:01:40,3,"En esta disposición hay cuatro venas pulmonares, dos de cada pulmón."
+23,2,Cuatro entradas,corazon entradas,103.34073,108.35234,2540,00:01:45,3,En algunas personas dos venas se reúnen antes de entrar en la aurícula.
+24,2,Cuatro entradas,corazon entradas,108.35234,111.60399,2639,00:01:49,3,También puede haber una entrada adicional.
+25,2,Cuatro entradas,corazon entradas,111.60399,116.73592,2740,00:01:54,3,¿Cómo sabemos si el vaso que seguimos es una vena o una arteria?
+26,2,Cuatro entradas,corazon entradas,116.73592,119.53129,2835,00:01:58,3,Seguí la dirección del movimiento.
+27,2,Cuatro entradas,corazon entradas,119.53129,124.42522,2927,00:02:01,3,Una arteria se aleja del corazón y una vena conduce sangre hacia él.
+28,2,Cuatro entradas,corazon entradas,124.42522,129.84721,3051,00:02:07,3,Por eso la sangre que acaba de recoger oxígeno en los pulmones vuelve por venas.
+29,2,Cuatro entradas,corazon entradas,129.84721,134.93728,3177,00:02:12,3,Ahora vamos a regresar un poco por el trayecto de la vena inferior izquierda.
+30,2,Cuatro entradas,corazon entradas,134.93728,140.40308,3304,00:02:17,3,Fijate en los conductos que la acompañan al atravesar el borde del pulmón.
+31,3,El hilio del pulmón,corazon hilio,140.40308,147.36036,3453,00:02:23,4,Al mirar el pulmón desde su cara interna encontramos un lugar por donde pasan varios conductos.
+32,3,El hilio del pulmón,corazon hilio,147.36036,149.61025,3563,00:02:28,4,Esa zona es el hilio.
+33,3,El hilio del pulmón,corazon hilio,149.61025,156.21093,3669,00:02:32,4,El conjunto de estructuras que une el pulmón con el centro del tórax recibe el nombre de raíz pulmonar.
+34,3,El hilio del pulmón,corazon hilio,156.21093,160.99923,3806,00:02:38,4,"Para ubicar la vena inferior izquierda, empecemos por lo que la rodea."
+35,3,El hilio del pulmón,corazon hilio,160.99923,163.52345,3894,00:02:42,4,Buscá el bronquio principal.
+36,3,El hilio del pulmón,corazon hilio,163.52345,169.59093,3997,00:02:46,4,Por su interior pasa aire y su pared tiene cartílago que ayuda a mantener la vía abierta.
+37,3,El hilio del pulmón,corazon hilio,169.59093,175.05256,4135,00:02:52,4,La arteria pulmonar izquierda pasa por encima del bronquio principal izquierdo.
+38,3,El hilio del pulmón,corazon hilio,175.05256,179.49986,4254,00:02:57,4,Trae sangre que acaba de salir del lado derecho del corazón.
+39,3,El hilio del pulmón,corazon hilio,179.49986,184.07556,4362,00:03:01,4,Ahora bajá por la raíz hasta la vena que está en su parte inferior.
+40,3,El hilio del pulmón,corazon hilio,184.07556,190.07379,4489,00:03:07,4,"Por debajo de la raíz, las hojas de la pleura forman un pliegue llamado ligamento pulmonar."
+41,3,El hilio del pulmón,corazon hilio,190.07379,195.41302,4625,00:03:12,4,La pleura es la membrana que recubre el pulmón y tapiza por dentro el tórax.
+42,3,El hilio del pulmón,corazon hilio,195.41302,201.9581,4768,00:03:18,4,Con estas referencias podés encontrar el vaso aunque cambie su color en otra representación.
+43,3,El hilio del pulmón,corazon hilio,201.9581,206.54794,4902,00:03:24,4,La rama inferior queda bajo el bronquio y por encima del ligamento.
+44,3,El hilio del pulmón,corazon hilio,206.54794,210.40431,5003,00:03:28,4,Seguí su recorrido hacia el centro del tórax.
+45,4,Una entrada por detrás,corazon ostio,210.40431,215.19451,5107,00:03:32,5,Llegamos al punto en el que la vena se abre a la aurícula izquierda.
+46,4,Una entrada por detrás,corazon ostio,215.19451,218.84086,5208,00:03:37,5,Ubicá el borde que lleva el nombre de ostio venoso.
+47,4,Una entrada por detrás,corazon ostio,218.84086,221.3654,5282,00:03:40,5,Ostio significa abertura.
+48,4,Una entrada por detrás,corazon ostio,221.3654,225.80934,5366,00:03:43,5,"Hasta aquí, la pared del vaso rodeaba a la sangre como un tubo."
+49,4,Una entrada por detrás,corazon ostio,225.80934,229.3581,5462,00:03:47,5,"Después de la abertura, el espacio se ensancha."
+50,4,Una entrada por detrás,corazon ostio,229.3581,234.95061,5571,00:03:52,5,Buscá la pared posterior de la aurícula y distinguí el espacio interior que limita.
+51,4,Una entrada por detrás,corazon ostio,234.95061,238.70689,5683,00:03:56,5,En esta cámara se reúne la sangre de ambos pulmones.
+52,4,Una entrada por detrás,corazon ostio,238.70689,244.84857,5802,00:04:01,5,"En la parte inferior se encuentra otra abertura, la que comunica con el ventrículo izquierdo."
+53,4,Una entrada por detrás,corazon ostio,244.84857,248.59805,5921,00:04:06,5,Entre esas dos cámaras está la válvula mitral.
+54,4,Una entrada por detrás,corazon ostio,248.59805,255.29714,6046,00:04:11,5,"Cuando la presión de la aurícula supera a la del ventrículo, la válvula se abre y la sangre puede avanzar."
+55,4,Una entrada por detrás,corazon ostio,255.29714,261.33324,6199,00:04:18,5,"Para ver dónde queda esa salida con respecto al resto del corazón, vamos a cambiar de lado."
+56,4,Una entrada por detrás,corazon ostio,261.33324,267.26395,6343,00:04:24,5,"Conservá como referencia la aurícula izquierda, que acabamos de ver desde atrás."

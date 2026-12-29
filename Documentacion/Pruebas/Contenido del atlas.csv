@@ -1,0 +1,204 @@
+﻿N,Código,Sistema,Sección,Título,Enfoque,Duración en s,Frases,Patología relacionada,Método relacionado,Referencias
+1,p_aire,Pulmón,Funcionamiento,El primer aliento,"Del tórax a los alvéolos, y de ahí a una célula",82.80308,7,p_virus,p_tc,4
+2,p_presion,Pulmón,Funcionamiento,Una diferencia de presión,"El diafragma, la pleura y el volumen de aire",88.58825,8,p_bronquio,p_espira,3
+3,p_ramas,Pulmón,Funcionamiento,El árbol del aire,Del bronquio al bronquiolo respiratorio,70.77456,6,p_bronquio,p_oido,3
+4,p_saco,Pulmón,Funcionamiento,Alvéolos en tres dimensiones,Una pared compartida y una red capilar,71.74975,7,p_edema,p_microtc,6
+5,p_barrera,Pulmón,Funcionamiento,A través de la barrera,El oxígeno cruza la pared y el eritrocito sigue dentro,75.11215,7,p_edema,p_micro,4
+6,p_hematie,Pulmón,Funcionamiento,Un capilar a 200 aumentos,Escala ilustrativa y recorrido del glóbulo rojo,77.38095,7,m_anemia,p_micro,7
+7,p_equilibrio,Pulmón,Funcionamiento,Aire y sangre en pareja,"Ventilación, perfusión y control por dióxido de carbono",91.88181,8,c_embolia,c_embolia,4
+8,c_venas,Corazón,Funcionamiento,Venas pulmonares,Del alvéolo a la aurícula izquierda,48.35501,7,c_congestion,c_resonancia,2
+9,c_pulso,Corazón,Funcionamiento,El impulso eléctrico,Del nodo sinusal a la red de Purkinje,57.69492,8,c_bloqueo,c_electro,3
+10,c_calcio,Corazón,Funcionamiento,Del voltaje a la fuerza,De la vena cava a la activación de un cardiomiocito,143.71823,16,c_isquemia,eco_pared,5
+11,c_mitral,Corazón,Funcionamiento,Llenado del ventrículo,El gradiente de presión decide cuándo abre la mitral,49.71188,7,c_regurgitacion,eco_latido,2
+12,c_aorta,Corazón,Funcionamiento,Eyección a la aorta,De la presión ventricular al gasto cardíaco,48.14948,7,c_estenosis,c_eco,3
+13,c_coronarias,Corazón,Funcionamiento,El corazón se irriga,El propio músculo necesita una red de arterias,54.5034,7,c_isquemia,c_pet,3
+14,c_arterias,Corazón,Funcionamiento,La red arterial,"Aorta, ramas principales y distribución del flujo",43.72522,6,m_ictus,c_tc,3
+15,c_territorios,Corazón,Funcionamiento,Destinos del oxígeno,"Encéfalo, riñones e hígado reciben sangre en paralelo",57.84463,8,m_bomba,m_pet,4
+16,c_fick,Corazón,Funcionamiento,Aporte y consumo,"Lo que llega, lo que regresa y lo que se utiliza",57.16508,8,m_anemia,m_pet,3
+17,c_retorno,Corazón,Funcionamiento,La vuelta al pulmón,"Cavas, corazón derecho y arterias pulmonares",54.26027,8,c_embolia,c_resonancia,3
+18,m_pierna,Músculo,Funcionamiento,Una pierna en marcha,De la arteria poplítea al músculo de la pantorrilla,65.08939,7,m_distrofia,m_fdg,3
+19,m_balance,Músculo,Funcionamiento,Contar el oxígeno,Principio de Fick aplicado a una región muscular,85.60154,9,m_anemia,m_resonancia,2
+20,m_paso,Músculo,Funcionamiento,La última micra,Del sóleo al capilar y a los transportadores de la fibra,356.85955,33,v_digestivo_diabetes,m_fdg,14
+21,m_cerebro,Músculo,Funcionamiento,Energía para la señal,La bomba de sodio y potasio de la neurona,79.84,9,m_ictus,m_pet,3
+22,m_hepatico,Músculo,Funcionamiento,El hígado y el nitrógeno,Del espacio porta a la vena central del lobulillo,81.48363,9,m_encefalo,m_hepatico,3
+23,m_fibras,Músculo,Funcionamiento,Del músculo a la fibra,"Fascículos, células y miofibrillas en corte",68.65905,8,m_distrofia,m_huxley,2
+24,m_placa,Músculo,Funcionamiento,Del nervio a la fibra,Acetilcolina y transmisión en la placa motora,63.9498,8,m_miastenia,m_placa,3
+25,m_calcio,Músculo,Funcionamiento,La señal de calcio,"Túbulo T, depósitos y filamentos reguladores",69.77388,9,m_miastenia,m_calcio,3
+26,m_motor,Músculo,Funcionamiento,El paso de la miosina,Cómo una molécula de ATP permite otro ciclo,78.93751,9,m_miopatia,m_laser,12
+27,m_bandas,Músculo,Funcionamiento,De un paso al talón,Deslizamiento de actina y miosina en el sarcómero,72.83556,8,m_distrofia,m_huxley,2
+28,k_matriz,Metabolismo,Funcionamiento,Dentro de la fibra,"La mitocondria, desde la envoltura hasta las crestas",60.14358,7,k_miopatia,k_crio,3
+29,k_piruvato,Metabolismo,Funcionamiento,La entrada al ciclo,"Glucosa, piruvato y acetil-CoA",81.76853,9,k_deficit,k_resonancia,3
+30,k_citrato,Metabolismo,Funcionamiento,Krebs · primera mitad,Cómo una molécula de seis carbonos vuelve a cuatro,79.75224,9,k_deficit,k_resonancia,2
+31,k_vuelta,Metabolismo,Funcionamiento,Krebs · segunda mitad,Regenerar el oxaloacetato y transferir electrones,89.53587,10,k_miopatia,k_resonancia,4
+32,k_cadena,Metabolismo,Funcionamiento,El destino del oxígeno,De los electrones del nutriente al agua,92.98785,10,k_miopatia,k_manometro,3
+33,k_sintasa,Metabolismo,Funcionamiento,El rotor molecular,De una diferencia de carga a la formación de ATP,89.63741,9,k_miopatia,k_crio,8
+34,k_balance,Metabolismo,Funcionamiento,De vuelta al músculo,"Trabajo, recuperación y retorno del carbono al pulmón",83.45832,9,k_bombeo,m_pcr,4
+35,r_filtro,Riñón,Funcionamiento,El circuito renal,La entrada de sangre y dos vías de salida,74.86476,6,r_perfusion,r_tc,3
+36,r_nefrona,Riñón,Funcionamiento,Corteza y médula,Dos redes recorren la misma unidad funcional,66.27329,6,r_concentracion,r_tc,3
+37,r_glomerulo,Riñón,Funcionamiento,La presión que filtra,Fuerzas a ambos lados del capilar glomerular,63.63878,6,r_perfusion,r_podocitos,3
+38,r_barrera,Riñón,Funcionamiento,El filtro microscópico,Del riñón izquierdo a la barrera de filtración,127.93923,12,r_proteina,r_podocitos,5
+39,r_proximal,Riñón,Funcionamiento,La recuperación de glucosa,El sodio impulsa transporte y el oxígeno permite sostenerlo,76.87243,7,r_glucosuria,r_micropuncion,3
+40,r_asa,Riñón,Funcionamiento,Concentrar la orina,El asa de Henle y la respuesta a la vasopresina,65.32454,6,r_concentracion,r_bold,3
+41,r_acido,Riñón,Funcionamiento,Cómo se regula la acidez,"Bicarbonato, protones y amonio conectan riñón y pulmón",78.98431,6,r_acidosis,r_acido,4
+42,r_balance,Riñón,Funcionamiento,Contar lo que sale,"Filtración, reabsorción, secreción y excreción",72.87501,6,r_perfusion,r_inulina,3
+43,p_virus,Pulmón,Patologías,Bronquitis aguda,De una partícula respiratoria a la tos,84.25791,7,,,4
+44,fx_p_virus,Pulmón,Farmacología,Bronquitis aguda,Alivio de síntomas en la bronquitis viral,70.78063,11,,,6
+45,p_bronquio,Pulmón,Patologías,El calibre y el flujo,Comparación entre una vía abierta y otra inflamada,72.1522,6,,,4
+46,fx_p_bronquio,Pulmón,Farmacología,El calibre y el flujo,Salbutamol ante broncoespasmo reversible,80.34544,12,,,12
+47,p_edema,Pulmón,Patologías,Líquido en el pulmón,Cuando la presión del corazón afecta a la respiración,73.12032,6,,,5
+48,fx_p_edema,Pulmón,Farmacología,Líquido en el pulmón,Oxígeno cuando hay hipoxemia,73.52063,11,,,6
+49,p_clinica,Pulmón,Patologías,Del sonido a la hipótesis,Qué permite inferir la auscultación y qué falta medir,87.10499,7,,,4
+50,fx_p_clinica,Pulmón,Farmacología,Del sonido a la hipótesis,Evaluar la causa antes de usar antibióticos,74.47279,12,,,7
+51,p_oido,Pulmón,Análisis instrumental,Escuchar el tórax,Cuatro grabaciones de estetoscopio en un maniquí clínico,125.56082,9,,,3
+52,p_organo,Pulmón,Análisis instrumental,El órgano conservado,Forma externa de una pieza pulmonar humana,54.14807,5,,,4
+53,p_corte,Pulmón,Análisis instrumental,Un corte del pulmón,De los orificios visibles a las vías microscópicas,42.93406,4,,,4
+54,p_micro,Pulmón,Análisis instrumental,Microscopía humana,Cómo orientarse en una muestra de pulmón humano,310.47188,25,,,8
+55,p_microtc,Pulmón,Análisis instrumental,Un corte dentro del alvéolo,Microtomografía de pulmón humano y reconstrucción del tejido,122.65751,10,,,3
+56,p_rx,Pulmón,Análisis instrumental,Radiografía frontal,Cómo se superponen las estructuras del tórax,68.91347,7,,,4
+57,p_lateral,Pulmón,Análisis instrumental,Radiografía lateral,Lo que aporta una segunda proyección,36.83705,4,,,3
+58,p_tc,Pulmón,Análisis instrumental,De cortes a superficies,Comprobación del lóbulo derecho en la tomografía,73.09156,6,,,2
+59,p_pleura,Pulmón,Análisis instrumental,La línea que se mueve,La ecografía pulmonar y el deslizamiento pleural,109.842,9,,,7
+60,p_espira,Pulmón,Análisis instrumental,Volumen frente a tiempo,Qué mide un espirómetro y qué no puede medir,59.85025,5,,,3
+61,p_malpighi,Pulmón,Historia,El pulmón de la rana,Malpighi y la continuidad de la circulación en 1661,202.73111,16,,,11
+62,p_hutch,Pulmón,Historia,La campana de agua,Hutchinson y la capacidad vital en el siglo XIX,56.15184,5,,,2
+63,p_rontgen,Pulmón,Historia,Una sombra que revela,Röntgen y la primera evidencia radiográfica,53.94118,5,,,2
+64,p_cirugia,Pulmón,Cirugía,Una lobectomía,Un lóbulo y sus conexiones antes de una resección,83.21855,6,,,4
+65,p_incision,Pulmón,Cirugía,La incisión y la cámara,Vista lateral de la pared torácica y el espacio pleural,135.51986,11,,,7
+66,p_hilio,Pulmón,Cirugía,El hilio por capas,"La rama venosa, la arterial y el bronquio lobar",86.51048,7,,,3
+67,p_reseccion,Pulmón,Cirugía,Qué queda conectado,Antes y después de retirar el lóbulo superior,75.54993,6,,,4
+68,p_recuperacion,Pulmón,Cirugía,Después de la operación,"Reexpansión, drenaje y fugas de aire",62.46499,5,,,4
+69,c_isquemia,Corazón,Patologías,Obstrucción coronaria,De la lesión de la placa al infarto,60.03156,8,,,3
+70,fx_c_isquemia,Corazón,Farmacología,Obstrucción coronaria,Reperfusión urgente y antiagregación,74.39274,10,,,8
+71,c_estenosis,Corazón,Patologías,Estenosis aórtica,Una salida estrecha cambia la carga de la bomba,52.6229,7,,,2
+72,fx_c_estenosis,Corazón,Farmacología,Estenosis aórtica,Reemplazo valvular en casos graves,78.6185,11,,,5
+73,c_congestion,Corazón,Patologías,Congestión pulmonar,"Cuando falla la bomba izquierda, sufre el pulmón",51.90939,7,,,3
+74,fx_c_congestion,Corazón,Farmacología,Congestión pulmonar,Furosemida en la sobrecarga de líquido,75.90998,10,,,6
+75,c_bloqueo,Corazón,Patologías,Bloqueo dos a uno,Una señal auricular puede quedarse sin respuesta,48.75846,7,,,3
+76,fx_c_bloqueo,Corazón,Farmacología,Bloqueo dos a uno,Marcapasos en bloqueos seleccionados,80.04263,12,,,6
+77,c_embolia,Corazón,Patologías,Embolia pulmonar,De una vena profunda a la arteria pulmonar,52.1258,7,,,3
+78,fx_c_embolia,Corazón,Farmacología,Embolia pulmonar,Anticoagulación en la embolia pulmonar,77.46508,11,,,11
+79,c_regurgitacion,Corazón,Patologías,Insuficiencia mitral,Cuando parte de la sangre vuelve a la aurícula,84.79293,12,,,3
+80,fx_c_regurgitacion,Corazón,Farmacología,Insuficiencia mitral,Reparación mitral según la causa,75.81261,11,,,6
+81,c_tc,Corazón,Análisis instrumental,Corazón por tomografía,Una geometría media reconstruida con diecinueve casos,64.40975,8,,,3
+82,c_resonancia,Corazón,Análisis instrumental,Resonancia de flujo,Qué se puede deducir del movimiento de la sangre,57.11633,7,,,2
+83,c_eco,Corazón,Análisis instrumental,Doppler cardíaco,Velocidad y presión a través de la válvula aórtica,58.48694,8,,,2
+84,eco_latido,Corazón,Análisis instrumental,El latido en ecografía,Eje largo paraesternal y movimiento de la pared,80.56531,11,,,5
+85,eco_pared,Corazón,Análisis instrumental,Medir el engrosamiento,"Dos regiones del ventrículo, dos tiempos distintos",90.36,12,,,4
+86,c_pet,Corazón,Análisis instrumental,Perfusión del miocardio,Dos trazadores para distinguir flujo de extracción,60.241,8,,,2
+87,c_electro,Corazón,Análisis instrumental,Un registro real,Derivación II de un electrocardiograma humano,52.2717,7,,,3
+88,c_fibrina,Corazón,Análisis instrumental,La red de fibrina,De una proteína soluble al trombo coronario,172.76735,18,,,12
+89,c_cuerda,Corazón,Historia,El hilo de Einthoven,Cómo se hizo visible una señal eléctrica,52.36,7,,,3
+90,c_durrer,Corazón,Historia,Mapa de activación,El tiempo de llegada de la señal dentro de la pared,59.92254,7,,,2
+91,p_rana,Corazón,Historia,La contracción de la rana,Cómo se vinculó el calcio con la contracción cardíaca,136.44172,12,,,12
+92,m_distrofia,Músculo,Patologías,Distrofia de Duchenne,De la membrana de la fibra a la ventilación,80.08889,9,,,5
+93,fx_m_distrofia,Músculo,Farmacología,Distrofia de Duchenne,Eteplirsén y salto del exón 51,77.49927,12,,,6
+94,m_bomba,Músculo,Patologías,Una bomba insuficiente,"Corazón, riego muscular y tolerancia al esfuerzo",76.25061,7,,,4
+95,fx_m_bomba,Músculo,Farmacología,Una bomba insuficiente,Metoprolol de liberación prolongada,72.34553,10,,,6
+96,m_anemia,Músculo,Patologías,Anemia y saturación,La diferencia entre llenar y tener capacidad,74.89918,8,,,4
+97,fx_m_anemia,Músculo,Farmacología,Anemia y saturación,Reposición de hierro si hay deficiencia,77.6122,12,,,5
+98,m_ictus,Músculo,Patologías,Isquemia cerebral,Del vaso obstruido a la pérdida de función,81.93891,8,,,4
+99,fx_m_ictus,Músculo,Farmacología,Isquemia cerebral,Tenecteplasa o extracción del coágulo,82.44512,13,,,7
+100,m_encefalo,Músculo,Patologías,Del hígado al cerebro,Amoníaco y encefalopatía hepática,72.69229,8,,,3
+101,fx_m_encefalo,Músculo,Farmacología,Del hígado al cerebro,Lactulosa en la encefalopatía hepática,76.39823,12,,,4
+102,m_miastenia,Músculo,Patologías,Miastenia grave,Una señal que pierde eficacia en la placa motora,79.04263,8,,,3
+103,fx_m_miastenia,Músculo,Farmacología,Miastenia grave,Piridostigmina para aliviar la debilidad,78.14132,11,,,5
+104,m_miopatia,Músculo,Patologías,Miopatía mitocondrial,El músculo recibe oxígeno y aprovecha menos,74.6937,8,,,3
+105,fx_m_miopatia,Músculo,Farmacología,Miopatía mitocondrial,Rehabilitación según la causa y la función,85.77778,13,,,4
+106,m_resonancia,Músculo,Análisis instrumental,Mioglobina en vivo,Espectroscopia de protones durante el ejercicio,80.95497,9,,,3
+107,m_fdg,Músculo,Análisis instrumental,El sóleo al caminar,Cómo leer una imagen de captación de glucosa marcada,173.42562,14,,,3
+108,m_pet,Músculo,Análisis instrumental,Riego y consumo cerebral,Dos medidas distintas mediante trazadores de oxígeno,80.84363,9,,,2
+109,m_pcr,Músculo,Análisis instrumental,Recuperar la reserva,Fósforo 31 en la pantorrilla tras el ejercicio,85.31927,9,,,2
+110,m_huxley,Músculo,Historia,1954 · Bandas que viajan,Dos equipos pusieron a prueba cómo se acorta la fibra,85.46907,9,,,4
+111,m_laser,Músculo,Historia,1994 · Pinzas ópticas,Medir el movimiento y la fuerza de una miosina,85.45995,9,,,2
+112,k_deficit,Metabolismo,Patologías,Piruvato acumulado,Cuando el piruvato se transforma con dificultad,69.17864,7,,,3
+113,fx_k_deficit,Metabolismo,Farmacología,Piruvato acumulado,Dieta cetogénica y tiamina en casos concretos,77.25125,11,,,4
+114,k_bombeo,Metabolismo,Patologías,Poco flujo al músculo,Menos aporte de oxígeno durante el esfuerzo,74.58925,8,,,4
+115,fx_k_bombeo,Metabolismo,Farmacología,Poco flujo al músculo,Carvedilol en insuficiencia cardíaca estable,80.49193,12,,,6
+116,k_miopatia,Metabolismo,Patologías,Miopatía mitocondrial,Cuando llega oxígeno y cuesta aprovecharlo,78.96163,8,,,3
+117,fx_k_miopatia,Metabolismo,Farmacología,Miopatía mitocondrial,Coenzima Q10 en la deficiencia primaria,81.15524,11,,,5
+118,k_crio,Metabolismo,Análisis instrumental,De la imagen al modelo,Criomicroscopía de la ATP sintasa humana,83.63215,8,,,7
+119,k_glut,Metabolismo,Análisis instrumental,Una puerta para la glucosa,Cómo se determina la forma y la función de GLUT4,194.29057,15,,,6
+120,k_pliegue,Metabolismo,Análisis instrumental,Una proteína se despliega,"Forma, carga eléctrica, calor y control de calidad celular",289.73737,23,,,21
+121,k_resonancia,Metabolismo,Análisis instrumental,Seguir el carbono,Espectroscopia de resonancia magnética en músculo,94.15995,9,,,3
+122,k_manometro,Metabolismo,Historia,1936 · Medir el aire,El exceso de oxígeno que faltaba explicar,83.33805,9,,,3
+123,k_descubrimiento,Metabolismo,Historia,1937 · Cerrar el ciclo,Cómo se unieron reacciones que parecían aisladas,85.91111,9,,,3
+124,k_giro,Metabolismo,Historia,1997 · Ver el giro,Cómo se hizo visible el movimiento de una enzima,72.91932,7,,,2
+125,r_proteina,Riñón,Patologías,Pérdida de proteínas,Cómo una lesión del filtro puede favorecer el edema,60.29229,5,,,4
+126,fx_r_proteina,Riñón,Farmacología,Pérdida de proteínas,Losartán en casos de albuminuria persistente,77.70249,12,,,5
+127,r_perfusion,Riñón,Patologías,Cuando llega menos sangre,Bajo gasto cardíaco y filtración renal,58.73569,5,,,3
+128,fx_r_perfusion,Riñón,Farmacología,Cuando llega menos sangre,Furosemida cuando hay congestión,77.90776,12,,,5
+129,r_anemia,Riñón,Patologías,"Riñón, médula y sangre","Eritropoyetina, anemia y transporte de oxígeno",72.02417,6,,,4
+130,fx_r_anemia,Riñón,Farmacología,"Riñón, médula y sangre",Epoetina alfa en algunos casos de anemia renal,76.90159,13,,,5
+131,r_glucosuria,Riñón,Patologías,Glucosa en la orina,La carga filtrada y el límite del túbulo proximal,103.03388,10,,,4
+132,fx_r_glucosuria,Riñón,Farmacología,Glucosa en la orina,Empagliflozina como ejemplo de bloqueo de SGLT2,83.73175,11,,,4
+133,r_concentracion,Riñón,Patologías,Resistencia a vasopresina,Por qué puede salir tanta orina diluida,103.70712,10,,,4
+134,fx_r_concentracion,Riñón,Farmacología,Resistencia a vasopresina,"Reposición de agua y, en ocasiones, tiazidas",76.89302,12,,,5
+135,r_acidosis,Riñón,Patologías,Acidosis tubular distal,Un defecto del riñón cambia la respiración,106.19102,10,,,4
+136,fx_r_acidosis,Riñón,Farmacología,Acidosis tubular distal,Reposición de base con bicarbonato o citrato,73.84268,11,,,6
+137,r_tc,Riñón,Análisis instrumental,Comprobar un riñón,Del vóxel de la tomografía a una superficie en mililitros,58.78449,5,,,3
+138,r_bold,Riñón,Análisis instrumental,Oxígeno y resonancia,Una señal indirecta de la oxigenación renal,59.59914,5,,,3
+139,r_podocitos,Riñón,Análisis instrumental,El podocito al microscopio,Una micrografía electrónica y un dibujo interpretativo,41.02925,4,,,2
+140,r_micropuncion,Riñón,Historia,Una gota decisiva,Qué compararon Wearn y Richards en 1924,57.19624,5,,,3
+141,r_inulina,Riñón,Historia,Medir sin mirar dentro,El principio del aclaramiento de inulina,63.87342,6,,,4
+142,n_nervio_corteza,Sistema nervioso,Funcionamiento,Tocar y corregir,De la sensibilidad de la mano a la respuesta motora,57.28576,6,m_ictus,rm_volumen,3
+143,n_nervio_mielina,Sistema nervioso,Funcionamiento,Un impulso en el axón,"Corriente local, mielina y nodos de Ranvier",53.64231,6,n_nervio_esclerosis,n_nervio_difusion,2
+144,n_nervio_esclerosis,Sistema nervioso,Patologías,Cuando falla la mielina,"Esclerosis múltiple, visión y control del músculo",61.57429,6,,,3
+145,fx_n_nervio_esclerosis,Sistema nervioso,Farmacología,Cuando falla la mielina,Ocrelizumab en esclerosis múltiple con brotes,76.36526,11,,,5
+146,n_nervio_difusion,Sistema nervioso,Análisis instrumental,Reconstruir un trayecto,Resonancia de difusión y tractografía cerebral,54.85732,6,,,3
+147,rm_volumen,Sistema nervioso,Análisis instrumental,Resonancia cerebral,De una señal de radio a un corte del encéfalo,111.85646,11,,,5
+148,rm_mascara,Sistema nervioso,Análisis instrumental,Medir una lesión,Cómo cambia el volumen al mover un borde,116.36862,11,,,5
+149,n_nervio_voltaje,Sistema nervioso,Historia,1952 · Fijar el voltaje,Cómo separar corrientes de sodio y potasio,69.24249,7,,,4
+150,n_ojo_capas,Visión,Funcionamiento,El camino de la luz,"Córnea, pupila, cristalino y retina",48.72844,6,n_ojo_edema,n_ojo_oct,2
+151,n_ojo_foton,Visión,Funcionamiento,De la luz a la señal,Cómo responde un bastón de la retina,55.29338,6,n_ojo_edema,n_ojo_oct,4
+152,n_ojo_edema,Visión,Patologías,Edema macular diabético,Cómo una lesión de pequeños vasos altera la visión,52.98204,6,,,3
+153,fx_n_ojo_edema,Visión,Farmacología,Edema macular diabético,Aflibercept ante edema con pérdida visual,78.53166,11,,,6
+154,n_ojo_oct,Visión,Historia,1991 · Cortes con luz,Tomografía de coherencia óptica de la retina,72.99637,7,,,3
+155,n_hueso_cadera,Hueso,Funcionamiento,La carga de una pisada,"Cadera, fémur y fuerzas de los músculos",57.14667,6,n_hueso_osteoporosis,n_hueso_tomografia,3
+156,n_hueso_remodelado,Hueso,Funcionamiento,Hueso en renovación,"Osteocitos, resorción y formación de nueva matriz",59.15841,6,n_hueso_osteoporosis,n_hueso_dxa,2
+157,n_hueso_osteoporosis,Hueso,Patologías,Osteoporosis y fractura,Qué ocurre cuando la red pierde conexiones,59.13256,6,,,3
+158,fx_n_hueso_osteoporosis,Hueso,Farmacología,Osteoporosis y fractura,Alendronato ante riesgo de fractura,82.62077,13,,,4
+159,n_hueso_dxa,Hueso,Análisis instrumental,Dos energías de rayos X,Densitometría y superposición en una proyección,54.94295,6,,,3
+160,n_hueso_tomografia,Hueso,Análisis instrumental,De vóxeles a cargas,Microtomografía y modelo mecánico del fémur,72.51596,7,,,3
+161,n_piel_barrera,Piel,Funcionamiento,Una barrera que cambia,De la dermis al estrato córneo de la epidermis,50.82422,6,n_piel_quemadura,n_piel_doppler,2
+162,n_piel_calor,Piel,Funcionamiento,Del esfuerzo al sudor,"Flujo cutáneo, evaporación y pérdida de calor",54.89329,6,n_piel_calor_extremo,n_piel_doppler,2
+163,n_piel_calor_extremo,Piel,Patologías,Calor extremo,"Sudor, pérdida de líquido y carga circulatoria",79.13102,9,,,5
+164,fx_n_piel_calor_extremo,Piel,Farmacología,Calor extremo,Enfriamiento activo en el golpe de calor,77.11456,12,,,7
+165,n_piel_quemadura,Piel,Patologías,Una quemadura extensa,Del daño local a la pérdida de volumen circulante,51.99655,6,,,2
+166,fx_n_piel_quemadura,Piel,Farmacología,Una quemadura extensa,Reposición de volumen con cristaloides,78.5044,12,,,5
+167,n_piel_doppler,Piel,Análisis instrumental,La sangre bajo la piel,Barrido láser y mapa de perfusión cutánea,65.96649,7,,,3
+168,v_digestivo_ruta,Digestión,Funcionamiento,Digestión y transporte,"Estómago, duodeno, páncreas y vía biliar",48.05615,6,v_digestivo_celiaquia,v_digestivo_mucosa,3
+169,v_digestivo_acido,Digestión,Funcionamiento,El ácido del estómago,De la glándula gástrica a la digestión de una proteína,230.72889,17,v_digestivo_reflujo,v_digestivo_ph,11
+170,v_digestivo_absorcion,Digestión,Funcionamiento,La pared intestinal,Cómo la glucosa cruza un enterocito,48.12027,6,v_digestivo_celiaquia,v_digestivo_mucosa,3
+171,v_digestivo_pancreas,Digestión,Funcionamiento,La señal de insulina,De la glucosa a la liberación de una hormona,45.88544,6,v_digestivo_diabetes,v_digestivo_pinza,2
+172,v_digestivo_reflujo,Digestión,Patologías,Cuando el ácido asciende,"Reflujo, exposición del esófago y diana del omeprazol",121.12939,10,,,11
+173,fx_v_digestivo_reflujo,Digestión,Farmacología,Cuando el ácido asciende,Omeprazol e inhibición de la bomba de protones,70.29138,11,,,5
+174,v_digestivo_celiaquia,Digestión,Patologías,Celiaquía y anemia,Cómo la lesión intestinal reduce la entrada de hierro,91.39206,12,,,5
+175,fx_v_digestivo_celiaquia,Digestión,Farmacología,Celiaquía y anemia,Dieta sin gluten y reposición de hierro,73.98118,10,,,5
+176,v_digestivo_diabetes,Digestión,Patologías,Diabetes de tipo dos,Qué cambia si el tejido responde menos a la insulina,50.34336,6,,,3
+177,fx_v_digestivo_diabetes,Digestión,Farmacología,Diabetes de tipo dos,Metformina en la diabetes de tipo dos,81.91664,12,,,4
+178,v_digestivo_ph,Digestión,Análisis instrumental,Veinticuatro horas de pH,Cómo se midió el efecto de inhibir la bomba gástrica,126.31433,10,,,10
+179,v_digestivo_mucosa,Digestión,Análisis instrumental,Medir la absorción,De la biopsia duodenal a los isótopos del hierro,166.51093,20,,,8
+180,v_digestivo_pinza,Digestión,Historia,Medir la resistencia,Un experimento de control de glucosa de 1979,52.90689,6,,,2
+181,v_endocrino_tiroides,Endocrino,Funcionamiento,La tiroides,Anatomía cervical y control desde la hipófisis,43.15125,6,v_endocrino_hipo,v_endocrino_yodo,4
+182,v_endocrino_foliculo,Endocrino,Funcionamiento,Dentro del folículo,Dónde se incorporan y almacenan los átomos de yodo,43.46553,6,v_endocrino_hipo,v_endocrino_yodo,2
+183,v_endocrino_hipo,Endocrino,Patologías,Hipotiroidismo primario,Consecuencias de una tiroides con baja producción,44.69678,6,,,3
+184,fx_v_endocrino_hipo,Endocrino,Farmacología,Hipotiroidismo primario,Levotiroxina en el hipotiroidismo manifiesto,75.64082,12,,,5
+185,v_endocrino_yodo,Endocrino,Análisis instrumental,Seguir el yodo,"Captación, gammagrafía y ecografía de la glándula",50.47351,7,,,3
+186,v_linfa_flujo,Sistema linfático,Funcionamiento,El retorno linfático,Del espacio entre las células al sistema venoso,41.69129,6,v_linfa_edema,v_linfa_ganglio,3
+187,v_linfa_bazo,Sistema linfático,Funcionamiento,El filtro del bazo,"Sangre, elasticidad de los eritrocitos y defensa",50.32168,7,v_linfa_asplenia,v_linfa_filtrado,4
+188,v_linfa_asplenia,Sistema linfático,Patologías,Cuando falta el bazo,Del filtro esplénico a la defensa de la sangre,80.73034,10,,,5
+189,fx_v_linfa_asplenia,Sistema linfático,Farmacología,Cuando falta el bazo,Prevención con vacuna antineumocócica conjugada,76.70707,11,,,5
+190,v_linfa_edema,Sistema linfático,Patologías,Linfedema,Qué ocurre al interrumpirse el drenaje de una región,44.72884,6,,,3
+191,fx_v_linfa_edema,Sistema linfático,Farmacología,Linfedema,Compresión y terapia descongestiva,74.80608,10,,,6
+192,v_linfa_filtrado,Sistema linfático,Análisis instrumental,Medir el filtro del bazo,Del tejido humano a un modelo de microcanales,151.82667,18,,,7
+193,v_linfa_ganglio,Sistema linfático,Análisis instrumental,Un ganglio en tres ejes,Microscopía tridimensional y vigilancia inmunitaria,47.55492,6,,,4
+194,v_reproductor_testiculo,Reproducción,Funcionamiento,Eje testicular,Anatomía interna y regulación hormonal,44.20508,6,v_reproductor_hipo,v_reproductor_pulsos,2
+195,v_reproductor_ovario,Reproducción,Funcionamiento,Ciclo ovárico,"Ovarios, trompas, útero y cambios hormonales",48.51977,6,v_reproductor_insuf,v_reproductor_pulsos,4
+196,v_reproductor_hipo,Reproducción,Patologías,Hipogonadismo primario,Cuando el testículo responde menos al estímulo,41.498,5,,,3
+197,fx_v_reproductor_hipo,Reproducción,Farmacología,Hipogonadismo primario,Testosterona cuando el déficit se confirma,77.43179,12,,,5
+198,v_reproductor_insuf,Reproducción,Patologías,Insuficiencia ovárica,"Cambios en los ciclos, las hormonas y el hueso",44.57587,6,,,2
+199,fx_v_reproductor_insuf,Reproducción,Farmacología,Insuficiencia ovárica,Reposición hormonal y protección del endometrio,79.68472,12,,,4
+200,v_reproductor_pulsos,Reproducción,Historia,Pulsos y respuesta,Un experimento sobre el ritmo de la señal hormonal,45.97986,6,,,2
+201,c_conjunto,Corazón,Funcionamiento,Los órganos se comunican,Capas de una misma tomografía y señales del modelo,121.31011,9,c_reserva,c_eco,5
+202,c_reserva,Corazón,Patologías,Cuando baja la entrega,"Dos causas, un mismo efecto y una diferencia medible",132.3834,10,,,8
+203,fx_c_reserva,Corazón,Farmacología,Cuando baja la entrega,Hierro si se confirma su deficiencia,81.68739,13,,,6

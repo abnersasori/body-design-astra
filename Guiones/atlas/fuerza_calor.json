@@ -1,0 +1,53 @@
+[
+  {
+    "id": "m_distrofia",
+    "titulo": "Distrofia de Duchenne",
+    "subtitulo": "De la membrana de la fibra a la ventilación",
+    "tipo": "modelo",
+    "seccion": "patologias",
+    "frases": [
+      "Cuando se acorta un sarcómero, parte de la fuerza se transmite hacia los lados de la fibra, hasta el tejido que la rodea.",
+      "En la cara interna de la membrana, la distrofina conecta la actina con un conjunto de proteínas que atraviesa la membrana y se une a la matriz exterior.",
+      "En la distrofia muscular de Duchenne falta distrofina funcional y esa vía transmite peor la fuerza.",
+      "En un experimento con ratones, las fibras sin distrofina sufrieron más lesiones de membrana al contraerse bajo tensión.",
+      "En las personas afectadas, la debilidad progresa y puede alcanzar al diafragma, el músculo que desciende cuando tomamos aire.",
+      "Si entra y sale menos aire de los alvéolos, el dióxido de carbono puede acumularse, primero durante el sueño.",
+      "También puede debilitarse la tos y resultar más difícil expulsar las secreciones de las vías respiratorias.",
+      "La espirometría mide cuánto aire puede expulsarse después de inspirar a fondo.",
+      "Para investigar la ventilación nocturna, el equipo clínico puede registrar el dióxido de carbono durante el sueño y compararlo con la respiración y la oxigenación."
+    ],
+    "fuentes": [
+      ["Complejo de la distrofina y transmisión lateral de fuerza", "https://pmc.ncbi.nlm.nih.gov/articles/PMC3189583/"],
+      ["Petrof y colaboradores · Tensión de la membrana muscular en ratones, 1993", "https://pubmed.ncbi.nlm.nih.gov/8475120/"],
+      ["MedlinePlus · Distrofia muscular de Duchenne", "https://medlineplus.gov/spanish/ency/article/000705.htm"],
+      ["Evaluación respiratoria no invasiva en la distrofia de Duchenne", "https://pmc.ncbi.nlm.nih.gov/articles/PMC8468718/"],
+      ["Birnkrant y colaboradores · Función respiratoria y seguimiento, 2018", "https://pmc.ncbi.nlm.nih.gov/articles/PMC5889091/"]
+    ]
+  },
+  {
+    "id": "n_piel_calor_extremo",
+    "titulo": "Calor extremo",
+    "subtitulo": "Sudor, pérdida de líquido y carga circulatoria",
+    "tipo": "modelo",
+    "seccion": "patologias",
+    "frases": [
+      "Al hacer ejercicio, los músculos producen calor y la sangre transporta parte de ese calor hacia la piel.",
+      "Cuando una gota de sudor se evapora, se lleva energía de la superficie y contribuye a enfriarla.",
+      "Con aire muy húmedo disminuye la capacidad de evaporación y parte del sudor puede gotear sin producir ese enfriamiento.",
+      "En un estudio con corredores, a treinta y un grados, la temperatura corporal media fue mayor con setenta y uno por ciento de humedad que con veintitrés.",
+      "Durante el tramo de esfuerzo constante, los investigadores no detectaron diferencias significativas en la cantidad total de sudor perdido.",
+      "Si seguimos perdiendo líquido sin reponerlo, puede disminuir el volumen de sangre que el corazón expulsa en cada latido.",
+      "El corazón se acelera para compensarlo, pero la combinación de deshidratación y exceso de calor puede reducir el caudal de sangre y la presión arterial.",
+      "Si una persona expuesta al calor intenso presenta confusión o pierde el conocimiento, puede estar sufriendo un golpe de calor, incluso si sigue sudando.",
+      "Es una emergencia médica y hay que pedir ayuda de inmediato."
+    ],
+    "fuentes": [
+      ["Regulación de la temperatura y límites de la evaporación", "https://journals.physiology.org/doi/10.1152/physrev.00047.2021"],
+      ["Humedad relativa y temperatura corporal durante la carrera", "https://pubmed.ncbi.nlm.nih.gov/28349085/"],
+      ["Deshidratación, hipertermia y volumen por latido en deportistas", "https://pubmed.ncbi.nlm.nih.gov/9104860/"],
+      ["Función cardiovascular durante el estrés por calor", "https://pubmed.ncbi.nlm.nih.gov/20345414/"],
+      ["CDC y NIOSH · Golpe de calor, signos de alarma y respuesta", "https://www.cdc.gov/niosh/heat-stress/about/illnesses.html"]
+    ]
+  }
+]
+

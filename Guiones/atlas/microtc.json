@@ -1,0 +1,35 @@
+[
+ {
+  "id": "p_microtc",
+  "titulo": "Un corte dentro del alvéolo",
+  "subtitulo": "Microtomografía de pulmón humano y reconstrucción del tejido",
+  "tipo": "microtomografía",
+  "seccion": "analisis",
+  "frases": [
+   "Ahora podemos seguir una pared en profundidad. Mirá la imagen de la derecha. Es un corte virtual de una muestra de pulmón humano que se estudió fuera del cuerpo.",
+   "La muestra es un control del estudio de Reichardt y su equipo. El tejido se fijó y se mantuvo hidratado. La forma de estas cavidades depende también de cómo se preparó la muestra.",
+   "Para distinguir estructuras tan finas, el grupo utilizó rayos equis con contraste de fase. Al atravesar el tejido, la onda se retrasa en distinta medida según el material que encuentra.",
+   "Ese cambio de fase modifica la intensidad que registra el detector después de cierta distancia. Las proyecciones tomadas desde muchos ángulos permiten reconstruir el interior.",
+   "La barra mide cincuenta micrómetros. De lado a lado, este campo cubre apenas algo más de medio milímetro. Seguí un borde claro mientras avanzamos hacia otro corte.",
+   "A veces, dos perfiles se unen o una pared parece terminar. El tejido está quieto. Lo que cambia es la profundidad del plano que estamos mirando.",
+   "Para construir la superficie de la izquierda agrupamos los datos en cubos de dos coma seis micrómetros de lado. Cada arista abarca cuatro veces el paso de la imagen original.",
+   "El contorno turquesa marca el límite que calculamos en el volumen. La superficie rosada reúne esos límites en tres dimensiones. El color se añadió para hacer visible el relieve.",
+   "Un cambio pequeño en el umbral puede borrar un puente delgado o unir dos regiones próximas. Por eso conviene comparar siempre la malla con los cortes de donde salió.",
+   "Podemos recorrer la arquitectura del tejido. Para reconocer con seguridad un tipo de célula o medir el paso de oxígeno haría falta otra clase de evidencia."
+  ],
+  "fuentes": [
+   [
+    "Salditt, Frohn y cols. · Control CTR2, Zenodo 3892637 · CC BY 4.0",
+    "https://zenodo.org/records/3892637"
+   ],
+   [
+    "Reichardt y cols. · Microtomografía por contraste de fase · Apéndice 3",
+    "https://elifesciences.org/articles/60408"
+   ],
+   [
+    "Licencia de los datos · CC BY 4.0",
+    "https://creativecommons.org/licenses/by/4.0/"
+   ]
+  ]
+ }
+]

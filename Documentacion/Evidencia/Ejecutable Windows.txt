@@ -1,0 +1,338 @@
+ANATOMY ASTRA  /  Comprobación de la aplicación nativa
+OK  Barra de comandos y visualización del trombo disponibles
+OK  Apertura en el mismo visor
+OK  Pulmón visible y aislado
+OK  13 fichas y 110 piezas de tomografía
+OK  203 capítulos con tiempos, voz y bibliografía
+OK  Reproductor de voz creado por Unreal
+OK  Voz consumida por el mezclador  253952 bytes
+OK  Relojes   voz 5.991 s   imagen 5.915 s
+OK  Pausa de lectura de entradas y salidas
+OK  Conexiones activas con el relato detenido
+OK  Reconstrucción y plano coronal
+OK  Contexto y desplazamiento de cortes sin abandonar la TC
+OK  Recuperación sobre embeddings y grafo de estudios
+OK  Selección de eco_latido
+OK  Ecocardiografía
+OK  Selección de rm_mascara
+OK  Corte y segmentación de RM
+OK  Selección de p_micro
+OK  Micrografía de pulmón humano
+Sistema 0   Hueso   n_hueso_cadera
+OK  Geometría en Hueso
+Sistema 1   Músculo   m_pierna
+OK  Geometría en Músculo
+Sistema 2   Corazón   c_venas
+OK  Geometría en Corazón
+Sistema 3   Pulmón   p_aire
+OK  Geometría en Pulmón
+Sistema 4   Digestión   v_digestivo_ruta
+OK  Geometría en Digestión
+Sistema 5   Sistema nervioso   n_nervio_corteza
+OK  Geometría en Sistema nervioso
+Sistema 6   Visión   n_ojo_capas
+OK  Geometría en Visión
+Sistema 7   Riñón   r_filtro
+OK  Geometría en Riñón
+Sistema 8   Reproducción   v_reproductor_testiculo
+OK  Geometría en Reproducción
+Sistema 9   Endocrino   v_endocrino_tiroides
+OK  Geometría en Endocrino
+Sistema 10   Sistema linfático   v_linfa_flujo
+OK  Geometría en Sistema linfático
+Sistema 11   Piel   n_piel_barrera
+OK  Geometría en Piel
+OK  Selección de p_incision
+OK  Visualización de la pared torácica
+OK  Selección de p_microtc
+OK  Microtomografía, plano vinculado y malla
+OK  Señal de control sin contorno
+OK  Retorno a la vista de origen
+OK  Comando infarto
+OK  Crecimiento del coágulo
+OK  Oclusión coronaria del escenario
+OK  Retorno después del infarto
+OK  Comando pieza 2172 y aislamiento del riñón izquierdo
+OK  Vínculo de irrigación con dos extremos visibles
+OK  De la ficha al mismo órgano y lado en TC
+OK  Retorno a la relación seleccionada
+OK  Nombre con tildes y lateralidad
+OK  Ecografía del pulmón y modelo activo
+OK  Derrame ilustrativo y ecografía a un cuarto de la velocidad
+OK  Aula  203 lecciones conectadas, 61 funciones con evidencia
+OK  40 patologías con fichas de tratamiento hasta la fase cinco
+OK  Acceso a los niveles del mapa muscular
+OK  Escala muscular a 24 Hz   fascículo 2.167 s   capilar 1.583 s
+OK  Escala muscular a 60 Hz   fascículo 2.150 s   capilar 1.567 s
+OK  Escala muscular a 144 Hz   fascículo 2.146 s   capilar 1.562 s
+OK  Escala muscular a 240 Hz   fascículo 2.142 s   capilar 1.558 s
+Escala alcanzada   fascículo 3.0000   destino 3.00
+OK  Acercamiento manual hasta el fascículo
+OK  La rueda pide el nivel del capilar
+Escala alcanzada   capilar 5.0000   destino 5.00
+OK  Rueda hasta el capilar
+OK  Contexto de oxígeno y mioglobina
+OK  Contexto de glucosa y PET
+OK  Pausa de análisis contextual
+OK  Alteración de glucosa vinculada
+OK  Tratamiento emparejado
+OK  Salto al mecanismo de acción
+OK  medir aire en el mismo visor
+OK  Señal de 443 muestras y cierre del modelo periódico
+OK  medir aire con audio y reloj del taller
+OK  medir aire avance sin mover la clase de origen
+OK  medir aire pausa y lectura
+OK  medir aire retorno al primer paso
+OK  medir aire manejo libre
+OK  medir aire salida
+OK  medir corazon en el mismo visor
+OK  medir corazon con audio y reloj del taller
+OK  medir corazon avance sin mover la clase de origen
+OK  medir corazon pausa y lectura
+OK  medir corazon retorno al primer paso
+OK  medir corazon manejo libre
+OK  medir corazon salida
+OK  medir musculo en el mismo visor
+OK  medir musculo con audio y reloj del taller
+OK  medir musculo avance sin mover la clase de origen
+OK  medir musculo pausa y lectura
+OK  medir musculo retorno al primer paso
+OK  medir musculo manejo libre
+OK  medir musculo salida
+OK  medir rinon en el mismo visor
+OK  medir rinon con audio y reloj del taller
+OK  medir rinon avance sin mover la clase de origen
+OK  medir rinon pausa y lectura
+OK  medir rinon retorno al primer paso
+OK  medir rinon manejo libre
+OK  medir rinon salida
+OK  Recurso en p_malpighi  tramo 0
+OK  Recurso en p_malpighi  tramo 1
+OK  Recurso en p_malpighi  tramo 2
+OK  Recurso en p_rana  tramo 3
+OK  Recurso en m_motor  tramo 4
+OK  Recurso en k_glut  tramo 5
+OK  Recurso en c_fibrina  tramo 6
+OK  Recurso en v_digestivo_acido  tramo 7
+OK  Recurso en fx_p_bronquio  tramo 8
+OK  Recurso en fx_c_embolia  tramo 9
+OK  RA   señal de prueba y pulmón orientado
+OK  RA   superficie y corte cardíaco del mismo volumen
+OK  RA   al cancelar sigue el ensayo sin cámara
+OK  RA   retorno al corazón en el visor axial
+OK  RA   apertura desde TC y segunda reproyección
+OK  RA   sala cerrada y recursos liberados
+OK  RA   guía con voz y marcador virtual
+OK  RA   la guía conserva la pieza y el área al ir al cálculo
+OK  Mioglobina   mapa de densidad electrónica y superposición
+OK  Mioglobina   comparación con predicción y hemo
+OK  Transición de mioglobina a fibrina
+OK  Lector de ensayos   conservación de pausa
+OK  Protocolo V   explicación tras elegir la primera opción
+OK  Protocolo V   nueva lectura sin selección previa
+OK  Estudio   voz y análisis de la muestra
+OK  Estudio   explicación guiada elige el resultado documentado
+OK  Estudio   retorno al mismo instante de oftalmología
+OK  Tratamientos   40 indicaciones enlazadas
+OK  Lectura y respuesta   c_bloqueo
+OK  Lectura y respuesta   c_congestion
+OK  Lectura y respuesta   c_embolia
+OK  Lectura y respuesta   c_estenosis
+OK  Lectura y respuesta   c_isquemia
+OK  Lectura y respuesta   c_regurgitacion
+OK  Lectura y respuesta   c_reserva
+OK  Lectura y respuesta   k_bombeo
+OK  Lectura y respuesta   k_deficit
+OK  Lectura y respuesta   k_miopatia
+OK  Lectura y respuesta   m_anemia
+OK  Lectura y respuesta   m_bomba
+OK  Lectura y respuesta   m_distrofia
+OK  Lectura y respuesta   m_encefalo
+OK  Lectura y respuesta   m_ictus
+OK  Lectura y respuesta   m_miastenia
+OK  Lectura y respuesta   m_miopatia
+OK  Lectura y respuesta   n_hueso_osteoporosis
+OK  Lectura y respuesta   n_nervio_esclerosis
+OK  Lectura y respuesta   n_ojo_edema
+OK  Lectura y respuesta   n_piel_calor_extremo
+OK  Lectura y respuesta   n_piel_quemadura
+OK  Lectura y respuesta   p_bronquio
+OK  Lectura y respuesta   p_clinica
+OK  Lectura y respuesta   p_edema
+OK  Lectura y respuesta   p_virus
+OK  Lectura y respuesta   r_acidosis
+OK  Lectura y respuesta   r_anemia
+OK  Lectura y respuesta   r_concentracion
+OK  Lectura y respuesta   r_glucosuria
+OK  Lectura y respuesta   r_perfusion
+OK  Lectura y respuesta   r_proteina
+OK  Lectura y respuesta   v_digestivo_celiaquia
+OK  Lectura y respuesta   v_digestivo_diabetes
+OK  Lectura y respuesta   v_digestivo_reflujo
+OK  Lectura y respuesta   v_endocrino_hipo
+OK  Lectura y respuesta   v_linfa_asplenia
+OK  Lectura y respuesta   v_linfa_edema
+OK  Lectura y respuesta   v_reproductor_hipo
+OK  Lectura y respuesta   v_reproductor_insuf
+OK  Ruta del aire al músculo   acceso y clases relacionadas
+OK  Ruta   paso a la medición de presiones
+OK  Ruta   inicio de la guía respiratoria
+OK  Ruta   retorno de la guía a la anatomía
+OK  Ruta   selector de lecturas clínicas
+OK  Ruta   cambio de tema a farmacología
+OK  Ruta   lectura clínica con voz
+OK  Ruta   continuación hacia el calibre bronquial
+OK  Ruta   vuelta al índice por órgano
+OK  Origen de la lesión térmica en el plegamiento de proteínas
+OK  Acceso al enfriamiento desde la desnaturalización
+OK  TC de aire   nueve trayectos dentro de la máscara
+OK  TC de aire   apertura central en el corte 371
+OK  TC de aire   carina en el corte contiguo
+OK  TC de aire   derecha de la persona
+OK  TC de aire   izquierda de la persona
+OK  TC de aire   guía de cortes con voz
+OK  TC de aire   vuelta a la rama de origen
+OK  Recreación integrada   p_malpighi
+OK  Vuelta al modelo   p_malpighi
+OK  Recreación integrada   p_rx
+OK  Vuelta al modelo   p_rx
+OK  Recreación integrada   p_cirugia
+OK  Vuelta al modelo   p_cirugia
+OK  Recreación integrada   p_oido
+OK  Vuelta al modelo   p_oido
+OK  Recreación integrada   c_venas
+OK  Vuelta al modelo   c_venas
+OK  Buscador de talleres   salto de frase dentro de una ruta
+OK  Buscador de talleres   retorno a la misma consulta
+OK  Buscador de talleres   salida del recorrido al abrir el riñón
+OK  Buscador de talleres   DOSE y creatinina
+OK  Buscador de talleres   mismo estudio y otro desenlace
+OK  Buscador de talleres   microscopía de músculo
+OK  Buscador de talleres   registro de presión y flujo
+OK  Buscador de talleres   árbol bronquial
+OK  Buscador de talleres   tarjeta en modo demostración
+OK  Taller 47   entra en la comparación del lóbulo
+OK  Taller 47   al tomar el control, la comparación queda disponible
+OK  Taller 47   visita anidada a la TC
+OK  Taller 47   primer cierre recupera la comparación del riñón
+OK  Taller 47   segundo cierre devuelve la consulta y restaura el filtro
+OK  Taller 47   salto a la explicación de escala
+OK  Taller 47   regreso directo durante la narración
+OK  Talleres moleculares   modelo 8SC4 y base de diabetes
+OK  Talleres moleculares   regreso directo a la búsqueda
+OK  Talleres moleculares   mapa experimental de OCT1
+OK  Talleres moleculares   cambio libre a la estructura renal
+OK  Talleres moleculares   estudio clínico del segundo caso
+OK  Talleres moleculares   el cierre recupera la consulta inicial
+OK  Talleres moleculares   el filtro de estudios abre la publicación
+OK  Talleres moleculares   el filtro de instrumentos abre la estructura
+OK  Buscador de talleres   retorno al grafo principal
+OK  Dos mallas del lóbulo superior derecho
+OK  Plano central   áreas en mm²   6956.37  /  10221.87
+OK  Cambio de escala   áreas en mm²   10499.75  /  10221.87
+OK  Acceso directo a los cortes del mismo lóbulo
+OK  Regreso de TC sin perder altura ni escala
+OK  Vuelta desde formas al órgano de origen
+OK  Riñón izquierdo por nombre desde el buscador
+OK  La exclusión 80 no permite una comparación ambigua
+OK  Páncreas sin duplicar parénquima
+OK  Dos modelos   acceso con voz al lóbulo
+OK  Dos modelos   la voz conduce el corte del visor
+OK  Dos modelos   ensayo de escala del riñón izquierdo
+OK  Dos modelos   rebobinado y reproducción de los mandos
+OK  Dos modelos   retorno al pulmón conservado
+OK  Sitio 7DHI   geometría y guía sincronizada
+OK  Sitio 7DHI   secuencia de mandos
+OK  Sitio 7DHI   control y medida
+OK  Sitio 7DHI   contorno bajo
+OK  Sitio 7DHI   contorno alto
+OK  Sitio 7DHI   ruta al tratamiento
+OK  Sitio 7DHI   guía desde la intervención
+OK  Sitio 7DHI   comparación clínica del mismo caso
+OK  Sitio 2P16   geometría y guía sincronizada
+OK  Sitio 2P16   secuencia de mandos
+OK  Sitio 2P16   control y medida
+OK  Sitio 2P16   contorno bajo
+OK  Sitio 2P16   contorno alto
+OK  Sitio 2P16   ruta al tratamiento
+OK  Sitio 2P16   guía desde la intervención
+OK  Sitio 2P16   comparación clínica del mismo caso
+OK  Sitio 4AMJ   geometría y guía sincronizada
+OK  Sitio 4AMJ   secuencia de mandos
+OK  Sitio 4AMJ   control y medida
+OK  Sitio 4AMJ   contorno bajo
+OK  Sitio 4AMJ   contorno alto
+OK  Sitio 4AMJ   ruta al tratamiento
+OK  Sitio 4AMJ   guía desde la intervención
+OK  Sitio 4AMJ   comparación clínica del mismo caso
+OK  Sitio 7VSI   geometría y guía sincronizada
+OK  Sitio 7VSI   secuencia de mandos
+OK  Sitio 7VSI   control y medida
+OK  Sitio 7VSI   contorno bajo
+OK  Sitio 7VSI   contorno alto
+OK  Sitio 7VSI   ruta al tratamiento
+OK  Sitio 7VSI   guía desde la intervención
+OK  Sitio 7VSI   comparación clínica del mismo caso
+OK  Sitio 9EAI   geometría y guía sincronizada
+OK  Sitio 9EAI   secuencia de mandos
+OK  Sitio 9EAI   control y medida
+OK  Sitio 9EAI   contorno bajo
+OK  Sitio 9EAI   contorno alto
+OK  Sitio 9EAI   ruta al tratamiento
+OK  Sitio 9EAI   guía desde la intervención
+OK  Sitio 9EAI   comparación clínica del mismo caso
+OK  Sitio 9BWT   geometría y guía sincronizada
+OK  Sitio 9BWT   secuencia de mandos
+OK  Sitio 9BWT   control y medida
+OK  Sitio 9BWT   contorno bajo
+OK  Sitio 9BWT   contorno alto
+OK  Sitio 9BWT   ruta al tratamiento
+OK  Sitio 9BWT   guía desde la intervención
+OK  Sitio 9BWT   comparación clínica del mismo caso
+OK  Sitio 2F92   geometría y guía sincronizada
+OK  Sitio 2F92   secuencia de mandos
+OK  Sitio 2F92   control y medida
+OK  Sitio 2F92   contorno bajo
+OK  Sitio 2F92   contorno alto
+OK  Sitio 2F92   ruta al tratamiento
+OK  Sitio 2F92   guía desde la intervención
+OK  Sitio 2F92   comparación clínica del mismo caso
+OK  Sitio 8SC4   geometría y guía sincronizada
+OK  Sitio 8SC4   secuencia de mandos
+OK  Sitio 8SC4   control y medida
+OK  Sitio 8SC4   contorno bajo
+OK  Sitio 8SC4   contorno alto
+OK  Sitio 8SC4   ruta al tratamiento
+OK  Sitio 8SC4   guía desde la intervención
+OK  Sitio 8SC4   comparación clínica del mismo caso
+OK  Sitio 1XZX   geometría y guía sincronizada
+OK  Sitio 1XZX   secuencia de mandos
+OK  Sitio 1XZX   control y medida
+OK  Sitio 1XZX   contorno bajo
+OK  Sitio 1XZX   contorno alto
+OK  Sitio 1XZX   ruta al tratamiento
+OK  Sitio 1XZX   guía desde la intervención
+OK  Sitio 1XZX   comparación clínica del mismo caso
+OK  Sitio 2AM9   geometría y guía sincronizada
+OK  Sitio 2AM9   secuencia de mandos
+OK  Sitio 2AM9   control y medida
+OK  Sitio 2AM9   contorno bajo
+OK  Sitio 2AM9   contorno alto
+OK  Sitio 2AM9   ruta al tratamiento
+OK  Sitio 2AM9   guía desde la intervención
+OK  Sitio 2AM9   comparación clínica del mismo caso
+OK  Sitio 1GWR   geometría y guía sincronizada
+OK  Sitio 1GWR   secuencia de mandos
+OK  Sitio 1GWR   control y medida
+OK  Sitio 1GWR   contorno bajo
+OK  Sitio 1GWR   contorno alto
+OK  Sitio 1GWR   ruta al tratamiento
+OK  Sitio 1GWR   guía desde la intervención
+OK  Sitio 1GWR   comparación clínica del mismo caso
+OK  Recorrido de moléculas   once parejas
+OK  Continuidad de patología a estructura
+OK  Continuidad de estructura a intervención
+OK  Continuidad de intervención a estudio
+OK  Continuidad de estudio a caso siguiente
+OK  Selector de estructuras   de metformina a tiazidas
+FIN   fallos=0

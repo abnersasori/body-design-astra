@@ -1,0 +1,14 @@
+Normal and shear strains of the left ventricle in healthy human subjects measured by two-dimensional speckle tracking echocardiography
+Li-Jun Yuan, Katsu Takenaka, Kansei Uno, Aya Ebihara, Kazuno Sasaki, Takako Komuro, Makoto Sonoda y Ryozo Nagai
+Cardiovascular Ultrasound 12, 7 (2014). Material suplementario 2, figura 2 y tabla 2.
+© 2014 Yuan et al. Licenciataria original BioMed Central Ltd.
+https://doi.org/10.1186/1476-7120-12-7
+https://pmc.ncbi.nlm.nih.gov/articles/PMC4016487/
+https://pmc-oa-opendata.s3.amazonaws.com/PMC4016487.1/1476-7120-12-7-S2.mov
+https://commons.wikimedia.org/wiki/File:Normal-and-shear-strains-of-the-left-ventricle-in-healthy-human-subjects-measured-by-two-1476-7120-12-7-S2.ogv
+Creative Commons Atribución 2.0 Genérica
+https://creativecommons.org/licenses/by/2.0/
+https://cardiovascularultrasound.biomedcentral.com/articles/10.1186/1476-7120-12-7/tables/2
+Recorte del sector ecográfico, conversión a BGRA y compresión sin pérdida. Se conserva el orden de los fotogramas. El visor ralentiza el cine, sigue las marcas de la consola y redibuja las curvas a partir del gráfico publicado.
+Las curvas siguen el gráfico del ejemplo y son aproximadas. Las cifras del grupo proceden de la tabla 2, zona media del eje largo paraesternal. La película y las curvas no permiten reconstruir un volumen individual.
+Las adaptaciones son responsabilidad de Anatomy Astra. Los autores originales no patrocinan ni avalan esta versión.

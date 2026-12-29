@@ -1,0 +1,1415 @@
+{
+  "credito": "Jakob Wasserthal, University Hospital Basel. TotalSegmentator 2.0.1, s0667, CC BY 4.0. Selección, extracción de luz, malla y guías educativas de Anatomy Astra.",
+  "fuentes": {
+    "datos": "https://doi.org/10.5281/zenodo.10047292",
+    "licencia": "https://creativecommons.org/licenses/by/4.0/",
+    "registro": "https://datasetcatalog.nlm.nih.gov/dataset?q=0002046815",
+    "metodo_original_de_TotalSegmentator": "https://pubmed.ncbi.nlm.nih.gov/37795137/",
+    "anatomia": "https://training.seer.cancer.gov/lung/anatomy/lung-anatomy-icdO3.html",
+    "relaciones_bronquiales": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4775257/",
+    "efecto_de_volumen_parcial": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3344883/",
+    "crecimiento_y_morfologia": "https://pubmed.ncbi.nlm.nih.gov/32039883/",
+    "inclinacion_y_volumen_parcial": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3653346/",
+    "ventilacion_con_estudios_funcionales": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3774257/"
+  },
+  "entrada": {
+    "id": "s0667",
+    "dim": [
+      295,
+      295,
+      454
+    ],
+    "espaciado_mm": 1.5,
+    "afine": [
+      [
+        1.5,
+        0.0,
+        0.0,
+        -224.568359375
+      ],
+      [
+        0.0,
+        1.5,
+        0.0,
+        -50.568359375
+      ],
+      [
+        0.0,
+        0.0,
+        1.5,
+        31.399999618530273
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "sha256": "e88096e68554096680291f433d95dfa56093709800efdd5b003a51618bde0097",
+    "vox_sha256": "6dbe4d045dc5cf12d83d4cb53ba6d85d6c5c0233a00d49f27e5f1c4901490b40"
+  },
+  "mascaras_sha256": {
+    "trachea": "23441bf3588bb71ef27195e296c0d375e8cc5d1616a53be70e98f4819bd55316",
+    "lung_upper_lobe_right": "dafc15bd16fa27c2cc7c4bf0808fbca40628e902308d887bfc5ce66607f46d4f",
+    "lung_middle_lobe_right": "9eca9f0d72064ede3e9de423c6dd6b4e157e467414d651a4d64fabc557ae92c6",
+    "lung_lower_lobe_right": "eef3965008bcc735b2d508c6ba55622488e56acaab9480981825a18d47556793",
+    "lung_upper_lobe_left": "acf1e45c6f8bcdec9ab86d51e3a22683311bdc752b56deac6ad20e770257dd7b",
+    "lung_lower_lobe_left": "eb7caab0360175d70b0bcd81ae27a5bd0fbee842ef8d2c4f1d50f656c8168814"
+  },
+  "generador": {
+    "python": "3.13.2",
+    "numpy": "2.2.3",
+    "scipy": "1.18.1",
+    "skimage": "0.26.0",
+    "sha256": "00fa74babd423a9e09f9772ca961b8665110a07666cd6f20f9114880057248f2"
+  },
+  "analisis": {
+    "origen_ijk": [
+      90,
+      100,
+      318
+    ],
+    "final_exclusivo": [
+      205,
+      201,
+      425
+    ],
+    "semilla_ijk": [
+      152,
+      153,
+      390
+    ],
+    "max_uh": -700,
+    "nucleo_uh": -920,
+    "voxeles": 14170,
+    "dentro_de_trachea": 11486,
+    "fuera_de_trachea": 2684,
+    "mediana_uh": -947.0,
+    "min_uh": -1063,
+    "max_aceptado_uh": -700
+  },
+  "archivo": {
+    "nombre": "aire0667.astra",
+    "version": 1,
+    "bytes": 1087222,
+    "sha256": "19eacf759b663cf04d0bcccb31cd8c9ea2e3a2324b966cf5a80f2e34efaef0dd",
+    "origen_ijk": [
+      100,
+      114,
+      326
+    ],
+    "forma_ijk": [
+      86,
+      83,
+      99
+    ],
+    "vertices_mm_ue": 10496,
+    "triangulos": 20988,
+    "rutas": 9,
+    "puntos_ijk": 212
+  },
+  "rutas": [
+    {
+      "id": 1,
+      "padre": 0,
+      "nombre": "Tráquea",
+      "inicio": [
+        152,
+        184,
+        420
+      ],
+      "fin": [
+        151,
+        144,
+        374
+      ],
+      "muestras": 53,
+      "voxeles_de_color": 7268,
+      "celdas_de_guia": 82,
+      "minimo_uh": -1017,
+      "mediana_uh": -950.0,
+      "maximo_uh": -867,
+      "referencia": "trachea",
+      "guia_en_referencia": 82
+    },
+    {
+      "id": 2,
+      "padre": 1,
+      "nombre": "Bronquio principal derecho",
+      "inicio": [
+        151,
+        144,
+        374
+      ],
+      "fin": [
+        162,
+        135,
+        365
+      ],
+      "muestras": 13,
+      "voxeles_de_color": 1404,
+      "celdas_de_guia": 30,
+      "minimo_uh": -1013,
+      "mediana_uh": -949.5,
+      "maximo_uh": -888,
+      "referencia": "trachea",
+      "guia_en_referencia": 30
+    },
+    {
+      "id": 3,
+      "padre": 1,
+      "nombre": "Bronquio principal izquierdo",
+      "inicio": [
+        151,
+        144,
+        374
+      ],
+      "fin": [
+        119,
+        136,
+        351
+      ],
+      "muestras": 36,
+      "voxeles_de_color": 2095,
+      "celdas_de_guia": 61,
+      "minimo_uh": -1004,
+      "mediana_uh": -958.0,
+      "maximo_uh": -889,
+      "referencia": "trachea",
+      "guia_en_referencia": 55
+    },
+    {
+      "id": 4,
+      "padre": 2,
+      "nombre": "Hacia el lóbulo superior derecho",
+      "inicio": [
+        162,
+        135,
+        365
+      ],
+      "fin": [
+        176,
+        140,
+        373
+      ],
+      "muestras": 20,
+      "voxeles_de_color": 700,
+      "celdas_de_guia": 30,
+      "minimo_uh": -1024,
+      "mediana_uh": -969.5,
+      "maximo_uh": -903,
+      "referencia": "lung_upper_lobe_right",
+      "guia_en_referencia": 7,
+      "color_en_referencia": 201,
+      "cortes_en_referencia": [
+        364,
+        365,
+        366,
+        367,
+        368,
+        369,
+        370,
+        371,
+        372,
+        373,
+        374,
+        375,
+        376,
+        377,
+        378,
+        379,
+        380,
+        381,
+        382
+      ]
+    },
+    {
+      "id": 5,
+      "padre": 2,
+      "nombre": "Bronquio intermedio",
+      "inicio": [
+        162,
+        135,
+        365
+      ],
+      "fin": [
+        171,
+        128,
+        344
+      ],
+      "muestras": 22,
+      "voxeles_de_color": 1002,
+      "celdas_de_guia": 38,
+      "minimo_uh": -1005,
+      "mediana_uh": -947.5,
+      "maximo_uh": -904,
+      "referencia": "trachea",
+      "guia_en_referencia": 16
+    },
+    {
+      "id": 6,
+      "padre": 5,
+      "nombre": "Hacia el lóbulo medio derecho",
+      "inicio": [
+        171,
+        128,
+        344
+      ],
+      "fin": [
+        182,
+        142,
+        339
+      ],
+      "muestras": 15,
+      "voxeles_de_color": 185,
+      "celdas_de_guia": 28,
+      "minimo_uh": -1026,
+      "mediana_uh": -952.0,
+      "maximo_uh": -799,
+      "referencia": "lung_middle_lobe_right",
+      "guia_en_referencia": 5,
+      "color_en_referencia": 30,
+      "cortes_en_referencia": [
+        338,
+        339
+      ]
+    },
+    {
+      "id": 7,
+      "padre": 5,
+      "nombre": "Hacia el lóbulo inferior derecho",
+      "inicio": [
+        171,
+        128,
+        344
+      ],
+      "fin": [
+        181,
+        120,
+        330
+      ],
+      "muestras": 16,
+      "voxeles_de_color": 322,
+      "celdas_de_guia": 32,
+      "minimo_uh": -1021,
+      "mediana_uh": -944.5,
+      "maximo_uh": -877,
+      "referencia": "lung_lower_lobe_right",
+      "guia_en_referencia": 3,
+      "color_en_referencia": 100,
+      "cortes_en_referencia": [
+        326,
+        327,
+        328,
+        329,
+        330,
+        331,
+        332,
+        333,
+        344,
+        345
+      ]
+    },
+    {
+      "id": 8,
+      "padre": 3,
+      "nombre": "Hacia el lóbulo superior izquierdo",
+      "inicio": [
+        119,
+        136,
+        351
+      ],
+      "fin": [
+        108,
+        142,
+        362
+      ],
+      "muestras": 17,
+      "voxeles_de_color": 659,
+      "celdas_de_guia": 29,
+      "minimo_uh": -1026,
+      "mediana_uh": -970.0,
+      "maximo_uh": -923,
+      "referencia": "lung_upper_lobe_left",
+      "guia_en_referencia": 7,
+      "color_en_referencia": 293,
+      "cortes_en_referencia": [
+        345,
+        346,
+        347,
+        348,
+        349,
+        350,
+        351,
+        352,
+        353,
+        354,
+        355,
+        356,
+        357,
+        358,
+        359,
+        360,
+        361,
+        362,
+        363,
+        364,
+        365
+      ]
+    },
+    {
+      "id": 9,
+      "padre": 3,
+      "nombre": "Hacia el lóbulo inferior izquierdo",
+      "inicio": [
+        119,
+        136,
+        351
+      ],
+      "fin": [
+        106,
+        122,
+        336
+      ],
+      "muestras": 20,
+      "voxeles_de_color": 535,
+      "celdas_de_guia": 39,
+      "minimo_uh": -1026,
+      "mediana_uh": -978.0,
+      "maximo_uh": -896,
+      "referencia": "lung_lower_lobe_left",
+      "guia_en_referencia": 6,
+      "color_en_referencia": 148,
+      "cortes_en_referencia": [
+        332,
+        333,
+        334,
+        335,
+        336,
+        337,
+        338,
+        339,
+        340,
+        341,
+        342,
+        349,
+        350,
+        351
+      ]
+    }
+  ],
+  "pruebas": {
+    "filtrado": [
+      {
+        "umbral_uh": -800,
+        "nucleo_uh": -920,
+        "voxeles": 12644,
+        "lado_i204": 0,
+        "dice_con_entrega": 0.94309,
+        "primer_k_doble_central": 371,
+        "celdas_de_guias_fuera": 19
+      },
+      {
+        "umbral_uh": -760,
+        "nucleo_uh": -920,
+        "voxeles": 13302,
+        "lado_i204": 0,
+        "dice_con_entrega": 0.9684,
+        "primer_k_doble_central": 370,
+        "celdas_de_guias_fuera": 0
+      },
+      {
+        "umbral_uh": -725,
+        "nucleo_uh": -920,
+        "voxeles": 13828,
+        "lado_i204": 0,
+        "dice_con_entrega": 0.98778,
+        "primer_k_doble_central": 370,
+        "celdas_de_guias_fuera": 0
+      },
+      {
+        "umbral_uh": -710,
+        "nucleo_uh": -920,
+        "voxeles": 14063,
+        "lado_i204": 0,
+        "dice_con_entrega": 0.99621,
+        "primer_k_doble_central": 370,
+        "celdas_de_guias_fuera": 0
+      },
+      {
+        "umbral_uh": -700,
+        "nucleo_uh": -920,
+        "voxeles": 14170,
+        "lado_i204": 0,
+        "dice_con_entrega": 1.0,
+        "primer_k_doble_central": 370,
+        "celdas_de_guias_fuera": 0
+      },
+      {
+        "umbral_uh": -690,
+        "nucleo_uh": -920,
+        "voxeles": 14273,
+        "lado_i204": 0,
+        "dice_con_entrega": 0.99638,
+        "primer_k_doble_central": 370,
+        "celdas_de_guias_fuera": 0
+      },
+      {
+        "umbral_uh": -668,
+        "nucleo_uh": -920,
+        "voxeles": 14566,
+        "lado_i204": 0,
+        "dice_con_entrega": 0.98622,
+        "primer_k_doble_central": 370,
+        "celdas_de_guias_fuera": 0
+      },
+      {
+        "umbral_uh": -667,
+        "nucleo_uh": -920,
+        "voxeles": 287262,
+        "lado_i204": 5555,
+        "dice_con_entrega": 0.09402,
+        "primer_k_doble_central": 370,
+        "celdas_de_guias_fuera": 0
+      },
+      {
+        "umbral_uh": -700,
+        "nucleo_uh": -930,
+        "voxeles": 14092,
+        "lado_i204": 0,
+        "dice_con_entrega": 0.99724,
+        "primer_k_doble_central": 370,
+        "celdas_de_guias_fuera": 0
+      },
+      {
+        "umbral_uh": -700,
+        "nucleo_uh": -910,
+        "voxeles": 14252,
+        "lado_i204": 0,
+        "dice_con_entrega": 0.99711,
+        "primer_k_doble_central": 370,
+        "celdas_de_guias_fuera": 0
+      }
+    ],
+    "solo_umbral_conectado": {
+      "-900": 11249,
+      "-880": 12184,
+      "-870": 50545,
+      "-700": 536773
+    },
+    "salto_de_menos668_a_menos667": {
+      "voxeles_nuevos": 272696,
+      "solapamientos": {
+        "trachea": 13,
+        "lung_upper_lobe_right": 193511,
+        "lung_middle_lobe_right": 28397,
+        "lung_lower_lobe_right": 50734,
+        "lung_upper_lobe_left": 0,
+        "lung_lower_lobe_left": 0
+      }
+    }
+  },
+  "cortes": [
+    {
+      "k": 420,
+      "z_ue_mm": 290.25,
+      "pixeles": 147,
+      "islas_8": [
+        {
+          "pixeles": 147,
+          "centro_ij": [
+            151.61,
+            183.62
+          ],
+          "minimo": [
+            147,
+            174
+          ],
+          "maximo": [
+            156,
+            193
+          ]
+        }
+      ]
+    },
+    {
+      "k": 390,
+      "z_ue_mm": 245.25,
+      "pixeles": 120,
+      "islas_8": [
+        {
+          "pixeles": 120,
+          "centro_ij": [
+            151.59,
+            153.22
+          ],
+          "minimo": [
+            147,
+            147
+          ],
+          "maximo": [
+            157,
+            160
+          ]
+        }
+      ]
+    },
+    {
+      "k": 380,
+      "z_ue_mm": 230.25,
+      "pixeles": 160,
+      "islas_8": [
+        {
+          "pixeles": 158,
+          "centro_ij": [
+            151.51,
+            147.37
+          ],
+          "minimo": [
+            144,
+            141
+          ],
+          "maximo": [
+            158,
+            155
+          ]
+        },
+        {
+          "pixeles": 2,
+          "centro_ij": [
+            177.5,
+            141.0
+          ],
+          "minimo": [
+            177,
+            141
+          ],
+          "maximo": [
+            178,
+            141
+          ]
+        }
+      ]
+    },
+    {
+      "k": 374,
+      "z_ue_mm": 221.25,
+      "pixeles": 203,
+      "islas_8": [
+        {
+          "pixeles": 194,
+          "centro_ij": [
+            150.75,
+            144.2
+          ],
+          "minimo": [
+            141,
+            138
+          ],
+          "maximo": [
+            160,
+            150
+          ]
+        },
+        {
+          "pixeles": 9,
+          "centro_ij": [
+            176.11,
+            140.33
+          ],
+          "minimo": [
+            175,
+            139
+          ],
+          "maximo": [
+            177,
+            142
+          ]
+        }
+      ]
+    },
+    {
+      "k": 372,
+      "z_ue_mm": 218.25,
+      "pixeles": 224,
+      "islas_8": [
+        {
+          "pixeles": 204,
+          "centro_ij": [
+            151.49,
+            142.41
+          ],
+          "minimo": [
+            140,
+            135
+          ],
+          "maximo": [
+            162,
+            149
+          ]
+        },
+        {
+          "pixeles": 4,
+          "centro_ij": [
+            170.5,
+            134.5
+          ],
+          "minimo": [
+            170,
+            134
+          ],
+          "maximo": [
+            171,
+            135
+          ]
+        },
+        {
+          "pixeles": 16,
+          "centro_ij": [
+            175.88,
+            139.12
+          ],
+          "minimo": [
+            175,
+            136
+          ],
+          "maximo": [
+            177,
+            142
+          ]
+        }
+      ]
+    },
+    {
+      "k": 371,
+      "z_ue_mm": 216.75,
+      "pixeles": 229,
+      "islas_8": [
+        {
+          "pixeles": 197,
+          "centro_ij": [
+            151.9,
+            141.75
+          ],
+          "minimo": [
+            140,
+            135
+          ],
+          "maximo": [
+            163,
+            148
+          ]
+        },
+        {
+          "pixeles": 31,
+          "centro_ij": [
+            173.45,
+            136.26
+          ],
+          "minimo": [
+            169,
+            133
+          ],
+          "maximo": [
+            177,
+            141
+          ]
+        },
+        {
+          "pixeles": 1,
+          "centro_ij": [
+            177.0,
+            133.0
+          ],
+          "minimo": [
+            177,
+            133
+          ],
+          "maximo": [
+            177,
+            133
+          ]
+        }
+      ]
+    },
+    {
+      "k": 370,
+      "z_ue_mm": 215.25,
+      "pixeles": 236,
+      "islas_8": [
+        {
+          "pixeles": 63,
+          "centro_ij": [
+            143.87,
+            141.89
+          ],
+          "minimo": [
+            139,
+            138
+          ],
+          "maximo": [
+            148,
+            146
+          ]
+        },
+        {
+          "pixeles": 130,
+          "centro_ij": [
+            156.95,
+            140.3
+          ],
+          "minimo": [
+            150,
+            134
+          ],
+          "maximo": [
+            167,
+            147
+          ]
+        },
+        {
+          "pixeles": 43,
+          "centro_ij": [
+            174.56,
+            135.47
+          ],
+          "minimo": [
+            170,
+            132
+          ],
+          "maximo": [
+            178,
+            140
+          ]
+        }
+      ]
+    },
+    {
+      "k": 369,
+      "z_ue_mm": 213.75,
+      "pixeles": 256,
+      "islas_8": [
+        {
+          "pixeles": 60,
+          "centro_ij": [
+            143.43,
+            141.55
+          ],
+          "minimo": [
+            139,
+            138
+          ],
+          "maximo": [
+            148,
+            146
+          ]
+        },
+        {
+          "pixeles": 196,
+          "centro_ij": [
+            161.83,
+            137.96
+          ],
+          "minimo": [
+            150,
+            131
+          ],
+          "maximo": [
+            178,
+            146
+          ]
+        }
+      ]
+    },
+    {
+      "k": 366,
+      "z_ue_mm": 209.25,
+      "pixeles": 278,
+      "islas_8": [
+        {
+          "pixeles": 73,
+          "centro_ij": [
+            141.77,
+            139.81
+          ],
+          "minimo": [
+            137,
+            135
+          ],
+          "maximo": [
+            147,
+            144
+          ]
+        },
+        {
+          "pixeles": 205,
+          "centro_ij": [
+            164.39,
+            135.92
+          ],
+          "minimo": [
+            152,
+            131
+          ],
+          "maximo": [
+            184,
+            144
+          ]
+        }
+      ]
+    },
+    {
+      "k": 360,
+      "z_ue_mm": 200.25,
+      "pixeles": 170,
+      "islas_8": [
+        {
+          "pixeles": 9,
+          "centro_ij": [
+            108.0,
+            142.0
+          ],
+          "minimo": [
+            107,
+            141
+          ],
+          "maximo": [
+            109,
+            143
+          ]
+        },
+        {
+          "pixeles": 76,
+          "centro_ij": [
+            137.34,
+            138.32
+          ],
+          "minimo": [
+            131,
+            135
+          ],
+          "maximo": [
+            143,
+            143
+          ]
+        },
+        {
+          "pixeles": 85,
+          "centro_ij": [
+            161.8,
+            133.59
+          ],
+          "minimo": [
+            156,
+            130
+          ],
+          "maximo": [
+            168,
+            137
+          ]
+        }
+      ]
+    },
+    {
+      "k": 354,
+      "z_ue_mm": 191.25,
+      "pixeles": 177,
+      "islas_8": [
+        {
+          "pixeles": 134,
+          "centro_ij": [
+            120.81,
+            137.45
+          ],
+          "minimo": [
+            107,
+            133
+          ],
+          "maximo": [
+            134,
+            143
+          ]
+        },
+        {
+          "pixeles": 43,
+          "centro_ij": [
+            165.02,
+            129.91
+          ],
+          "minimo": [
+            161,
+            127
+          ],
+          "maximo": [
+            170,
+            132
+          ]
+        }
+      ]
+    },
+    {
+      "k": 351,
+      "z_ue_mm": 186.75,
+      "pixeles": 218,
+      "islas_8": [
+        {
+          "pixeles": 164,
+          "centro_ij": [
+            116.92,
+            137.54
+          ],
+          "minimo": [
+            104,
+            132
+          ],
+          "maximo": [
+            130,
+            144
+          ]
+        },
+        {
+          "pixeles": 7,
+          "centro_ij": [
+            110.29,
+            123.43
+          ],
+          "minimo": [
+            109,
+            122
+          ],
+          "maximo": [
+            111,
+            125
+          ]
+        },
+        {
+          "pixeles": 47,
+          "centro_ij": [
+            166.66,
+            128.4
+          ],
+          "minimo": [
+            162,
+            126
+          ],
+          "maximo": [
+            172,
+            131
+          ]
+        }
+      ]
+    },
+    {
+      "k": 344,
+      "z_ue_mm": 176.25,
+      "pixeles": 78,
+      "islas_8": [
+        {
+          "pixeles": 11,
+          "centro_ij": [
+            110.55,
+            128.82
+          ],
+          "minimo": [
+            109,
+            127
+          ],
+          "maximo": [
+            113,
+            130
+          ]
+        },
+        {
+          "pixeles": 67,
+          "centro_ij": [
+            171.9,
+            126.01
+          ],
+          "minimo": [
+            167,
+            119
+          ],
+          "maximo": [
+            176,
+            131
+          ]
+        }
+      ]
+    },
+    {
+      "k": 341,
+      "z_ue_mm": 171.75,
+      "pixeles": 55,
+      "islas_8": [
+        {
+          "pixeles": 17,
+          "centro_ij": [
+            108.06,
+            127.35
+          ],
+          "minimo": [
+            106,
+            125
+          ],
+          "maximo": [
+            110,
+            129
+          ]
+        },
+        {
+          "pixeles": 20,
+          "centro_ij": [
+            173.75,
+            131.6
+          ],
+          "minimo": [
+            171,
+            130
+          ],
+          "maximo": [
+            176,
+            134
+          ]
+        },
+        {
+          "pixeles": 18,
+          "centro_ij": [
+            174.28,
+            125.72
+          ],
+          "minimo": [
+            172,
+            124
+          ],
+          "maximo": [
+            177,
+            128
+          ]
+        }
+      ]
+    },
+    {
+      "k": 339,
+      "z_ue_mm": 168.75,
+      "pixeles": 83,
+      "islas_8": [
+        {
+          "pixeles": 25,
+          "centro_ij": [
+            107.04,
+            126.36
+          ],
+          "minimo": [
+            105,
+            123
+          ],
+          "maximo": [
+            109,
+            129
+          ]
+        },
+        {
+          "pixeles": 16,
+          "centro_ij": [
+            175.5,
+            124.75
+          ],
+          "minimo": [
+            173,
+            123
+          ],
+          "maximo": [
+            178,
+            126
+          ]
+        },
+        {
+          "pixeles": 42,
+          "centro_ij": [
+            179.02,
+            137.43
+          ],
+          "minimo": [
+            174,
+            132
+          ],
+          "maximo": [
+            183,
+            145
+          ]
+        }
+      ]
+    },
+    {
+      "k": 338,
+      "z_ue_mm": 167.25,
+      "pixeles": 71,
+      "islas_8": [
+        {
+          "pixeles": 22,
+          "centro_ij": [
+            106.64,
+            125.5
+          ],
+          "minimo": [
+            105,
+            122
+          ],
+          "maximo": [
+            108,
+            129
+          ]
+        },
+        {
+          "pixeles": 16,
+          "centro_ij": [
+            175.81,
+            124.62
+          ],
+          "minimo": [
+            173,
+            123
+          ],
+          "maximo": [
+            178,
+            126
+          ]
+        },
+        {
+          "pixeles": 33,
+          "centro_ij": [
+            179.91,
+            138.91
+          ],
+          "minimo": [
+            176,
+            133
+          ],
+          "maximo": [
+            183,
+            145
+          ]
+        }
+      ]
+    },
+    {
+      "k": 336,
+      "z_ue_mm": 164.25,
+      "pixeles": 27,
+      "islas_8": [
+        {
+          "pixeles": 16,
+          "centro_ij": [
+            105.75,
+            122.5
+          ],
+          "minimo": [
+            104,
+            120
+          ],
+          "maximo": [
+            107,
+            125
+          ]
+        },
+        {
+          "pixeles": 11,
+          "centro_ij": [
+            178.36,
+            123.91
+          ],
+          "minimo": [
+            177,
+            123
+          ],
+          "maximo": [
+            180,
+            125
+          ]
+        }
+      ]
+    },
+    {
+      "k": 330,
+      "z_ue_mm": 155.25,
+      "pixeles": 20,
+      "islas_8": [
+        {
+          "pixeles": 20,
+          "centro_ij": [
+            181.45,
+            119.8
+          ],
+          "minimo": [
+            180,
+            117
+          ],
+          "maximo": [
+            184,
+            122
+          ]
+        }
+      ]
+    },
+    {
+      "k": 326,
+      "z_ue_mm": 149.25,
+      "pixeles": 6,
+      "islas_8": [
+        {
+          "pixeles": 6,
+          "centro_ij": [
+            181.5,
+            115.0
+          ],
+          "minimo": [
+            181,
+            114
+          ],
+          "maximo": [
+            182,
+            116
+          ]
+        }
+      ]
+    }
+  ],
+  "muestras_centrales": [
+    {
+      "ijk": [
+        147,
+        144,
+        374
+      ],
+      "uh": -975,
+      "dentro": true
+    },
+    {
+      "ijk": [
+        150,
+        144,
+        374
+      ],
+      "uh": -965,
+      "dentro": true
+    },
+    {
+      "ijk": [
+        153,
+        144,
+        374
+      ],
+      "uh": -925,
+      "dentro": true
+    },
+    {
+      "ijk": [
+        147,
+        144,
+        372
+      ],
+      "uh": -967,
+      "dentro": true
+    },
+    {
+      "ijk": [
+        150,
+        144,
+        372
+      ],
+      "uh": -954,
+      "dentro": true
+    },
+    {
+      "ijk": [
+        153,
+        144,
+        372
+      ],
+      "uh": -924,
+      "dentro": true
+    },
+    {
+      "ijk": [
+        147,
+        144,
+        371
+      ],
+      "uh": -986,
+      "dentro": true
+    },
+    {
+      "ijk": [
+        150,
+        144,
+        371
+      ],
+      "uh": -727,
+      "dentro": true
+    },
+    {
+      "ijk": [
+        153,
+        144,
+        371
+      ],
+      "uh": -883,
+      "dentro": true
+    },
+    {
+      "ijk": [
+        147,
+        144,
+        370
+      ],
+      "uh": -1012,
+      "dentro": true
+    },
+    {
+      "ijk": [
+        150,
+        144,
+        370
+      ],
+      "uh": -306,
+      "dentro": false
+    },
+    {
+      "ijk": [
+        153,
+        144,
+        370
+      ],
+      "uh": -922,
+      "dentro": true
+    },
+    {
+      "ijk": [
+        147,
+        144,
+        369
+      ],
+      "uh": -950,
+      "dentro": true
+    },
+    {
+      "ijk": [
+        150,
+        144,
+        369
+      ],
+      "uh": -212,
+      "dentro": false
+    },
+    {
+      "ijk": [
+        153,
+        144,
+        369
+      ],
+      "uh": -952,
+      "dentro": true
+    }
+  ]
+}

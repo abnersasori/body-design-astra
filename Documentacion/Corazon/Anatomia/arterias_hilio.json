@@ -1,0 +1,771 @@
+{
+ "fuente": {
+  "arteria.glb": "d681d8361bfd7e3755d896312e2fe269bee4c1f4011f993b191f2f05192c6b0e"
+ },
+ "sha256": "ea2f88e310e5ebedcf798863273ffae743ef7c458ee9f7004ff553f52a1b0589",
+ "mallas": 95,
+ "vertices": 5183,
+ "caras": 9986,
+ "piezas": [
+  {
+   "pieza": 1140,
+   "nombre": "Left posterior basal segmental artery",
+   "vertices": 172,
+   "caras": 340,
+   "omitidas": 0,
+   "error_um": 7.453
+  },
+  {
+   "pieza": 1141,
+   "nombre": "Left lateral basal segmental artery",
+   "vertices": 33,
+   "caras": 62,
+   "omitidas": 0,
+   "error_um": 7.12
+  },
+  {
+   "pieza": 1142,
+   "nombre": "Left anterior basal segmental artery",
+   "vertices": 236,
+   "caras": 468,
+   "omitidas": 0,
+   "error_um": 7.961
+  },
+  {
+   "pieza": 1143,
+   "nombre": "Left medial basal segmental artery",
+   "vertices": 126,
+   "caras": 248,
+   "omitidas": 0,
+   "error_um": 7.349
+  },
+  {
+   "pieza": 1144,
+   "nombre": "Left medial basal segmental artery",
+   "vertices": 47,
+   "caras": 90,
+   "omitidas": 0,
+   "error_um": 7.334
+  },
+  {
+   "pieza": 1145,
+   "nombre": "Left anterior basal segmental artery",
+   "vertices": 32,
+   "caras": 60,
+   "omitidas": 0,
+   "error_um": 7.706
+  },
+  {
+   "pieza": 1146,
+   "nombre": "Left anterior basal segmental artery",
+   "vertices": 32,
+   "caras": 60,
+   "omitidas": 0,
+   "error_um": 6.416
+  },
+  {
+   "pieza": 1147,
+   "nombre": "Left superior segmental artery",
+   "vertices": 59,
+   "caras": 114,
+   "omitidas": 0,
+   "error_um": 8.019
+  },
+  {
+   "pieza": 1148,
+   "nombre": "Left superior segmental artery",
+   "vertices": 32,
+   "caras": 60,
+   "omitidas": 0,
+   "error_um": 6.704
+  },
+  {
+   "pieza": 1149,
+   "nombre": "Left superior segmental artery",
+   "vertices": 32,
+   "caras": 60,
+   "omitidas": 0,
+   "error_um": 8.247
+  },
+  {
+   "pieza": 1150,
+   "nombre": "Left superior segmental artery",
+   "vertices": 42,
+   "caras": 80,
+   "omitidas": 0,
+   "error_um": 7.63
+  },
+  {
+   "pieza": 1151,
+   "nombre": "Left posterior basal segmental artery",
+   "vertices": 32,
+   "caras": 60,
+   "omitidas": 0,
+   "error_um": 7.062
+  },
+  {
+   "pieza": 1152,
+   "nombre": "Left superior segmental artery",
+   "vertices": 32,
+   "caras": 60,
+   "omitidas": 0,
+   "error_um": 7.046
+  },
+  {
+   "pieza": 1153,
+   "nombre": "Left superior segmental artery",
+   "vertices": 42,
+   "caras": 80,
+   "omitidas": 0,
+   "error_um": 7.336
+  },
+  {
+   "pieza": 1154,
+   "nombre": "Left superior segmental artery",
+   "vertices": 32,
+   "caras": 60,
+   "omitidas": 0,
+   "error_um": 8.016
+  },
+  {
+   "pieza": 1155,
+   "nombre": "Inferior lingular artery",
+   "vertices": 208,
+   "caras": 412,
+   "omitidas": 0,
+   "error_um": 7.875
+  },
+  {
+   "pieza": 1156,
+   "nombre": "Inferior lingular artery",
+   "vertices": 49,
+   "caras": 94,
+   "omitidas": 0,
+   "error_um": 7.92
+  },
+  {
+   "pieza": 1157,
+   "nombre": "Superior lingular artery",
+   "vertices": 108,
+   "caras": 212,
+   "omitidas": 0,
+   "error_um": 7.232
+  },
+  {
+   "pieza": 1158,
+   "nombre": "Superior lingular artery",
+   "vertices": 32,
+   "caras": 60,
+   "omitidas": 0,
+   "error_um": 7.49
+  },
+  {
+   "pieza": 1159,
+   "nombre": "Superior lingular artery",
+   "vertices": 32,
+   "caras": 60,
+   "omitidas": 0,
+   "error_um": 7.218
+  },
+  {
+   "pieza": 1160,
+   "nombre": "Superior lingular artery",
+   "vertices": 32,
+   "caras": 60,
+   "omitidas": 0,
+   "error_um": 7.604
+  },
+  {
+   "pieza": 1161,
+   "nombre": "Left anterior segmental artery",
+   "vertices": 69,
+   "caras": 134,
+   "omitidas": 0,
+   "error_um": 7.607
+  },
+  {
+   "pieza": 1162,
+   "nombre": "Left posterior basal segmental artery",
+   "vertices": 62,
+   "caras": 120,
+   "omitidas": 0,
+   "error_um": 7.336
+  },
+  {
+   "pieza": 1163,
+   "nombre": "Left anterior segmental artery",
+   "vertices": 32,
+   "caras": 60,
+   "omitidas": 0,
+   "error_um": 6.908
+  },
+  {
+   "pieza": 1164,
+   "nombre": "Left anterior segmental artery",
+   "vertices": 32,
+   "caras": 60,
+   "omitidas": 0,
+   "error_um": 6.515
+  },
+  {
+   "pieza": 1165,
+   "nombre": "Left anterior segmental artery",
+   "vertices": 100,
+   "caras": 196,
+   "omitidas": 0,
+   "error_um": 8.482
+  },
+  {
+   "pieza": 1166,
+   "nombre": "Left anterior segmental artery",
+   "vertices": 32,
+   "caras": 60,
+   "omitidas": 0,
+   "error_um": 7.196
+  },
+  {
+   "pieza": 1167,
+   "nombre": "Left anterior segmental artery",
+   "vertices": 78,
+   "caras": 152,
+   "omitidas": 0,
+   "error_um": 7.551
+  },
+  {
+   "pieza": 1168,
+   "nombre": "Left anterior segmental artery",
+   "vertices": 32,
+   "caras": 60,
+   "omitidas": 0,
+   "error_um": 6.65
+  },
+  {
+   "pieza": 1169,
+   "nombre": "Left anterior segmental artery",
+   "vertices": 32,
+   "caras": 60,
+   "omitidas": 0,
+   "error_um": 7.734
+  },
+  {
+   "pieza": 1170,
+   "nombre": "Left posterior segmental artery",
+   "vertices": 33,
+   "caras": 62,
+   "omitidas": 0,
+   "error_um": 7.095
+  },
+  {
+   "pieza": 1171,
+   "nombre": "Left posterior segmental artery",
+   "vertices": 32,
+   "caras": 60,
+   "omitidas": 0,
+   "error_um": 7.67
+  },
+  {
+   "pieza": 1172,
+   "nombre": "Left posterior segmental artery",
+   "vertices": 32,
+   "caras": 60,
+   "omitidas": 0,
+   "error_um": 6.84
+  },
+  {
+   "pieza": 1173,
+   "nombre": "Left posterior basal segmental artery",
+   "vertices": 32,
+   "caras": 60,
+   "omitidas": 0,
+   "error_um": 7.445
+  },
+  {
+   "pieza": 1174,
+   "nombre": "Left apical segmental artery",
+   "vertices": 42,
+   "caras": 80,
+   "omitidas": 0,
+   "error_um": 7.359
+  },
+  {
+   "pieza": 1175,
+   "nombre": "Left apical segmental artery",
+   "vertices": 32,
+   "caras": 60,
+   "omitidas": 0,
+   "error_um": 7.153
+  },
+  {
+   "pieza": 1176,
+   "nombre": "Left apical segmental artery",
+   "vertices": 44,
+   "caras": 84,
+   "omitidas": 0,
+   "error_um": 6.682
+  },
+  {
+   "pieza": 1177,
+   "nombre": "Left apical segmental artery",
+   "vertices": 42,
+   "caras": 80,
+   "omitidas": 0,
+   "error_um": 7.851
+  },
+  {
+   "pieza": 1178,
+   "nombre": "Left posterior basal segmental artery",
+   "vertices": 56,
+   "caras": 108,
+   "omitidas": 0,
+   "error_um": 7.708
+  },
+  {
+   "pieza": 1179,
+   "nombre": "Left posterior basal segmental artery",
+   "vertices": 32,
+   "caras": 60,
+   "omitidas": 0,
+   "error_um": 7.307
+  },
+  {
+   "pieza": 1180,
+   "nombre": "Left lateral basal segmental artery",
+   "vertices": 169,
+   "caras": 334,
+   "omitidas": 0,
+   "error_um": 7.525
+  },
+  {
+   "pieza": 1181,
+   "nombre": "Left lateral basal segmental artery",
+   "vertices": 67,
+   "caras": 130,
+   "omitidas": 0,
+   "error_um": 7.513
+  },
+  {
+   "pieza": 1182,
+   "nombre": "Left lateral basal segmental artery",
+   "vertices": 32,
+   "caras": 60,
+   "omitidas": 0,
+   "error_um": 6.936
+  },
+  {
+   "pieza": 1184,
+   "nombre": "Apical part of right apical segmental artery",
+   "vertices": 37,
+   "caras": 70,
+   "omitidas": 0,
+   "error_um": 6.907
+  },
+  {
+   "pieza": 1185,
+   "nombre": "Apical part of right posterior segmental artery",
+   "vertices": 32,
+   "caras": 60,
+   "omitidas": 0,
+   "error_um": 6.88
+  },
+  {
+   "pieza": 1186,
+   "nombre": "Apical part of right posterior segmental artery",
+   "vertices": 32,
+   "caras": 60,
+   "omitidas": 0,
+   "error_um": 7.743
+  },
+  {
+   "pieza": 1187,
+   "nombre": "Posterior part of right posterior segmental artery",
+   "vertices": 73,
+   "caras": 142,
+   "omitidas": 0,
+   "error_um": 7.93
+  },
+  {
+   "pieza": 1188,
+   "nombre": "Posterior part of right posterior segmental artery",
+   "vertices": 32,
+   "caras": 60,
+   "omitidas": 0,
+   "error_um": 7.004
+  },
+  {
+   "pieza": 1189,
+   "nombre": "Posterior part of right posterior segmental artery",
+   "vertices": 32,
+   "caras": 60,
+   "omitidas": 0,
+   "error_um": 8.183
+  },
+  {
+   "pieza": 1190,
+   "nombre": "Right upper lobar artery",
+   "vertices": 49,
+   "caras": 94,
+   "omitidas": 0,
+   "error_um": 7.854
+  },
+  {
+   "pieza": 1191,
+   "nombre": "Posterior branch of right anterior segmental artery",
+   "vertices": 32,
+   "caras": 60,
+   "omitidas": 0,
+   "error_um": 7.355
+  },
+  {
+   "pieza": 1192,
+   "nombre": "Anterior branch of right anterior segmental artery",
+   "vertices": 32,
+   "caras": 60,
+   "omitidas": 0,
+   "error_um": 7.198
+  },
+  {
+   "pieza": 1193,
+   "nombre": "Anterior branch of right anterior segmental artery",
+   "vertices": 32,
+   "caras": 60,
+   "omitidas": 0,
+   "error_um": 7.255
+  },
+  {
+   "pieza": 1194,
+   "nombre": "Anterior branch of right anterior segmental artery",
+   "vertices": 32,
+   "caras": 60,
+   "omitidas": 0,
+   "error_um": 7.69
+  },
+  {
+   "pieza": 1195,
+   "nombre": "Anterior part of right apical segmental artery",
+   "vertices": 55,
+   "caras": 106,
+   "omitidas": 0,
+   "error_um": 7.445
+  },
+  {
+   "pieza": 1196,
+   "nombre": "Anterior branch of right anterior segmental artery",
+   "vertices": 32,
+   "caras": 60,
+   "omitidas": 0,
+   "error_um": 7.7
+  },
+  {
+   "pieza": 1197,
+   "nombre": "Posterior branch of right anterior segmental artery",
+   "vertices": 32,
+   "caras": 60,
+   "omitidas": 0,
+   "error_um": 7.844
+  },
+  {
+   "pieza": 1198,
+   "nombre": "Posterior branch of right anterior segmental artery",
+   "vertices": 43,
+   "caras": 82,
+   "omitidas": 0,
+   "error_um": 6.727
+  },
+  {
+   "pieza": 1199,
+   "nombre": "Anterior branch of lateral segmental artery",
+   "vertices": 49,
+   "caras": 94,
+   "omitidas": 0,
+   "error_um": 6.921
+  },
+  {
+   "pieza": 1200,
+   "nombre": "Posterior branch of lateral segmental artery",
+   "vertices": 32,
+   "caras": 60,
+   "omitidas": 0,
+   "error_um": 7.311
+  },
+  {
+   "pieza": 1201,
+   "nombre": "Posterior branch of lateral segmental artery",
+   "vertices": 36,
+   "caras": 68,
+   "omitidas": 0,
+   "error_um": 7.404
+  },
+  {
+   "pieza": 1202,
+   "nombre": "Anterior branch of lateral segmental artery",
+   "vertices": 42,
+   "caras": 80,
+   "omitidas": 0,
+   "error_um": 7.412
+  },
+  {
+   "pieza": 1203,
+   "nombre": "Superior branch of medial segmental artery",
+   "vertices": 38,
+   "caras": 72,
+   "omitidas": 0,
+   "error_um": 8.066
+  },
+  {
+   "pieza": 1204,
+   "nombre": "Inferior branch of medial segmental artery",
+   "vertices": 32,
+   "caras": 60,
+   "omitidas": 0,
+   "error_um": 6.707
+  },
+  {
+   "pieza": 1205,
+   "nombre": "Inferior branch of medial segmental artery",
+   "vertices": 32,
+   "caras": 60,
+   "omitidas": 0,
+   "error_um": 7.014
+  },
+  {
+   "pieza": 1206,
+   "nombre": "Anterior part of right apical segmental artery",
+   "vertices": 135,
+   "caras": 266,
+   "omitidas": 0,
+   "error_um": 7.413
+  },
+  {
+   "pieza": 1207,
+   "nombre": "Superior branch of medial segmental artery",
+   "vertices": 61,
+   "caras": 118,
+   "omitidas": 0,
+   "error_um": 7.242
+  },
+  {
+   "pieza": 1208,
+   "nombre": "Lateral branch of right superior segmental artery",
+   "vertices": 63,
+   "caras": 122,
+   "omitidas": 0,
+   "error_um": 7.558
+  },
+  {
+   "pieza": 1209,
+   "nombre": "Lateral branch of right superior segmental artery",
+   "vertices": 32,
+   "caras": 60,
+   "omitidas": 0,
+   "error_um": 8.053
+  },
+  {
+   "pieza": 1210,
+   "nombre": "Lateral branch of right superior segmental artery",
+   "vertices": 30,
+   "caras": 56,
+   "omitidas": 0,
+   "error_um": 7.835
+  },
+  {
+   "pieza": 1211,
+   "nombre": "Medial branch of right superior segmental artery",
+   "vertices": 32,
+   "caras": 60,
+   "omitidas": 0,
+   "error_um": 6.631
+  },
+  {
+   "pieza": 1212,
+   "nombre": "Medial branch of right superior segmental artery",
+   "vertices": 61,
+   "caras": 118,
+   "omitidas": 0,
+   "error_um": 7.653
+  },
+  {
+   "pieza": 1213,
+   "nombre": "Medial branch of right superior segmental artery",
+   "vertices": 32,
+   "caras": 60,
+   "omitidas": 0,
+   "error_um": 6.696
+  },
+  {
+   "pieza": 1214,
+   "nombre": "Superior branch of right superior segmental artery",
+   "vertices": 32,
+   "caras": 60,
+   "omitidas": 0,
+   "error_um": 7.449
+  },
+  {
+   "pieza": 1215,
+   "nombre": "Superior branch of right superior segmental artery",
+   "vertices": 32,
+   "caras": 60,
+   "omitidas": 0,
+   "error_um": 6.512
+  },
+  {
+   "pieza": 1216,
+   "nombre": "Superior branch of right superior segmental artery",
+   "vertices": 85,
+   "caras": 166,
+   "omitidas": 0,
+   "error_um": 8.411
+  },
+  {
+   "pieza": 1217,
+   "nombre": "Anterior part of right apical segmental artery",
+   "vertices": 45,
+   "caras": 86,
+   "omitidas": 0,
+   "error_um": 7.121
+  },
+  {
+   "pieza": 1218,
+   "nombre": "Lateral branch of right anterior basal segmental artery",
+   "vertices": 42,
+   "caras": 80,
+   "omitidas": 0,
+   "error_um": 7.184
+  },
+  {
+   "pieza": 1219,
+   "nombre": "Basal branch of right anterior basal segmental artery",
+   "vertices": 32,
+   "caras": 60,
+   "omitidas": 0,
+   "error_um": 7.52
+  },
+  {
+   "pieza": 1220,
+   "nombre": "Basal branch of right anterior basal segmental artery",
+   "vertices": 32,
+   "caras": 60,
+   "omitidas": 0,
+   "error_um": 7.23
+  },
+  {
+   "pieza": 1221,
+   "nombre": "Lateral branch of right lateral basal segmental artery",
+   "vertices": 32,
+   "caras": 60,
+   "omitidas": 0,
+   "error_um": 6.669
+  },
+  {
+   "pieza": 1222,
+   "nombre": "Lateral branch of right lateral basal segmental artery",
+   "vertices": 42,
+   "caras": 80,
+   "omitidas": 0,
+   "error_um": 7.028
+  },
+  {
+   "pieza": 1223,
+   "nombre": "Lateral branch of right lateral basal segmental artery",
+   "vertices": 144,
+   "caras": 284,
+   "omitidas": 0,
+   "error_um": 7.884
+  },
+  {
+   "pieza": 1224,
+   "nombre": "Lateral branch of right lateral basal segmental artery",
+   "vertices": 32,
+   "caras": 60,
+   "omitidas": 0,
+   "error_um": 6.926
+  },
+  {
+   "pieza": 1225,
+   "nombre": "Mediobasal branch of right posterior basal segmental artery",
+   "vertices": 80,
+   "caras": 156,
+   "omitidas": 0,
+   "error_um": 7.6
+  },
+  {
+   "pieza": 1226,
+   "nombre": "Accessory subsuperior branch of right posterior basal segmental artery",
+   "vertices": 32,
+   "caras": 60,
+   "omitidas": 0,
+   "error_um": 7.765
+  },
+  {
+   "pieza": 1227,
+   "nombre": "Accessory subsuperior branch of right posterior basal segmental artery",
+   "vertices": 36,
+   "caras": 68,
+   "omitidas": 0,
+   "error_um": 8.14
+  },
+  {
+   "pieza": 1228,
+   "nombre": "Anterior part of right apical segmental artery",
+   "vertices": 39,
+   "caras": 74,
+   "omitidas": 0,
+   "error_um": 6.74
+  },
+  {
+   "pieza": 1229,
+   "nombre": "Mediobasal branch of right posterior basal segmental artery",
+   "vertices": 37,
+   "caras": 70,
+   "omitidas": 0,
+   "error_um": 7.62
+  },
+  {
+   "pieza": 1230,
+   "nombre": "Laterobasal branch of right posterior basal segmental artery",
+   "vertices": 149,
+   "caras": 294,
+   "omitidas": 0,
+   "error_um": 7.849
+  },
+  {
+   "pieza": 1231,
+   "nombre": "Laterobasal branch of right posterior basal segmental artery",
+   "vertices": 64,
+   "caras": 124,
+   "omitidas": 0,
+   "error_um": 8.148
+  },
+  {
+   "pieza": 1232,
+   "nombre": "Apical part of right apical segmental artery",
+   "vertices": 32,
+   "caras": 60,
+   "omitidas": 0,
+   "error_um": 7.079
+  },
+  {
+   "pieza": 1233,
+   "nombre": "Apical part of right apical segmental artery",
+   "vertices": 186,
+   "caras": 368,
+   "omitidas": 0,
+   "error_um": 7.582
+  },
+  {
+   "pieza": 1234,
+   "nombre": "Apical part of right apical segmental artery",
+   "vertices": 47,
+   "caras": 90,
+   "omitidas": 0,
+   "error_um": 6.466
+  },
+  {
+   "pieza": 1235,
+   "nombre": "Apical part of right posterior segmental artery",
+   "vertices": 91,
+   "caras": 178,
+   "omitidas": 0,
+   "error_um": 7.439
+  }
+ ]
+}

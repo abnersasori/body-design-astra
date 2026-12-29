@@ -1,0 +1,69 @@
+{
+ "titulo": "Reconstrucción ilustrativa de parénquima pulmonar humano de control",
+ "origen": "Salditt, Frohn y colaboradores (2020), Zenodo, CC BY 4.0",
+ "derechos": "https://creativecommons.org/licenses/by/4.0/",
+ "fuente": "https://zenodo.org/records/3892637",
+ "estudio": "https://elifesciences.org/articles/60408",
+ "objeto": "CTR_healthyLung.tar / CTR2_biopsy_type=single_size=1824x1791x1102.raw",
+ "resolucion_fuente": [
+  1824,
+  1791,
+  1102
+ ],
+ "intervalos_cero_inclusivo_exclusivo_XYZ": [
+  [
+   564,
+   1396
+  ],
+  [
+   344,
+   1176
+  ],
+  [
+   430,
+   686
+  ]
+ ],
+ "unidad": "µm",
+ "paso_fuente": 0.65,
+ "paso_superficie": 2.6,
+ "extension": [
+  540.8,
+  540.8,
+  166.4
+ ],
+ "matriz": [
+  208,
+  208,
+  64
+ ],
+ "tamanos_de_senal": [
+  416,
+  416,
+  64
+ ],
+ "ventana_de_visualizacion": "S = -1000 por la señal RAW. Gris = saturar(redondear((S - 2,19) por 212), 0, 255).",
+ "metodo": "Promedio local de 4 x 4 x 4 vóxeles. Gauss sigma 0,71, umbral de 2,704 en S, componentes >= 64 sitios, relleno de huecos internos. Gauss sigma 0,83 e isosuperficie 0,5. Decimación por error cuadrático. Modelo abierto en los bordes del recorte.",
+ "cortes": "Para la visualización se promedian los dos planos centrales de cada grupo de cuatro en bloques de dos por dos. La máscara y la superficie proceden de la cuadrícula 3D.",
+ "sensibilidad_fraccion_retendida": [
+  {
+   "nivel": 2.684,
+   "fraccion": 0.3593259
+  },
+  {
+   "nivel": 2.704,
+   "fraccion": 0.325602
+  },
+  {
+   "nivel": 2.724,
+   "fraccion": 0.2934068
+  }
+ ],
+ "caras_originales": 1570901,
+ "caras_finales": 121954,
+ "vertices": 58432,
+ "bytes": 16944060,
+ "sha256_bloques_fuente_recortados": "348afd1d5bb76856f69f1dfff844f69a7c87a89075da676345b3f8156d4c5fa8",
+ "sha256_binario": "60ea85b4b1062c2816447c7553ff363ca76e676ef814dafe1b90516cbd464c1f",
+ "limites": "Sección hidratada y fijada fuera del cuerpo. La malla depende del contraste y del umbral, no es una máscara histológica experta. El sombreado y la dirección de vista son ilustrativos. Sin medición de función, tamaño alveolar ni recuentos celulares."
+}

@@ -1,0 +1,864 @@
+﻿Código,Tema,Número,Segundo local,Lectura
+taller_aire,Leer una respiración,1,1.24998,"Esta es una respiración registrada en una persona sana. Vamos a leerla dos veces. Primero sin carga. Después, con un dispositivo que dificulta la salida del aire."
+taller_aire,Leer una respiración,2,14.5561,"Arriba está la presión medida en la vía aérea. Abajo, el flujo en la boca. Hacia la derecha avanza el tiempo, en segundos."
+taller_aire,Leer una respiración,3,25.80168,"Mirá la línea vertical. Cada centésima de segundo, los dos sensores nos dan una pareja de números. La gráfica de la derecha reúne esas parejas."
+taller_aire,Leer una respiración,4,37.59333,"A los tres cuartos de segundo, el flujo es de aproximadamente un litro por segundo. Acá lo anotamos con signo positivo porque el aire entra."
+taller_aire,Leer una respiración,5,48.45587,Ahora nos movemos hasta un segundo y ochenta y cinco centésimas. El flujo cambió de signo. El aire está saliendo.
+taller_aire,Leer una respiración,6,57.71442,Pasemos a la otra medición. Trescientos mililitros indica un volumen del dispositivo externo. El número no describe el tamaño del pulmón.
+taller_aire,Leer una respiración,7,68.40431,La curva naranja nos recuerda la primera prueba. La azul es la nueva. Fijate cómo sube la presión durante la salida de aire.
+taller_aire,Leer una respiración,8,78.86395,Avancemos un poco. La presión supera los veintidós centímetros de agua y el flujo de salida ya es menor en magnitud.
+taller_aire,Leer una respiración,9,87.46553,"El dispositivo modificó el registro. Un cambio así permite estudiar la mecánica, pero estas curvas por sí solas no diagnostican una enfermedad."
+taller_aire,Leer una respiración,10,99.26367,Para explicar el mecanismo pasamos a un modelo. Pensá en dos regiones elásticas que comparten la entrada de aire.
+taller_aire,Leer una respiración,11,108.1941,"Con el mismo calibre y la misma elasticidad, las dos curvas coinciden. El volumen corriente es lo que cambia el volumen total en una respiración."
+taller_aire,Leer una respiración,12,119.56082,Acá da unos quinientos dos mililitros. Estrechemos solamente la rama naranja. El radio de esa vía queda en un cincuenta y cinco por ciento del inicial.
+taller_aire,Leer una respiración,13,130.82367,"El aire encuentra más resistencia. En este modelo de tubos, la resistencia depende de la cuarta potencia del radio en el denominador. Una reducción pequeña del radio puede tener un efecto grande."
+taller_aire,Leer una respiración,14,144.7098,Ahora entran y salen unos trescientos sesenta y un mililitros por ciclo. La curva inferior naranja llega al máximo más tarde que la verde.
+taller_aire,Leer una respiración,15,154.67469,Probemos otra causa. Restauramos el calibre y hacemos que la segunda región se deje expandir menos al aplicar presión.
+taller_aire,Leer una respiración,16,164.2288,"Eso es una menor distensibilidad. Otra vez baja el volumen, pero cambiaron la separación y el momento de los máximos. Dos causas distintas pueden parecerse si solo leemos un número."
+taller_aire,Leer una respiración,17,178.11365,Los datos de la persona están en Señal experimental. Los dos tubos son una simulación para razonar sobre el flujo. Podés volver a medir y probar un cambio a la vez.
+taller_arbol,La carina en dos cortes,1,1.24998,¿Cómo sabés dónde termina la tráquea y empiezan los dos bronquios? Vamos a buscar esa división en una tomografía real y a reconstruir el camino del aire.
+taller_arbol,La carina en dos cortes,2,12.49796,A la derecha está un corte horizontal. Lo miramos desde los pies hacia la cabeza. Por eso la derecha de la persona aparece a tu izquierda.
+taller_arbol,La carina en dos cortes,3,23.69728,Buscá en el centro el hueco oscuro de la tráquea. Se llama luz. El aire deja pasar gran parte de los rayos equis y por eso se ve oscuro con esta escala de grises.
+taller_arbol,La carina en dos cortes,4,35.60921,"Encendamos el color. El programa seleccionó una región de aire conectada. Al juntar sus contornos en muchos cortes, aparece a la izquierda la superficie del espacio interior."
+taller_arbol,La carina en dos cortes,5,49.02594,"El color representa la selección. No mide el flujo. Para saber cuánto aire entra en cada segundo necesitamos otro instrumento, como el que usamos al leer una respiración."
+taller_arbol,La carina en dos cortes,6,62.18213,Bajemos por la tráquea. La línea horizontal del modelo y el número de corte avanzan juntos. Aquí contamos desde cero y los índices disminuyen al bajar.
+taller_arbol,La carina en dos cortes,7,74.75442,"Las guías de los bronquios se separan ya dentro de un espacio común. Para ubicar la carina, buscamos la cresta que divide las dos aberturas."
+taller_arbol,La carina en dos cortes,8,85.06345,En el corte trescientos setenta y uno mirá la cruz. La escala de Hounsfield expresa cuánto se atenúan los rayos equis en comparación con el agua.
+taller_arbol,La carina en dos cortes,9,95.2283,"El agua está cerca de cero. El aire, cerca de menos mil. El punto en el centro de la cruz marca menos setecientas veintisiete unidades. Sigue dentro del color."
+taller_arbol,La carina en dos cortes,10,108.12063,"Bajemos un solo corte. Es un milímetro y medio. En el mismo lugar del plano, la lectura pasa a menos trescientas seis. Fijate cómo aparece un puente más claro."
+taller_arbol,La carina en dos cortes,11,122.14966,"A un lado tenemos menos novecientas veintidós unidades. Al otro, menos mil doce. El aire sigue presente a ambos lados del puente."
+taller_arbol,La carina en dos cortes,12,132.81206,"Mirá otra vez sin color. Al comparar los dos cortes vemos cómo una abertura central se separa en dos. Si ves otra mancha oscura cerca, seguí su continuidad en varios cortes."
+taller_arbol,La carina en dos cortes,13,146.82304,Una celda de la imagen puede contener aire y tejido a la vez. El valor intermedio depende también del tamaño de esa celda. La frontera dibujada tiene cierta incertidumbre.
+taller_arbol,La carina en dos cortes,14,159.93823,Sigamos el bronquio derecho. Sale una rama hacia el lóbulo superior. El trayecto que sigue más abajo se conoce como bronquio intermedio.
+taller_arbol,La carina en dos cortes,15,171.84068,"Por ahí se llega a los lóbulos medio e inferior. Los colores ayudan a orientarse. Cada punto se ha asociado a una guía cercana, y la reconstrucción llega sólo a las primeras ramas."
+taller_arbol,La carina en dos cortes,16,186.06463,En el pulmón izquierdo seguí el bronquio principal. Localizá una rama hacia el lóbulo superior y otra hacia el inferior. Girá la reconstrucción para ver su profundidad.
+taller_arbol,La carina en dos cortes,17,199.75469,"¿Qué pasaría si aceptáramos más tonos de gris? Veamos cuatro resultados calculados sobre este mismo estudio, sin cambiar el cuerpo ni el lugar de partida."
+taller_arbol,La carina en dos cortes,18,211.49361,"Con un límite de menos setecientas unidades, la región seleccionada contiene catorce mil ciento setenta celdas de volumen. A esas celdas las llamamos vóxeles."
+taller_arbol,La carina en dos cortes,19,224.02068,Probemos con menos seiscientas sesenta y ocho. Obtenemos catorce mil quinientos sesenta y seis vóxeles. Ahora cambiemos el límite una sola unidad.
+taller_arbol,La carina en dos cortes,20,236.26222,"Con menos seiscientas sesenta y siete, el recuento supera los doscientos ochenta y siete mil. La selección encontró un paso hacia otras zonas de pulmón aireado y llegó al borde del recorte."
+taller_arbol,La carina en dos cortes,21,250.33166,El pulmón sigue igual. Cambió la regla con la que lo separamos del fondo. Por eso volvemos a los cortes originales para revisar cualquier reconstrucción.
+taller_arbol,La carina en dos cortes,22,261.75043,"Ahora podés mover la cruz, encender y apagar el color y regresar al trayecto del aire. Para practicar, encontrá de nuevo la carina sin usar las líneas de guía."
+taller_formas,Dos modelos del lóbulo,1,1.24998,"Si dos modelos del mismo lóbulo tienen formas diferentes, ¿cómo averiguamos cuánto se debe al tamaño? Empecemos por identificar la pieza."
+taller_formas,Dos modelos del lóbulo,2,12.09982,Este es el lóbulo superior del pulmón derecho. En naranja ves el modelo del atlas. Al girarlo descubrimos una superficie que antes quedaba oculta.
+taller_formas,Dos modelos del lóbulo,3,23.86381,En verde aparece el lóbulo reconstruido a partir de una tomografía individual. En cada corte hay una región marcada. El conjunto de esas regiones se llama máscara.
+taller_formas,Dos modelos del lóbulo,4,36.79252,"La máscara está hecha de pequeños bloques de volumen, los vóxeles. Sumando sus volúmenes obtenemos algo más de un litro, unos mil cincuenta y dos mililitros."
+taller_formas,Dos modelos del lóbulo,5,49.66476,"Para mostrar el lóbulo en tres dimensiones, el programa une triángulos sobre esa frontera. Se forma una malla. Al cerrarla, podemos calcular cuánto espacio encierra."
+taller_formas,Dos modelos del lóbulo,6,62.85066,"Los volúmenes de la malla verde y de su máscara difieren en menos de un mililitro. Si solo miráramos el total, podríamos pasar por alto una protuberancia en un lado y un hueco en otro."
+taller_formas,Dos modelos del lóbulo,7,77.03279,"Para comprobar la coincidencia local, imaginá que volvemos a llenar la malla con vóxeles. La medida llamada Dice indica cuánto coinciden las dos selecciones."
+taller_formas,Dos modelos del lóbulo,8,89.61501,"Podés pensarlo como un conteo. Si las dos selecciones tienen cien vóxeles cada una y noventa son comunes, la coincidencia vale cero coma nueve."
+taller_formas,Dos modelos del lóbulo,9,101.51351,Un valor de uno significa que coinciden por completo. Aquí se acerca a uno. Eso nos habla de la fidelidad de la malla respecto a su máscara. La delimitación original todavía requiere revisión.
+taller_formas,Dos modelos del lóbulo,10,116.6585,Ahora volvemos a la pregunta inicial. Al superponer los dos lóbulos hacemos coincidir los centros de sus superficies y mantenemos la orientación de ambos.
+taller_formas,Dos modelos del lóbulo,11,128.01741,"Mirá la zona verde que sobresale por debajo del naranja. En la tabla, el lóbulo genérico tiene solo unos quinientos sesenta y siete mililitros."
+taller_formas,Dos modelos del lóbulo,12,138.95465,"Para medir la separación, partimos de muchos puntos del atlas. Desde cada uno buscamos el triángulo más cercano en la otra superficie. Después repetimos el viaje en sentido inverso."
+taller_formas,Dos modelos del lóbulo,13,153.78585,"Primero calculamos una media por dirección. Al promediarlas, la separación es de nueve coma setenta y seis milímetros. En algunos lugares la diferencia es mayor."
+taller_formas,Dos modelos del lóbulo,14,167.14168,"Probemos una sola modificación. Agrandamos el atlas por igual en altura, ancho y profundidad hasta que encierre tanto volumen como la malla verde."
+taller_formas,Dos modelos del lóbulo,15,179.02608,La separación media baja a cinco coma cuarenta y seis milímetros. Aún quedan diferencias de forma y orientación. Observá cómo se cruzan los bordes al girar.
+taller_formas,Dos modelos del lóbulo,16,191.39814,"Para entender qué cambió, recuperemos el tamaño inicial y hagamos un corte. El disco azul pasa por el centro de cada superficie. A la derecha se dibuja la intersección con cada malla."
+taller_formas,Dos modelos del lóbulo,17,206.56376,Mirá la letra de la izquierda. Corresponde a la derecha anatómica. Es como si miraras desde los pies hacia la cabeza. Arriba está la parte anterior.
+taller_formas,Dos modelos del lóbulo,18,219.27256,"En este plano, el interior del trazo naranja ocupa seis mil novecientos cincuenta y seis milímetros cuadrados. El verde ocupa diez mil doscientos veintidós."
+taller_formas,Dos modelos del lóbulo,19,231.36531,"Igualemos otra vez los volúmenes. El área naranja sube a diez mil quinientos milímetros cuadrados. Fijate que ahora es mayor que el área verde, aunque ambos volúmenes sean iguales."
+taller_formas,Dos modelos del lóbulo,20,246.81959,"Subamos el plano dos pasos. Diez coma dos milímetros por encima del centro, las áreas se acercan mucho. Seguí el contorno. Aun así, los bordes se separan en varios lugares."
+taller_formas,Dos modelos del lóbulo,21,261.20785,Recorré el lóbulo de arriba abajo. La silueta cambia porque el plano atraviesa regiones distintas. Cada trazo proviene de cortar la superficie digital a una altura elegida.
+taller_formas,Dos modelos del lóbulo,22,275.56966,"Para ver los tonos grises que registró el equipo, podés abrir los cortes de la misma tomografía. El plano azul usa el centro de cada forma como referencia."
+taller_formas,Dos modelos del lóbulo,23,287.39107,Un estudio midió los lóbulos de sesenta y cinco adultos al tomar y soltar aire. Aquí desconocemos la fase respiratoria del atlas. Tampoco sabemos si las formas son de la misma persona.
+taller_formas,Dos modelos del lóbulo,24,301.63692,"Veamos si igualar volúmenes siempre acerca las superficies. Elegimos el riñón izquierdo. Antes del ajuste, la distancia media es de cuatro coma sesenta y un milímetros."
+taller_formas,Dos modelos del lóbulo,25,315.48476,"Después del ajuste, la media sube a cuatro coma setenta y siete. El cambio es pequeño y va en la dirección contraria. Tampoco podemos deducir de esta medida cuánto filtra un riñón."
+taller_formas,Dos modelos del lóbulo,26,330.97175,"Algunas comparaciones se excluyen. La máscara del glúteo mayor derecho llega al borde del estudio. Como puede faltar parte del músculo, comparar el volumen con el del atlas sería engañoso."
+taller_formas,Dos modelos del lóbulo,27,345.32136,"Ahora te toca a vos. Elegí otro lóbulo, mirá sus dos volúmenes y anticipá qué pasará con la distancia media. Después mové el plano y buscá dos contornos de área parecida y forma distinta."
+taller_cardio,Medir un ventrículo,1,1.24998,Este es un corazón humano visto en resonancia. Los dos cuadros muestran el mismo nivel del ventrículo izquierdo en momentos distintos.
+taller_cardio,Medir un ventrículo,2,11.15751,Estamos mirando un corte transversal. Buscá el anillo de músculo oscuro alrededor de la sangre más clara. Ocultemos los contornos para reconocerlo.
+taller_cardio,Medir un ventrículo,3,22.35714,"A la izquierda, la cavidad está llena al final de la diástole. A la derecha, es más pequeña después de expulsar sangre, al final de la sístole."
+taller_cardio,Medir un ventrículo,4,34.05542,Una persona revisó los contornos. La línea interior separa la región que se cuenta como cavidad. Fijate en las pequeñas prominencias que quedan dentro.
+taller_cardio,Medir un ventrículo,5,45.50231,El estudio incluyó los músculos papilares en el volumen de la cavidad. Al comparar dos mediciones importa usar el mismo criterio.
+taller_cardio,Medir un ventrículo,6,54.6678,Agreguemos el contorno exterior. La pared del ventrículo queda entre los dos bordes. Lo que queremos medir ahora es el espacio de dentro.
+taller_cardio,Medir un ventrículo,7,64.28857,Cada píxel tiene un tamaño conocido. Contando los que quedan dentro del borde y multiplicando por el área de un píxel se obtiene el área de la cavidad.
+taller_cardio,Medir un ventrículo,8,75.18553,"En el corte once, la cavidad en diástole mide casi veinticuatro centímetros cuadrados. ¿Cómo pasamos de una superficie a un volumen?"
+taller_cardio,Medir un ventrículo,9,86.00417,"Entre los centros de dos cortes hay seis coma seis milímetros. En centímetros, son cero coma sesenta y seis. Multiplicamos el área por esa distancia."
+taller_cardio,Medir un ventrículo,10,96.91093,Ese nivel aporta unos quince coma ocho centímetros cúbicos. Es el mismo número en mililitros. Falta sumar los demás niveles.
+taller_cardio,Medir un ventrículo,11,107.21293,"Para eso sirve la pila. Mirá cómo quedan los contornos a distintas alturas. Al cambiar de nivel, las imágenes muestran otra sección del mismo corazón."
+taller_cardio,Medir un ventrículo,12,118.56485,Podemos girar esa pila para ver su profundidad. Sumamos por separado los aportes de diástole y de sístole.
+taller_cardio,Medir un ventrículo,13,127.22345,Empezamos con ciento treinta y cuatro coma tres mililitros y terminamos con cincuenta y tres coma cinco. La diferencia es ochenta coma ocho mililitros.
+taller_cardio,Medir un ventrículo,14,138.31596,Dividimos esa diferencia por el volumen inicial y multiplicamos por cien. Así obtenemos una fracción de eyección del sesenta coma dos por ciento.
+taller_cardio,Medir un ventrículo,15,149.43732,Veamos el movimiento. La resonancia ordena los datos en veinticinco fases con ayuda del electrocardiograma. Acá las reproducimos más despacio.
+taller_cardio,Medir un ventrículo,16,161.37837,Los dos contornos que medimos corresponden a los extremos seleccionados. El resto de la película ayuda a reconocer cómo se mueve la pared.
+taller_cardio,Medir un ventrículo,17,170.76435,"Este cálculo describe el cambio de volumen de la cavidad. Para saber cuánto flujo avanza por la aorta haría falta medir también el flujo, por ejemplo si hubiera una fuga en una válvula."
+taller_musculo,La regla del sarcómero,1,1.24998,"Si una fibra se acorta, ¿cómo podemos comprobarlo en una imagen? Vamos a leer dos filas de microscopía del tibial anterior de un ratón."
+taller_musculo,La regla del sarcómero,2,12.22798,Empecemos por la fila de arriba. La repetición de franjas claras se debe a la organización de los filamentos gruesos de miosina.
+taller_musculo,La regla del sarcómero,3,21.27361,El microscopio detecta luz de una frecuencia doble de la que utilizó para iluminar. Por eso esta técnica se llama generación de segundo armónico.
+taller_musculo,La regla del sarcómero,4,31.59229,El centro de cada banda clara sirve de referencia. Un sarcómero va de un disco zeta al siguiente. En esta figura estimamos el período que se repite entre centros de bandas vecinas.
+taller_musculo,La regla del sarcómero,5,44.7507,Marquemos un centro y después el que tiene al lado. El programa ajusta los puntos al brillo de la imagen y calcula la separación horizontal.
+taller_musculo,La regla del sarcómero,6,55.4624,"En una sola distancia, una marca un poco desplazada puede influir mucho. Por eso vamos a medir varios intervalos juntos."
+taller_musculo,La regla del sarcómero,7,65.66503,Restablecemos la regla larga. Hay once marcas. Contá los espacios entre ellas. ¿Cuántos intervalos tenemos?
+taller_musculo,La regla del sarcómero,8,76.17778,"Diez. En la fila en reposo, esos diez intervalos ocupan unos veintitrés micrómetros. Al dividir por diez estimamos dos coma tres micrómetros por intervalo."
+taller_musculo,La regla del sarcómero,9,87.61116,Abajo vemos una imagen tomada doscientos sesenta y un milisegundos después de iniciar la activación. La regla larga da unos veintidós micrómetros.
+taller_musculo,La regla del sarcómero,10,98.9366,"La diferencia del promedio es pequeña. Las separaciones individuales, en cambio, pueden ser bastante distintas unas de otras."
+taller_musculo,La regla del sarcómero,11,108.262,"El gráfico de la derecha resume esa variación. Cada punto compara la dispersión de las longitudes con su media, como porcentaje."
+taller_musculo,La regla del sarcómero,12,118.70875,Pasemos por algunas muestras posteriores. Las filas proceden de la misma región. Cada nueva imagen puede incluir sarcómeros distintos.
+taller_musculo,La regla del sarcómero,13,128.99302,"Ahora cambiemos la pregunta. Si colocamos el tobillo en otro ángulo, ¿cambia la separación de las bandas antes de activar el músculo?"
+taller_musculo,La regla del sarcómero,14,141.05429,"El músculo más largo está abajo. En las filas publicadas, el promedio pasó de dos coma tres a dos coma seis micrómetros."
+taller_musculo,La regla del sarcómero,15,150.65243,Abramos la figura del artículo. Los autores midieron toda la fila y corrigieron su inclinación. La regla de esta pantalla estima una distancia horizontal sobre la reproducción.
+taller_musculo,La regla del sarcómero,16,163.75669,"La imagen permite estudiar longitudes. Para saber qué fuerza produjo el músculo, el equipo usó también un sensor en el tendón."
+taller_renal,Leer el filtro renal,1,1.24998,"Para leer una muestra de riñón, empecemos por orientarnos. Cambiemos al microscopio de luz para ver un glomérulo."
+taller_renal,Leer el filtro renal,2,9.9961,"Un glomérulo reúne capilares que participan en la filtración de la sangre. Algunas células, llamadas podocitos, rodean la superficie de estos capilares."
+taller_renal,Leer el filtro renal,3,21.37424,En estos cortes se utilizó una marca para la proteína WT1. Las flechas del artículo ayudan a localizar núcleos marcados de podocitos.
+taller_renal,Leer el filtro renal,4,32.28027,"Compará los dos grupos. El de la derecha corresponde a glomeruloesclerosis focal y segmentaria, una lesión que afecta a parte de algunos glomérulos."
+taller_renal,Leer el filtro renal,5,43.0556,Las barras resumen los recuentos de los grupos estudiados. No podemos deducir cuántas células hay en todo el glomérulo mirando solo una sección.
+taller_renal,Leer el filtro renal,6,53.25288,"Para mirar las prolongaciones pequeñas, llamadas pedicelos, pasamos a la microscopía electrónica. Estas imágenes proceden de otras secciones."
+taller_renal,Leer el filtro renal,7,63.81778,Mirá primero la escala. La barra que antes representaba veinte micrómetros ahora representa dos. Un micrómetro es la milésima parte de un milímetro.
+taller_renal,Leer el filtro renal,8,75.06363,Veamos de dónde sale esa equivalencia. La barra de dos micrómetros abarca setenta y ocho píxeles en la figura publicada.
+taller_renal,Leer el filtro renal,9,84.51946,Marquemos un segmento de prueba en la imagen. Tiene la misma longitud que la barra. Es una referencia para aprender a usar la regla.
+taller_renal,Leer el filtro renal,10,94.78517,"Al ampliar se alejan las dos marcas en la pantalla, pero la distancia sigue siendo de dos micrómetros. El cambio de aumento no agranda la muestra."
+taller_renal,Leer el filtro renal,11,105.07447,"Ahora borremos las marcas. En el control de la izquierda se ven perfiles pequeños separados que apoyan sobre una banda continua, la membrana basal."
+taller_renal,Leer el filtro renal,12,115.73193,A la derecha aparecen tramos más anchos y menos separados. Para saber si ese patrón se repite hacen falta mediciones de más muestras.
+taller_renal,Leer el filtro renal,13,125.66825,Volvamos a los datos. El ancho medio de los pedicelos fue de cuatrocientos setenta y un nanómetros en el grupo de control.
+taller_renal,Leer el filtro renal,14,134.39288,"En el grupo con esta forma de esclerosis, la media llegó a dos mil quinientos tres nanómetros. La dispersión entre casos fue considerable."
+taller_renal,Leer el filtro renal,15,144.44354,"Seleccionemos otra enfermedad, llamada cambios mínimos. Estos cambios finos ayudan a entender por qué importa elegir la técnica capaz de resolverlos."
+taller_renal,Leer el filtro renal,16,155.8327,La forma de la barrera es una parte de la historia. Para comprobar si se pierden proteínas tenemos que medirlas en la orina. Para estimar cuánto se filtra necesitamos otra prueba.
+taller_estudio_p_virus,Lectura · Bronquitis aguda,1,1.24998,¿Se acortó la tos con un antibiótico?
+taller_estudio_p_virus,Lectura · Bronquitis aguda,2,4.94785,El equipo distribuyó al azar en tres grupos a 416 adultos con bronquitis aguda sin complicaciones y flema de color.
+taller_estudio_p_virus,Lectura · Bronquitis aguda,3,13.6624,Los 390 diarios de síntomas completados permitieron comparar la duración de la tos.
+taller_estudio_p_virus,Lectura · Bronquitis aguda,4,20.42517,Se comparó la mediana de días con tos frecuente después de la primera consulta.
+taller_estudio_p_virus,Lectura · Bronquitis aguda,5,26.42698,Unidad de medida. Días con tos frecuente.
+taller_estudio_p_virus,Lectura · Bronquitis aguda,6,30.77383,Amoxicilina y clavulanato. 11.
+taller_estudio_p_virus,Lectura · Bronquitis aguda,7,34.59887,Ibuprofeno. 9.
+taller_estudio_p_virus,Lectura · Bronquitis aguda,8,37.09991,Placebo. 11.
+taller_estudio_p_virus,Lectura · Bronquitis aguda,9,39.4102,"Mirá la mediana, el valor central al ordenar los tiempos de cada grupo. Fue igual con antibiótico y placebo."
+taller_estudio_p_virus,Lectura · Bronquitis aguda,10,47.84313,"Con ibuprofeno fue dos días menor, aunque la diferencia entre grupos pudo deberse al azar."
+taller_estudio_p_virus,Lectura · Bronquitis aguda,11,55.16485,¿De dónde salió la duración de la tos?
+taller_estudio_p_virus,Lectura · Bronquitis aguda,12,62.19361,Del diario de síntomas de cada participante.
+taller_estudio_p_virus,Lectura · Bronquitis aguda,13,66.07438,El diario permitió contar los días con tos frecuente.
+taller_estudio_p_virus,Lectura · Bronquitis aguda,14,70.22916,La duración de un síntoma aporta información distinta de la que daría una medición del movimiento de los cilios.
+taller_estudio_p_virus,Lectura · Bronquitis aguda,15,78.20082,"La selección se basó en síntomas, sin exigir la confirmación de un virus. En el grupo del antibiótico se observaron más efectos adversos."
+taller_molecula_p_bronquio,El receptor del bronquio,1,1.24998,"En un bronquio estrecho puede haber moco, hinchazón o músculo contraído. Si lo que cambia es el músculo, ¿cómo recibe una señal para relajarse?"
+taller_molecula_p_bronquio,El receptor del bronquio,2,13.22599,El receptor beta dos atraviesa la membrana de la célula. Hacia el interior se ve una parte de la proteína G que transmite la señal.
+taller_molecula_p_bronquio,El receptor del bronquio,3,23.88585,"La cinta sigue el recorrido de una cadena de aminoácidos. Las espirales son hélices. Para ver el sitio de unión, abrimos una ventana en la representación."
+taller_molecula_p_bronquio,El receptor del bronquio,4,36.40726,Sigamos el círculo hasta el interior de la proteína. Al acercarnos aparecen los átomos situados alrededor de la molécula.
+taller_molecula_p_bronquio,El receptor del bronquio,5,45.54549,"El salbutamol ocupa una cavidad entre las hélices del receptor. El modelo representa la forma R, una de las dos formas en espejo de esta molécula."
+taller_molecula_p_bronquio,El receptor del bronquio,6,57.23161,"Apaguemos el entorno un momento. En el salbutamol, los carbonos se ven dorados, los oxígenos rojos y el nitrógeno azul. Los colores son una clave de lectura."
+taller_molecula_p_bronquio,El receptor del bronquio,7,70.38122,Volvamos a encender el entorno. ¿Qué prueba tenemos de que la molécula ocupa esta posición? Primero distingamos el modelo del mapa que se usó para interpretarlo.
+taller_molecula_p_bronquio,El receptor del bronquio,8,81.84884,"Con un microscopio electrónico se obtuvieron imágenes de muchísimas copias del complejo, congeladas y vistas desde distintos ángulos."
+taller_molecula_p_bronquio,El receptor del bronquio,9,92.79442,Una computadora combinó esas vistas para reconstruir un mapa de potencial. Las líneas celestes siguen un mismo nivel de señal en cortes cercanos a la molécula.
+taller_molecula_p_bronquio,El receptor del bronquio,10,103.9122,Ahora superponemos el modelo. El recuento indica que dieciséis de los diecisiete centros de átomos representados alcanzan el nivel de referencia.
+taller_molecula_p_bronquio,El receptor del bronquio,11,115.01578,Subamos el nivel. Ahora contamos catorce. Sigue siendo el mismo modelo. Elegir otra altura de señal cambia la parte del mapa que estamos leyendo.
+taller_molecula_p_bronquio,El receptor del bronquio,12,127.57361,"En el músculo del bronquio, activar el receptor eleva un mensajero llamado AMP cíclico. El músculo puede relajarse y la vía aérea puede abrirse."
+taller_molecula_p_bronquio,El receptor del bronquio,13,140.09959,El estudio utilizó un receptor humano modificado. Esta imagen no mide cuánto mejora el paso de aire y no demuestra que toda tos se deba a un broncoespasmo.
+taller_molecula_p_bronquio,El receptor del bronquio,14,152.62422,"Para averiguar si cambió el flujo de aire, volvemos a la medición respiratoria. Y para saber si se redujo la tos, hace falta seguir la evolución de los síntomas."
+taller_estudio_p_bronquio,Lectura · El calibre y el flujo,1,1.24998,¿Cómo se sabe si disminuye la tos al séptimo día?
+taller_estudio_p_bronquio,Lectura · El calibre y el flujo,2,5.63719,Una revisión reunió tres estudios con 220 adultos con tos aguda o bronquitis aguda sin enfermedad pulmonar conocida.
+taller_estudio_p_bronquio,Lectura · El calibre y el flujo,3,14.40916,Compararon agonistas beta dos y grupos de control. En los controles seguía con tos el 71 %.
+taller_estudio_p_bronquio,Lectura · El calibre y el flujo,4,22.6229,Riesgo de seguir con tos a los siete días con agonistas beta dos frente al control.
+taller_estudio_p_bronquio,Lectura · El calibre y el flujo,5,28.73429,Cociente de riesgos con intervalo de confianza del 95 %.
+taller_estudio_p_bronquio,Lectura · El calibre y el flujo,6,34.66893,El punto representa el cociente de riesgos y la línea su intervalo de confianza. Un valor de uno indica el mismo riesgo.
+taller_estudio_p_bronquio,Lectura · El calibre y el flujo,7,43.81714,"El intervalo va de 0,63 a 1,18 y contiene el uno. El resultado es incierto."
+taller_estudio_p_bronquio,Lectura · El calibre y el flujo,8,53.658,"¿Basta el punto en 0,86 para saber si mejoró la tos?"
+taller_estudio_p_bronquio,Lectura · El calibre y el flujo,9,63.1268,"No, el intervalo también admite ausencia de diferencia."
+taller_estudio_p_bronquio,Lectura · El calibre y el flujo,10,68.10825,"El intervalo incluye valores compatibles con menos tos, con igual frecuencia y con más tos."
+taller_estudio_p_bronquio,Lectura · El calibre y el flujo,11,74.65388,La revisión calificó como baja la calidad de la evidencia para este resultado.
+taller_estudio_p_bronquio,Lectura · El calibre y el flujo,12,80.87229,Estas cifras corresponden a tos aguda.
+taller_estudio_p_bronquio,Lectura · El calibre y el flujo,13,84.08127,"La respuesta del flujo de aire en personas con broncoespasmo y asma es una pregunta diferente, que se puede estudiar con espirometría."
+taller_estudio_p_clinica,Lectura · Del sonido a la hipótesis,1,1.24998,¿Cuánta información aporta el color de la flema?
+taller_estudio_p_clinica,Lectura · Del sonido a la hipótesis,2,5.53283,Participaron 241 adultos y adolescentes de 16 a 82 años con tos aguda y sin enfermedad pulmonar crónica.
+taller_estudio_p_clinica,Lectura · Del sonido a la hipótesis,3,15.82345,"Se estudió el esputo, el moco que se expulsa al toser."
+taller_estudio_p_clinica,Lectura · Del sonido a la hipótesis,4,20.68259,El equipo comparó el color del esputo con los signos de infección bacteriana hallados en el laboratorio.
+taller_estudio_p_clinica,Lectura · Del sonido a la hipótesis,5,28.19832,La escala muestra el porcentaje de muestras de cada grupo.
+taller_estudio_p_clinica,Lectura · Del sonido a la hipótesis,6,32.76902,"Amarillas o verdes. 16,2 %."
+taller_estudio_p_clinica,Lectura · Del sonido a la hipótesis,7,37.05442,"Incoloras. 5,7 %."
+taller_estudio_p_clinica,Lectura · Del sonido a la hipótesis,8,40.85361,Fijate en las 136 muestras amarillas o verdes. Solo 22 cumplieron el criterio de infección bacteriana.
+taller_estudio_p_clinica,Lectura · Del sonido a la hipótesis,9,49.3063,También hubo 6 que lo cumplieron entre las 105 incoloras.
+taller_estudio_p_clinica,Lectura · Del sonido a la hipótesis,10,55.05986,¿Cuántas de las 136 muestras amarillas o verdes quedaron fuera del criterio bacteriano?
+taller_estudio_p_clinica,Lectura · Del sonido a la hipótesis,11,65.48798,114 muestras.
+taller_estudio_p_clinica,Lectura · Del sonido a la hipótesis,12,68.27796,"De las 136 muestras de color, 22 cumplieron el criterio y 114 quedaron fuera."
+taller_estudio_p_clinica,Lectura · Del sonido a la hipótesis,13,76.06853,El color orienta poco para decidir la causa de la tos de una persona concreta.
+taller_estudio_p_clinica,Lectura · Del sonido a la hipótesis,14,82.26848,El estudio observó una asociación entre color y resultados del laboratorio. La causa de la tos puede requerir otras pruebas.
+taller_estudio_p_clinica,Lectura · Del sonido a la hipótesis,15,90.89306,El beneficio de los antibióticos quedó fuera de esta comparación.
+taller_estudio_p_edema,Lectura · Líquido en el pulmón,1,1.24998,¿Cambió la mortalidad durante la primera semana?
+taller_estudio_p_edema,Lectura · Líquido en el pulmón,2,5.60141,Se asignaron al azar 1.069 pacientes con edema pulmonar agudo de origen cardíaco a oxígeno convencional o a una de dos formas de ventilación por
+taller_estudio_p_edema,Lectura · Líquido en el pulmón,3,16.03832,mascarilla. El análisis agrupó las dos formas de ventilación.
+taller_estudio_p_edema,Lectura · Líquido en el pulmón,4,21.47397,Se registraron las muertes por cualquier causa durante los primeros siete días.
+taller_estudio_p_edema,Lectura · Líquido en el pulmón,5,27.32259,La escala muestra el porcentaje de pacientes de cada grupo.
+taller_estudio_p_edema,Lectura · Líquido en el pulmón,6,31.9595,"Oxígeno convencional. 9,8 %."
+taller_estudio_p_edema,Lectura · Líquido en el pulmón,7,36.46213,"Ventilación no invasiva. 9,5 %."
+taller_estudio_p_edema,Lectura · Líquido en el pulmón,8,41.2342,"Fijate en el plazo de cada medición. A la hora, el ahogo había mejorado más con la ventilación."
+taller_estudio_p_edema,Lectura · Líquido en el pulmón,9,48.95946,"A los siete días, los 0,3 puntos porcentuales de diferencia en mortalidad pudieron deberse al azar."
+taller_estudio_p_edema,Lectura · Líquido en el pulmón,10,57.4005,¿Qué dato refleja cómo se sentía el paciente al cabo de una hora?
+taller_estudio_p_edema,Lectura · Líquido en el pulmón,11,67.29306,El cambio en la sensación de ahogo.
+taller_estudio_p_edema,Lectura · Líquido en el pulmón,12,70.50104,Cada paciente valoró cuánto le costaba respirar.
+taller_estudio_p_edema,Lectura · Líquido en el pulmón,13,74.11819,La comparación al cabo de una hora respondió a una pregunta diferente de la supervivencia al séptimo día.
+taller_estudio_p_edema,Lectura · Líquido en el pulmón,14,82.27583,El ensayo comparó formas de apoyo respiratorio en una urgencia de origen cardíaco.
+taller_estudio_p_edema,Lectura · Líquido en el pulmón,15,88.56993,Una diferencia pequeña y estadísticamente incierta tampoco garantiza que ambas opciones sean equivalentes.
+taller_mesa,Del corte a la mesa,1,1.24998,"Este es el lóbulo inferior del pulmón derecho de una tomografía. Lo vamos a estudiar sobre una tarjeta, en la misma ventana de Anatomy Astra."
+taller_mesa,Del corte a la mesa,2,12.69492,"Para comprender cómo se sostiene la imagen, ocultemos la pieza un momento. La mesa y la tarjeta se mueven en una demostración. La cámara del equipo está apagada."
+taller_mesa,Del corte a la mesa,3,26.31878,Mirá las cuatro esquinas del cuadrado negro. El dibujo interior permite reconocer el patrón y saber cuál de sus lados quedó arriba.
+taller_mesa,Del corte a la mesa,4,36.05578,"A partir de esas esquinas, la aplicación estima desde dónde vemos la hoja. Al dibujar de nuevo el órgano, lo orienta con respecto a la tarjeta."
+taller_mesa,Del corte a la mesa,5,46.97515,La forma procede de una región marcada en la tomografía. El tamaño sobre la hoja se puede cambiar. No indica el tamaño de tu propio pulmón.
+taller_mesa,Del corte a la mesa,6,57.9644,Ahora aparecen los otros lóbulos y la tráquea del mismo estudio. Fijate dónde queda la pieza seleccionada cuando giramos los pulmones.
+taller_mesa,Del corte a la mesa,7,68.08086,"Volvamos a la vista de frente y aislemos otra vez el lóbulo. Al inclinarlo, podemos estudiar un corte horizontal en su lugar de origen."
+taller_mesa,Del corte a la mesa,8,79.00481,Lo gris procede de la tomografía. El color turquesa señala los píxeles que la máscara atribuye al lóbulo. La máscara representa una decisión sobre dónde está el borde.
+taller_mesa,Del corte a la mesa,9,91.6044,Mirá el corte trescientos veintidós. En este plano la máscara tiene cuatro mil ciento treinta y seis píxeles. Cada uno mide un milímetro y medio de lado.
+taller_mesa,Del corte a la mesa,10,103.34286,"Para obtener el área de un píxel, multiplicamos lado por lado. Son dos coma veinticinco milímetros cuadrados. Multiplicamos por la cantidad de píxeles marcados."
+taller_mesa,Del corte a la mesa,11,115.73134,"El resultado es nueve mil trescientos seis milímetros cuadrados. Como en cada centímetro cuadrado caben cien milímetros cuadrados, el área es noventa y tres coma cero seis centímetros cuadrados."
+taller_mesa,Del corte a la mesa,12,129.31283,Al subir por el pulmón cambia el área. La curva de la izquierda muestra cómo varía de un corte a otro. La línea vertical señala nuestra posición.
+taller_mesa,Del corte a la mesa,13,141.47215,"En el corte trescientos cincuenta y seis quedan dos mil doscientos cuarenta y tres píxeles. Para pasar de un área a un volumen usamos una tercera medida, la separación entre cortes."
+taller_mesa,Del corte a la mesa,14,153.97351,En esta serie la separación también es de un milímetro y medio. Multiplicamos cada área por esa distancia y sumamos los pequeños volúmenes.
+taller_mesa,Del corte a la mesa,15,166.12707,"Con todas las secciones, el volumen marcado de este lóbulo es de unos mil ciento ochenta y tres mililitros. Incluye el espacio aéreo y los tejidos delimitados en el estudio."
+taller_mesa,Del corte a la mesa,16,179.22399,"Este valor depende del contorno y de la respiración durante la adquisición. El aire que una persona puede movilizar se estudia con pruebas funcionales, como la espirometría."
+taller_mesa,Del corte a la mesa,17,191.20789,"Para practicar, apagá la guía y arrastrá el órgano. Después, cambiá la altura del corte y pulsá Ir al corte en tomografía para comparar la misma sección en el visor."
+taller_mesa,Del corte a la mesa,18,205.31143,"Si querés mover una tarjeta real, imprimí el patrón y usá el botón de cámara. El modelo se alinea con el papel y sirve para estudiar una anatomía de referencia."
+taller_estudio_c_isquemia,Lectura · Obstrucción coronaria,1,1.24998,¿Qué se midió al comparar dos antiagregantes?
+taller_estudio_c_isquemia,Lectura · Obstrucción coronaria,2,5.1483,Participaron 18.624 pacientes hospitalizados por un síndrome coronario agudo.
+taller_estudio_c_isquemia,Lectura · Obstrucción coronaria,3,12.07084,Se asignó al azar uno de dos medicamentos que dificultan que las plaquetas se agrupen.
+taller_estudio_c_isquemia,Lectura · Obstrucción coronaria,4,18.26884,"Se registró si en doce meses ocurría una muerte vascular, un infarto o un accidente cerebrovascular."
+taller_estudio_c_isquemia,Lectura · Obstrucción coronaria,5,26.29025,La escala muestra el porcentaje estimado de pacientes con alguno de los tres eventos.
+taller_estudio_c_isquemia,Lectura · Obstrucción coronaria,6,32.4356,"Ticagrelor. 9,8 %."
+taller_estudio_c_isquemia,Lectura · Obstrucción coronaria,7,36.18503,"Clopidogrel. 11,7 %."
+taller_estudio_c_isquemia,Lectura · Obstrucción coronaria,8,40.03125,"Restá 9,8 a 11,7. La diferencia estimada fue de 1,9 puntos porcentuales a favor del ticagrelor."
+taller_estudio_c_isquemia,Lectura · Obstrucción coronaria,9,49.18844,El cálculo tuvo en cuenta el tiempo de seguimiento de cada persona hasta el primer evento.
+taller_estudio_c_isquemia,Lectura · Obstrucción coronaria,10,56.48893,"¿Qué representa el 9,8 % de la primera barra?"
+taller_estudio_c_isquemia,Lectura · Obstrucción coronaria,11,65.60268,El resultado conjunto de los tres tipos de eventos.
+taller_estudio_c_isquemia,Lectura · Obstrucción coronaria,12,69.82912,"El infarto, el accidente cerebrovascular y la muerte vascular contaban en la misma comparación."
+taller_estudio_c_isquemia,Lectura · Obstrucción coronaria,13,76.6888,Una angiografía muestra por dónde circula la sangre en un momento concreto.
+taller_estudio_c_isquemia,Lectura · Obstrucción coronaria,14,83.05147,También se estudió el sangrado. Con ticagrelor hubo más sangrados mayores ajenos a la cirugía de derivación coronaria.
+taller_estudio_c_isquemia,Lectura · Obstrucción coronaria,15,91.24177,El resultado conjunto no predice lo que le ocurrirá a una persona.
+taller_molecula_c_embolia,El sitio del apixabán,1,1.24998,"En la embolia pulmonar, un coágulo dificulta el paso de la sangre. Para entender cómo se limita su crecimiento vamos a seguir una reacción de la coagulación."
+taller_molecula_c_embolia,El sitio del apixabán,2,12.81664,El factor diez activado es una enzima que ayuda a producir trombina. Su parte más grande en esta vista contiene la zona donde ocurre la reacción.
+taller_molecula_c_embolia,El sitio del apixabán,3,23.94444,"Para ver la hendidura de esa proteína, pasemos desde la cadena completa en pantalla hasta el grupo de átomos más próximo al fármaco."
+taller_molecula_c_embolia,El sitio del apixabán,4,34.57705,El apixabán se aloja en una hendidura del sitio activo. Sus extremos ocupan dos espacios distintos de la superficie de la enzima.
+taller_molecula_c_embolia,El sitio del apixabán,5,44.7956,"Miremos el fármaco aislado. Al volver a mostrar su entorno, los dos extremos quedan rodeados por grupos distintos de la proteína."
+taller_molecula_c_embolia,El sitio del apixabán,6,55.02109,En este caso se hizo crecer un cristal. Los rayos equis se dispersaron al atravesarlo y produjeron un patrón de manchas en un detector.
+taller_molecula_c_embolia,El sitio del apixabán,7,65.36449,Del patrón y de una estimación de las fases de las ondas se obtuvo un mapa de densidad electrónica. La estructura ajustada también interviene en el mapa que estamos leyendo.
+taller_molecula_c_embolia,El sitio del apixabán,8,78.29442,"A una desviación estándar por encima de la media, veintiocho de los treinta y cuatro centros del apixabán alcanzan el nivel. El dibujo deja fuera los hidrógenos."
+taller_molecula_c_embolia,El sitio del apixabán,9,90.30068,"Con el nivel más bajo, el recuento sube a treinta y tres. Probar dos niveles ayuda a identificar qué partes del contorno dependen más de la elección del observador."
+taller_molecula_c_embolia,El sitio del apixabán,10,102.4707,"Al inhibir el factor diez activado, el apixabán reduce la formación de trombina y limita el crecimiento del coágulo. No disuelve directamente un coágulo ya formado."
+taller_molecula_c_embolia,El sitio del apixabán,11,115.66009,Solo se muestran las partes resueltas de dos cadenas del factor humano. La imagen no muestra un coágulo ni predice el riesgo de sangrado de una persona.
+taller_molecula_c_embolia,El sitio del apixabán,12,126.58839,La siguiente pregunta es clínica. Para comparar tratamientos tenemos que contar tanto los nuevos episodios de trombosis como los sangrados.
+taller_estudio_c_embolia,Lectura · Embolia pulmonar,1,1.24998,¿Qué se observó después de iniciar la anticoagulación?
+taller_estudio_c_embolia,Lectura · Embolia pulmonar,2,5.82213,El ensayo asignó al azar dos estrategias a 5.395 personas con tromboembolia venosa aguda.
+taller_estudio_c_embolia,Lectura · Embolia pulmonar,3,13.67791,Incluyó tanto trombosis venosa profunda como embolia pulmonar. El seguimiento de la comparación fue de seis meses.
+taller_estudio_c_embolia,Lectura · Embolia pulmonar,4,22.0117,Nueva tromboembolia venosa con síntomas o muerte relacionada con tromboembolia venosa.
+taller_estudio_c_embolia,Lectura · Embolia pulmonar,5,28.52163,La escala muestra el porcentaje de personas en el análisis de eficacia.
+taller_estudio_c_embolia,Lectura · Embolia pulmonar,6,33.981,"Apixabán. 2,3 %."
+taller_estudio_c_embolia,Lectura · Embolia pulmonar,7,37.61932,"Enoxaparina y warfarina. 2,7 %."
+taller_estudio_c_embolia,Lectura · Embolia pulmonar,8,42.60286,"La diferencia fue de −0,4 puntos porcentuales. El intervalo de confianza del 95 % abarcó de −1,3 a +0,4."
+taller_estudio_c_embolia,Lectura · Embolia pulmonar,9,54.35102,"El ensayo cumplió su criterio de no inferioridad, definido antes de examinar los resultados."
+taller_estudio_c_embolia,Lectura · Embolia pulmonar,10,61.9312,¿Qué se puede concluir de esta comparación?
+taller_estudio_c_embolia,Lectura · Embolia pulmonar,11,69.22313,Se comparó la frecuencia de nuevos eventos o muerte relacionada.
+taller_estudio_c_embolia,Lectura · Embolia pulmonar,12,74.03791,Los investigadores siguieron eventos clínicos.
+taller_estudio_c_embolia,Lectura · Embolia pulmonar,13,77.4927,"El porcentaje de la gráfica no mide el tamaño del coágulo, la inhibición del factor Xa ni el tiempo que tardó en despejarse una arteria."
+taller_estudio_c_embolia,Lectura · Embolia pulmonar,14,87.50354,Ambos grupos recibieron anticoagulación. Hay que examinar el sangrado por separado.
+taller_estudio_c_embolia,Lectura · Embolia pulmonar,15,93.99338,La simple diferencia entre porcentajes no demuestra que una estrategia sea superior a la otra.
+taller_estudio_c_estenosis,Lectura · Estenosis aórtica,1,1.24998,¿Qué ocurrió al año en pacientes que no podían operarse?
+taller_estudio_c_estenosis,Lectura · Estenosis aórtica,2,6.63615,Los cirujanos consideraron inoperables a 358 pacientes con estenosis aórtica grave.
+taller_estudio_c_estenosis,Lectura · Estenosis aórtica,3,13.48748,Se les asignó al azar una válvula implantada por catéter o el tratamiento habitual de esa época.
+taller_estudio_c_estenosis,Lectura · Estenosis aórtica,4,20.46658,Se estimó la mortalidad por cualquier causa al año de la asignación.
+taller_estudio_c_estenosis,Lectura · Estenosis aórtica,5,26.05977,La escala muestra el porcentaje estimado de pacientes fallecidos al año.
+taller_estudio_c_estenosis,Lectura · Estenosis aórtica,6,31.56834,"Válvula por catéter. 30,7 %."
+taller_estudio_c_estenosis,Lectura · Estenosis aórtica,7,36.14141,"Tratamiento habitual. 50,7 %."
+taller_estudio_c_estenosis,Lectura · Estenosis aórtica,8,40.69805,"Compará las dos estimaciones al año. Entre el 50,7 % y el 30,7 % hay 20 puntos porcentuales de diferencia."
+taller_estudio_c_estenosis,Lectura · Estenosis aórtica,9,51.10209,El cálculo tuvo en cuenta cuánto tiempo se pudo seguir a cada participante.
+taller_estudio_c_estenosis,Lectura · Estenosis aórtica,10,57.11596,¿Con qué se comparó el implante por catéter?
+taller_estudio_c_estenosis,Lectura · Estenosis aórtica,11,64.40789,Con el tratamiento habitual de la época.
+taller_estudio_c_estenosis,Lectura · Estenosis aórtica,12,67.842,El tratamiento habitual podía incluir la dilatación de la válvula con un balón.
+taller_estudio_c_estenosis,Lectura · Estenosis aórtica,13,73.48113,Los participantes habían quedado fuera de la cirugía abierta por su riesgo.
+taller_estudio_c_estenosis,Lectura · Estenosis aórtica,14,79.49837,Este ensayo usó una generación temprana de válvulas y observó más complicaciones vasculares con el implante.
+taller_estudio_c_estenosis,Lectura · Estenosis aórtica,15,87.79633,Las cifras corresponden a un grupo de riesgo muy alto.
+taller_estudio_c_regurgitacion,Lectura · Insuficiencia mitral,1,1.24998,¿Qué pasó al añadir una reparación de la válvula mitral?
+taller_estudio_c_regurgitacion,Lectura · Insuficiencia mitral,2,6.11274,Participaron 614 pacientes con insuficiencia cardíaca y una fuga mitral importante por cambios en el ventrículo.
+taller_estudio_c_regurgitacion,Lectura · Insuficiencia mitral,3,14.33909,Seguían con síntomas pese al tratamiento médico. El equipo asignó al azar una de dos estrategias.
+taller_estudio_c_regurgitacion,Lectura · Insuficiencia mitral,4,21.98218,Se estimó la mortalidad por cualquier causa a los 24 meses.
+taller_estudio_c_regurgitacion,Lectura · Insuficiencia mitral,5,27.31986,La escala muestra el porcentaje estimado de pacientes fallecidos a los 24 meses.
+taller_estudio_c_regurgitacion,Lectura · Insuficiencia mitral,6,33.7571,"Tratamiento y reparación. 29,1 %."
+taller_estudio_c_regurgitacion,Lectura · Insuficiencia mitral,7,38.53932,"Solo tratamiento médico. 46,1 %."
+taller_estudio_c_regurgitacion,Lectura · Insuficiencia mitral,8,43.5268,Mirá qué cambia entre las filas. Ambos grupos recibieron tratamiento médico.
+taller_estudio_c_regurgitacion,Lectura · Insuficiencia mitral,9,49.48222,"En el grupo asignado también a reparación por catéter, la mortalidad estimada a los dos años fue 17 puntos porcentuales menor."
+taller_estudio_c_regurgitacion,Lectura · Insuficiencia mitral,10,59.51887,¿Qué recibieron los dos grupos del estudio?
+taller_estudio_c_regurgitacion,Lectura · Insuficiencia mitral,11,66.78739,Tratamiento médico de la insuficiencia cardíaca.
+taller_estudio_c_regurgitacion,Lectura · Insuficiencia mitral,12,70.94993,El tratamiento médico fue la base en ambos grupos.
+taller_estudio_c_regurgitacion,Lectura · Insuficiencia mitral,13,75.19596,El estudio preguntó qué aportaba añadir un dispositivo que acerca las hojas de la válvula para reducir la fuga.
+taller_estudio_c_regurgitacion,Lectura · Insuficiencia mitral,14,83.75288,El objetivo principal del ensayo fue contar hospitalizaciones por insuficiencia cardíaca.
+taller_estudio_c_regurgitacion,Lectura · Insuficiencia mitral,15,89.84626,Estas cifras de mortalidad corresponden a pacientes seleccionados con fuga mitral secundaria.
+taller_estudio_c_congestion,Lectura · Congestión pulmonar,1,1.24998,¿Cómo cambió la creatinina al tratar la congestión?
+taller_estudio_c_congestion,Lectura · Congestión pulmonar,2,5.66018,Un ensayo con 308 pacientes con insuficiencia cardíaca aguda descompensada comparó dos formas de administrar furosemida.
+taller_estudio_c_congestion,Lectura · Congestión pulmonar,3,14.50417,El equipo las asignó al azar y evaluó los síntomas y la función renal.
+taller_estudio_c_congestion,Lectura · Congestión pulmonar,4,20.10236,Se calculó el cambio medio de la creatinina en sangre entre el inicio y las 72 horas.
+taller_estudio_c_congestion,Lectura · Congestión pulmonar,5,27.77787,Unidad de medida. Micromoles por litro de suero.
+taller_estudio_c_congestion,Lectura · Congestión pulmonar,6,32.20426,"Furosemida intermitente. 4,4."
+taller_estudio_c_congestion,Lectura · Congestión pulmonar,7,36.28336,"Furosemida continua. 6,2."
+taller_estudio_c_congestion,Lectura · Congestión pulmonar,8,40.07197,"Leé cada cifra como un cambio respecto al inicio. Los aumentos medios difirieron en 1,8 micromoles por litro."
+taller_estudio_c_congestion,Lectura · Congestión pulmonar,9,49.09175,La variación entre pacientes fue mucho mayor y el ensayo no demostró una diferencia clara entre grupos.
+taller_estudio_c_congestion,Lectura · Congestión pulmonar,10,56.5468,"¿Qué indica el 6,2 de la segunda barra?"
+taller_estudio_c_congestion,Lectura · Congestión pulmonar,11,64.57678,El aumento promedio respecto al inicio.
+taller_estudio_c_congestion,Lectura · Congestión pulmonar,12,68.36136,El equipo comparó dos análisis de sangre. Restó el valor inicial del valor a las 72 horas.
+taller_estudio_c_congestion,Lectura · Congestión pulmonar,13,75.93814,La creatinina orienta sobre la capacidad del riñón para filtrar.
+taller_estudio_c_congestion,Lectura · Congestión pulmonar,14,81.54993,El estudio comparó dos formas de administrar el mismo diurético.
+taller_estudio_c_congestion,Lectura · Congestión pulmonar,15,86.10943,"Para evaluar si cedió la congestión también importan el peso, la cantidad de orina y la evolución de los síntomas."
+taller_estudio_c_bloqueo,Lectura · Bloqueo dos a uno,1,1.24998,¿Qué se comparó al estimular uno o ambos ventrículos?
+taller_estudio_c_bloqueo,Lectura · Bloqueo dos a uno,2,5.83465,El ensayo asignó al azar un modo de estimulación a 691 participantes con bloqueo auriculoventricular e insuficiencia cardíaca.
+taller_estudio_c_bloqueo,Lectura · Bloqueo dos a uno,3,15.71238,El ventrículo izquierdo expulsaba la mitad o menos de su contenido por latido.
+taller_estudio_c_bloqueo,Lectura · Bloqueo dos a uno,4,22.49918,"Se registró si hubo muerte, una urgencia por fallo cardíaco o un aumento del volumen ventricular."
+taller_estudio_c_bloqueo,Lectura · Bloqueo dos a uno,5,30.33252,La escala muestra el porcentaje de pacientes con un evento incluido en el análisis.
+taller_estudio_c_bloqueo,Lectura · Bloqueo dos a uno,6,37.18617,"Ventrículo derecho. 55,6 %."
+taller_estudio_c_bloqueo,Lectura · Bloqueo dos a uno,7,42.08676,"Ambos ventrículos. 45,8 %."
+taller_estudio_c_bloqueo,Lectura · Bloqueo dos a uno,8,46.97546,Compará las dos barras tras un seguimiento medio de 37 meses.
+taller_estudio_c_bloqueo,Lectura · Bloqueo dos a uno,9,52.09098,"El estudio contó muertes, urgencias por insuficiencia cardíaca que exigieron medicación por vena y un cambio concreto en el ventrículo izquierdo."
+taller_estudio_c_bloqueo,Lectura · Bloqueo dos a uno,10,63.28181,¿Qué dato podía contar como evento en una persona que seguía viva y sin urgencias?
+taller_estudio_c_bloqueo,Lectura · Bloqueo dos a uno,11,73.53433,Un aumento del volumen ventricular definido en el estudio.
+taller_estudio_c_bloqueo,Lectura · Bloqueo dos a uno,12,78.68971,El equipo midió cuánta sangre quedaba en el ventrículo izquierdo al final de la contracción. Ajustó el volumen por la superficie corporal.
+taller_estudio_c_bloqueo,Lectura · Bloqueo dos a uno,13,87.94998,Un aumento del 15 % o más cumplía el criterio.
+taller_estudio_c_bloqueo,Lectura · Bloqueo dos a uno,14,93.37388,Todos tenían indicación de estimulación. Participaron distintos tipos de bloqueo.
+taller_estudio_c_bloqueo,Lectura · Bloqueo dos a uno,15,99.36145,"Un patrón de dos a uno en el electrocardiograma, por sí solo, deja abierta la decisión sobre un marcapasos."
+taller_estudio_m_distrofia,Lectura · Distrofia de Duchenne,1,1.24998,¿Qué encontró el laboratorio en el músculo?
+taller_estudio_m_distrofia,Lectura · Distrofia de Duchenne,2,4.85882,Trece participantes con distrofia muscular de Duchenne recibieron eteplirsén en un estudio abierto. Hubo datos analizables de 12 participantes.
+taller_estudio_m_distrofia,Lectura · Distrofia de Duchenne,3,14.55878,Se compararon biopsias antes y después de 48 semanas.
+taller_estudio_m_distrofia,Lectura · Distrofia de Duchenne,4,19.88399,Cantidad media de distrofina en la muestra de músculo.
+taller_estudio_m_distrofia,Lectura · Distrofia de Duchenne,5,24.4259,La escala muestra el porcentaje respecto de la referencia de músculo sano.
+taller_estudio_m_distrofia,Lectura · Distrofia de Duchenne,6,29.91342,"Antes. 0,16 %."
+taller_estudio_m_distrofia,Lectura · Distrofia de Duchenne,7,33.52712,"Semana 48. 0,44 %."
+taller_estudio_m_distrofia,Lectura · Distrofia de Duchenne,8,38.49143,"El 100 % corresponde al valor de referencia sano. Aquí ampliamos la escala hasta 0,60 %. La media aumentó 0,28 puntos porcentuales."
+taller_estudio_m_distrofia,Lectura · Distrofia de Duchenne,9,51.30304,"El aumento mediano fue de 0,10 puntos. Ambos resúmenes pueden diferir."
+taller_estudio_m_distrofia,Lectura · Distrofia de Duchenne,10,58.12259,¿Qué otra medición haría falta para valorar la capacidad de caminar?
+taller_estudio_m_distrofia,Lectura · Distrofia de Duchenne,11,66.84249,Una prueba funcional de marcha.
+taller_estudio_m_distrofia,Lectura · Distrofia de Duchenne,12,70.00082,La distrofina es un marcador molecular. La marcha se mide observando el desempeño.
+taller_estudio_m_distrofia,Lectura · Distrofia de Duchenne,13,76.38372,Para evaluar un beneficio clínico hay que estudiar esa función y compararla de manera adecuada.
+taller_estudio_m_distrofia,Lectura · Distrofia de Duchenne,14,83.86943,Este análisis carecía de grupo de control simultáneo. El fármaco se dirige a mutaciones que permiten omitir el exón 51.
+taller_estudio_m_distrofia,Lectura · Distrofia de Duchenne,15,93.37288,La medida de proteína por sí sola no demuestra beneficio funcional.
+taller_estudio_m_bomba,Lectura · Una bomba insuficiente,1,1.24998,¿Por qué usar años de seguimiento como denominador?
+taller_estudio_m_bomba,Lectura · Una bomba insuficiente,2,5.39828,Se incluyeron 3.991 personas con insuficiencia cardíaca crónica estable y fracción de eyección de hasta el 40 %.
+taller_estudio_m_bomba,Lectura · Una bomba insuficiente,3,15.38653,Se añadió al tratamiento habitual metoprolol de liberación prolongada o placebo al azar.
+taller_estudio_m_bomba,Lectura · Una bomba insuficiente,4,21.7224,Mortalidad por cualquier causa durante una media de un año de seguimiento.
+taller_estudio_m_bomba,Lectura · Una bomba insuficiente,5,27.69796,Unidad de medida. Muertes por cada 100 personas-año.
+taller_estudio_m_bomba,Lectura · Una bomba insuficiente,6,32.72875,"Metoprolol prolongado. 7,2."
+taller_estudio_m_bomba,Lectura · Una bomba insuficiente,7,36.47673,"Placebo. 11,0."
+taller_estudio_m_bomba,Lectura · Una bomba insuficiente,8,39.39215,Se suma el tiempo observado de cada persona. Cien personas seguidas durante un año aportan cien personas-año.
+taller_estudio_m_bomba,Lectura · Una bomba insuficiente,9,47.43211,"El ensayo informó un riesgo relativo de 0,66 con un intervalo de confianza del 95 % de 0,53 a 0,81."
+taller_estudio_m_bomba,Lectura · Una bomba insuficiente,10,61.2244,¿Qué representa el denominador de la tasa?
+taller_estudio_m_bomba,Lectura · Una bomba insuficiente,11,68.62027,El tiempo total de observación de los participantes.
+taller_estudio_m_bomba,Lectura · Una bomba insuficiente,12,72.98454,El volumen expulsado se estudia en una imagen del corazón. El tiempo de observación se obtiene del seguimiento clínico de los grupos.
+taller_estudio_m_bomba,Lectura · Una bomba insuficiente,13,82.11773,Aquí se cuentan muertes en relación con ese tiempo.
+taller_estudio_m_bomba,Lectura · Una bomba insuficiente,14,86.69492,Se estudiaron pacientes estables.
+taller_estudio_m_bomba,Lectura · Una bomba insuficiente,15,89.57542,Esta cifra no indica cuánto se modificó la contracción en una persona ni puede extrapolarse a una descompensación aguda.
+taller_estudio_m_anemia,Lectura · Anemia y saturación,1,1.24998,¿Qué proporción recuperó la hemoglobina tras el parto?
+taller_estudio_m_anemia,Lectura · Anemia y saturación,2,5.55451,Se asignaron al azar dos formas de reponer hierro a 230 mujeres con anemia por falta de hierro cerca del parto.
+taller_estudio_m_anemia,Lectura · Anemia y saturación,3,13.56807,A las seis semanas se pudo medir la hemoglobina de 186.
+taller_estudio_m_anemia,Lectura · Anemia y saturación,4,19.01887,Mujeres que superaron los 115 gramos de hemoglobina por litro de sangre a las seis semanas.
+taller_estudio_m_anemia,Lectura · Anemia y saturación,5,26.05288,La escala muestra el porcentaje de mujeres con análisis de seguimiento en cada grupo.
+taller_estudio_m_anemia,Lectura · Anemia y saturación,6,32.25887,Hierro intravenoso. 80 %.
+taller_estudio_m_anemia,Lectura · Anemia y saturación,7,36.18676,Hierro oral y ácido fólico. 51 %.
+taller_estudio_m_anemia,Lectura · Anemia y saturación,8,40.97524,Compará los porcentajes publicados. La diferencia fue de 29 puntos porcentuales.
+taller_estudio_m_anemia,Lectura · Anemia y saturación,9,47.44417,El resultado indica qué proporción de mujeres superó el umbral del estudio. El aumento individual podía variar.
+taller_estudio_m_anemia,Lectura · Anemia y saturación,10,56.72381,¿Qué medición permitió contar a las participantes de cada barra?
+taller_estudio_m_anemia,Lectura · Anemia y saturación,11,65.37265,La concentración de hemoglobina en una muestra de sangre.
+taller_estudio_m_anemia,Lectura · Anemia y saturación,12,70.37175,La hemoglobina transporta oxígeno.
+taller_estudio_m_anemia,Lectura · Anemia y saturación,13,73.32426,El oxímetro estima la proporción de sitios ocupados y puede mostrar una saturación habitual aunque haya poca hemoglobina disponible.
+taller_estudio_m_anemia,Lectura · Anemia y saturación,14,83.47166,El estudio comparó dos preparados y dos vías de administración en el posparto. Faltaron controles.
+taller_estudio_m_anemia,Lectura · Anemia y saturación,15,90.62599,Los resultados no se aplican a todas las causas de anemia.
+taller_estudio_m_ictus,Lectura · Isquemia cerebral,1,1.24998,¿Qué mostró la angiografía antes de la trombectomía?
+taller_estudio_m_ictus,Lectura · Isquemia cerebral,2,5.74063,Cada uno de los 202 pacientes recibió al azar uno de dos fármacos.
+taller_estudio_m_ictus,Lectura · Isquemia cerebral,3,11.10834,"Todos tenían un ictus por obstrucción de una arteria grande y eran candidatos a una trombectomía, la extracción del coágulo."
+taller_estudio_m_ictus,Lectura · Isquemia cerebral,4,20.08522,Se buscó el retorno del riego a más de la mitad de la zona afectada o la ausencia de un coágulo extraíble.
+taller_estudio_m_ictus,Lectura · Isquemia cerebral,5,28.62902,La escala muestra el porcentaje de pacientes que cumplieron alguno de los dos criterios.
+taller_estudio_m_ictus,Lectura · Isquemia cerebral,6,34.67315,Tenecteplasa. 22 %.
+taller_estudio_m_ictus,Lectura · Isquemia cerebral,7,37.9693,Alteplasa. 10 %.
+taller_estudio_m_ictus,Lectura · Isquemia cerebral,8,40.99315,Compará el 22 % con el 10 %. Hubo 12 puntos porcentuales de diferencia en la primera angiografía.
+taller_estudio_m_ictus,Lectura · Isquemia cerebral,9,49.67143,El intervalo de confianza del 95 % para esa diferencia abarcó de 2 a 21 puntos.
+taller_estudio_m_ictus,Lectura · Isquemia cerebral,10,57.59973,¿Qué permite valorar la angiografía de este gráfico?
+taller_estudio_m_ictus,Lectura · Isquemia cerebral,11,65.63098,El paso de sangre y la persistencia de un coágulo extraíble.
+taller_estudio_m_ictus,Lectura · Isquemia cerebral,12,70.83379,La angiografía muestra cómo el contraste recorre los vasos.
+taller_estudio_m_ictus,Lectura · Isquemia cerebral,13,74.97066,"La capacidad de caminar, hablar o vestirse se evalúa con otras pruebas y en otro momento."
+taller_estudio_m_ictus,Lectura · Isquemia cerebral,14,82.17193,Se estudió una obstrucción de un vaso grande en candidatos a trombectomía. La recuperación depende también del daño previo.
+taller_estudio_m_ictus,Lectura · Isquemia cerebral,15,90.78005,Ambos fármacos pueden causar sangrado.
+taller_estudio_m_encefalo,Lectura · Del hígado al cerebro,1,1.24998,¿Cuántas personas volvieron a tener encefalopatía hepática?
+taller_estudio_m_encefalo,Lectura · Del hígado al cerebro,2,6.20454,Se asignó lactulosa o placebo al azar a 140 personas con cirrosis recuperadas de un episodio de encefalopatía.
+taller_estudio_m_encefalo,Lectura · Del hígado al cerebro,3,14.26308,La comparación incluye a 125 de ellas. La mediana de seguimiento fue de 14 meses.
+taller_estudio_m_encefalo,Lectura · Del hígado al cerebro,4,21.59628,Personas que presentaron otro episodio de encefalopatía hepática con síntomas evidentes.
+taller_estudio_m_encefalo,Lectura · Del hígado al cerebro,5,28.26785,La escala muestra el porcentaje de participantes evaluados en cada grupo.
+taller_estudio_m_encefalo,Lectura · Del hígado al cerebro,6,34.02104,"Lactulosa. 19,6 %."
+taller_estudio_m_encefalo,Lectura · Del hígado al cerebro,7,37.99134,"Placebo. 46,8 %."
+taller_estudio_m_encefalo,Lectura · Del hígado al cerebro,8,42.24168,"Observá qué se contó. En este gráfico, una barra más baja significa una proporción menor de recaídas."
+taller_estudio_m_encefalo,Lectura · Del hígado al cerebro,9,50.72372,"Los porcentajes publicados difieren en 27,2 puntos porcentuales."
+taller_estudio_m_encefalo,Lectura · Del hígado al cerebro,10,57.30639,¿Qué hecho contaba como recaída en este estudio?
+taller_estudio_m_encefalo,Lectura · Del hígado al cerebro,11,65.01483,Un nuevo episodio con alteraciones clínicas manifiestas.
+taller_estudio_m_encefalo,Lectura · Del hígado al cerebro,12,69.77501,El equipo registró la reaparición de signos clínicos.
+taller_estudio_m_encefalo,Lectura · Del hígado al cerebro,13,73.71864,Una cifra de amoníaco aislada no basta para determinar si cambió la orientación o el nivel de conciencia de la persona.
+taller_estudio_m_encefalo,Lectura · Del hígado al cerebro,14,81.86971,Se estudió la prevención después de un episodio. Los participantes sabían qué tratamiento recibían y el tiempo de seguimiento varió.
+taller_estudio_m_encefalo,Lectura · Del hígado al cerebro,15,90.55361,Las barras no indican cuánto dura una crisis.
+taller_estudio_m_miastenia,Lectura · Miastenia grave,1,1.24998,¿Cambió el volumen de aire que podían expulsar?
+taller_estudio_m_miastenia,Lectura · Miastenia grave,2,5.30045,Este trabajo es distinto del de diez pacientes de la narración.
+taller_estudio_m_miastenia,Lectura · Miastenia grave,3,9.69705,"Se evaluó a nueve personas con miastenia generalizada al inicio, tras la piridostigmina y, en otra ocasión, tras un intercambio de plasma."
+taller_estudio_m_miastenia,Lectura · Miastenia grave,4,20.16608,Cambio medio de la capacidad vital respecto de la medición inicial en las mismas nueve personas.
+taller_estudio_m_miastenia,Lectura · Miastenia grave,5,27.35501,La escala muestra el porcentaje de aumento del volumen de aire expulsado.
+taller_estudio_m_miastenia,Lectura · Miastenia grave,6,32.80145,"Tras piridostigmina. 9,7 %."
+taller_estudio_m_miastenia,Lectura · Miastenia grave,7,37.14422,"Tras intercambio de plasma. 14,0 %."
+taller_estudio_m_miastenia,Lectura · Miastenia grave,8,41.28934,Fijate en el cambio desde la medición inicial.
+taller_estudio_m_miastenia,Lectura · Miastenia grave,9,45.2302,"La capacidad vital aumentó en promedio un 9,7 % tras la piridostigmina y un 14 % tras el intercambio de plasma,"
+taller_estudio_m_miastenia,Lectura · Miastenia grave,10,55.4107,que retira parte de los anticuerpos de la sangre.
+taller_estudio_m_miastenia,Lectura · Miastenia grave,11,59.72286,"¿A qué corresponde el 9,7 % de la primera barra?"
+taller_estudio_m_miastenia,Lectura · Miastenia grave,12,68.51456,Al aumento medio de la capacidad vital.
+taller_estudio_m_miastenia,Lectura · Miastenia grave,13,72.10073,La capacidad vital es el volumen máximo de aire que se puede expulsar tras inspirar a fondo.
+taller_estudio_m_miastenia,Lectura · Miastenia grave,14,78.76694,"Al mejorar la señal entre el nervio y el músculo, puede aumentar ese volumen."
+taller_estudio_m_miastenia,Lectura · Miastenia grave,15,85.63079,Las mismas nueve personas se evaluaron en momentos distintos y en un orden fijo.
+taller_estudio_m_miastenia,Lectura · Miastenia grave,16,91.31823,La diferencia entre las barras no permite establecer qué tratamiento es superior ni cuánto dura el efecto.
+taller_estudio_m_miopatia,Lectura · Miopatía mitocondrial,1,1.24998,¿Cuánto cambió el consumo máximo de oxígeno?
+taller_estudio_m_miopatia,Lectura · Miopatía mitocondrial,2,5.3458,Veinte personas con miopatía por cambios en el material genético de las mitocondrias y trece personas sanas entrenaron en bicicleta durante doce
+taller_estudio_m_miopatia,Lectura · Miopatía mitocondrial,3,14.98395,semanas. Se evaluó a los dos grupos antes y después.
+taller_estudio_m_miopatia,Lectura · Miopatía mitocondrial,4,20.10435,Aumento medio del consumo máximo de oxígeno medido en una prueba de esfuerzo con análisis de gases.
+taller_estudio_m_miopatia,Lectura · Miopatía mitocondrial,5,27.31234,La escala muestra el porcentaje de aumento respecto del valor inicial de cada grupo.
+taller_estudio_m_miopatia,Lectura · Miopatía mitocondrial,6,33.46172,Miopatía mitocondrial. 26 %.
+taller_estudio_m_miopatia,Lectura · Miopatía mitocondrial,7,37.45297,Grupo sano. 17 %.
+taller_estudio_m_miopatia,Lectura · Miopatía mitocondrial,8,40.87424,Leé cada barra en relación con su punto de partida. El grupo con miopatía mejoró un 26 % y el grupo sano un 17 %.
+taller_estudio_m_miopatia,Lectura · Miopatía mitocondrial,9,50.87533,Para saber quién consumía más oxígeno al final necesitarías también los valores iniciales.
+taller_estudio_m_miopatia,Lectura · Miopatía mitocondrial,10,58.2215,¿Qué muestra el aumento del 26 % en el grupo con miopatía?
+taller_estudio_m_miopatia,Lectura · Miopatía mitocondrial,11,67.05696,Que aumentó el consumo máximo de oxígeno del grupo.
+taller_estudio_m_miopatia,Lectura · Miopatía mitocondrial,12,71.41868,El análisis de los gases respiratorios permite calcular cuánto oxígeno usa el organismo durante el esfuerzo.
+taller_estudio_m_miopatia,Lectura · Miopatía mitocondrial,13,78.90358,En las muestras de músculo persistió la alteración genética.
+taller_estudio_m_miopatia,Lectura · Miopatía mitocondrial,14,84.04594,Ambos grupos entrenaron. La muestra fue pequeña y se estudiaron alteraciones mitocondriales concretas.
+taller_estudio_m_miopatia,Lectura · Miopatía mitocondrial,15,91.6459,La posibilidad de hacer ejercicio depende también del estado del corazón.
+taller_estudio_k_deficit,Lectura · Piruvato acumulado,1,1.24998,¿Cuántos niños tenían el lactato elevado?
+taller_estudio_k_deficit,Lectura · Piruvato acumulado,2,5.04354,Se revisaron las historias de 19 niños con déficit del complejo piruvato deshidrogenasa tratados con dieta cetogénica.
+taller_estudio_k_deficit,Lectura · Piruvato acumulado,3,13.11311,"A partir de la tabla 1, contamos a los 18 con análisis en ambas visitas."
+taller_estudio_k_deficit,Lectura · Piruvato acumulado,4,19.76925,Lactato en sangre por encima de 2 milimoles por litro en la visita correspondiente.
+taller_estudio_k_deficit,Lectura · Piruvato acumulado,5,26.10467,Unidad de medida. Niños con lactato elevado entre los 18 evaluados.
+taller_estudio_k_deficit,Lectura · Piruvato acumulado,6,32.15714,Antes de la dieta. 12.
+taller_estudio_k_deficit,Lectura · Piruvato acumulado,7,34.92417,Última visita. 4.
+taller_estudio_k_deficit,Lectura · Piruvato acumulado,8,37.85433,"Cuando falla este complejo, más piruvato puede convertirse en lactato. Fijate en cuántos niños superaban el mismo umbral."
+taller_estudio_k_deficit,Lectura · Piruvato acumulado,9,47.70993,En la última visita eran ocho menos que al inicio.
+taller_estudio_k_deficit,Lectura · Piruvato acumulado,10,52.67615,¿Por qué el artículo informa 4 de 19 al final y el gráfico muestra 4 de 18?
+taller_estudio_k_deficit,Lectura · Piruvato acumulado,11,64.21537,Faltó uno de los análisis iniciales.
+taller_estudio_k_deficit,Lectura · Piruvato acumulado,12,67.68698,"La tabla 1 incluye un caso sin medición inicial y con 1,6 milimoles por litro al final."
+taller_estudio_k_deficit,Lectura · Piruvato acumulado,13,74.67941,"Al contar solo a quienes tienen ambos datos, el total baja a 18 y se conservan los cuatro casos elevados."
+taller_estudio_k_deficit,Lectura · Piruvato acumulado,14,83.49429,Los tiempos de seguimiento variaron y faltó un grupo de comparación.
+taller_estudio_k_deficit,Lectura · Piruvato acumulado,15,88.41746,El lactato por sí solo tampoco permite saber cómo evolucionó el desarrollo neurológico de cada niño.
+taller_molecula_k_bombeo,Dos receptores beta,1,1.24998,"En un bronquio estudiamos el receptor beta dos. Ahora nos interesa otro miembro de la familia, el receptor beta uno y su relación con la frecuencia cardíaca."
+taller_molecula_k_bombeo,Dos receptores beta,2,13.79088,La adrenalina puede acelerar el corazón al activar receptores beta uno. Para estudiar su forma se utilizó una versión estabilizada del receptor de pavo.
+taller_molecula_k_bombeo,Dos receptores beta,3,24.99451,"La especie importa. El rótulo del visor dice pavo porque esa es la procedencia de la proteína estudiada, aunque nuestra pregunta sea sobre el corazón humano."
+taller_molecula_k_bombeo,Dos receptores beta,4,37.73574,¿Se parece el pliegue al del receptor del bronquio? Buscá las hélices y acercate a la cavidad que queda entre ellas.
+taller_molecula_k_bombeo,Dos receptores beta,5,46.82599,"Entre las hélices del receptor hay una cavidad. El modelo sitúa allí una de las dos formas en espejo del carvedilol, la llamada forma S."
+taller_molecula_k_bombeo,Dos receptores beta,6,57.70222,Al girar la molécula se conserva la disposición espacial de sus átomos. Una vista desde el lado opuesto sigue mostrando la misma forma de la molécula.
+taller_molecula_k_bombeo,Dos receptores beta,7,68.9278,El cristal permitió estudiar la posición del carvedilol. Podés comprobar dónde se superponen el modelo y los contornos de densidad electrónica.
+taller_molecula_k_bombeo,Dos receptores beta,8,79.5137,"En este nivel hay veintinueve centros dentro del contorno, de treinta representados. Ese número describe el ajuste en la imagen. La función se estudia por separado."
+taller_molecula_k_bombeo,Dos receptores beta,9,92.07868,"En el corazón humano, el carvedilol puede atenuar la respuesta a la adrenalina y reducir la frecuencia de los latidos al bloquear receptores beta."
+taller_molecula_k_bombeo,Dos receptores beta,10,103.08127,El receptor de pavo tiene modificaciones y tramos ausentes. La imagen no muestra los receptores alfa de los vasos ni permite estimar el bombeo del corazón.
+taller_molecula_k_bombeo,Dos receptores beta,11,115.09796,Para relacionar este mecanismo con el esfuerzo volvemos al cuerpo. ¿Cuánto oxígeno recibe el músculo cuando cambia la cantidad de sangre que bombea el corazón?
+taller_estudio_k_bombeo,Lectura · Poco flujo al músculo,1,1.24998,¿Cuánto cambió la distancia en seis minutos?
+taller_estudio_k_bombeo,Lectura · Poco flujo al músculo,2,5.20916,Participaron 30 personas con insuficiencia cardíaca crónica estable.
+taller_estudio_k_bombeo,Lectura · Poco flujo al músculo,3,10.26358,El equipo evaluó al mismo grupo antes de iniciar el tratamiento con carvedilol y seis meses después.
+taller_estudio_k_bombeo,Lectura · Poco flujo al músculo,4,17.37161,Distancia media recorrida en la prueba de caminata de seis minutos.
+taller_estudio_k_bombeo,Lectura · Poco flujo al músculo,5,22.65456,Unidad de medida. Metros recorridos en seis minutos.
+taller_estudio_k_bombeo,Lectura · Poco flujo al músculo,6,27.66286,Al inicio. 499.
+taller_estudio_k_bombeo,Lectura · Poco flujo al músculo,7,31.31542,A los 6 meses. 534.
+taller_estudio_k_bombeo,Lectura · Poco flujo al músculo,8,35.14195,Restá las dos distancias. El grupo caminó 35 metros más en promedio.
+taller_estudio_k_bombeo,Lectura · Poco flujo al músculo,9,41.31161,"En otra prueba, el consumo de oxígeno en el momento de máximo esfuerzo no cambió de forma estadísticamente significativa."
+taller_estudio_k_bombeo,Lectura · Poco flujo al músculo,10,50.59896,¿Qué dato aporta el análisis de gases durante el esfuerzo?
+taller_estudio_k_bombeo,Lectura · Poco flujo al músculo,11,59.02807,Cuánto oxígeno usa el cuerpo por minuto.
+taller_estudio_k_bombeo,Lectura · Poco flujo al músculo,12,62.71964,El equipo comparó cuánto oxígeno entraba y salía de los pulmones por minuto. De la diferencia estimó el consumo.
+taller_estudio_k_bombeo,Lectura · Poco flujo al músculo,13,70.89646,La caminata muestra cuánto se avanza en un tiempo fijo.
+taller_estudio_k_bombeo,Lectura · Poco flujo al músculo,14,75.90825,"Sin otro grupo para comparar, es difícil separar el efecto del carvedilol de otros cambios durante esos meses."
+taller_estudio_k_bombeo,Lectura · Poco flujo al músculo,15,83.5698,La distancia tampoco mide el flujo sanguíneo en el músculo.
+taller_estudio_k_miopatia,Lectura · Miopatía mitocondrial,1,1.24998,¿Cuánto oxígeno extraen los tejidos durante el esfuerzo?
+taller_estudio_k_miopatia,Lectura · Miopatía mitocondrial,2,5.93274,Hicieron una prueba de esfuerzo máximo en bicicleta 40 personas con miopatía mitocondrial y 32 personas sanas y sedentarias.
+taller_estudio_k_miopatia,Lectura · Miopatía mitocondrial,3,15.18444,Diferencia media estimada de contenido de oxígeno entre sangre arterial y venosa en el esfuerzo máximo.
+taller_estudio_k_miopatia,Lectura · Miopatía mitocondrial,4,23.22857,Unidad de medida. Mililitros de oxígeno por cada 100 mililitros de sangre.
+taller_estudio_k_miopatia,Lectura · Miopatía mitocondrial,5,29.61846,"Con miopatía. 7,7."
+taller_estudio_k_miopatia,Lectura · Miopatía mitocondrial,6,33.41719,"Controles sanos. 15,2."
+taller_estudio_k_miopatia,Lectura · Miopatía mitocondrial,7,36.7868,Seguí la sangre desde las arterias hasta las venas.
+taller_estudio_k_miopatia,Lectura · Miopatía mitocondrial,8,40.86358,"Por cada 100 mililitros de sangre, los tejidos del grupo con miopatía extrajeron en promedio 7,5 mililitros menos de oxígeno."
+taller_estudio_k_miopatia,Lectura · Miopatía mitocondrial,9,51.22463,¿Qué representa una diferencia menor entre arterias y venas?
+taller_estudio_k_miopatia,Lectura · Miopatía mitocondrial,10,59.95565,Se extrajo menos oxígeno por volumen de sangre.
+taller_estudio_k_miopatia,Lectura · Miopatía mitocondrial,11,64.34141,"Con el principio de Fick, el equipo dividió el consumo de oxígeno por minuto entre el volumen de sangre bombeado por minuto."
+taller_estudio_k_miopatia,Lectura · Miopatía mitocondrial,12,73.12599,Así estimó cuánto oxígeno extrajeron los tejidos por volumen de sangre.
+taller_estudio_k_miopatia,Lectura · Miopatía mitocondrial,13,79.11982,"En la miopatía, los valores fueron de 2,7 a 17,6 mililitros por cada 100 mililitros de sangre."
+taller_estudio_k_miopatia,Lectura · Miopatía mitocondrial,14,87.502,Esta prueba no identifica por sí sola un déficit de coenzima Q10 ni evalúa su tratamiento.
+taller_molecula_r_proteina,Receptor y anticuerpo,1,1.24998,¿Cómo puede un cambio en un vaso del riñón modificar cuánta proteína se pierde en la orina? Sigamos primero la señal que recibe el vaso.
+taller_molecula_r_proteina,Receptor y anticuerpo,2,12.35261,La angiotensina dos puede estrechar los vasos al activar el receptor AT1. Junto al receptor humano se ve un fragmento de anticuerpo usado en el estudio.
+taller_molecula_r_proteina,Receptor y anticuerpo,3,24.23692,La parte violeta es especialmente importante. Es un fragmento de anticuerpo añadido para investigar al receptor. Hay que distinguirlo de la proteína humana que recibe la señal.
+taller_molecula_r_proteina,Receptor y anticuerpo,4,37.57592,"El losartán ocupa una cavidad del receptor. El fragmento de anticuerpo también toca el fármaco, por eso se conserva en la imagen."
+taller_molecula_r_proteina,Receptor y anticuerpo,5,47.62916,"Aislemos dos puntos. El de color dorado en el rótulo corresponde a la molécula y el verde, a un grupo vecino. Observá el nombre de las cadenas."
+taller_molecula_r_proteina,Receptor y anticuerpo,6,59.46971,El átomo vecino pertenece a una valina de la cadena B. Esa cadena forma parte del fragmento de anticuerpo. La distancia del modelo es de unos dos coma tres ángstroms.
+taller_molecula_r_proteina,Receptor y anticuerpo,7,71.95351,"Sería un error atribuir esa proximidad al receptor de la célula. En este preparado, la cadena del receptor lleva la letra A."
+taller_molecula_r_proteina,Receptor y anticuerpo,8,82.21401,"En el mapa de criomicroscopía, los treinta centros del losartán alcanzan el nivel marcado por los autores. Probemos con una exigencia mayor."
+taller_molecula_r_proteina,Receptor y anticuerpo,9,92.87755,"Los treinta siguen dentro. Mirá los contornos. Aunque el recuento sea igual, las líneas cambian porque el mapa contiene valores intermedios."
+taller_molecula_r_proteina,Receptor y anticuerpo,10,104.08553,El losartán bloquea esa señal. En algunas enfermedades renales puede bajar la presión dentro de los filtros del riñón y reducir la pérdida de proteínas en la orina.
+taller_molecula_r_proteina,Receptor y anticuerpo,11,116.1454,Este fragmento modifica la interacción y no forma parte del medicamento. La estructura por sí sola no mide la presión renal ni la pérdida de proteínas.
+taller_molecula_r_proteina,Receptor y anticuerpo,12,127.779,"Para saber si la pérdida disminuye, la mirada se desplaza del receptor a una medición de albúmina en la orina."
+taller_estudio_r_proteina,Lectura · Pérdida de proteínas,1,1.24998,¿Cómo se comparó la pérdida de proteínas por la orina?
+taller_estudio_r_proteina,Lectura · Pérdida de proteínas,2,5.63578,Se asignó al azar a 306 niños y adolescentes con pérdida de proteínas en la orina.
+taller_estudio_r_proteina,Lectura · Pérdida de proteínas,3,11.87329,Se comparó losartán con placebo en quienes tenían presión normal y con amlodipino en quienes tenían hipertensión.
+taller_estudio_r_proteina,Lectura · Pérdida de proteínas,4,19.55451,Media del cociente entre proteínas totales y creatinina en la primera orina de la mañana a las 12 semanas.
+taller_estudio_r_proteina,Lectura · Pérdida de proteínas,5,28.10989,Unidad de medida. Gramos de proteínas por gramo de creatinina.
+taller_estudio_r_proteina,Lectura · Pérdida de proteínas,6,33.51152,"Losartán. 0,83."
+taller_estudio_r_proteina,Lectura · Pérdida de proteínas,7,36.94045,"Placebo o amlodipino. 1,60."
+taller_estudio_r_proteina,Lectura · Pérdida de proteínas,8,40.91274,"Fijate en el valor inicial, que el equipo tuvo en cuenta al comparar los grupos. Con losartán, la media bajó de 1,27 a 0,83."
+taller_estudio_r_proteina,Lectura · Pérdida de proteínas,9,52.5181,"En el grupo de comparación pasó de 1,55 a 1,60."
+taller_estudio_r_proteina,Lectura · Pérdida de proteínas,10,59.75016,¿Qué aporta medir la creatinina en la misma muestra de orina?
+taller_estudio_r_proteina,Lectura · Pérdida de proteínas,11,68.73719,Ayuda a tener en cuenta la dilución de la orina.
+taller_estudio_r_proteina,Lectura · Pérdida de proteínas,12,72.65107,Una misma cantidad de proteína puede quedar disuelta en más o menos agua.
+taller_estudio_r_proteina,Lectura · Pérdida de proteínas,13,77.87383,Dividir su concentración por la de creatinina ayuda a comparar muestras con distinta dilución.
+taller_estudio_r_proteina,Lectura · Pérdida de proteínas,14,84.7029,"De 306 participantes, 270 tenían datos en el plazo de la semana 12. Se midió albúmina junto con otras proteínas."
+taller_estudio_r_proteina,Lectura · Pérdida de proteínas,15,94.53456,Un valor menor no prueba que el filtro renal se haya reparado.
+taller_estudio_r_perfusion,Lectura · Cuando llega menos sangre,1,1.24998,¿Cuánto líquido perdió el cuerpo en tres días?
+taller_estudio_r_perfusion,Lectura · Cuando llega menos sangre,2,5.16989,Se asignó al azar a 308 pacientes hospitalizados por una descompensación de su insuficiencia cardíaca.
+taller_estudio_r_perfusion,Lectura · Cuando llega menos sangre,3,12.68322,El ensayo comparó dos formas de administrar furosemida para aliviar la acumulación de líquido.
+taller_estudio_r_perfusion,Lectura · Cuando llega menos sangre,4,19.51596,Pérdida neta media de líquido durante las primeras 72 horas.
+taller_estudio_r_perfusion,Lectura · Cuando llega menos sangre,5,25.23102,Unidad de medida. Mililitros de líquido perdidos en 72 horas.
+taller_estudio_r_perfusion,Lectura · Cuando llega menos sangre,6,31.43655,Intermitente. 4237.
+taller_estudio_r_perfusion,Lectura · Cuando llega menos sangre,7,35.77102,Continua. 4249.
+taller_estudio_r_perfusion,Lectura · Cuando llega menos sangre,8,39.76544,Mirá lo cerca que terminan las barras. Las medias difieren en 12 mililitros.
+taller_estudio_r_perfusion,Lectura · Cuando llega menos sangre,9,45.41778,El ensayo no detectó una diferencia estadísticamente significativa entre las dos formas de administración.
+taller_estudio_r_perfusion,Lectura · Cuando llega menos sangre,10,53.32272,¿Qué datos usó el equipo para calcular la pérdida neta de líquido?
+taller_estudio_r_perfusion,Lectura · Cuando llega menos sangre,11,62.11229,El volumen de orina y los líquidos que ingresaron al cuerpo.
+taller_estudio_r_perfusion,Lectura · Cuando llega menos sangre,12,67.0356,"Para estimar la pérdida neta, se resta del volumen de orina el líquido que entró en el cuerpo."
+taller_estudio_r_perfusion,Lectura · Cuando llega menos sangre,13,73.241,"Si dos pacientes orinan lo mismo pero uno recibe más líquido, este pierde menos en términos netos."
+taller_estudio_r_perfusion,Lectura · Cuando llega menos sangre,14,81.25302,Fue una medida secundaria. La cercanía de las medias no prueba que ambas formas sean equivalentes.
+taller_estudio_r_perfusion,Lectura · Cuando llega menos sangre,15,88.77234,Este balance tampoco indica cuánta sangre llegó al riñón.
+taller_estudio_r_anemia,"Lectura · Riñón, médula y sangre",1,1.24998,¿Elevar más la hemoglobina siempre mejora el resultado?
+taller_estudio_r_anemia,"Lectura · Riñón, médula y sangre",2,6.13605,Se asignaron al azar 1.432 personas con enfermedad renal crónica a dos metas de hemoglobina. Ambos grupos recibieron epoetina alfa.
+taller_estudio_r_anemia,"Lectura · Riñón, médula y sangre",3,17.59964,El estudio fue abierto y la mediana de duración fue de 16 meses.
+taller_estudio_r_anemia,"Lectura · Riñón, médula y sangre",4,23.3737,"Muerte, infarto, ingreso por insuficiencia cardíaca sin terapia de reemplazo renal o ictus."
+taller_estudio_r_anemia,"Lectura · Riñón, médula y sangre",5,31.43991,La escala muestra el porcentaje con algún evento del desenlace combinado.
+taller_estudio_r_anemia,"Lectura · Riñón, médula y sangre",6,36.83397,"Meta más alta. 17,5 %."
+taller_estudio_r_anemia,"Lectura · Riñón, médula y sangre",7,41.42617,"Meta más baja. 13,5 %."
+taller_estudio_r_anemia,"Lectura · Riñón, médula y sangre",8,45.89084,"Dividí 125 entre 715 y multiplicá por cien. Obtenés cerca del 17,5 %."
+taller_estudio_r_anemia,"Lectura · Riñón, médula y sangre",9,55.09338,Los autores también analizaron el tiempo hasta el evento y observaron un mayor riesgo en el grupo de la meta más alta.
+taller_estudio_r_anemia,"Lectura · Riñón, médula y sangre",10,64.65977,¿Qué cambió entre los dos grupos?
+taller_estudio_r_anemia,"Lectura · Riñón, médula y sangre",11,71.46259,El objetivo de hemoglobina.
+taller_estudio_r_anemia,"Lectura · Riñón, médula y sangre",12,74.28209,El objetivo de hemoglobina variaba por grupo.
+taller_estudio_r_anemia,"Lectura · Riñón, médula y sangre",13,77.72571,Contar los eventos combinados permite evaluar el resultado clínico más allá de que el valor de laboratorio suba o baje.
+taller_estudio_r_anemia,"Lectura · Riñón, médula y sangre",14,86.69923,El desenlace reúne varios eventos distintos.
+taller_estudio_r_anemia,"Lectura · Riñón, médula y sangre",15,90.23914,Las proporciones por sí solas no describen sus tiempos ni demuestran un efecto idéntico en cada componente. No son metas de tratamiento.
+taller_molecula_r_glucosuria,Recuperar glucosa,1,1.24998,Una molécula de glucosa entró en el líquido filtrado por el riñón. Para volver a la sangre primero tiene que atravesar la cara de la célula que mira hacia el túbulo.
+taller_molecula_r_glucosuria,Recuperar glucosa,2,13.11923,"En el túbulo proximal del riñón, la proteína SGLT2 recupera glucosa junto con sodio. A un lado se distingue parte de otra proteína que la acompaña, llamada MAP17."
+taller_molecula_r_glucosuria,Recuperar glucosa,3,27.23515,Las cintas corresponden a partes de la estructura que se pudieron representar. Los lípidos que rodean al transportador en una célula quedan fuera de este dibujo.
+taller_molecula_r_glucosuria,Recuperar glucosa,4,38.02503,Vayamos al lugar que ocupa la empagliflozina. Seguimos el modelo de un solo estado del transportador mientras giramos la cámara.
+taller_molecula_r_glucosuria,Recuperar glucosa,5,47.98667,La empagliflozina ocupa el sitio que recibe el azúcar y se extiende hacia la entrada del transportador. La cavidad queda abierta hacia el líquido filtrado.
+taller_molecula_r_glucosuria,Recuperar glucosa,6,60.4781,Apaguemos los grupos vecinos. Buscá los oxígenos rojos agrupados en la parte de la molécula que se parece a un azúcar. El átomo verde es cloro.
+taller_molecula_r_glucosuria,Recuperar glucosa,7,72.26054,"Para comprobar la posición, superponemos el mapa de criomicroscopía y dejamos visible el modelo. Podés recorrerlos desde un mismo ángulo."
+taller_molecula_r_glucosuria,Recuperar glucosa,8,83.39873,"Veintinueve de treinta y un centros alcanzan el nivel de los autores. Si lo subimos al ciento treinta y cinco por ciento, quedan veintidós."
+taller_molecula_r_glucosuria,Recuperar glucosa,9,94.09202,"Si el transportador no completa su ciclo, recupera menos glucosa. Una mayor parte de la que filtró el riñón queda en la orina."
+taller_molecula_r_glucosuria,Recuperar glucosa,10,103.76354,Aquí se ve una sola posición del transportador. No hay ningún ion sodio identificado. La estructura no mide cuánta glucosa pasa a la orina.
+taller_molecula_r_glucosuria,Recuperar glucosa,11,114.64662,"Por eso, al encontrar glucosa en una muestra de orina importa conocer la glucemia y qué medicamentos se están usando. La misma observación puede tener causas diferentes."
+taller_estudio_r_glucosuria,Lectura · Glucosa en la orina,1,1.24998,¿Cuándo empieza a perderse glucosa por la orina?
+taller_estudio_r_glucosuria,Lectura · Glucosa en la orina,2,5.33224,Participaron ocho personas con glucosuria renal familiar.
+taller_estudio_r_glucosuria,Lectura · Glucosa en la orina,3,9.7332,"Cada una tenía una o dos copias alteradas del gen que permite fabricar SGLT2, el transportador que recupera glucosa en el túbulo renal."
+taller_estudio_r_glucosuria,Lectura · Glucosa en la orina,4,21.20417,Umbral renal medio estimado para la aparición de glucosa en la orina.
+taller_estudio_r_glucosuria,Lectura · Glucosa en la orina,5,27.59905,Unidad de medida. Milimoles de glucosa por litro de sangre.
+taller_estudio_r_glucosuria,Lectura · Glucosa en la orina,6,32.80558,"Una copia alterada. 4,91."
+taller_estudio_r_glucosuria,Lectura · Glucosa en la orina,7,37.52354,"Dos copias alteradas. 0,95."
+taller_estudio_r_glucosuria,Lectura · Glucosa en la orina,8,42.12884,"Fijate en el umbral estimado. Fue 3,96 milimoles por litro más bajo con ambas copias alteradas."
+taller_estudio_r_glucosuria,Lectura · Glucosa en la orina,9,51.86159,Esto sugiere que el túbulo deja escapar glucosa a la orina incluso con menos glucosa en la sangre.
+taller_estudio_r_glucosuria,Lectura · Glucosa en la orina,10,59.65737,¿Por qué se estudiaron tanto la sangre como la orina?
+taller_estudio_r_glucosuria,Lectura · Glucosa en la orina,11,67.43746,Para relacionar la pérdida de glucosa con la glucemia.
+taller_estudio_r_glucosuria,Lectura · Glucosa en la orina,12,71.72585,"Durante cuatro horas después de una comida, el equipo relacionó la glucosa en sangre con la que aparecía en la orina."
+taller_estudio_r_glucosuria,Lectura · Glucosa en la orina,13,79.32014,Así pudo estimar cuándo el túbulo dejaba de recuperarla por completo.
+taller_estudio_r_glucosuria,Lectura · Glucosa en la orina,14,85.6741,Fue un estudio pequeño de una alteración hereditaria.
+taller_estudio_r_glucosuria,Lectura · Glucosa en la orina,15,89.72195,Las medias de estos grupos no sirven para diagnosticar diabetes ni para calcular el efecto de la empagliflozina.
+taller_molecula_r_concentracion,Los límites de un mapa,1,1.24998,"Al estudiar el riñón vimos que algunas células responden muy poco a la vasopresina. Ahora vamos a otra parte de la nefrona, donde se recupera sal."
+taller_molecula_r_concentracion,Los límites de un mapa,2,13.07909,"En el túbulo distal del riñón, la proteína NCC recupera sodio y cloruro. Trabaja en pareja. El modelo muestra parte de la segunda copia."
+taller_molecula_r_concentracion,Los límites de un mapa,3,25.28971,La zona violeta pertenece a la segunda copia. Solo se representa la parte que tiene coordenadas. El fármaco que nos interesa aparece en la primera copia.
+taller_molecula_r_concentracion,Los límites de un mapa,4,37.41669,La hidroclorotiazida es un ejemplo de las tiazidas. Ocupa una cavidad en la primera copia de la proteína y obstruye el camino de los iones.
+taller_molecula_r_concentracion,Los límites de un mapa,5,48.08889,"Apaguemos los vecinos y miremos la hidroclorotiazida. Si una molécula se dibuja con mucho detalle, ¿significa que todos sus átomos se distinguen igual de bien en el mapa?"
+taller_molecula_r_concentracion,Los límites de un mapa,6,61.10871,"En el mapa de criomicroscopía, las líneas celestes siguen el nivel de señal recomendado por los autores. Contemos en cuántos centros de átomos se alcanza ese valor."
+taller_molecula_r_concentracion,Los límites de un mapa,7,73.0254,Son tres de diecisiete. El cálculo usa las posiciones de los átomos representados y el valor del mapa en cada una. Los hidrógenos quedan fuera del recuento.
+taller_molecula_r_concentracion,Los límites de un mapa,8,86.32018,Apaguemos ahora la molécula. Queda el contorno de la señal en esta pequeña región. Al girar se puede ver entre qué puntos aparece espacio libre.
+taller_molecula_r_concentracion,Los límites de un mapa,9,97.53438,"Volvamos a la misma orientación. Al bajar el nivel al setenta y dos por ciento del recomendado, siete centros pasan la prueba. Observá cómo se extiende el contorno."
+taller_molecula_r_concentracion,Los límites de un mapa,10,110.21247,"Al subirlo al ciento treinta y cinco por ciento, queda un solo centro. La cantidad de fármaco del preparado y la posición del modelo siguen siendo las mismas."
+taller_molecula_r_concentracion,Los límites de un mapa,11,122.31864,"La resolución global del depósito es de dos coma cinco ángstroms. En la cavidad, la señal tiene sus propias limitaciones. El recuento tampoco indica la proporción de proteínas ocupadas."
+taller_molecula_r_concentracion,Los límites de un mapa,12,138.1283,Las tiazidas reducen la recuperación de sal. En algunos casos de resistencia a la vasopresina pueden reducir la orina sin reparar el receptor de esa hormona.
+taller_molecula_r_concentracion,Los límites de un mapa,13,149.65238,El estudio usó una variante modificada de NCC. El bloqueo observado no basta para explicar cómo se reduce la pérdida de agua en esos casos.
+taller_molecula_r_concentracion,Los límites de un mapa,14,160.73683,Por eso volvemos a la relación entre los segmentos del riñón. Para valorar el efecto final hace falta medir la cantidad y la concentración de orina.
+taller_estudio_r_concentracion,Lectura · Resistencia a vasopresina,1,1.24998,¿Cómo cambió la cantidad de orina por hora?
+taller_estudio_r_concentracion,Lectura · Resistencia a vasopresina,2,5.14971,Se siguió a diez niños con diabetes insípida nefrogénica. Sus riñones respondían poco a la vasopresina y perdían mucha agua.
+taller_estudio_r_concentracion,Lectura · Resistencia a vasopresina,3,14.99002,"Se combinaron cambios de alimentación y varios fármacos, entre ellos una tiazida."
+taller_estudio_r_concentracion,Lectura · Resistencia a vasopresina,4,21.7532,Mediana del volumen de orina producido por hora en relación con el peso corporal.
+taller_estudio_r_concentracion,Lectura · Resistencia a vasopresina,5,27.78916,Unidad de medida. Mililitros de orina por kilo de peso y por hora.
+taller_estudio_r_concentracion,Lectura · Resistencia a vasopresina,6,33.5746,"Antes del tratamiento. 10,5."
+taller_estudio_r_concentracion,Lectura · Resistencia a vasopresina,7,37.31683,"Con el tratamiento. 4,4."
+taller_estudio_r_concentracion,Lectura · Resistencia a vasopresina,8,40.8702,"Al expresar el volumen por kilo y por hora, podés comparar niños de distinto tamaño."
+taller_estudio_r_concentracion,Lectura · Resistencia a vasopresina,9,47.3693,"La diferencia entre las medianas fue de 6,1 mililitros por kilo y por hora."
+taller_estudio_r_concentracion,Lectura · Resistencia a vasopresina,10,54.31596,¿Cómo se obtiene la mediana de diez mediciones?
+taller_estudio_r_concentracion,Lectura · Resistencia a vasopresina,11,61.84014,Se ordenan los valores y se promedian los dos centrales.
+taller_estudio_r_concentracion,Lectura · Resistencia a vasopresina,12,66.34839,"Con diez resultados ordenados, el quinto y el sexto ocupan el centro. Su promedio da la mediana."
+taller_estudio_r_concentracion,Lectura · Resistencia a vasopresina,13,74.35932,Sumar las diez cifras y dividir por diez da la media aritmética.
+taller_estudio_r_concentracion,Lectura · Resistencia a vasopresina,14,79.72095,El tratamiento combinó varias medidas.
+taller_estudio_r_concentracion,Lectura · Resistencia a vasopresina,15,82.85197,El estudio no permite separar el efecto de la tiazida ni concluir que los riñones recuperaron la respuesta a la vasopresina.
+taller_estudio_r_acidosis,Lectura · Acidosis tubular distal,1,1.24998,¿Cuántas personas alcanzaron el umbral de bicarbonato?
+taller_estudio_r_acidosis,Lectura · Acidosis tubular distal,2,5.77819,"De 37 personas con acidosis tubular distal, 30 aportaron datos para esta comparación."
+taller_estudio_r_acidosis,Lectura · Acidosis tubular distal,3,12.32707,"Pasaron del tratamiento habitual a una mezcla de liberación prolongada de dos sales de potasio, citrato y bicarbonato."
+taller_estudio_r_acidosis,Lectura · Acidosis tubular distal,4,21.39823,Personas cuyo bicarbonato medio en plasma alcanzó al menos el límite inferior normal del laboratorio.
+taller_estudio_r_acidosis,Lectura · Acidosis tubular distal,5,29.54467,Unidad de medida. Personas de las 30 con datos de ambas etapas.
+taller_estudio_r_acidosis,Lectura · Acidosis tubular distal,6,35.20798,Tratamiento habitual. 13.
+taller_estudio_r_acidosis,Lectura · Acidosis tubular distal,7,38.42993,Liberación prolongada. 27.
+taller_estudio_r_acidosis,Lectura · Acidosis tubular distal,8,41.91878,"Mirá la tabla 2. De las 17 personas que quedaron por debajo del límite, 14 lo alcanzaron después."
+taller_estudio_r_acidosis,Lectura · Acidosis tubular distal,9,50.19846,Las 13 que ya lo alcanzaban al inicio mantuvieron ese resultado.
+taller_estudio_r_acidosis,Lectura · Acidosis tubular distal,10,56.19356,¿Qué representa el 27 de la segunda barra?
+taller_estudio_r_acidosis,Lectura · Acidosis tubular distal,11,63.82181,La cantidad de personas que alcanzaron el umbral.
+taller_estudio_r_acidosis,Lectura · Acidosis tubular distal,12,67.84463,El bicarbonato ayuda a neutralizar el ácido.
+taller_estudio_r_acidosis,Lectura · Acidosis tubular distal,13,71.36884,El equipo calculó la concentración media de cada participante durante tres días y luego contó cuántos alcanzaron el límite de su laboratorio.
+taller_estudio_r_acidosis,Lectura · Acidosis tubular distal,14,81.57243,El equipo sabía qué tratamiento evaluaba. El orden fue el mismo en todos los casos.
+taller_estudio_r_acidosis,Lectura · Acidosis tubular distal,15,87.96431,Alcanzar el umbral en sangre no demuestra que el túbulo renal recupere la capacidad de eliminar ácido.
+taller_estudio_n_nervio_esclerosis,Lectura · Cuando falla la mielina,1,1.24998,¿Cómo se cuentan los brotes durante el seguimiento?
+taller_estudio_n_nervio_esclerosis,Lectura · Cuando falla la mielina,2,5.71918,En OPERA I se asignaron al azar 821 personas con formas de esclerosis múltiple que cursan con brotes.
+taller_estudio_n_nervio_esclerosis,Lectura · Cuando falla la mielina,3,13.34526,Se comparó ocrelizumab con interferón beta 1a durante 96 semanas.
+taller_estudio_n_nervio_esclerosis,Lectura · Cuando falla la mielina,4,19.61333,Tasa anualizada de brotes en las 96 semanas de seguimiento.
+taller_estudio_n_nervio_esclerosis,Lectura · Cuando falla la mielina,5,25.02463,Unidad de medida. Brotes por persona y año.
+taller_estudio_n_nervio_esclerosis,Lectura · Cuando falla la mielina,6,29.87238,"Ocrelizumab. 0,16."
+taller_estudio_n_nervio_esclerosis,Lectura · Cuando falla la mielina,7,33.38268,"Interferón beta 1a. 0,29."
+taller_estudio_n_nervio_esclerosis,Lectura · Cuando falla la mielina,8,37.70721,"Una tasa de 0,16 equivale a unos 16 brotes por cada 100 años de observación acumulados entre participantes. Una persona puede tener varios."
+taller_estudio_n_nervio_esclerosis,Lectura · Cuando falla la mielina,9,49.11392,Los intervalos de confianza corresponden al 95 %.
+taller_estudio_n_nervio_esclerosis,Lectura · Cuando falla la mielina,10,54.96739,¿Podemos concluir que exactamente 16 de cada 100 sufrieron un brote?
+taller_estudio_n_nervio_esclerosis,Lectura · Cuando falla la mielina,11,64.50934,"No, es una tasa de eventos por tiempo de seguimiento."
+taller_estudio_n_nervio_esclerosis,Lectura · Cuando falla la mielina,12,69.1546,Una tasa relaciona eventos y tiempo.
+taller_estudio_n_nervio_esclerosis,Lectura · Cuando falla la mielina,13,72.75016,Para saber la proporción de personas afectadas se necesita otro recuento que identifique a cada participante con al menos un brote.
+taller_estudio_n_nervio_esclerosis,Lectura · Cuando falla la mielina,14,82.21061,La resonancia aporta información sobre las lesiones.
+taller_estudio_n_nervio_esclerosis,Lectura · Cuando falla la mielina,15,86.08494,El número de brotes y la evolución de la discapacidad son resultados que se siguen por separado.
+taller_estudio_n_ojo_edema,Lectura · Edema macular diabético,1,1.24998,¿Qué pasa con la visión cuando todavía se lee bien?
+taller_estudio_n_ojo_edema,Lectura · Edema macular diabético,2,5.76413,Se asignaron al azar tres estrategias a 702 personas con edema macular diabético central y buena visión.
+taller_estudio_n_ojo_edema,Lectura · Edema macular diabético,3,13.33506,En los grupos de láser y observación se podía usar aflibercept si empeoraba la visión.
+taller_estudio_n_ojo_edema,Lectura · Edema macular diabético,4,19.64435,Pérdida de al menos cinco letras en la prueba de agudeza visual al cabo de dos años.
+taller_estudio_n_ojo_edema,Lectura · Edema macular diabético,5,26.69887,La escala muestra el porcentaje de ojos evaluados a los dos años.
+taller_estudio_n_ojo_edema,Lectura · Edema macular diabético,6,31.88653,Aflibercept inicial. 16 %.
+taller_estudio_n_ojo_edema,Lectura · Edema macular diabético,7,35.87578,Láser inicial. 17 %.
+taller_estudio_n_ojo_edema,Lectura · Edema macular diabético,8,39.50476,Observación inicial. 19 %.
+taller_estudio_n_ojo_edema,Lectura · Edema macular diabético,9,43.39959,Compará aflibercept y observación. La diferencia publicada fue de −3 puntos porcentuales. Su intervalo de confianza del 95 % va de −11 a +4.
+taller_estudio_n_ojo_edema,Lectura · Edema macular diabético,10,56.63011,"Incluye el cero, que es compatible con ausencia de diferencia."
+taller_estudio_n_ojo_edema,Lectura · Edema macular diabético,11,62.07664,¿Qué variable representan las tres barras?
+taller_estudio_n_ojo_edema,Lectura · Edema macular diabético,12,69.27442,Pérdida de visión de detalle en la prueba de letras.
+taller_estudio_n_ojo_edema,Lectura · Edema macular diabético,13,73.76231,La tomografía mide estructura. La tabla de letras mide función.
+taller_estudio_n_ojo_edema,Lectura · Edema macular diabético,14,78.81238,"En este análisis se contaron los ojos que perdieron al menos cinco letras, aunque el grosor pudiera cambiar."
+taller_estudio_n_ojo_edema,Lectura · Edema macular diabético,15,86.86771,Los grupos recibieron controles. La comparación se refiere a personas que veían bien al principio.
+taller_estudio_n_ojo_edema,Lectura · Edema macular diabético,16,93.84558,Los resultados no prueban que las tres estrategias sean equivalentes.
+taller_molecula_n_hueso_osteoporosis,Del hueso a la enzima,1,1.24998,"En la osteoporosis, el riesgo de fractura depende en parte de cuánto tejido se pierde. Busquemos una célula que retira hueso, el osteoclasto."
+taller_molecula_n_hueso_osteoporosis,Del hueso a la enzima,2,12.03741,"El alendronato se adhiere al mineral del hueso. Al retirar ese mineral, el osteoclasto puede incorporar el fármaco."
+taller_molecula_n_hueso_osteoporosis,Del hueso a la enzima,3,20.9298,Dentro de la célula hay una enzima llamada farnesil difosfato sintasa. Esta proteína acelera una reacción química. El alendronato puede frenar esa reacción.
+taller_molecula_n_hueso_osteoporosis,Del hueso a la enzima,4,33.26023,Sigamos el pliegue hasta la pequeña cavidad. Ampliamos una zona que antes cabía dentro del círculo.
+taller_molecula_n_hueso_osteoporosis,Del hueso a la enzima,5,42.05873,El alendronato ocupa una cavidad de la enzima. Sus dos grupos con fósforo quedan cerca de tres iones de zinc en este cristal.
+taller_molecula_n_hueso_osteoporosis,Del hueso a la enzima,6,52.10703,La letra pe marca el fósforo en la leyenda. Buscá cómo se agrupan los oxígenos rojos alrededor de cada fósforo. Volvamos a mostrar los tres iones.
+taller_molecula_n_hueso_osteoporosis,Del hueso a la enzima,7,63.60902,Estos iones de zinc pertenecen al cristal estudiado. La composición de ese preparado no permite afirmar que la enzima utilice siempre esos mismos iones dentro de la célula.
+taller_molecula_n_hueso_osteoporosis,Del hueso a la enzima,8,76.57673,"Veamos el mapa derivado de la difracción de rayos equis. A una desviación estándar sobre la media, trece de los catorce centros del alendronato alcanzan el nivel."
+taller_molecula_n_hueso_osteoporosis,Del hueso a la enzima,9,87.72626,Con el nivel más bajo entran los catorce. Probá a apagar la molécula y a encenderla otra vez. El contorno permanece en el mismo lugar.
+taller_molecula_n_hueso_osteoporosis,Del hueso a la enzima,10,98.8171,"Al bloquear la enzima, el fármaco dificulta que ciertas proteínas reciban lípidos que las fijan a membranas. Así se reduce la actividad del osteoclasto."
+taller_molecula_n_hueso_osteoporosis,Del hueso a la enzima,11,110.32476,"Aquí se muestra una de las dos cadenas de la enzima. El cristal contiene alendronato unido, pero no incluye el mineral del hueso ni mide el riesgo de fractura."
+taller_molecula_n_hueso_osteoporosis,Del hueso a la enzima,12,121.9117,Para estudiar el beneficio sobre las fracturas tenemos que pasar del cristal a personas seguidas durante un tiempo. Abrí el estudio del caso y fijate qué se contó.
+taller_estudio_n_hueso_osteoporosis,Lectura · Osteoporosis y fractura,1,1.24998,¿Cambió el número de fracturas?
+taller_estudio_n_hueso_osteoporosis,Lectura · Osteoporosis y fractura,2,4.41664,Participaron 2.027 mujeres de 55 a 81 años con baja densidad en el cuello femoral y una fractura vertebral previa. Se asignó el tratamiento al azar.
+taller_estudio_n_hueso_osteoporosis,Lectura · Osteoporosis y fractura,3,17.30712,Una o más fracturas vertebrales nuevas en las radiografías a lo largo de 36 meses.
+taller_estudio_n_hueso_osteoporosis,Lectura · Osteoporosis y fractura,4,24.3854,La escala muestra el porcentaje de mujeres con radiografías de seguimiento.
+taller_estudio_n_hueso_osteoporosis,Lectura · Osteoporosis y fractura,5,29.89678,"Alendronato. 8,0 %."
+taller_estudio_n_hueso_osteoporosis,Lectura · Osteoporosis y fractura,6,32.94136,"Placebo. 15,0 %."
+taller_estudio_n_hueso_osteoporosis,Lectura · Osteoporosis y fractura,7,35.95964,Seguí cada barra desde cero. La resta entre el 15 % y el 8 % da 7 puntos porcentuales.
+taller_estudio_n_hueso_osteoporosis,Lectura · Osteoporosis y fractura,8,44.30626,"El riesgo relativo publicado fue 0,53 y su intervalo de confianza del 95 % fue de 0,41 a 0,68."
+taller_estudio_n_hueso_osteoporosis,Lectura · Osteoporosis y fractura,9,57.96934,¿Qué se usó para detectar esas fracturas?
+taller_estudio_n_hueso_osteoporosis,Lectura · Osteoporosis y fractura,10,65.24907,Una comparación de radiografías.
+taller_estudio_n_hueso_osteoporosis,Lectura · Osteoporosis y fractura,11,68.52159,Los investigadores compararon la forma de las vértebras en las placas.
+taller_estudio_n_hueso_osteoporosis,Lectura · Osteoporosis y fractura,12,73.19986,"El estudio también registró fracturas que daban síntomas, con resultados distintos."
+taller_estudio_n_hueso_osteoporosis,Lectura · Osteoporosis y fractura,13,80.2595,Se obtuvieron radiografías de seguimiento de 1.946 mujeres. Estas cifras corresponden a mujeres con una fractura previa.
+taller_estudio_n_hueso_osteoporosis,Lectura · Osteoporosis y fractura,14,90.19787,El riesgo inicial puede ser distinto en otras personas.
+taller_estudio_n_piel_calor_extremo,Lectura · Calor extremo,1,1.24998,¿Con qué rapidez descendió la temperatura interna?
+taller_estudio_n_piel_calor_extremo,Lectura · Calor extremo,2,5.61488,Este estudio es distinto del de humedad. Tras una carrera se atendió a 21 corredores con temperatura interna muy alta.
+taller_estudio_n_piel_calor_extremo,Lectura · Calor extremo,3,14.20884,Se compararon dos formas de enfriamiento que empleó el equipo de asistencia.
+taller_estudio_n_piel_calor_extremo,Lectura · Calor extremo,4,19.72041,Descenso medio de la temperatura rectal por minuto durante el enfriamiento.
+taller_estudio_n_piel_calor_extremo,Lectura · Calor extremo,5,25.79442,Unidad de medida. Grados Celsius de descenso por minuto.
+taller_estudio_n_piel_calor_extremo,Lectura · Calor extremo,6,30.76966,"Inmersión en agua helada. 0,20."
+taller_estudio_n_piel_calor_extremo,Lectura · Calor extremo,7,34.63946,"Toallas mojadas y aire. 0,11."
+taller_estudio_n_piel_calor_extremo,Lectura · Calor extremo,8,38.98236,Fijate en la velocidad. La barra más alta señala el descenso más rápido de la temperatura.
+taller_estudio_n_piel_calor_extremo,Lectura · Calor extremo,9,46.16789,"El grupo de inmersión se enfrió, en promedio, casi el doble de rápido que el grupo con toallas."
+taller_estudio_n_piel_calor_extremo,Lectura · Calor extremo,10,53.94254,¿Qué necesitaban medir para calcular la velocidad de enfriamiento?
+taller_estudio_n_piel_calor_extremo,Lectura · Calor extremo,11,62.6507,El descenso de la temperatura interna y el tiempo transcurrido.
+taller_estudio_n_piel_calor_extremo,Lectura · Calor extremo,12,67.93401,La medición rectal permite seguir la temperatura interna.
+taller_estudio_n_piel_calor_extremo,Lectura · Calor extremo,13,72.16163,"Al dividir cuánto descendió por los minutos transcurridos, se obtiene la velocidad media de enfriamiento."
+taller_estudio_n_piel_calor_extremo,Lectura · Calor extremo,14,80.37365,Los grupos fueron pequeños y se estudió el exceso de temperatura tras una carrera.
+taller_estudio_n_piel_calor_extremo,Lectura · Calor extremo,15,86.03333,"Se midió el enfriamiento, sin evaluar la recuperación de cada órgano. El golpe de calor es una emergencia."
+taller_estudio_n_piel_quemadura,Lectura · Una quemadura extensa,1,1.24998,¿Cuánta orina produjeron los riñones tras una quemadura grave?
+taller_estudio_n_piel_quemadura,Lectura · Una quemadura extensa,2,6.33379,Se revisaron los registros de 221 adultos con quemaduras graves.
+taller_estudio_n_piel_quemadura,Lectura · Una quemadura extensa,3,11.87297,Se agruparon según presentaran o no signos de lesión renal aguda en las primeras 24 horas.
+taller_estudio_n_piel_quemadura,Lectura · Una quemadura extensa,4,18.7429,"Volumen medio de orina producido en el primer día, dividido por el peso y el tiempo."
+taller_estudio_n_piel_quemadura,Lectura · Una quemadura extensa,5,25.74481,Unidad de medida. Mililitros de orina por kilo de peso y por hora.
+taller_estudio_n_piel_quemadura,Lectura · Una quemadura extensa,6,31.53025,"Con lesión renal temprana. 0,60."
+taller_estudio_n_piel_quemadura,Lectura · Una quemadura extensa,7,35.71315,"Sin lesión renal temprana. 1,16."
+taller_estudio_n_piel_quemadura,Lectura · Una quemadura extensa,8,40.30703,"Compará la producción de orina. El grupo con lesión renal produjo en promedio 0,56 mililitros menos por kilo y por hora."
+taller_estudio_n_piel_quemadura,Lectura · Una quemadura extensa,9,51.00422,Dividir por el peso permite comparar personas de distinto tamaño.
+taller_estudio_n_piel_quemadura,Lectura · Una quemadura extensa,10,56.33007,¿Qué cantidad se registró en cada barra?
+taller_estudio_n_piel_quemadura,Lectura · Una quemadura extensa,11,63.90009,El volumen de orina que produjeron los riñones.
+taller_estudio_n_piel_quemadura,Lectura · Una quemadura extensa,12,67.85964,Al salir líquido de los capilares puede disminuir el riego de los riñones.
+taller_estudio_n_piel_quemadura,Lectura · Una quemadura extensa,13,72.86091,La producción de orina aporta una pista que se interpreta junto con la circulación y otras pruebas renales.
+taller_estudio_n_piel_quemadura,Lectura · Una quemadura extensa,14,80.75156,La cantidad de orina también interviene en la clasificación de la lesión renal.
+taller_estudio_n_piel_quemadura,Lectura · Una quemadura extensa,15,86.14925,Estos promedios no son metas de tratamiento ni indican cuánto líquido necesita una persona.
+taller_estudio_v_digestivo_reflujo,Lectura · Cuando el ácido asciende,1,1.24998,¿Cuánto tiempo estuvo el estómago por debajo de pH 4?
+taller_estudio_v_digestivo_reflujo,Lectura · Cuando el ácido asciende,2,6.26553,Participaron 16 adultos sanos en dos grupos de omeprazol. En el grupo de menor dosis se comparó el registro inicial con el del séptimo día.
+taller_estudio_v_digestivo_reflujo,Lectura · Cuando el ácido asciende,3,15.80617,"Cada registro duró 24 horas, con una lectura cada seis segundos."
+taller_estudio_v_digestivo_reflujo,Lectura · Cuando el ácido asciende,4,21.71501,Porcentaje medio del tiempo con pH inferior a cuatro en el estómago.
+taller_estudio_v_digestivo_reflujo,Lectura · Cuando el ácido asciende,5,28.13392,La escala muestra el porcentaje de las 24 horas de registro.
+taller_estudio_v_digestivo_reflujo,Lectura · Cuando el ácido asciende,6,33.06295,Día 0. 89 %.
+taller_estudio_v_digestivo_reflujo,Lectura · Cuando el ácido asciende,7,36.58698,Día 7. 35 %.
+taller_estudio_v_digestivo_reflujo,Lectura · Cuando el ácido asciende,8,40.2151,Dividí el tiempo por debajo de cuatro entre todo el tiempo observado. Multiplicá por cien. El promedio de ese porcentaje bajó 54 puntos.
+taller_estudio_v_digestivo_reflujo,Lectura · Cuando el ácido asciende,9,50.84848,Una mediana de pH se obtiene ordenando las lecturas y buscando el centro.
+taller_estudio_v_digestivo_reflujo,Lectura · Cuando el ácido asciende,10,57.13846,¿Qué puede confirmar esta sonda por sí sola?
+taller_estudio_v_digestivo_reflujo,Lectura · Cuando el ácido asciende,11,64.69628,Qué fracción del registro gástrico estuvo por debajo de pH 4.
+taller_estudio_v_digestivo_reflujo,Lectura · Cuando el ácido asciende,12,70.60794,La sonda estaba en el estómago. Determinar el ascenso de líquido exige estudiar el esófago.
+taller_estudio_v_digestivo_reflujo,Lectura · Cuando el ácido asciende,13,77.09093,La impedancia esofágica ayuda a detectar ese movimiento aun con contenido poco ácido.
+taller_estudio_v_digestivo_reflujo,Lectura · Cuando el ácido asciende,14,84.16082,Se comparan dos momentos de un mismo grupo de voluntarios sanos.
+taller_estudio_v_digestivo_reflujo,Lectura · Cuando el ácido asciende,15,88.66721,El cambio de acidez no permite calcular cuántas personas con reflujo sentirán alivio.
+taller_estudio_v_digestivo_celiaquia,Lectura · Celiaquía y anemia,1,1.24998,¿Cuándo se corrigió la falta de hierro?
+taller_estudio_v_digestivo_celiaquia,Lectura · Celiaquía y anemia,2,4.90222,"De 190 adultos con anemia por falta de hierro, 26 tenían celiaquía según la biopsia intestinal."
+taller_estudio_v_digestivo_celiaquia,Lectura · Celiaquía y anemia,3,12.74254,Las barras siguen a 18 mujeres con celiaquía que llevaron una dieta sin gluten y sin suplementos de hierro.
+taller_estudio_v_digestivo_celiaquia,Lectura · Celiaquía y anemia,4,20.42145,Mujeres que habían superado la deficiencia de hierro en cada control.
+taller_estudio_v_digestivo_celiaquia,Lectura · Celiaquía y anemia,5,26.10839,Unidad de medida. Mujeres de las 18 en seguimiento.
+taller_estudio_v_digestivo_celiaquia,Lectura · Celiaquía y anemia,6,31.09556,A los 6 meses. 5.
+taller_estudio_v_digestivo_celiaquia,Lectura · Celiaquía y anemia,7,33.95937,A los 12 meses. 9.
+taller_estudio_v_digestivo_celiaquia,Lectura · Celiaquía y anemia,8,36.75188,A los 24 meses. 10.
+taller_estudio_v_digestivo_celiaquia,Lectura · Celiaquía y anemia,9,39.9371,"Fijate en el primer control. A los seis meses, 14 mujeres ya no tenían anemia y solo 5 habían superado la falta de hierro."
+taller_estudio_v_digestivo_celiaquia,Lectura · Celiaquía y anemia,10,49.65846,La anemia podía corregirse antes de que se recuperaran las reservas de hierro.
+taller_estudio_v_digestivo_celiaquia,Lectura · Celiaquía y anemia,11,55.88091,¿Por qué no se suman las tres barras para contar a las mujeres recuperadas?
+taller_estudio_v_digestivo_celiaquia,Lectura · Celiaquía y anemia,12,65.1068,Una misma mujer puede estar contada en varios controles.
+taller_estudio_v_digestivo_celiaquia,Lectura · Celiaquía y anemia,13,69.9137,Cada barra muestra el estado de las mismas 18 mujeres en un momento distinto.
+taller_estudio_v_digestivo_celiaquia,Lectura · Celiaquía y anemia,14,75.4873,"Si una mujer ya había superado la deficiencia a los seis meses y seguía así al año, aparece en ambas barras."
+taller_estudio_v_digestivo_celiaquia,Lectura · Celiaquía y anemia,15,85.2195,El seguimiento describe a un grupo pequeño de mujeres.
+taller_estudio_v_digestivo_celiaquia,Lectura · Celiaquía y anemia,16,89.20277,"Sin un grupo que recibiera suplementos, no se puede establecer cuánto habría cambiado la recuperación con hierro adicional."
+taller_molecula_v_digestivo_diabetes,La entrada al hígado,1,1.24998,"En la diabetes de tipo dos, ¿cómo distinguimos la entrada de un medicamento al hígado de su efecto sobre la producción de glucosa?"
+taller_molecula_v_digestivo_diabetes,La entrada al hígado,2,10.43356,"Para entrar en un hepatocito, la metformina debe cruzar su membrana. OCT1 es una de las proteínas que facilitan ese paso."
+taller_molecula_v_digestivo_diabetes,La entrada al hígado,3,19.76177,El hepatocito es una célula del hígado. El transportador que vemos aquí atraviesa su membrana. La estructura se obtuvo por criomicroscopía electrónica.
+taller_molecula_v_digestivo_diabetes,La entrada al hígado,4,31.39569,"En esta vista, la cavidad del transportador se abre hacia el interior de la célula. La metformina se sitúa entre dos grupos de hélices."
+taller_molecula_v_digestivo_diabetes,La entrada al hígado,5,41.91737,Dejemos la metformina sola. Se representan nueve átomos. Los hidrógenos se han omitido. Los nitrógenos se representan en azul.
+taller_molecula_v_digestivo_diabetes,La entrada al hígado,6,52.44113,En la cavidad hay un aminoácido llamado glutamina. La línea discontinua va desde uno de sus átomos de nitrógeno hasta un nitrógeno de la metformina.
+taller_molecula_v_digestivo_diabetes,La entrada al hígado,7,64.40358,"La etiqueta indica el grupo doscientos cuarenta y uno de la cadena A. Los dos puntos están separados por unos tres ángstroms, alrededor de tres décimas de nanómetro."
+taller_molecula_v_digestivo_diabetes,La entrada al hígado,8,76.79896,Esa cifra sale del modelo ajustado. La resolución global declarada es de tres coma cuarenta y seis ángstroms. Mostrar decimales en pantalla no garantiza esa precisión experimental.
+taller_molecula_v_digestivo_diabetes,La entrada al hígado,9,90.68481,"Compará el contorno de referencia con otro más exigente. De nueve centros, primero entran ocho y después cinco. La posición del transportador no ha cambiado."
+taller_molecula_v_digestivo_diabetes,La entrada al hígado,10,102.6166,"El transporte ayuda a que el fármaco entre en la célula. En otros estudios, con trazadores, se midió una reducción de la producción de glucosa en el hígado."
+taller_molecula_v_digestivo_diabetes,La entrada al hígado,11,114.71039,Un trazador permite seguir el recorrido de una sustancia. Estudiar la llegada del medicamento al hígado y medir la glucosa que el hígado libera son experimentos diferentes.
+taller_molecula_v_digestivo_diabetes,La entrada al hígado,12,126.75569,La estructura muestra un solo estado del transportador. No sigue el cruce completo de la metformina ni explica por sí sola el descenso de la glucosa.
+taller_molecula_v_digestivo_diabetes,La entrada al hígado,13,137.5941,"En la lectura clínica, buscá qué variable se midió. Esa es la pista para distinguir un cambio en el transporte de un resultado sobre la enfermedad."
+taller_estudio_v_digestivo_diabetes,Lectura · Diabetes de tipo dos,1,1.24998,¿Cuánta glucosa produjo el organismo en ayunas?
+taller_estudio_v_digestivo_diabetes,Lectura · Diabetes de tipo dos,2,5.41152,Se estudió a nueve personas con diabetes de tipo 2 antes y después de tres meses con metformina.
+taller_estudio_v_digestivo_diabetes,Lectura · Diabetes de tipo dos,3,12.47306,"Para investigar el mecanismo, el equipo excluyó del análisis a las dos cuya producción de glucosa no bajó."
+taller_estudio_v_digestivo_diabetes,Lectura · Diabetes de tipo dos,4,20.45084,Producción media de glucosa en ayunas ajustada a la superficie corporal de cada persona.
+taller_estudio_v_digestivo_diabetes,Lectura · Diabetes de tipo dos,5,27.20358,Unidad de medida. Milimoles por minuto y por metro cuadrado.
+taller_estudio_v_digestivo_diabetes,Lectura · Diabetes de tipo dos,6,32.88517,"Antes de la metformina. 0,70."
+taller_estudio_v_digestivo_diabetes,Lectura · Diabetes de tipo dos,7,36.92961,"A los 3 meses. 0,53."
+taller_estudio_v_digestivo_diabetes,Lectura · Diabetes de tipo dos,8,40.89333,"Observá la unidad de tiempo. La producción media bajó 0,17 milimoles por minuto y por metro cuadrado de superficie corporal."
+taller_estudio_v_digestivo_diabetes,Lectura · Diabetes de tipo dos,9,50.97769,La glucemia indica cuánta glucosa hay en un volumen de sangre.
+taller_estudio_v_digestivo_diabetes,Lectura · Diabetes de tipo dos,10,56.91166,¿A quiénes representan las dos barras?
+taller_estudio_v_digestivo_diabetes,Lectura · Diabetes de tipo dos,11,63.95524,A las siete personas cuya producción de glucosa bajó.
+taller_estudio_v_digestivo_diabetes,Lectura · Diabetes de tipo dos,12,68.461,"El equipo usó glucosa marcada, distinguible en el laboratorio, para estimar cuánta aportaba el cuerpo a la circulación."
+taller_estudio_v_digestivo_diabetes,Lectura · Diabetes de tipo dos,13,77.0219,Calculó las dos medias con datos de las siete personas seleccionadas.
+taller_estudio_v_digestivo_diabetes,Lectura · Diabetes de tipo dos,14,82.56948,Elegir a quienes tuvieron una reducción ayuda a estudiar cómo ocurrió.
+taller_estudio_v_digestivo_diabetes,Lectura · Diabetes de tipo dos,15,87.31288,Con esa selección no se puede estimar la reducción media esperable en todas las personas con diabetes de tipo 2.
+taller_molecula_v_endocrino_hipo,De T4 a T3,1,1.24998,"Cuando la tiroides produce poca hormona, ¿por qué la molécula que vemos junto al receptor puede ser diferente de la hormona que se administró?"
+taller_molecula_v_endocrino_hipo,De T4 a T3,2,10.95224,"La levotiroxina repone tiroxina, también llamada T4. En algunos tejidos, una enzima retira un átomo de yodo del anillo externo y forma T3, la molécula que vemos aquí."
+taller_molecula_v_endocrino_hipo,De T4 a T3,3,25.80621,"Para ver la triyodotironina, vamos a entrar en el dominio del receptor al que se une. Un dominio es una parte de la proteína con una organización característica."
+taller_molecula_v_endocrino_hipo,De T4 a T3,4,37.35995,Fijate en los tres átomos de yodo de la T3. Esta hormona se aloja dentro de la parte del receptor tiroideo que la reconoce.
+taller_molecula_v_endocrino_hipo,De T4 a T3,5,46.64132,La letra i identifica el yodo en esta leyenda. Contá los tres puntos violetas mientras la molécula gira. El color representa el elemento químico.
+taller_molecula_v_endocrino_hipo,De T4 a T3,6,58.38281,Encendamos el entorno. La forma de la cavidad coloca grupos químicos del receptor junto a regiones concretas de la hormona.
+taller_molecula_v_endocrino_hipo,De T4 a T3,7,68.26299,"Al añadir los contornos de densidad electrónica, podemos comparar el modelo ajustado con el mapa del cristal de T3. En este nivel se incluyen veintiún centros de veintitrés."
+taller_molecula_v_endocrino_hipo,De T4 a T3,8,80.27769,Subir el nivel deja diecinueve centros dentro. Los números describen este mapa. Para estudiar la conversión de una hormona en otra necesitamos observar la enzima que retira el yodo.
+taller_molecula_v_endocrino_hipo,De T4 a T3,9,93.6654,El receptor completo actúa en el núcleo y regula qué genes se leen. Así la hormona ayuda a ajustar cómo utilizan energía las células.
+taller_molecula_v_endocrino_hipo,De T4 a T3,10,105.68141,El cristal muestra la T3 ya unida al receptor. La conversión desde T4 ocurre en otro paso. El mismo estudio obtuvo un cristal distinto con T4.
+taller_molecula_v_endocrino_hipo,De T4 a T3,11,117.778,"Para situarnos de nuevo en el organismo, volvemos al eje entre hipófisis y tiroides. En el estudio del caso podés ver qué hormona se midió en la sangre."
+taller_estudio_v_endocrino_hipo,Lectura · Hipotiroidismo primario,1,1.24998,¿Qué señal cambia al reponer la hormona tiroidea?
+taller_estudio_v_endocrino_hipo,Lectura · Hipotiroidismo primario,2,6.02118,"De 92 personas con hipotiroidismo primario, 51 tenían una causa autoinmunitaria."
+taller_estudio_v_endocrino_hipo,Lectura · Hipotiroidismo primario,3,13.47297,Se compararon los análisis de esas 51 personas antes de recibir levotiroxina y a los seis meses.
+taller_estudio_v_endocrino_hipo,Lectura · Hipotiroidismo primario,4,21.2141,"Mediana de la tirotropina en sangre, la señal que la hipófisis envía a la tiroides."
+taller_estudio_v_endocrino_hipo,Lectura · Hipotiroidismo primario,5,27.79637,Unidad de medida. Miliunidades internacionales por litro de suero.
+taller_estudio_v_endocrino_hipo,Lectura · Hipotiroidismo primario,6,33.27859,"Antes de la reposición. 19,8."
+taller_estudio_v_endocrino_hipo,Lectura · Hipotiroidismo primario,7,37.35542,"A los seis meses. 1,8."
+taller_estudio_v_endocrino_hipo,Lectura · Hipotiroidismo primario,8,40.77551,"Ordená mentalmente los 51 resultados de cada visita. La mediana es el valor del medio. Bajó de 19,8 a 1,8."
+taller_estudio_v_endocrino_hipo,Lectura · Hipotiroidismo primario,9,51.93175,"Cuando vuelve a haber suficiente hormona tiroidea, la hipófisis suele enviar menos señal."
+taller_estudio_v_endocrino_hipo,Lectura · Hipotiroidismo primario,10,59.05542,¿Qué representa la altura de cada barra?
+taller_estudio_v_endocrino_hipo,Lectura · Hipotiroidismo primario,11,66.30317,El valor central de la señal que envía la hipófisis.
+taller_estudio_v_endocrino_hipo,Lectura · Hipotiroidismo primario,12,70.4595,El laboratorio midió la tirotropina. Los anticuerpos se analizaron por separado. El descenso de la señal puede ocurrir aunque persistan anticuerpos.
+taller_estudio_v_endocrino_hipo,Lectura · Hipotiroidismo primario,13,81.02054,"El estudio incluyó formas manifiestas y subclínicas, con cambios hormonales más leves."
+taller_estudio_v_endocrino_hipo,Lectura · Hipotiroidismo primario,14,88.0415,La mediana no permite saber si cada persona recuperó la energía o si se reparó la tiroides.
+taller_estudio_v_linfa_edema,Lectura · Linfedema,1,1.24998,¿Cuánto disminuyó la hinchazón del brazo?
+taller_estudio_v_linfa_edema,Lectura · Linfedema,2,5.01288,Se formaron al azar dos grupos entre 103 mujeres con linfedema tras el tratamiento de un cáncer de mama. Se evaluó a 95.
+taller_estudio_v_linfa_edema,Lectura · Linfedema,3,14.46349,Ambos grupos usaron prendas de compresión. Uno recibió antes drenaje manual y vendajes.
+taller_estudio_v_linfa_edema,Lectura · Linfedema,4,21.79138,"Reducción media del exceso de volumen del brazo a las seis semanas, estimado mediante perímetros."
+taller_estudio_v_linfa_edema,Lectura · Linfedema,5,29.24122,La escala muestra el porcentaje de reducción del exceso de volumen inicial.
+taller_estudio_v_linfa_edema,Lectura · Linfedema,6,34.83116,"Drenaje, vendajes y prenda. 29,0 %."
+taller_estudio_v_linfa_edema,Lectura · Linfedema,7,40.01624,"Prenda de compresión. 22,6 %."
+taller_estudio_v_linfa_edema,Lectura · Linfedema,8,44.39433,"Restá 22,6 a 29. La diferencia fue de 6,4 puntos porcentuales. Su intervalo de confianza del 95 % va de −6,8 a 20,5 puntos."
+taller_estudio_v_linfa_edema,Lectura · Linfedema,9,58.81093,"Ese margen de incertidumbre incluye el cero, de modo que podría no haber diferencia."
+taller_estudio_v_linfa_edema,Lectura · Linfedema,10,65.8254,¿Sobre qué volumen se calculó la reducción porcentual?
+taller_estudio_v_linfa_edema,Lectura · Linfedema,11,73.90762,El exceso de volumen respecto del otro brazo.
+taller_estudio_v_linfa_edema,Lectura · Linfedema,12,77.75079,Se midieron los perímetros de ambos brazos para estimar sus volúmenes.
+taller_estudio_v_linfa_edema,Lectura · Linfedema,13,82.46567,La diferencia entre ellos permite estudiar cuánto del exceso inicial disminuyó durante el seguimiento.
+taller_estudio_v_linfa_edema,Lectura · Linfedema,14,90.64127,Ambos grupos recibieron compresión. El ensayo no muestra qué habría pasado sin ella.
+taller_estudio_v_linfa_edema,Lectura · Linfedema,15,96.90041,La falta de una diferencia significativa tampoco demuestra que las estrategias sean idénticas.
+taller_estudio_v_linfa_asplenia,Lectura · Cuando falta el bazo,1,1.24998,¿Los anticuerpos ayudaron a eliminar el neumococo?
+taller_estudio_v_linfa_asplenia,Lectura · Cuando falta el bazo,2,5.50753,"Se distribuyó al azar a 128 adultos con enfermedad de células falciformes, que puede debilitar la función del bazo."
+taller_estudio_v_linfa_asplenia,Lectura · Cuando falta el bazo,3,13.92844,Ambos grupos recibieron la vacuna sin conjugar. Uno recibió además una vacuna conjugada.
+taller_estudio_v_linfa_asplenia,Lectura · Cuando falta el bazo,4,21.40054,"Participantes con respuesta funcional de los anticuerpos en la semana ocho, según el criterio del estudio."
+taller_estudio_v_linfa_asplenia,Lectura · Cuando falta el bazo,5,29.4395,La escala muestra el porcentaje de participantes evaluados en la prueba funcional.
+taller_estudio_v_linfa_asplenia,Lectura · Cuando falta el bazo,6,35.40912,"Con vacuna conjugada. 36,2 %."
+taller_estudio_v_linfa_asplenia,Lectura · Cuando falta el bazo,7,40.18358,"Solo vacuna sin conjugar. 8,7 %."
+taller_estudio_v_linfa_asplenia,Lectura · Cuando falta el bazo,8,44.98413,Compará los grupos en la semana ocho. La prueba evaluó si los anticuerpos ayudaban a eliminar bacterias.
+taller_estudio_v_linfa_asplenia,Lectura · Cuando falta el bazo,9,52.49025,Se buscó que su actividad se multiplicara por cuatro frente a varios tipos de neumococo.
+taller_estudio_v_linfa_asplenia,Lectura · Cuando falta el bazo,10,59.20023,¿Qué se evaluó en esta prueba de laboratorio?
+taller_estudio_v_linfa_asplenia,Lectura · Cuando falta el bazo,11,66.43265,La capacidad de los anticuerpos para ayudar a eliminar bacterias.
+taller_estudio_v_linfa_asplenia,Lectura · Cuando falta el bazo,12,71.51728,La vacuna ayuda a reconocer el neumococo.
+taller_estudio_v_linfa_asplenia,Lectura · Cuando falta el bazo,13,74.74508,"El frotis con restos de material nuclear dentro de los glóbulos rojos sirve para estudiar otra función del bazo, su capacidad de filtrar la sangre."
+taller_estudio_v_linfa_asplenia,Lectura · Cuando falta el bazo,14,85.19342,Es un resultado de laboratorio en las muestras disponibles. No indica cuántas infecciones se evitaron.
+taller_estudio_v_linfa_asplenia,Lectura · Cuando falta el bazo,15,92.44381,Se estudió una enfermedad concreta y la función del bazo puede variar.
+taller_molecula_v_reproductor_hipo,Reconocer testosterona,1,1.24998,"Una hormona puede viajar en la sangre y actuar en distintos tejidos. En la célula que la recibe, ¿qué molécula permite reconocerla?"
+taller_molecula_v_reproductor_hipo,Reconocer testosterona,2,11.31324,Las células de Leydig producen testosterona. Aquí vemos la parte del receptor de andrógenos que reconoce la hormona en tejidos como el músculo.
+taller_molecula_v_reproductor_hipo,Reconocer testosterona,3,22.28735,En esta vista falta parte del receptor completo. El cristal permite estudiar con detalle el dominio que reconoce la testosterona.
+taller_molecula_v_reproductor_hipo,Reconocer testosterona,4,32.46345,Buscá los cuatro anillos unidos de la testosterona. En cada extremo hay un átomo de oxígeno próximo a la proteína.
+taller_molecula_v_reproductor_hipo,Reconocer testosterona,5,41.48966,Podés distinguir tres anillos de seis miembros y uno de cinco. Al girar observá que los átomos no están todos en un mismo plano.
+taller_molecula_v_reproductor_hipo,Reconocer testosterona,6,51.70236,"Veamos dónde queda uno de los oxígenos. La línea señala su cercanía a un grupo del receptor, en la asparagina número setecientos cinco."
+taller_molecula_v_reproductor_hipo,Reconocer testosterona,7,62.71664,En el modelo los separan unos dos coma siete ángstroms. Una distancia tan pequeña es una pista sobre el entorno local. Todavía hay que estudiar la interacción.
+taller_molecula_v_reproductor_hipo,Reconocer testosterona,8,75.22789,"En el mapa de rayos equis, los veintiún centros alcanzan el nivel de referencia. Aumentemos el nivel. Cambian los contornos, aunque sigan incluidos los mismos puntos."
+taller_molecula_v_reproductor_hipo,Reconocer testosterona,9,88.26141,"Al unirse la hormona, el receptor completo puede regular qué genes se leen. Así influye en la producción de proteínas en las fibras musculares."
+taller_molecula_v_reproductor_hipo,Reconocer testosterona,10,99.38259,El cristal contiene solo el dominio de unión a la hormona. No muestra la unión al ADN ni permite saber si se recuperará la fertilidad.
+taller_molecula_v_reproductor_hipo,Reconocer testosterona,11,109.29161,"Para hablar de síntomas, función muscular o fertilidad hacen falta otras mediciones. Antes de abrir el estudio, preguntate cuál de esas variables te interesa."
+taller_estudio_v_reproductor_hipo,Lectura · Hipogonadismo primario,1,1.24998,¿Qué relación tiene la testosterona con la hemoglobina?
+taller_estudio_v_reproductor_hipo,Lectura · Hipogonadismo primario,2,5.62608,Hombres de 45 a 80 años con hipogonadismo y enfermedad o riesgo cardiovascular recibieron testosterona o placebo al azar.
+taller_estudio_v_reproductor_hipo,Lectura · Hipogonadismo primario,3,15.32825,"De los 815 con anemia al inicio, se evaluó a 724 a los seis meses."
+taller_estudio_v_reproductor_hipo,Lectura · Hipogonadismo primario,4,22.62812,"Participantes que a los seis meses alcanzaron al menos 12,7 gramos de hemoglobina por decilitro."
+taller_estudio_v_reproductor_hipo,Lectura · Hipogonadismo primario,5,30.21646,La escala muestra el porcentaje de hombres con anemia al inicio y análisis de seguimiento.
+taller_estudio_v_reproductor_hipo,Lectura · Hipogonadismo primario,6,37.35098,"Testosterona. 41,0 %."
+taller_estudio_v_reproductor_hipo,Lectura · Hipogonadismo primario,7,40.9673,"Placebo. 27,5 %."
+taller_estudio_v_reproductor_hipo,Lectura · Hipogonadismo primario,8,44.97306,"Restá 27,5 a 41. La diferencia fue de 13,5 puntos porcentuales."
+taller_estudio_v_reproductor_hipo,Lectura · Hipogonadismo primario,9,52.65433,El equipo usó un umbral de hemoglobina para contar en cuántos hombres se había corregido la anemia.
+taller_estudio_v_reproductor_hipo,Lectura · Hipogonadismo primario,10,60.34707,¿Qué dato se usó para decidir si había remitido la anemia?
+taller_estudio_v_reproductor_hipo,Lectura · Hipogonadismo primario,11,69.0088,La concentración de hemoglobina en sangre.
+taller_estudio_v_reproductor_hipo,Lectura · Hipogonadismo primario,12,72.94667,La testosterona puede estimular la producción de glóbulos rojos. Para seguir ese efecto se estudia la sangre.
+taller_estudio_v_reproductor_hipo,Lectura · Hipogonadismo primario,13,80.93678,En este análisis se comparó la hemoglobina con el umbral del ensayo.
+taller_estudio_v_reproductor_hipo,Lectura · Hipogonadismo primario,14,86.35841,El estudio no se limitó al fallo primario del testículo.
+taller_estudio_v_reproductor_hipo,Lectura · Hipogonadismo primario,15,90.39469,Corregir la anemia no demuestra que haya mejorado la fertilidad ni justifica usar testosterona en cualquier anemia.
+taller_molecula_v_reproductor_insuf,El receptor de estradiol,1,1.24998,¿Por qué un cambio en la actividad del ovario puede tener consecuencias en el hueso? Sigamos la señal desde una hormona hasta su receptor.
+taller_molecula_v_reproductor_insuf,El receptor de estradiol,2,11.69646,"Cuando disminuye la actividad de los folículos, el ovario puede producir menos estradiol. Aquí vemos la parte de un receptor que reconoce esta hormona."
+taller_molecula_v_reproductor_insuf,El receptor de estradiol,3,23.71764,"El receptor de estrógenos alfa tiene una cavidad para la hormona. A medida que entramos, la cinta cede el lugar a los grupos químicos que rodean al estradiol."
+taller_molecula_v_reproductor_insuf,El receptor de estradiol,4,35.26776,El estradiol tiene cuatro anillos unidos. Uno de sus oxígenos queda cerca de un oxígeno del receptor y el otro se acerca a un nitrógeno.
+taller_molecula_v_reproductor_insuf,El receptor de estradiol,5,45.64948,Miremos solo el estradiol. Los cuatro anillos recuerdan a los de la testosterona. Dos moléculas con formas parecidas pueden tener diferencias importantes en sus grupos químicos.
+taller_molecula_v_reproductor_insuf,El receptor de estradiol,6,58.52966,Elijamos uno de los oxígenos y volvamos a mostrar la parte próxima del receptor. La segunda etiqueta indica un glutamato en la posición trescientos cincuenta y tres.
+taller_molecula_v_reproductor_insuf,El receptor de estradiol,7,70.60789,La medición se hace entre dos centros de átomos de oxígeno del modelo. Para ver de dónde sale esa posición hay que mirar la densidad electrónica.
+taller_molecula_v_reproductor_insuf,El receptor de estradiol,8,80.45746,Quitamos los átomos y dejamos los contornos del mapa. Al volver a superponerlos podés seguir la relación entre la señal y los dos extremos del estradiol.
+taller_molecula_v_reproductor_insuf,El receptor de estradiol,9,92.31556,El receptor completo regula la lectura de genes en células del hueso. La señal de los estrógenos ayuda a limitar cuánto tejido óseo se retira.
+taller_molecula_v_reproductor_insuf,El receptor de estradiol,10,103.44032,"El cristal también contenía un fragmento de otra proteína, omitido en esta vista. La imagen no predice cuánta masa ósea conservará una persona."
+taller_molecula_v_reproductor_insuf,El receptor de estradiol,11,116.06327,"Para completar el recorrido, abrí el estudio sobre insuficiencia ovárica y fijate cómo se siguió el estado del hueso a lo largo del tiempo."
+taller_estudio_v_reproductor_insuf,Lectura · Insuficiencia ovárica,1,1.24998,¿Cómo cambió la densidad de las vértebras lumbares?
+taller_estudio_v_reproductor_insuf,Lectura · Insuficiencia ovárica,2,5.53084,Al iniciar el estudio se contaron 72 mujeres jóvenes con insuficiencia ovárica primaria en el grupo que recibió estradiol y un progestágeno.
+taller_estudio_v_reproductor_insuf,Lectura · Insuficiencia ovárica,3,14.96971,Las 70 mujeres del grupo de referencia tenían ciclos regulares.
+taller_estudio_v_reproductor_insuf,Lectura · Insuficiencia ovárica,4,20.26259,"Cambio medio de la densidad mineral de la columna lumbar, medido por densitometría a los tres años."
+taller_estudio_v_reproductor_insuf,Lectura · Insuficiencia ovárica,5,28.09324,La escala muestra el porcentaje de aumento respecto del propio valor inicial.
+taller_estudio_v_reproductor_insuf,Lectura · Insuficiencia ovárica,6,33.67161,"Con insuficiencia ovárica. 7,7 %."
+taller_estudio_v_reproductor_insuf,Lectura · Insuficiencia ovárica,7,38.39955,"Con ciclos regulares. 0,4 %."
+taller_estudio_v_reproductor_insuf,Lectura · Insuficiencia ovárica,8,42.84902,Mirá cuánto cambió cada grupo desde su punto de partida. Las mujeres con insuficiencia ovárica empezaron con menor densidad lumbar.
+taller_estudio_v_reproductor_insuf,Lectura · Insuficiencia ovárica,9,52.15025,"El aumento medio fue del 7,7 % en ellas y del 0,4 % en el grupo de referencia."
+taller_estudio_v_reproductor_insuf,Lectura · Insuficiencia ovárica,10,61.08594,¿Qué significa que la primera barra sea más alta?
+taller_estudio_v_reproductor_insuf,Lectura · Insuficiencia ovárica,11,69.38789,Que su densidad lumbar aumentó más desde el inicio.
+taller_estudio_v_reproductor_insuf,Lectura · Insuficiencia ovárica,12,73.85315,Cada barra usa como referencia la densidad inicial de las propias participantes.
+taller_estudio_v_reproductor_insuf,Lectura · Insuficiencia ovárica,13,80.23347,"Al final, la densidad lumbar de los dos grupos no mostró una diferencia estadísticamente significativa."
+taller_estudio_v_reproductor_insuf,Lectura · Insuficiencia ovárica,14,88.64399,Estos dos grupos no se formaron al azar y muchas participantes no completaron los tres años.
+taller_estudio_v_reproductor_insuf,Lectura · Insuficiencia ovárica,15,95.1376,El aumento de densidad mineral no indica cuántas fracturas se evitaron.
+taller_estudio_c_reserva,Lectura · Cuando baja la entrega,1,1.24998,¿Cómo se sentían los participantes después de recibir hierro?
+taller_estudio_c_reserva,Lectura · Cuando baja la entrega,2,6.27583,"El ensayo incluyó a 459 pacientes con insuficiencia cardíaca crónica y falta de hierro, con o sin anemia."
+taller_estudio_c_reserva,Lectura · Cuando baja la entrega,3,15.29474,Se asignó al azar una forma de hierro o un placebo.
+taller_estudio_c_reserva,Lectura · Cuando baja la entrega,4,19.99533,Se contó a quienes dijeron sentirse moderadamente o mucho mejor a las 24 semanas.
+taller_estudio_c_reserva,Lectura · Cuando baja la entrega,5,26.83773,La escala muestra el porcentaje de pacientes con esa valoración de mejoría.
+taller_estudio_c_reserva,Lectura · Cuando baja la entrega,6,32.45161,Carboximaltosa férrica. 50 %.
+taller_estudio_c_reserva,Lectura · Cuando baja la entrega,7,36.55066,Placebo. 28 %.
+taller_estudio_c_reserva,Lectura · Cuando baja la entrega,8,39.76898,Fijate en quién dio la respuesta. El 50 % con hierro y el 28 % con placebo dijeron sentirse moderadamente o mucho mejor.
+taller_estudio_c_reserva,Lectura · Cuando baja la entrega,9,50.56857,La diferencia fue de 22 puntos porcentuales.
+taller_estudio_c_reserva,Lectura · Cuando baja la entrega,10,55.06317,¿De dónde salieron los porcentajes del gráfico?
+taller_estudio_c_reserva,Lectura · Cuando baja la entrega,11,62.5707,De la valoración que hizo cada participante.
+taller_estudio_c_reserva,Lectura · Cuando baja la entrega,12,66.61252,Los análisis ayudaron a reconocer la deficiencia de hierro.
+taller_estudio_c_reserva,Lectura · Cuando baja la entrega,13,70.74739,Para este resultado se preguntó a cada persona cómo se encontraba en comparación con el comienzo del estudio.
+taller_estudio_c_reserva,Lectura · Cuando baja la entrega,14,78.69565,La valoración describe cómo se sentían los participantes. Para estimar cuánto oxígeno llegó al músculo harían falta otras mediciones.
+taller_estudio_c_reserva,Lectura · Cuando baja la entrega,15,88.31211,Todos tenían insuficiencia cardíaca y falta de hierro.

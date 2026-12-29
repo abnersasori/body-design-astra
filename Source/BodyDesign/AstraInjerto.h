@@ -1,0 +1,37 @@
+#pragma once
+#include "AstraDibujo.h"
+
+// Todas las posiciones y alturas usan centímetros del atlas. El anfitrión inicia E.
+namespace AstraInjerto
+{
+    // 0–5 puente torácica interna izquierda–DA. 6/7 ETE antes/después.
+    // 8/9 otra situación clínica, robo coronario-subclavio e injerto compuesto.
+    // 10/11 plano de cuatro cámaras. 12/13 otro caso de espasmo y alivio temporal.
+    // Secuencia exterior 1 → 14 estabilización → 15 aproximación y sutura → 2 corte.
+    // 16 referencia anatómica del territorio, sin representar el resultado clínico.
+    void Construir(FAstraDibujo& E,int32 Fase,double U,double Segundos,
+                   FVector& CentroCM,double& AltoCM,double& GiroGrados,double& ElevGrados);
+
+    // Solo las fases 3 y 4 leen los tres relojes de circulación en segundos
+    // integrados. Al pausar, mantener cada valor. Un paso decreciente invierte
+    // la marcha. Segundos sigue controlando corazón y ultrasonido.
+    void Caudal(FAstraDibujo& E,int32 Fase,double U,double Segundos,
+                double PasoInjerto,double PasoNativo,double PasoDistal,
+                FVector& CentroCM,double& AltoCM,double& GiroGrados,double& ElevGrados,
+                double PulsoRed=-1.);
+
+    // Mismo plano de 12 y 13, con el corte abierto y fijo. En el centro de la
+    // ventana, radio interno relativo = 1 - .705 * clamp(Espasmo,0,1).
+    void Calibre(FAstraDibujo& E,double Espasmo,double Segundos,
+                 FVector& CentroCM,double& AltoCM,double& GiroGrados,double& ElevGrados);
+
+    // El módulo de tórax aporta la mamaria PROXIMAL hasta este punto.
+    FVector SalidaAlta();
+    void EnTorax(FAstraDibujo& E,double Segundos,bool ConPuente,double Pulso=-1.,bool RamasAltas=false);
+
+    // 0 cara emisora, 1 AI, 2 mitral, 3 VI, 4 AD, 5 VD.
+    FVector ReferenciaETE(int32 Parte,double Segundos);
+    void PlanoETE(FAstraDibujo& E,double Segundos);
+    // 10 y 11 usan fase volumétrica normalizada. 0 fin de diástole, 1 fin de sístole.
+    double ContraccionETE(double Segundos);
+}

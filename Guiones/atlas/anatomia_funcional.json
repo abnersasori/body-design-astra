@@ -1,0 +1,491 @@
+[
+ {
+  "id": "c_fibrina",
+  "titulo": "La red de fibrina",
+  "subtitulo": "De una proteína soluble al trombo coronario",
+  "tipo": "modelo",
+  "seccion": "analisis",
+  "frases": [
+   "¿Cómo puede una proteína disuelta en la sangre formar una red capaz de resistir un tirón?",
+   "Volvamos a la coronaria. Cuando se rompe la cubierta de una placa, las plaquetas pueden adherirse a la lesión y activarse.",
+   "En la superficie de las plaquetas activadas hay receptores que sujetan una proteína de la sangre, el fibrinógeno.",
+   "Una misma molécula puede unirse a dos plaquetas vecinas y formar un puente entre ellas.",
+   "Al acercarnos, vemos seis cadenas de proteína organizadas en dos mitades. Cada mitad tiene un extremo abultado y un brazo que lo une al centro.",
+   "La molécula mide unos cuarenta y cinco nanómetros de largo. Un nanómetro es la millonésima parte de un milímetro.",
+   "Al iluminar un cristal de fibrinógeno con rayos equis, se obtuvo un patrón de difracción. Ese patrón ayudó a reconstruir las zonas que vemos en color.",
+   "Hay zonas flexibles que quedan sin resolver. Para explicar lo que sucede en ellas vamos a usar un esquema.",
+   "Durante la coagulación, una enzima llamada trombina corta pequeños fragmentos del centro del fibrinógeno y lo convierte en fibrina.",
+   "El corte deja al descubierto una punta que encaja en un hueco del extremo de otra molécula. Es un corte selectivo, distinto de desnaturalizar una proteína con calor.",
+   "Una pista viene del cristal. Allí se ve un fragmento sintético que imita esa punta, alojado en el hueco. El movimiento de entrada es una recreación.",
+   "Al repetirse los encajes, se forman dos hileras de moléculas desplazadas entre sí media longitud. Al conjunto lo llamamos protofibrilla.",
+   "¿Qué evidencia respalda ese orden? Al microscopio electrónico se ven bandas cada veintidós coma cinco nanómetros, justo la mitad de la longitud de la molécula.",
+   "Varias protofibrillas se agrupan en fibras que se ramifican. El factor trece activado refuerza la fibrina con enlaces químicos entre sus cadenas.",
+   "Para saber cuánta fuerza resiste una fibra aislada, se usó la punta de un microscopio de fuerza atómica.",
+   "Al principio la fibra cedía con facilidad. Al estirarse mucho, hacía falta cada vez más fuerza para alargarla otro poco.",
+   "En trombos coronarios se vieron plaquetas y glóbulos rojos entre las fibras. La resistencia de una sola fibra no predice si se cerrará una arteria.",
+   "Si el trombo llega a interrumpir el paso de sangre, el músculo de esa zona pierde oxígeno. Si la falta de riego persiste, puede producirse un infarto."
+  ],
+  "fuentes": [
+   [
+    "NHLBI · Placa, trombosis e infarto",
+    "https://www.nhlbi.nih.gov/health/heart-attack/causes"
+   ],
+   [
+    "Plaquetas · Interplay between platelets and coagulation",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC7354275/"
+   ],
+   [
+    "Kollman y colaboradores · Fibrinógeno humano por rayos X",
+    "https://pubmed.ncbi.nlm.nih.gov/19296670/"
+   ],
+   [
+    "RCSB PDB · 3GHG, estructura y péptidos sintéticos",
+    "https://www.rcsb.org/structure/3GHG"
+   ],
+   [
+    "Weisel y Litvinov · Fibrin Formation, Structure and Properties",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC5536120/"
+   ],
+   [
+    "Weisel y Litvinov · Mecanismos de polimerización de fibrina",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC3591795/"
+   ],
+   [
+    "Weisel · Bandas de fibrina humana por microscopía electrónica",
+    "https://pubmed.ncbi.nlm.nih.gov/2445864/"
+   ],
+   [
+    "Factor XIII · Enlaces y estabilidad del coágulo",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC5680043/"
+   ],
+   [
+    "Houser y colaboradores · Mecánica de fibras individuales, figuras 2 y 3",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC2965937/"
+   ],
+   [
+    "Silvain y colaboradores · Microscopía de trombos coronarios",
+    "https://pubmed.ncbi.nlm.nih.gov/21414532/"
+   ],
+   [
+    "RCSB PDB · 2A45, forma de la trombina humana inhibida",
+    "https://www.rcsb.org/structure/2A45"
+   ],
+   [
+    "PDB-101 · Factores de estructura y densidad electrónica",
+    "https://pdb101.rcsb.org/learn/guide-to-understanding-pdb-data/crystallographic-structure-factors-and-electron-density-resolution-and-r-value"
+   ]
+  ]
+ },
+ {
+  "id": "k_glut",
+  "titulo": "Una puerta para la glucosa",
+  "subtitulo": "Cómo se determina la forma y la función de GLUT4",
+  "seccion": "analisis",
+  "tipo": "criomicroscopía",
+  "frases": [
+   "Volvamos a la membrana de una fibra muscular. En la superficie hay proteínas que permiten el paso de la glucosa. Vamos a acercarnos a una en particular, llamada glut cuatro.",
+   "Esta proteína atraviesa la membrana varias veces. Para conocer su forma, primero hay que distinguir lo que mide el instrumento de lo que propone el investigador.",
+   "A la izquierda, las zonas de distinta intensidad son un corte de una reconstrucción obtenida por criomicroscopía electrónica. El plano avanza dentro del volumen. A la derecha vemos la superficie correspondiente.",
+   "¿Cómo se consiguió ese volumen? Al estudiar muchas partículas congeladas, el microscopio registró proyecciones desde distintas orientaciones. Una sola proyección habría dejado ambigua la profundidad.",
+   "Al alinear y combinar muchas vistas, los investigadores reconstruyeron un mapa tridimensional. El nivel de señal elegido para delimitar la superficie cambia cuánto detalle se ve.",
+   "Ahora superponemos una cadena que sigue el modelo molecular depositado por los autores. Cada tramo debe ser compatible con la señal, con la secuencia de la proteína y con su geometría química.",
+   "La resolución global publicada fue de tres coma tres ángstroms. Un ángstrom equivale a la décima parte de un nanómetro. El detalle local puede variar dentro del mismo mapa.",
+   "El trazado muestra dos grupos de hélices. Juntos forman un sitio de unión entre los dos lados de la membrana. El cambio de color sirve para distinguir los grupos.",
+   "Atención al objeto del centro. En este estudio es un inhibidor, la citocalasina be. El modelo corresponde a una proteína abierta hacia el interior celular y unida a ese inhibidor.",
+   "Una estructura nos permite localizar una cavidad. ¿Alcanza eso para saber si deja pasar glucosa? Para comprobarlo se necesita medir transporte.",
+   "En un ensayo de función, los investigadores midieron la captación de glucosa marcada y la compararon con la de la proteína de referencia. La cantidad captada es una medida diferente de la imagen estructural.",
+   "Pasemos al mecanismo propuesto. Quitamos el inhibidor de la representación y simplificamos las dos mitades. La abertura se orienta hacia afuera y una molécula de glucosa se une a la proteína.",
+   "Después, la glucosa queda rodeada por la proteína. La abertura hacia el exterior se cierra antes de que el sitio de unión quede expuesto hacia el interior.",
+   "Finalmente, la glucosa puede separarse dentro de la fibra. El cambio de forma que acabamos de ver es una explicación del transporte por acceso alternante. El microscopio no filmó esta secuencia.",
+   "Volvamos al problema del músculo. Una cosa es averiguar cómo funciona un transportador. Otra es saber cuántos llegan a la superficie y en qué zonas se acumula un trazador durante el ejercicio."
+  ],
+  "fuentes": [
+   [
+    "Estructura experimental de GLUT4 humano en nanodisco",
+    "https://www.rcsb.org/structure/7WSM"
+   ],
+   [
+    "Yuan y col. · Criomicroscopía de GLUT4 y ensayo de transporte",
+    "https://doi.org/10.1038/s41467-022-30235-5"
+   ],
+   [
+    "Ejercicio y transporte de glucosa en músculo",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC6835691/"
+   ],
+   [
+    "NCBI Bookshelf · Transportador GLUT4",
+    "https://www.ncbi.nlm.nih.gov/books/NBK537322/"
+   ],
+   [
+    "Mapa de criomicroscopía EMD-32760",
+    "https://www.ebi.ac.uk/emdb/EMD-32760"
+   ],
+   [
+    "Política de acceso de EMDB",
+    "https://www.ebi.ac.uk/emdb/documentation/policies"
+   ]
+  ]
+ },
+ {
+  "id": "k_pliegue",
+  "titulo": "Una proteína se despliega",
+  "subtitulo": "Forma, carga eléctrica, calor y control de calidad celular",
+  "tipo": "modelo",
+  "seccion": "analisis",
+  "fuentes": [
+   [
+    "Mioglobina oxigenada de cachalote · 1MBO",
+    "https://www.rcsb.org/structure/1MBO"
+   ],
+   [
+    "PDB-101 · Hierro y sitio de unión de mioglobina",
+    "https://pdb101.rcsb.org/motm/1"
+   ],
+   [
+    "Interacciones electrostáticas en la estructura y el plegamiento",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC5831536/"
+   ],
+   [
+    "Desnaturalización térmica de mioglobina equina y movilidad iónica",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC7790998/"
+   ],
+   [
+    "Respuesta al choque térmico en mamíferos",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC11113869/"
+   ],
+   [
+    "Proteínas auxiliares y control del plegamiento",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC12550075/"
+   ],
+   [
+    "La formación de fibrina",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC5536120/"
+   ],
+   [
+    "Phillips · Cristalografía de la oximioglobina a 1,6 Å",
+    "https://pubmed.ncbi.nlm.nih.gov/7463482/"
+   ],
+   [
+    "UniProt P02185 · Cachalote, metionina inicial y cadena madura",
+    "https://www.uniprot.org/uniprotkb/P02185/entry"
+   ],
+   [
+    "RCSB · Mapas de densidad electrónica y coeficientes de validación",
+    "https://www.rcsb.org/docs/general-help/electron-density-maps-and-coefficient-files"
+   ],
+   [
+    "Google DeepMind y EMBL-EBI · AlphaFold DB P02185, vista adaptada",
+    "https://alphafold.ebi.ac.uk/entry/P02185"
+   ],
+   [
+    "Jumper y cols. · AlphaFold 2, datos de entrenamiento y método",
+    "https://doi.org/10.1038/s41586-021-03819-2"
+   ],
+   [
+    "Varadi y cols. · AlphaFold Protein Structure Database",
+    "https://doi.org/10.1093/nar/gkab1061"
+   ],
+   [
+    "Varadi y cols. · Actualización de AlphaFold DB de 2024",
+    "https://doi.org/10.1093/nar/gkad1011"
+   ],
+   [
+    "EMBL-EBI · Alcance y limitaciones de AlphaFold 2",
+    "https://www.ebi.ac.uk/training/online/courses/alphafold/an-introductory-guide-to-its-strengths-and-limitations/strengths-and-limitations-of-alphafold/"
+   ],
+   [
+    "EMBL-EBI · Cómo interpretar la confianza local pLDDT",
+    "https://www.ebi.ac.uk/training/online/courses/alphafold/inputs-and-outputs/evaluating-alphafolds-predicted-structures-using-confidence-scores/plddt-understanding-local-confidence/"
+   ],
+   [
+    "Licencia de la predicción adaptada · CC BY 4.0",
+    "https://creativecommons.org/licenses/by/4.0/"
+   ],
+   [
+    "wwPDB · Ajuste del cristal y sus ligandos, secciones 6.1 y 6.4",
+    "https://files.rcsb.org/validation/view/1mbo_full_validation.pdf#page=18"
+   ],
+   [
+    "Jumper y cols. · AlphaFold 2, datos de entrenamiento y método",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC8371605/"
+   ],
+   [
+    "Varadi y cols. · AlphaFold Protein Structure Database",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC8728224/"
+   ],
+   [
+    "Varadi y cols. · Actualización de AlphaFold DB de 2024",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC10767828/"
+   ]
+  ],
+  "frases": [
+   "La mioglobina es una proteína del músculo que puede unir oxígeno. Su forma importa porque coloca distintos grupos químicos alrededor de un átomo de hierro.",
+   "Este modelo se obtuvo por cristalografía de rayos equis de mioglobina de cachalote unida a oxígeno. Es una referencia experimental de otra especie para estudiar la geometría de una proteína muscular.",
+   "Vamos a seguir la cadena de aminoácidos. Se enrolla en hélices que se reúnen formando una estructura compacta. En el interior hay un grupo llamado hemo, con hierro en el centro.",
+   "El oxígeno se une al hierro y los aminoácidos cercanos influyen en esa unión. Si se pierde la organización del bolsillo, también puede cambiar la función de la proteína.",
+   "Ahora observá dos regiones. En la secuencia están lejos una de otra. Cuando se pliega la cadena, los extremos de un glutamato y de una lisina quedan próximos en el espacio.",
+   "En condiciones habituales, estos grupos pueden tener cargas de signo contrario. La geometría es compatible con una atracción. La distancia sola no nos dice cuánta energía aporta esa interacción.",
+   "El pe hache influye en los protones que retienen algunos grupos. Una carga negativa puede neutralizarse al aceptar un protón. Esto modifica la interacción con los grupos vecinos.",
+   "También importan las moléculas de agua, los iones presentes y la exposición de las distintas partes de la proteína. El plegamiento depende del conjunto de interacciones.",
+   "Al aportar calor aumentan las fluctuaciones térmicas. No se apagan de golpe las cargas eléctricas. Cambia el equilibrio entre muchas formas que la cadena puede adoptar.",
+   "Ahora pasamos a una animación explicativa. Algunas regiones pierden contactos y se hacen más accesibles al agua. No estamos reproduciendo una trayectoria atómica medida.",
+   "¿Cómo se estudia ese cambio? En otra investigación, con mioglobina de caballo, se relacionó la temperatura de la muestra con las señales de espectrometría de masas y de movilidad iónica.",
+   "El equipo distinguió iones con diferentes relaciones entre masa y carga. También observó cambios compatibles con la pérdida del hemo y con la presencia de varios estados de la proteína.",
+   "La carga que mide el instrumento en los iones no es una lectura directa de las fuerzas eléctricas que había dentro de una célula viva. Esa diferencia importa al interpretar el experimento.",
+   "En el organismo, una célula bajo estrés térmico puede acumular proteínas mal plegadas. Si quedan expuestas zonas que antes estaban protegidas en su interior, varias proteínas pueden agruparse.",
+   "Otras proteínas, llamadas chaperonas, ayudan a evitar algunas de esas agrupaciones y pueden favorecer que la cadena recupere una forma funcional.",
+   "Cuando el daño persiste, los sistemas de control de calidad pueden dirigir proteínas a su degradación. El resultado depende de la proteína, del entorno y de la intensidad y duración del estrés.",
+   "Volvamos a la mioglobina del cachalote. La malla muestra la densidad electrónica calculada a partir de la difracción de rayos equis y de información del modelo.",
+   "En azul vemos la estructura experimental. En dorado, la predicción de Alfa Fold. Para compararlas, dejamos fuera la metionina inicial, ausente en la proteína madura.",
+   "Giramos y trasladamos la predicción sin deformarla. Emparejamos ciento cincuenta y tres puntos, uno por aminoácido. Son los carbonos alfa de la cadena.",
+   "La raíz del promedio de las distancias al cuadrado es de medio ángstrom. Cerca del extremo, algunos puntos se separan más de dos ángstroms.",
+   "Mirá el sitio de unión. El modelo experimental incluye el hemo, su hierro y el oxígeno unido. Esta predicción de la cadena sola omite esos componentes.",
+   "La estructura del cristal pudo formar parte del entrenamiento. El parecido no es una prueba independiente ni muestra cómo cambia la proteína al calentarla.",
+   "Al formar un coágulo sanguíneo ocurre otro mecanismo. Una enzima corta partes concretas del fibrinógeno y deja expuestos sitios de unión. Eso permite formar la red de fibrina."
+  ],
+  "pausas": {
+   "16": 1.18,
+   "18": 0.89,
+   "19": 1.29,
+   "20": 1.03,
+   "21": 1.19
+  }
+ },
+ {
+  "id": "m_fdg",
+  "titulo": "El sóleo al caminar",
+  "subtitulo": "Cómo leer una imagen de captación de glucosa marcada",
+  "tipo": "imagen",
+  "imagen": "soleo",
+  "credito": "Kolk y col.   ·   PLOS ONE, 2019   ·   Figura 3   ·   CC BY 4.0",
+  "fuentes": [
+   [
+    "Kolk y col. · Captación de FDG durante la marcha, 2019",
+    "https://doi.org/10.1371/journal.pone.0215276"
+   ],
+   [
+    "Figura 3 · El sóleo izquierdo de tres participantes",
+    "https://doi.org/10.1371/journal.pone.0215276.g003"
+   ],
+   [
+    "PET de músculo y trazadores metabólicos",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC11084667/"
+   ]
+  ],
+  "seccion": "analisis",
+  "frases": [
+   "¿En qué partes del sóleo se acumula más trazador durante la marcha? Acabamos de seguir la entrada de glucosa en una fibra. Vamos a comprobar qué puede decir una imagen sobre ese proceso.",
+   "En este estudio, diez participantes caminaron en una cinta. Durante parte de la caminata circulaba en su sangre un análogo de la glucosa marcado con flúor dieciocho, llamado efe de ge.",
+   "El análogo puede entrar en la célula por transportadores de glucosa. Una vez que recibe un fosfato, tiende a quedar atrapado durante el período de observación.",
+   "El flúor dieciocho emite positrones. Cuando un positrón se encuentra con un electrón pueden producirse dos fotones que salen en direcciones casi opuestas.",
+   "Un anillo de detectores registra coincidencias. A partir de muchas de ellas, la tomografía por emisión de positrones reconstruye un mapa de la actividad del trazador.",
+   "Para saber en qué músculo estaba la señal, los investigadores delimitaron cada músculo en resonancia y relacionaron esos contornos con la tomografía. Ahora mirá la primera fila.",
+   "Cada columna corresponde al sóleo izquierdo de una persona distinta. Las marcas oscuras señalan el cinco por ciento de los pequeños volúmenes con mayor captación dentro de cada músculo.",
+   "Esos pequeños volúmenes se llaman vóxeles. Cada uno reúne señal de muchas células. Un punto oscuro no corresponde a una sola fibra ni a un único transportador.",
+   "Bajemos a la segunda fila. Cada imagen representa un corte a dos tercios de la altura del mismo músculo que aparece encima. Los ejes de la imagen indican distancias en centímetros.",
+   "Antes de comparar los colores, leé la escala que está a la derecha de cada corte. El extremo superior cambia entre las tres personas.",
+   "El rojo del primer corte se acerca a seis unidades de captación estandarizada. El del segundo corresponde aproximadamente a cuatro y medio. Un mismo color puede significar dos cantidades distintas.",
+   "En la fila inferior, la posición horizontal indica el valor de captación. La altura de cada barra indica cuántos vóxeles tienen valores dentro de ese intervalo.",
+   "Al comparar las columnas, se ve que algunas regiones acumulan más trazador que otras. Incluso dentro de un músculo, el trabajo y el metabolismo pueden distribuirse de forma desigual.",
+   "Esta medición combina la llegada del trazador, su transporte y su retención. Para estimar cuánto oxígeno consumió una fibra o cuánto a te pe produjo, hacen falta otros experimentos."
+  ]
+ },
+ {
+  "id": "v_digestivo_acido",
+  "titulo": "El ácido del estómago",
+  "subtitulo": "De la glándula gástrica a la digestión de una proteína",
+  "tipo": "modelo",
+  "seccion": "normal",
+  "fuentes": [
+   [
+    "NCBI Bookshelf · Célula parietal y bomba de protones",
+    "https://www.ncbi.nlm.nih.gov/books/NBK547758/"
+   ],
+   [
+    "NCBI Bookshelf · Estómago y secreción",
+    "https://www.ncbi.nlm.nih.gov/books/NBK535425/"
+   ],
+   [
+    "Fisiología de la célula parietal",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC7327232/"
+   ],
+   [
+    "NCBI Bookshelf · Digestión de proteínas",
+    "https://www.ncbi.nlm.nih.gov/books/NBK544242/"
+   ],
+   [
+    "Pepsina humana · PDB 1PSN",
+    "https://www.rcsb.org/structure/1PSN"
+   ],
+   [
+    "Equilibrio de ácidos y bases",
+    "https://www.ncbi.nlm.nih.gov/books/NBK507807/"
+   ],
+   [
+    "Determinación de gases en sangre",
+    "https://www.ncbi.nlm.nih.gov/books/NBK371/"
+   ],
+   [
+    "Interacciones electrostáticas en la estructura y el plegamiento",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC5831536/"
+   ],
+   [
+    "Reconstrucción s0667 · TotalSegmentator",
+    "https://zenodo.org/records/10047292"
+   ],
+   [
+    "RCSB · Bomba gástrica porcina modificada, 6JXH",
+    "https://www.rcsb.org/structure/6JXH"
+   ],
+   [
+    "Yamamoto y colaboradores · Intercambio entre protones y potasio",
+    "https://doi.org/10.7554/eLife.47701"
+   ]
+  ],
+  "frases": [
+   "Seguimos el esófago hasta el estómago. El alimento acaba de entrar en una cavidad. Para entender cómo se digiere una proteína, primero hay que mirar la pared de esa cavidad.",
+   "Acercate al revestimiento interno. En su superficie hay pequeñas entradas a glándulas. Vamos a representar una glándula del cuerpo del estómago y las células que trabajan juntas en ella.",
+   "En esta zona vive una célula parietal. Su cara orientada hacia la glándula forma pequeños canales. En la otra cara intercambia sustancias con el medio que la separa de la sangre.",
+   "Dentro de la célula, una enzima llamada anhidrasa carbónica acelera la reacción entre el dióxido de carbono y el agua. Entre sus productos están los protones y el bicarbonato.",
+   "Seguí el protón marcado. Una proteína de la membrana utiliza energía del a te pe para intercambiar protones hacia la cavidad por potasio hacia la célula. Por eso la llamamos bomba de protones.",
+   "Parte del potasio vuelve a salir por canales. En el otro lado, el bicarbonato puede salir a cambio de cloruro. El cloruro también encuentra una vía hacia la cavidad. Así se genera una secreción rica en ácido clorhídrico.",
+   "La producción de ácido cambia con las señales que recibe la célula. La histamina, la gastrina y la acetilcolina pueden estimular la secreción. La somatostatina ayuda a frenarla.",
+   "¿Qué significa el pe hache? Es una escala de acidez. Al bajar una unidad, la actividad de los protones aumenta diez veces. Pasar de tres a dos representa un cambio grande.",
+   "Volvamos a la proteína del alimento. Su cadena se mantenía plegada gracias a muchas interacciones débiles. En un medio más ácido, algunos grupos químicos aceptan protones y pueden cambiar de carga.",
+   "Eso modifica las atracciones y repulsiones entre distintas regiones. Según la proteína y el medio, puede perderse parte de la forma plegada. Es una manera de desnaturalizar una proteína dentro del aparato digestivo.",
+   "La cadena todavía está unida. Para cortarla hacen falta otras reacciones. Las células principales de la glándula liberan pepsinógeno, un precursor que se activa en el medio ácido.",
+   "La pepsina resultante facilita la rotura de ciertos enlaces entre aminoácidos mediante una reacción con agua. Van quedando fragmentos más cortos, los péptidos.",
+   "La digestión continúa en el intestino delgado, donde otras enzimas producen fragmentos más pequeños. El intestino puede absorber aminoácidos y también péptidos cortos.",
+   "¿Cómo evita el estómago dañarse continuamente? Cerca del revestimiento, el moco retiene bicarbonato. Esa barrera contribuye a que la superficie de las células esté menos expuesta al ácido.",
+   "La cavidad gástrica y la sangre son compartimentos diferentes. El pe hache de la sangre arterial suele mantenerse cerca de siete coma cuatro. No sigue las grandes variaciones que ocurren dentro del estómago.",
+   "En la sangre, el sistema de bicarbonato amortigua cambios de acidez. Los pulmones pueden modificar la cantidad de dióxido de carbono que eliminamos con la ventilación.",
+   "Los riñones recuperan bicarbonato filtrado y contribuyen a reponerlo al eliminar ácido en la orina. Para entender la regulación completa hay que seguir el intercambio entre estos órganos."
+  ]
+ },
+ {
+  "id": "v_digestivo_ph",
+  "titulo": "Veinticuatro horas de pH",
+  "subtitulo": "Cómo se midió el efecto de inhibir la bomba gástrica",
+  "tipo": "modelo",
+  "seccion": "analisis",
+  "fuentes": [
+   [
+    "NIDDK · Tratamiento del reflujo gastroesofágico",
+    "https://www.niddk.nih.gov/health-information/digestive-diseases/acid-reflux-ger-gerd-adults/treatment"
+   ],
+   [
+    "Farmacología de los inhibidores de la bomba de protones",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC2855237/"
+   ],
+   [
+    "Activación y bloqueo de la bomba gástrica",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC3548122/"
+   ],
+   [
+    "Medición de acidez intragástrica en 24 h · PMID 9305485",
+    "https://pubmed.ncbi.nlm.nih.gov/9305485/"
+   ],
+   [
+    "Equilibrio de ácidos y bases",
+    "https://www.ncbi.nlm.nih.gov/books/NBK507807/"
+   ],
+   [
+    "Determinación de gases en sangre",
+    "https://www.ncbi.nlm.nih.gov/books/NBK371/"
+   ],
+   [
+    "RCSB · Bomba gástrica porcina modificada, 6JXH",
+    "https://www.rcsb.org/structure/6JXH"
+   ],
+   [
+    "Yamamoto y colaboradores · Intercambio entre protones y potasio",
+    "https://doi.org/10.7554/eLife.47701"
+   ],
+   [
+    "Reflujo con inhibidores de la bomba · pH e impedancia",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC4991531/"
+   ],
+   [
+    "Reconstrucción s0667 · TotalSegmentator",
+    "https://zenodo.org/records/10047292"
+   ]
+  ],
+  "frases": [
+   "¿Cómo comprobamos que cambió la acidez dentro del estómago? Primero hay que escoger el lugar de la medición. Un sensor dentro del estómago responde a una pregunta diferente de un sensor en el esófago.",
+   "En un estudio con dieciséis voluntarios sanos, los investigadores registraron el pe hache gástrico cada seis segundos durante veinticuatro horas. Repitieron la observación en distintos días.",
+   "La línea de tiempo muestra los momentos de lectura. Para un registro continuo sin pérdidas, ese intervalo daría catorce mil cuatrocientas observaciones en un día.",
+   "Los autores resumieron los registros de varias maneras. Para entender una mediana, imaginá que ordenás todas las lecturas por su valor y buscás el centro de la serie.",
+   "Mirá el grupo de menor dosis de omeprazol estudiado. Antes del tratamiento, la mediana de veinticuatro horas era uno coma siete. Al séptimo día era cuatro coma seis.",
+   "La posición del punto se desplazó hacia un pe hache más alto. Eso corresponde a un medio menos ácido. Son dos resúmenes publicados. No conocemos el valor de cada instante a partir de estas dos cifras.",
+   "La segunda pregunta era qué fracción del día transcurría por debajo de cuatro. Para contestarla se cuentan los intervalos en que el pe hache fue menor que ese valor.",
+   "El porcentaje medio de tiempo por debajo de cuatro pasó de ochenta y nueve a treinta y cinco por ciento en ese grupo. Una diferencia de cincuenta y cuatro puntos porcentuales.",
+   "Es un resultado del grupo observado. No establece cuánto cambiarán los síntomas de otra persona. Además, el ensayo midió la acidez del estómago, no cuántas veces ascendió líquido al esófago.",
+   "Al volver al modelo podemos enlazar la medida con la bomba de protones. El sensor detectó la consecuencia de la secreción. La unión molecular del fármaco se estudió con técnicas diferentes."
+  ]
+ },
+ {
+  "id": "v_digestivo_reflujo",
+  "titulo": "Cuando el ácido asciende",
+  "subtitulo": "Reflujo, exposición del esófago y diana del omeprazol",
+  "tipo": "modelo",
+  "seccion": "patologias",
+  "fuentes": [
+   [
+    "NIDDK · Tratamiento del reflujo gastroesofágico",
+    "https://www.niddk.nih.gov/health-information/digestive-diseases/acid-reflux-ger-gerd-adults/treatment"
+   ],
+   [
+    "Farmacología de los inhibidores de la bomba de protones",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC2855237/"
+   ],
+   [
+    "Activación y bloqueo de la bomba gástrica",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC3548122/"
+   ],
+   [
+    "Medición de acidez intragástrica en 24 h · PMID 9305485",
+    "https://pubmed.ncbi.nlm.nih.gov/9305485/"
+   ],
+   [
+    "NCBI Bookshelf · Célula parietal y bomba de protones",
+    "https://www.ncbi.nlm.nih.gov/books/NBK547758/"
+   ],
+   [
+    "NCBI Bookshelf · Estómago y secreción",
+    "https://www.ncbi.nlm.nih.gov/books/NBK535425/"
+   ],
+   [
+    "Fisiología de la célula parietal",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC7327232/"
+   ],
+   [
+    "RCSB · Bomba gástrica porcina modificada, 6JXH",
+    "https://www.rcsb.org/structure/6JXH"
+   ],
+   [
+    "Yamamoto y colaboradores · Intercambio entre protones y potasio",
+    "https://doi.org/10.7554/eLife.47701"
+   ],
+   [
+    "Reflujo con inhibidores de la bomba · pH e impedancia",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC4991531/"
+   ],
+   [
+    "Reconstrucción s0667 · TotalSegmentator",
+    "https://zenodo.org/records/10047292"
+   ]
+  ],
+  "frases": [
+   "Mirá la unión del esófago con el estómago. Una zona de presión muscular y el diafragma ayudan a limitar el retorno del contenido gástrico.",
+   "Esa barrera puede abrirse de forma transitoria. A veces parte del contenido del estómago asciende hacia el esófago. Puede ocurrir incluso sin una enfermedad.",
+   "Cuando el reflujo causa molestias persistentes o complicaciones, hablamos de enfermedad por reflujo gastroesofágico. La exposición al ácido puede contribuir a la lesión de la mucosa.",
+   "Una pregunta de farmacología es cómo reducir la acidez de lo que puede volver al esófago. Para eso regresamos a la célula parietal del estómago.",
+   "El omeprazol es un ejemplo de inhibidor de la bomba de protones. Su diana es una proteína de la célula parietal que intercambia protones y potasio aprovechando la energía del a te pe.",
+   "Tras absorberse y llegar por la circulación, el fármaco se concentra en el medio muy ácido de los canales secretores de las células activas. En ese entorno se transforma en una especie reactiva.",
+   "La forma activada puede unirse de manera covalente a grupos de ciertas cisteínas de la bomba. Es un ejemplo de cómo la química del entorno y la forma de una proteína influyen en la acción de un fármaco.",
+   "Las bombas inhibidas dejan de aportar protones a la secreción. Con menor secreción de ácido, el pe hache del contenido gástrico puede subir.",
+   "Reducir la acidez puede favorecer la recuperación de la mucosa del esófago. Sin embargo, el movimiento de líquido en sentido inverso puede persistir porque la barrera mecánica depende de otros factores.",
+   "Podemos estudiar por separado la acidez en el estómago, los episodios de reflujo en el esófago y la evolución de los síntomas. Cada pregunta necesita su propia observación."
+  ]
+ }
+]

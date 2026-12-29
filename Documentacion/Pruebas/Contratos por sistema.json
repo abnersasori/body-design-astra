@@ -1,0 +1,162 @@
+{
+ "version": 1,
+ "periodo_s": 0.01,
+ "fichas": [
+  {
+   "grupo": "Pulmón",
+   "clave": "p_aire",
+   "entradas": "Aire inspirado, presión muscular y sangre venosa",
+   "salidas": "Ventilación alveolar y saturación de hemoglobina",
+   "ley": "La presión que mueve el aire se reparte entre la resistencia al flujo y la distensión del pulmón. La ventilación útil depende del aire que llega más allá del espacio muerto.",
+   "limite": "Una resistencia y una distensibilidad resumen muchos territorios. Los lóbulos se mueven según el cambio de volumen, sin calcular la deformación individual de cada alvéolo.",
+   "antes": "c_retorno",
+   "despues": "c_venas",
+   "alteracion": "p_bronquio",
+   "prueba": "p_espira"
+  },
+  {
+   "grupo": "Corazón",
+   "clave": "c_venas",
+   "entradas": "Retorno venoso, presión auricular y señal eléctrica",
+   "salidas": "Presión arterial y gasto cardíaco",
+   "ley": "El gradiente de presión a través de cada válvula determina cuándo puede avanzar la sangre. El volumen que sale por latido, multiplicado por la frecuencia, da el gasto medio.",
+   "limite": "Las presiones y los caudales valvulares vienen del modelo cardíaco de Body Design. Los cambios globales por esfuerzo y fallo de bomba usan factores educativos.",
+   "antes": "p_barrera",
+   "despues": "c_arterias",
+   "alteracion": "c_isquemia",
+   "prueba": "c_electro"
+  },
+  {
+   "grupo": "Músculo",
+   "clave": "m_pierna",
+   "entradas": "Sangre arterial, impulso motor y demanda de fuerza",
+   "salidas": "Extracción de oxígeno, trabajo mecánico y calor",
+   "ley": "La oferta de oxígeno es el producto del caudal regional y el contenido arterial. La disponibilidad de oxígeno limita la producción aeróbica cuando aumenta la demanda.",
+   "limite": "La cobertura aeróbica expresa la fracción de demanda cubierta por el modelo. Otras vías de suministro de energía también sostienen el esfuerzo.",
+   "antes": "c_arterias",
+   "despues": "k_matriz",
+   "alteracion": "m_miopatia",
+   "prueba": "m_resonancia"
+  },
+  {
+   "grupo": "Metabolismo",
+   "clave": "k_matriz",
+   "entradas": "Sustratos, coenzimas, oxígeno, ADP y fosfato",
+   "salidas": "ATP, dióxido de carbono, agua y calor",
+   "ley": "El ciclo oxida grupos acetilo y reduce coenzimas. El oxígeno acepta electrones al final de la cadena respiratoria. La ATP sintasa aprovecha el gradiente de protones.",
+   "limite": "Las moléculas se presentan por etapas. La relación entre consumo de oxígeno y demanda no equivale a una determinación de concentración intracelular de ATP.",
+   "antes": "m_paso",
+   "despues": "m_motor",
+   "alteracion": "k_miopatia",
+   "prueba": "k_manometro"
+  },
+  {
+   "grupo": "Riñón",
+   "clave": "r_filtro",
+   "entradas": "Presión de perfusión, plasma y oxígeno arterial",
+   "salidas": "Filtrado, agua y solutos excretados, control de acidez",
+   "ley": "La carga filtrada es la concentración en plasma multiplicada por el filtrado de un soluto libre. La excreción suma la secreción y resta la reabsorción.",
+   "limite": "El cálculo representa los dos riñones. El efecto de la nefropatía sobre la hemoglobina se ilustra con escenarios de larga duración, sin confundirlo con una caída inmediata.",
+   "antes": "c_aorta",
+   "despues": "r_anemia",
+   "alteracion": "r_perfusion",
+   "prueba": "r_inulina"
+  },
+  {
+   "grupo": "Sistema nervioso",
+   "clave": "n_nervio_corteza",
+   "entradas": "Perfusión cerebral, oxígeno y señales sensoriales",
+   "salidas": "Potenciales de acción y control motor o autónomo",
+   "ley": "Los gradientes de iones y la apertura de canales producen cambios de voltaje. Las bombas que mantienen esos gradientes consumen ATP.",
+   "limite": "Se calcula el consumo cerebral agregado. La propagación en un axón representa la escala celular y no reproduce toda la red neuronal.",
+   "antes": "c_territorios",
+   "despues": "m_placa",
+   "alteracion": "n_nervio_esclerosis",
+   "prueba": "n_nervio_voltaje"
+  },
+  {
+   "grupo": "Visión",
+   "clave": "n_ojo_capas",
+   "entradas": "Luz, perfusión y oxígeno para la retina",
+   "salidas": "Cambios eléctricos que se transmiten por la vía visual",
+   "ley": "La luz modifica la corriente de los fotorreceptores. El procesamiento de la retina modifica la actividad de las células ganglionares que forman el nervio óptico.",
+   "limite": "La perfusión arterial es contexto sistémico. La retina y su corte óptico ilustran la relación anatómica, sin predecir agudeza visual.",
+   "antes": "c_territorios",
+   "despues": "n_nervio_corteza",
+   "alteracion": "n_ojo_edema",
+   "prueba": "n_ojo_oct"
+  },
+  {
+   "grupo": "Hueso",
+   "clave": "n_hueso_cadera",
+   "entradas": "Carga del músculo, aporte vascular y regulación mineral",
+   "salidas": "Soporte, transmisión de carga y renovación del tejido",
+   "ley": "El hueso se remodela por formación y resorción. Bajo carga importan la geometría, la dirección de la fuerza y la organización del material.",
+   "limite": "La tomografía conserva la forma de las superficies. Las cargas de referencia y el ejemplo de densitometría provienen de otros estudios.",
+   "antes": "m_pierna",
+   "despues": "n_hueso_remodelado",
+   "alteracion": "n_hueso_osteoporosis",
+   "prueba": "n_hueso_dxa"
+  },
+  {
+   "grupo": "Piel",
+   "clave": "n_piel_barrera",
+   "entradas": "Flujo cutáneo, temperatura y ambiente",
+   "salidas": "Intercambio de calor, barrera y pérdida de agua",
+   "ley": "La vasodilatación cambia el transporte de calor hacia la superficie. La evaporación retira energía y la barrera epidérmica limita la pérdida de agua.",
+   "limite": "El flujo del organismo aporta contexto. Las respuestas locales son ejemplos, sin estimación clínica de la extensión de una quemadura.",
+   "antes": "c_territorios",
+   "despues": "r_asa",
+   "alteracion": "n_piel_quemadura",
+   "prueba": "n_piel_doppler"
+  },
+  {
+   "grupo": "Digestión",
+   "clave": "v_digestivo_ruta",
+   "entradas": "Nutrientes y sangre del territorio digestivo",
+   "salidas": "Absorción, sangre portal y manejo hepático de nutrientes",
+   "ley": "Los solutos absorbidos por el intestino pueden alcanzar el hígado a través de la vena porta. El metabolismo hepático contribuye a regular los nutrientes que pasan a la circulación.",
+   "limite": "El territorio hepatodigestivo se agrupa en un lecho. La señal de insulina se usa como variable relativa, sin ajuste individual.",
+   "antes": "c_territorios",
+   "despues": "k_piruvato",
+   "alteracion": "v_digestivo_diabetes",
+   "prueba": "v_digestivo_ph"
+  },
+  {
+   "grupo": "Endocrino",
+   "clave": "v_endocrino_tiroides",
+   "entradas": "Señales del eje hormonal, sustratos y energía",
+   "salidas": "Cambios en la demanda metabólica de los tejidos",
+   "ley": "La señal tiroidea modula la demanda energética. El modelo multiplica con ella parte de la demanda de oxígeno muscular y digestiva.",
+   "limite": "La actividad relativa representa una comparación de estados. No es el resultado de una prueba de laboratorio de hormona tiroidea.",
+   "antes": "c_arterias",
+   "despues": "m_paso",
+   "alteracion": "v_endocrino_hipo",
+   "prueba": "v_endocrino_yodo"
+  },
+  {
+   "grupo": "Sistema linfático",
+   "clave": "v_linfa_flujo",
+   "entradas": "Líquido intersticial, proteínas y material de los tejidos",
+   "salidas": "Retorno de líquido al sistema venoso y vigilancia inmune",
+   "ley": "El drenaje devuelve al sistema circulatorio una parte del líquido que pasa de los capilares al intersticio. Si la capacidad de transporte se reduce puede aparecer edema.",
+   "limite": "Se ilustra el drenaje relativo. Las imágenes microscópicas y los órganos de referencia conservan la especie y el origen de cada fuente.",
+   "antes": "c_arterias",
+   "despues": "c_retorno",
+   "alteracion": "v_linfa_edema",
+   "prueba": "v_linfa_filtrado"
+  },
+  {
+   "grupo": "Reproducción",
+   "clave": "v_reproductor_testiculo",
+   "entradas": "Señales hormonales y aporte vascular",
+   "salidas": "Producción de gametos y señales de retroalimentación",
+   "ley": "El eje hipotálamo, hipófisis y gónadas combina señales pulsátiles con respuestas de células especializadas. Las hormonas gonadales regulan la actividad del eje.",
+   "limite": "Se muestran referencias anatómicas de procedencia distinta. El indicador de respuesta es relativo y no predice fertilidad ni concentraciones hormonales.",
+   "antes": "v_endocrino_tiroides",
+   "despues": "n_nervio_corteza",
+   "alteracion": "v_reproductor_hipo",
+   "prueba": "v_reproductor_pulsos"
+  }
+ ]
+}

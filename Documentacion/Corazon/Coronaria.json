@@ -1,0 +1,386 @@
+{
+  "titulo": "Tres pistas para leer una coronaria",
+  "pdf_sha256": "1a1249d42e7a9a39eef8d7e63b344b55a54b37ed8b8ddae88de41aa331c677d0",
+  "version": "astra-corazon-02",
+  "entrada": {
+    "barra": "infarto ya",
+    "pausa": "pausa",
+    "interior": "corte",
+    "regreso": "Cerrar el atlas y después Volver"
+  },
+  "motivo": "Llegar de la ubicación de la rama al corte y distinguir una medición de la reconstrucción.",
+  "simulacion": {
+    "duracion_crecimiento_s": 9,
+    "unidad": "tiempo de demostración",
+    "marcador": "ampliado",
+    "alcance": "Etapas ilustrativas. El área del marcador y el valor de la barra no estiman el grado de estenosis ni el riesgo individual."
+  },
+  "control_interior": "Estado local. Los límites superiores se excluyen salvo el último. La etapa y el estado de pausa del cuerpo se guardan por separado.",
+  "estados": [
+    {
+      "inicio": 0,
+      "limite": 0.16,
+      "id": "oct_normal",
+      "medicion_independiente": false
+    },
+    {
+      "inicio": 0.16,
+      "limite": 0.45,
+      "id": "oct_placa",
+      "medicion_independiente": false
+    },
+    {
+      "inicio": 0.45,
+      "limite": 0.84,
+      "id": "oct_rotura",
+      "medicion_independiente": false
+    },
+    {
+      "inicio": 0.84,
+      "limite": 1,
+      "id": "oct_real",
+      "medicion_independiente": true
+    }
+  ],
+  "imagen": {
+    "archivo": "oct_sheng_fig1.jpg",
+    "dimensiones_px": [
+      1594,
+      791
+    ],
+    "sha256": "311a8464b25a81a8c481cf97f1ebde7de3e0a17c34aef978a95b1b0207ab6bab",
+    "recorte_C_xyxy": [
+      803,
+      0,
+      1191,
+      388
+    ],
+    "sistema": "Píxeles del original. Origen en la esquina superior izquierda. X hacia la derecha, Y hacia abajo. Límite final excluido.",
+    "correspondencia": "Muestra clínica independiente. Los centros señalan símbolos y estructuras reconocibles en la figura C. No son puntos de registro entre el paciente y el atlas.",
+    "hitos": [
+      {
+        "id": "sonda",
+        "titulo": "Sonda",
+        "centro_px": [
+          967,
+          228
+        ],
+        "coord_panel": [
+          0.4226804,
+          0.5876289
+        ]
+      },
+      {
+        "id": "interrupcion",
+        "titulo": "Borde",
+        "centro_px": [
+          1002,
+          196
+        ],
+        "coord_panel": [
+          0.5128866,
+          0.5051546
+        ]
+      },
+      {
+        "id": "cavidad",
+        "titulo": "Cavidad",
+        "centro_px": [
+          1020,
+          153
+        ],
+        "coord_panel": [
+          0.5592784,
+          0.3943299
+        ]
+      }
+    ],
+    "credito": "Sheng Z, Zhou P, Liu C, Li J, Chen R, Zhou J, Song L, Zhao H, Yan H. Cardiovascular Diabetology. 2019, 18, 136. Figura 1.",
+    "publicacion": "https://doi.org/10.1186/s12933-019-0944-8",
+    "licencia": "https://creativecommons.org/licenses/by/4.0/",
+    "cambios": "Selección de los paneles C y D. La aplicación añade aros y amplía el C sin cambiar el JPEG."
+  },
+  "puntos_de_entrada": {
+    "Astra.cpp": [
+      "infarto ya",
+      "MoverVasoAstra",
+      "PausaVasoAstra"
+    ],
+    "AstraGuiaCoronaria.inl": [
+      "Ver corte del vaso",
+      "Seguir",
+      "Repetir"
+    ],
+    "AstraMandoCorazon.cpp": [
+      "veroct",
+      "lecturaoct.",
+      "oct_real"
+    ],
+    "AstraPanelCorazon.cpp": [
+      "GuiaOCT",
+      "ver.cor.veroct",
+      "ver.cor.lecturaoct."
+    ],
+    "AstraVerificacion.cpp": [
+      "AstraPruebaVaso",
+      "ComprobacionVaso"
+    ]
+  },
+  "pruebas": [
+    "python -B Documentacion/Corazon/comprobar_coronaria.py",
+    "./Documentacion/Cine/nativa.ps1 -Vaso -Build editor -X 1600 -Y 900"
+  ],
+  "vistas": [
+    {
+      "id": "coronarias",
+      "titulo": "El corazón también necesita sangre",
+      "pregunta": "¿Qué vasos alimentan al músculo?",
+      "numero": 64,
+      "comando": "corazon coronarias",
+      "segundos": 4859.087210884354,
+      "fuentes": [
+        "https://www.ncbi.nlm.nih.gov/books/NBK470522/",
+        "https://www.ncbi.nlm.nih.gov/books/NBK482413/",
+        "https://academic.oup.com/eurheartj/article/47/40/5911/8766309",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11110018/",
+        "https://www.ncbi.nlm.nih.gov/books/NBK482375/",
+        "https://pubmed.ncbi.nlm.nih.gov/19356440/",
+        "https://www.nhlbi.nih.gov/es/health/heart-tests"
+      ]
+    },
+    {
+      "id": "descendente",
+      "titulo": "El surco entre ventrículos",
+      "pregunta": "¿Cómo encontrar la misma rama al acercarse?",
+      "numero": 65,
+      "comando": "corazon descendente",
+      "segundos": 4911.585986394558,
+      "fuentes": [
+        "https://www.ncbi.nlm.nih.gov/books/NBK470522/",
+        "https://www.ncbi.nlm.nih.gov/books/NBK482413/",
+        "https://academic.oup.com/eurheartj/article/47/40/5911/8766309",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11110018/",
+        "https://www.ncbi.nlm.nih.gov/books/NBK482375/",
+        "https://pubmed.ncbi.nlm.nih.gov/19356440/"
+      ]
+    },
+    {
+      "id": "arteria",
+      "titulo": "El paso de la sangre",
+      "pregunta": "¿Qué hay entre la luz y el músculo?",
+      "numero": 66,
+      "comando": "corazon arteria",
+      "segundos": 4959.403310657596,
+      "fuentes": [
+        "https://www.ncbi.nlm.nih.gov/books/NBK470522/",
+        "https://www.ncbi.nlm.nih.gov/books/NBK482413/",
+        "https://academic.oup.com/eurheartj/article/47/40/5911/8766309",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11110018/",
+        "https://www.ncbi.nlm.nih.gov/books/NBK547743/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9725016/"
+      ]
+    },
+    {
+      "id": "placa",
+      "titulo": "La placa en la pared",
+      "pregunta": "¿En qué se diferencia de un coágulo?",
+      "numero": 67,
+      "comando": "corazon placa",
+      "segundos": 5009.090430839003,
+      "fuentes": [
+        "https://www.ncbi.nlm.nih.gov/books/NBK470522/",
+        "https://www.ncbi.nlm.nih.gov/books/NBK482413/",
+        "https://academic.oup.com/eurheartj/article/47/40/5911/8766309",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11110018/",
+        "https://heart.bmj.com/content/90/12/1385",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8783385/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7317428/"
+      ]
+    },
+    {
+      "id": "rotura",
+      "titulo": "La superficie se interrumpe",
+      "pregunta": "¿Qué cambia cuando se rompe la cubierta?",
+      "numero": 68,
+      "comando": "corazon rotura",
+      "segundos": 5067.440362811792,
+      "fuentes": [
+        "https://www.ncbi.nlm.nih.gov/books/NBK470522/",
+        "https://www.ncbi.nlm.nih.gov/books/NBK482413/",
+        "https://academic.oup.com/eurheartj/article/47/40/5911/8766309",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11110018/",
+        "https://heart.bmj.com/content/90/12/1385",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8783385/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7317428/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11171599/"
+      ]
+    },
+    {
+      "id": "trombo",
+      "titulo": "Se estrecha la luz",
+      "pregunta": "¿Por qué el músculo puede quedar sin oxígeno?",
+      "numero": 69,
+      "comando": "corazon trombo",
+      "segundos": 5130.356507936508,
+      "fuentes": [
+        "https://www.ncbi.nlm.nih.gov/books/NBK470522/",
+        "https://www.ncbi.nlm.nih.gov/books/NBK482413/",
+        "https://academic.oup.com/eurheartj/article/47/40/5911/8766309",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11110018/",
+        "https://doi.org/10.1093/eurheartj/ehy462",
+        "https://pubmed.ncbi.nlm.nih.gov/21414532/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7317428/"
+      ]
+    },
+    {
+      "id": "oct_normal",
+      "titulo": "Un corte óptico de la arteria",
+      "pregunta": "¿De dónde sale este anillo?",
+      "numero": 70,
+      "comando": "corazon oct_normal",
+      "segundos": 5184.685986394557,
+      "fuentes": [
+        "https://doi.org/10.1186/s12933-019-0944-8",
+        "https://doi.org/10.3389/fcvm.2022.834676",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9725016/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9982688/"
+      ]
+    },
+    {
+      "id": "oct_placa",
+      "titulo": "Leer la pared de una placa",
+      "pregunta": "¿Qué lado corresponde al engrosamiento?",
+      "numero": 71,
+      "comando": "corazon oct_placa",
+      "segundos": 5245.6989569161,
+      "fuentes": [
+        "https://doi.org/10.1186/s12933-019-0944-8",
+        "https://doi.org/10.3389/fcvm.2022.834676",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9725016/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9982688/",
+        "https://link.springer.com/article/10.1186/s12933-019-0944-8/figures/1"
+      ]
+    },
+    {
+      "id": "oct_rotura",
+      "titulo": "Alcance y sombra",
+      "pregunta": "¿Por qué se pierde parte de la señal?",
+      "numero": 72,
+      "comando": "corazon oct_rotura",
+      "segundos": 5296.28947845805,
+      "fuentes": [
+        "https://doi.org/10.1186/s12933-019-0944-8",
+        "https://doi.org/10.3389/fcvm.2022.834676",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9725016/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9982688/"
+      ]
+    },
+    {
+      "id": "oct_real",
+      "titulo": "Una imagen publicada",
+      "pregunta": "¿Qué se observó con un instrumento real?",
+      "numero": 73,
+      "comando": "corazon oct_real",
+      "segundos": 5348.3421315192745,
+      "fuentes": [
+        "https://doi.org/10.1186/s12933-019-0944-8",
+        "https://doi.org/10.3389/fcvm.2022.834676",
+        "https://link.springer.com/article/10.1186/s12933-019-0944-8/figures/1",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9725016/"
+      ]
+    },
+    {
+      "id": "adhesion",
+      "titulo": "El primer anclaje",
+      "pregunta": "¿Cómo se sujeta una plaqueta bajo el flujo?",
+      "numero": 75,
+      "comando": "corazon adhesion",
+      "segundos": 5448.591836734694,
+      "fuentes": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11110018/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/pmid/35615944/",
+        "https://www.rcsb.org/structure/2VDO",
+        "https://www.rcsb.org/structure/3GHG",
+        "https://www.ncbi.nlm.nih.gov/books/NBK13422/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9653660/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4357237/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4148764/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6307936/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC2675683/"
+      ]
+    },
+    {
+      "id": "agregacion",
+      "titulo": "De una plaqueta a otra",
+      "pregunta": "¿Cómo crece el agregado?",
+      "numero": 76,
+      "comando": "corazon agregacion",
+      "segundos": 5501.661678004535,
+      "fuentes": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11110018/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/pmid/35615944/",
+        "https://www.rcsb.org/structure/2VDO",
+        "https://www.rcsb.org/structure/3GHG",
+        "https://www.ncbi.nlm.nih.gov/books/NBK13422/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3729124/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5324399/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3186426/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC2675683/"
+      ]
+    },
+    {
+      "id": "fibrina",
+      "titulo": "Una red que estabiliza",
+      "pregunta": "¿Qué convierte el fibrinógeno en fibrina?",
+      "numero": 77,
+      "comando": "corazon fibrina",
+      "segundos": 5556.385941043084,
+      "fuentes": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11110018/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/pmid/35615944/",
+        "https://www.rcsb.org/structure/2VDO",
+        "https://www.rcsb.org/structure/3GHG",
+        "https://www.ncbi.nlm.nih.gov/books/NBK13422/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5536120/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5324399/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC2675683/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3250683/"
+      ]
+    },
+    {
+      "id": "viscosidad",
+      "titulo": "Viscosidad y coagulación",
+      "pregunta": "¿Puede cambiar el caudal sin un coágulo?",
+      "numero": 81,
+      "comando": "corazon viscosidad",
+      "segundos": 5801.716734693878,
+      "fuentes": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC13157197/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6842957/",
+        "https://www.ncbi.nlm.nih.gov/books/NBK13422/",
+        "https://pubmed.ncbi.nlm.nih.gov/26139061/",
+        "https://pubmed.ncbi.nlm.nih.gov/1481902/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7887246/",
+        "https://medlineplus.gov/spanish/pruebas-de-laboratorio/hematocrito/"
+      ]
+    },
+    {
+      "id": "aspirina",
+      "titulo": "La señal entre plaquetas",
+      "pregunta": "¿En qué parte del proceso actúa la aspirina?",
+      "numero": 84,
+      "comando": "corazon aspirina",
+      "segundos": 6004.355102040817,
+      "fuentes": [
+        "https://pubmed.ncbi.nlm.nih.gov/26139061/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5939137/",
+        "https://pubmed.ncbi.nlm.nih.gov/16890573/",
+        "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a454cd24-0c6d-46e8-b1e4-197388606175",
+        "https://pubmed.ncbi.nlm.nih.gov/2899772/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3729124/",
+        "https://www.heart.org/en/health-topics/heart-attack/treatment-of-a-heart-attack/aspirin-and-heart-disease/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC2675683/"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+Caso     media  minima  maxima      PI    D+%    R%    nativa  lecho   Pdist  lechoPrevio
+   0    35.484   5.733  53.372   1.343   79.9    0.0   13.31   48.79   85.14   35.11
+   1    -8.127 -38.689   6.871      --   90.1   78.1   41.50   33.37   64.26   35.11
+   2    15.370  -4.641  27.016   2.060   82.6    5.2   38.42   53.79   90.73   52.34
+   3     6.605   1.213   9.580   1.267   76.8    0.0   30.96   37.57   72.07   35.11
+3416 casos. Error maximo del nudo 4.97e-13 mL/min, volumen por paso 4.14e-16 mL, periodicidad 5.68e-14 mL/min, balance medio 4.55e-13 mL/min.
+Resolver ~0.127 ms/ajuste (prueba local).

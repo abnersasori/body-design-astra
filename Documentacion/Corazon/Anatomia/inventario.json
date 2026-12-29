@@ -1,0 +1,1811 @@
+{
+  "fuente": {
+    "musculo.glb": "6904e94a887fd021cd57ddff8d429132c303d135fa5554614c018214221ecbbd",
+    "arteria.glb": "d681d8361bfd7e3755d896312e2fe269bee4c1f4011f993b191f2f05192c6b0e",
+    "vena.glb": "cb136d981fe821e24eff225ccdea5c73a5121e13f1d2a1d888f254ccd20c4e21",
+    "viscera.glb": "aec4cb01cc76b4d6478759f615e8e58ada21143bb0493fd9a292a2729a2daa54",
+    "reconstruido.glb": "3ef854a7297a64ed630b7c1ee2dbfb2d31b93d8767dac0ef10765dd48e84b3ec"
+  },
+  "estructura": {
+    "431": [
+      "Diaphragm",
+      [
+        -0.074,
+        1.563,
+        30.926
+      ],
+      11946
+    ],
+    "878": [
+      "Descending thoracic aorta",
+      [
+        1.578,
+        -2.305,
+        43.428
+      ],
+      446
+    ],
+    "1171": [
+      "Left posterior segmental artery",
+      [
+        7.46,
+        -3.442,
+        52.534
+      ],
+      60
+    ],
+    "1172": [
+      "Left posterior segmental artery",
+      [
+        7.237,
+        -2.79,
+        51.474
+      ],
+      60
+    ],
+    "1173": [
+      "Left posterior basal segmental artery",
+      [
+        5.281,
+        -6.637,
+        37.256
+      ],
+      60
+    ],
+    "1174": [
+      "Left apical segmental artery",
+      [
+        3.985,
+        -1.185,
+        53.21
+      ],
+      80
+    ],
+    "1175": [
+      "Left apical segmental artery",
+      [
+        4.91,
+        -2.077,
+        54.271
+      ],
+      60
+    ],
+    "1176": [
+      "Left apical segmental artery",
+      [
+        3.169,
+        -0.929,
+        55.707
+      ],
+      84
+    ],
+    "1177": [
+      "Left apical segmental artery",
+      [
+        5.212,
+        -1.729,
+        54.199
+      ],
+      80
+    ],
+    "1178": [
+      "Left posterior basal segmental artery",
+      [
+        7.002,
+        -5.747,
+        42.757
+      ],
+      108
+    ],
+    "1179": [
+      "Left posterior basal segmental artery",
+      [
+        6.187,
+        -6.282,
+        40.069
+      ],
+      60
+    ],
+    "1180": [
+      "Left lateral basal segmental artery",
+      [
+        9.341,
+        -2.641,
+        41.076
+      ],
+      334
+    ],
+    "1181": [
+      "Left lateral basal segmental artery",
+      [
+        10.054,
+        -4.208,
+        38.115
+      ],
+      130
+    ],
+    "1182": [
+      "Left lateral basal segmental artery",
+      [
+        11.48,
+        -2.634,
+        36.077
+      ],
+      60
+    ],
+    "1183": [
+      "Left pulmonary artery",
+      [
+        4.698,
+        -0.269,
+        48.013
+      ],
+      1066
+    ],
+    "1184": [
+      "Apical part of right apical segmental artery",
+      [
+        -3.284,
+        -0.609,
+        53.011
+      ],
+      70
+    ],
+    "1185": [
+      "Apical part of right posterior segmental artery",
+      [
+        -6.671,
+        -5.015,
+        53.391
+      ],
+      60
+    ],
+    "1186": [
+      "Apical part of right posterior segmental artery",
+      [
+        -6.301,
+        -5.427,
+        52.416
+      ],
+      60
+    ],
+    "1187": [
+      "Posterior part of right posterior segmental artery",
+      [
+        -5.887,
+        -3.163,
+        49.345
+      ],
+      142
+    ],
+    "1188": [
+      "Posterior part of right posterior segmental artery",
+      [
+        -8.884,
+        -3.97,
+        50.116
+      ],
+      60
+    ],
+    "1189": [
+      "Posterior part of right posterior segmental artery",
+      [
+        -8.063,
+        -5.304,
+        50.154
+      ],
+      60
+    ],
+    "1190": [
+      "Right upper lobar artery",
+      [
+        -1.989,
+        -0.386,
+        49.863
+      ],
+      94
+    ],
+    "1191": [
+      "Posterior branch of right anterior segmental artery",
+      [
+        -6.543,
+        -0.415,
+        50.444
+      ],
+      60
+    ],
+    "1192": [
+      "Anterior branch of right anterior segmental artery",
+      [
+        -3.603,
+        2.161,
+        49.635
+      ],
+      60
+    ],
+    "1193": [
+      "Anterior branch of right anterior segmental artery",
+      [
+        -2.727,
+        3.971,
+        48.988
+      ],
+      60
+    ],
+    "1194": [
+      "Anterior branch of right anterior segmental artery",
+      [
+        -4.666,
+        3.688,
+        49.113
+      ],
+      60
+    ],
+    "1195": [
+      "Anterior part of right apical segmental artery",
+      [
+        -3.271,
+        -1.734,
+        53.94
+      ],
+      106
+    ],
+    "1196": [
+      "Anterior branch of right anterior segmental artery",
+      [
+        -4.302,
+        3.147,
+        50.19
+      ],
+      60
+    ],
+    "1197": [
+      "Posterior branch of right anterior segmental artery",
+      [
+        -8.471,
+        -0.385,
+        50.717
+      ],
+      60
+    ],
+    "1198": [
+      "Posterior branch of right anterior segmental artery",
+      [
+        -7.653,
+        0.333,
+        49.929
+      ],
+      82
+    ],
+    "1199": [
+      "Anterior branch of lateral segmental artery",
+      [
+        -8.056,
+        2.099,
+        43.688
+      ],
+      94
+    ],
+    "1200": [
+      "Posterior branch of lateral segmental artery",
+      [
+        -8.684,
+        0.98,
+        44.775
+      ],
+      60
+    ],
+    "1201": [
+      "Posterior branch of lateral segmental artery",
+      [
+        -9.783,
+        0.379,
+        45.291
+      ],
+      68
+    ],
+    "1202": [
+      "Anterior branch of lateral segmental artery",
+      [
+        -8.938,
+        3.647,
+        42.086
+      ],
+      80
+    ],
+    "1203": [
+      "Superior branch of medial segmental artery",
+      [
+        -5.776,
+        5.992,
+        42.73
+      ],
+      72
+    ],
+    "1204": [
+      "Inferior branch of medial segmental artery",
+      [
+        -4.034,
+        4.492,
+        42.433
+      ],
+      60
+    ],
+    "1205": [
+      "Inferior branch of medial segmental artery",
+      [
+        -4.759,
+        4.019,
+        44.083
+      ],
+      60
+    ],
+    "1206": [
+      "Anterior part of right apical segmental artery",
+      [
+        -2.854,
+        -3.005,
+        55.396
+      ],
+      266
+    ],
+    "1207": [
+      "Superior branch of medial segmental artery",
+      [
+        -5.677,
+        2.152,
+        45.434
+      ],
+      118
+    ],
+    "1208": [
+      "Lateral branch of right superior segmental artery",
+      [
+        -5.95,
+        -4.593,
+        47.031
+      ],
+      122
+    ],
+    "1209": [
+      "Lateral branch of right superior segmental artery",
+      [
+        -6.745,
+        -5.747,
+        47.615
+      ],
+      60
+    ],
+    "1210": [
+      "Lateral branch of right superior segmental artery",
+      [
+        -7.688,
+        -5.786,
+        47.304
+      ],
+      56
+    ],
+    "1211": [
+      "Medial branch of right superior segmental artery",
+      [
+        -3.839,
+        -5.096,
+        46.078
+      ],
+      60
+    ],
+    "1212": [
+      "Medial branch of right superior segmental artery",
+      [
+        -4.723,
+        -7.073,
+        45.701
+      ],
+      118
+    ],
+    "1213": [
+      "Medial branch of right superior segmental artery",
+      [
+        -3.67,
+        -6.54,
+        46.598
+      ],
+      60
+    ],
+    "1214": [
+      "Superior branch of right superior segmental artery",
+      [
+        -4.96,
+        -4.244,
+        49.376
+      ],
+      60
+    ],
+    "1215": [
+      "Superior branch of right superior segmental artery",
+      [
+        -5.789,
+        -5.844,
+        50.268
+      ],
+      60
+    ],
+    "1216": [
+      "Superior branch of right superior segmental artery",
+      [
+        -4.103,
+        -5.281,
+        49.357
+      ],
+      166
+    ],
+    "1217": [
+      "Anterior part of right apical segmental artery",
+      [
+        -2.919,
+        -2.83,
+        55.892
+      ],
+      86
+    ],
+    "1218": [
+      "Lateral branch of right anterior basal segmental artery",
+      [
+        -7.741,
+        -2.943,
+        44.303
+      ],
+      80
+    ],
+    "1219": [
+      "Basal branch of right anterior basal segmental artery",
+      [
+        -9.587,
+        -1.815,
+        42.19
+      ],
+      60
+    ],
+    "1220": [
+      "Basal branch of right anterior basal segmental artery",
+      [
+        -10.645,
+        -1.142,
+        41.154
+      ],
+      60
+    ],
+    "1221": [
+      "Lateral branch of right lateral basal segmental artery",
+      [
+        -10.147,
+        -5.023,
+        37.283
+      ],
+      60
+    ],
+    "1222": [
+      "Lateral branch of right lateral basal segmental artery",
+      [
+        -7.997,
+        -4.387,
+        39.969
+      ],
+      80
+    ],
+    "1223": [
+      "Lateral branch of right lateral basal segmental artery",
+      [
+        -8.461,
+        -4.761,
+        40.567
+      ],
+      284
+    ],
+    "1224": [
+      "Lateral branch of right lateral basal segmental artery",
+      [
+        -8.601,
+        -4.366,
+        40.224
+      ],
+      60
+    ],
+    "1225": [
+      "Mediobasal branch of right posterior basal segmental artery",
+      [
+        -5.265,
+        -4.405,
+        40.611
+      ],
+      156
+    ],
+    "1226": [
+      "Accessory subsuperior branch of right posterior basal segmental artery",
+      [
+        -4.665,
+        -5.083,
+        41.174
+      ],
+      60
+    ],
+    "1227": [
+      "Accessory subsuperior branch of right posterior basal segmental artery",
+      [
+        -4.539,
+        -5.943,
+        39.843
+      ],
+      68
+    ],
+    "1228": [
+      "Anterior part of right apical segmental artery",
+      [
+        -3.256,
+        -2.271,
+        56.39
+      ],
+      74
+    ],
+    "1229": [
+      "Mediobasal branch of right posterior basal segmental artery",
+      [
+        -5.171,
+        -6.324,
+        36.247
+      ],
+      70
+    ],
+    "1230": [
+      "Laterobasal branch of right posterior basal segmental artery",
+      [
+        -6.57,
+        -6.396,
+        38.638
+      ],
+      294
+    ],
+    "1231": [
+      "Laterobasal branch of right posterior basal segmental artery",
+      [
+        -6.416,
+        -6.753,
+        37.821
+      ],
+      124
+    ],
+    "1232": [
+      "Apical part of right apical segmental artery",
+      [
+        -3.933,
+        -0.858,
+        55.487
+      ],
+      60
+    ],
+    "1233": [
+      "Apical part of right apical segmental artery",
+      [
+        -3.618,
+        0.306,
+        54.094
+      ],
+      368
+    ],
+    "1234": [
+      "Apical part of right apical segmental artery",
+      [
+        -3.946,
+        0.701,
+        54.518
+      ],
+      90
+    ],
+    "1235": [
+      "Apical part of right posterior segmental artery",
+      [
+        -4.459,
+        -2.979,
+        52.245
+      ],
+      178
+    ],
+    "1236": [
+      "Right pulmonary artery",
+      [
+        -1.069,
+        -0.288,
+        47.913
+      ],
+      132
+    ],
+    "1257": [
+      "Arch of aorta",
+      [
+        1.415,
+        -0.576,
+        51.928
+      ],
+      130
+    ],
+    "1258": [
+      "Ascending aorta",
+      [
+        1.092,
+        2.206,
+        47.783
+      ],
+      76
+    ],
+    "1549": [
+      "Left superior pulmonary vein",
+      [
+        4.486,
+        -0.897,
+        48.22
+      ],
+      76
+    ],
+    "1550": [
+      "Left posterior segmental vein",
+      [
+        6.302,
+        -0.824,
+        51.716
+      ],
+      60
+    ],
+    "1551": [
+      "Left posterior segmental vein",
+      [
+        4.701,
+        -1.864,
+        52.141
+      ],
+      60
+    ],
+    "1552": [
+      "Left posterior segmental vein",
+      [
+        6.241,
+        -1.944,
+        52.353
+      ],
+      60
+    ],
+    "1553": [
+      "Left posterior segmental vein",
+      [
+        8.281,
+        -2.406,
+        52.794
+      ],
+      60
+    ],
+    "1554": [
+      "Left anterior segmental vein",
+      [
+        6.725,
+        0.54,
+        47.842
+      ],
+      82
+    ],
+    "1555": [
+      "Left anterior segmental vein",
+      [
+        7.934,
+        1.462,
+        47.682
+      ],
+      60
+    ],
+    "1556": [
+      "Left anterior segmental vein",
+      [
+        8.201,
+        2.048,
+        47.26
+      ],
+      60
+    ],
+    "1557": [
+      "Left superior pulmonary vein",
+      [
+        5.786,
+        -0.386,
+        45.819
+      ],
+      82
+    ],
+    "1558": [
+      "Inferior lingular vein",
+      [
+        8.369,
+        3.174,
+        42.082
+      ],
+      60
+    ],
+    "1559": [
+      "Inferior lingular vein",
+      [
+        9.127,
+        4.012,
+        40.801
+      ],
+      60
+    ],
+    "1560": [
+      "Left apical segmental vein",
+      [
+        4.126,
+        -0.59,
+        53.101
+      ],
+      78
+    ],
+    "1561": [
+      "Superior lingular vein",
+      [
+        6.913,
+        1.664,
+        45.961
+      ],
+      72
+    ],
+    "1562": [
+      "Superior lingular vein",
+      [
+        7.088,
+        2.952,
+        45.258
+      ],
+      60
+    ],
+    "1563": [
+      "Left posterior segmental vein",
+      [
+        5.86,
+        -4.543,
+        46.021
+      ],
+      92
+    ],
+    "1564": [
+      "Left posterior segmental vein",
+      [
+        7.34,
+        -6.006,
+        46.779
+      ],
+      60
+    ],
+    "1565": [
+      "Left posterior segmental vein",
+      [
+        6.638,
+        -6.687,
+        45.524
+      ],
+      60
+    ],
+    "1566": [
+      "Left posterior segmental vein",
+      [
+        6.546,
+        -6.907,
+        45.355
+      ],
+      60
+    ],
+    "1567": [
+      "Left posterior segmental vein",
+      [
+        7.467,
+        -6.315,
+        45.301
+      ],
+      60
+    ],
+    "1568": [
+      "Left inferior pulmonary vein",
+      [
+        4.935,
+        -3.422,
+        43.566
+      ],
+      60
+    ],
+    "1569": [
+      "Left posterior basal segmental vein",
+      [
+        5.583,
+        -4.727,
+        39.518
+      ],
+      66
+    ],
+    "1570": [
+      "Left posterior basal segmental vein",
+      [
+        5.662,
+        -5.288,
+        37.369
+      ],
+      60
+    ],
+    "1571": [
+      "Left apical segmental vein",
+      [
+        3.327,
+        -0.377,
+        55.223
+      ],
+      66
+    ],
+    "1572": [
+      "Left posterior basal segmental vein",
+      [
+        6.242,
+        -6.65,
+        36.975
+      ],
+      60
+    ],
+    "1573": [
+      "Left posterior basal segmental vein",
+      [
+        6.338,
+        -6.227,
+        37.791
+      ],
+      60
+    ],
+    "1574": [
+      "Left inferior pulmonary vein",
+      [
+        5.144,
+        -2.234,
+        44.009
+      ],
+      60
+    ],
+    "1575": [
+      "Left lateral basal segmental vein",
+      [
+        8.476,
+        -2.946,
+        39.084
+      ],
+      118
+    ],
+    "1576": [
+      "Left lateral basal segmental vein",
+      [
+        10.62,
+        -2.906,
+        36.625
+      ],
+      60
+    ],
+    "1577": [
+      "Left lateral basal segmental vein",
+      [
+        9.721,
+        -2.034,
+        40.429
+      ],
+      60
+    ],
+    "1578": [
+      "Left lateral basal segmental vein",
+      [
+        10.522,
+        -1.643,
+        39.027
+      ],
+      60
+    ],
+    "1579": [
+      "Left inferior pulmonary vein",
+      [
+        5.286,
+        -1.866,
+        44.524
+      ],
+      98
+    ],
+    "1580": [
+      "Left anterior basal segmental vein",
+      [
+        9.346,
+        0.344,
+        40.0
+      ],
+      104
+    ],
+    "1581": [
+      "Left anterior basal segmental vein",
+      [
+        10.969,
+        2.088,
+        39.209
+      ],
+      60
+    ],
+    "1582": [
+      "Left apical segmental vein",
+      [
+        5.113,
+        -0.512,
+        53.811
+      ],
+      60
+    ],
+    "1583": [
+      "Left anterior basal segmental vein",
+      [
+        8.878,
+        0.896,
+        41.38
+      ],
+      88
+    ],
+    "1584": [
+      "Left anterior basal segmental vein",
+      [
+        9.286,
+        0.023,
+        42.436
+      ],
+      60
+    ],
+    "1585": [
+      "Left apical segmental vein",
+      [
+        4.29,
+        0.985,
+        52.202
+      ],
+      60
+    ],
+    "1586": [
+      "Left apical segmental vein",
+      [
+        5.033,
+        1.618,
+        52.098
+      ],
+      60
+    ],
+    "1587": [
+      "Left apical segmental vein",
+      [
+        6.289,
+        -0.275,
+        53.907
+      ],
+      60
+    ],
+    "1588": [
+      "Left apical segmental vein",
+      [
+        5.612,
+        -0.327,
+        54.708
+      ],
+      66
+    ],
+    "1589": [
+      "Left posterior segmental vein",
+      [
+        7.383,
+        -1.403,
+        51.9
+      ],
+      60
+    ],
+    "1590": [
+      "Right superior pulmonary vein",
+      [
+        -2.563,
+        -0.256,
+        46.839
+      ],
+      68
+    ],
+    "1591": [
+      "Inferior part of right anterior segmental vein",
+      [
+        -3.659,
+        2.139,
+        48.105
+      ],
+      60
+    ],
+    "1592": [
+      "Right posterior segmental vein",
+      [
+        -5.072,
+        -1.699,
+        48.262
+      ],
+      60
+    ],
+    "1593": [
+      "Right posterior segmental vein",
+      [
+        -6.766,
+        -3.028,
+        51.255
+      ],
+      60
+    ],
+    "1594": [
+      "Right posterior segmental vein",
+      [
+        -7.425,
+        -4.382,
+        51.51
+      ],
+      60
+    ],
+    "1595": [
+      "Right posterior segmental vein",
+      [
+        -5.03,
+        -2.203,
+        54.433
+      ],
+      62
+    ],
+    "1596": [
+      "Right posterior segmental vein",
+      [
+        -5.13,
+        -3.33,
+        54.573
+      ],
+      72
+    ],
+    "1597": [
+      "Superior part of right anterior segmental vein",
+      [
+        -4.577,
+        1.658,
+        49.589
+      ],
+      60
+    ],
+    "1598": [
+      "Right anterior segmental vein",
+      [
+        -6.452,
+        0.308,
+        48.626
+      ],
+      60
+    ],
+    "1599": [
+      "Right anterior segmental vein",
+      [
+        -7.811,
+        0.371,
+        48.905
+      ],
+      60
+    ],
+    "1600": [
+      "Superior part of medial segmental vein",
+      [
+        -3.353,
+        2.754,
+        44.326
+      ],
+      92
+    ],
+    "1601": [
+      "Trunk of right apical segmental vein",
+      [
+        -3.077,
+        0.506,
+        49.542
+      ],
+      60
+    ],
+    "1602": [
+      "Inferior part of medial segmental vein",
+      [
+        -3.248,
+        1.924,
+        43.987
+      ],
+      84
+    ],
+    "1603": [
+      "Inferior part of medial segmental vein",
+      [
+        -4.936,
+        3.569,
+        42.043
+      ],
+      60
+    ],
+    "1604": [
+      "Anterior part of lateral segmental vein",
+      [
+        -4.644,
+        0.162,
+        44.711
+      ],
+      68
+    ],
+    "1605": [
+      "Anterior part of lateral segmental vein",
+      [
+        -8.794,
+        1.729,
+        43.34
+      ],
+      60
+    ],
+    "1606": [
+      "Anterior part of lateral segmental vein",
+      [
+        -8.076,
+        0.311,
+        44.476
+      ],
+      60
+    ],
+    "1607": [
+      "Posterior part of lateral segmental vein",
+      [
+        -6.44,
+        2.867,
+        43.527
+      ],
+      72
+    ],
+    "1608": [
+      "Posterior part of lateral segmental vein",
+      [
+        -8.266,
+        3.72,
+        42.824
+      ],
+      60
+    ],
+    "1609": [
+      "Posterior part of lateral segmental vein",
+      [
+        -6.773,
+        4.603,
+        42.423
+      ],
+      60
+    ],
+    "1610": [
+      "Right inferior pulmonary vein",
+      [
+        -2.0,
+        -1.766,
+        44.026
+      ],
+      60
+    ],
+    "1611": [
+      "Right posterior basal segmental vein",
+      [
+        -5.834,
+        -4.02,
+        39.576
+      ],
+      102
+    ],
+    "1612": [
+      "Anterior part of right apical segmental vein",
+      [
+        -2.952,
+        1.407,
+        52.618
+      ],
+      60
+    ],
+    "1613": [
+      "Right posterior basal segmental vein",
+      [
+        -4.183,
+        -3.878,
+        38.787
+      ],
+      60
+    ],
+    "1614": [
+      "Right posterior basal segmental vein",
+      [
+        -3.983,
+        -5.066,
+        37.902
+      ],
+      60
+    ],
+    "1615": [
+      "Right posterior basal segmental vein",
+      [
+        -5.907,
+        -5.138,
+        38.877
+      ],
+      60
+    ],
+    "1616": [
+      "Right posterior basal segmental vein",
+      [
+        -6.19,
+        -4.447,
+        39.292
+      ],
+      60
+    ],
+    "1617": [
+      "Right posterior basal segmental vein",
+      [
+        -8.801,
+        -5.237,
+        37.552
+      ],
+      60
+    ],
+    "1618": [
+      "Right posterior basal segmental vein",
+      [
+        -9.056,
+        -5.798,
+        36.903
+      ],
+      60
+    ],
+    "1619": [
+      "Right anterior basal segmental vein",
+      [
+        -4.597,
+        -4.047,
+        42.702
+      ],
+      60
+    ],
+    "1620": [
+      "Right superior segmental vein",
+      [
+        -6.173,
+        -2.656,
+        44.092
+      ],
+      96
+    ],
+    "1621": [
+      "Right superior segmental vein",
+      [
+        -5.388,
+        -3.911,
+        45.857
+      ],
+      60
+    ],
+    "1622": [
+      "Right superior segmental vein",
+      [
+        -7.346,
+        -6.081,
+        46.721
+      ],
+      60
+    ],
+    "1623": [
+      "Anterior part of right apical segmental vein",
+      [
+        -3.949,
+        1.442,
+        53.314
+      ],
+      60
+    ],
+    "1624": [
+      "Right medial basal segmental vein",
+      [
+        -6.003,
+        -6.174,
+        45.979
+      ],
+      60
+    ],
+    "1625": [
+      "Right medial basal segmental vein",
+      [
+        -4.964,
+        -6.315,
+        46.125
+      ],
+      80
+    ],
+    "1626": [
+      "Right anterior basal segmental vein",
+      [
+        -4.327,
+        -4.651,
+        41.66
+      ],
+      60
+    ],
+    "1627": [
+      "Right posterior basal segmental vein",
+      [
+        -3.836,
+        -2.84,
+        41.276
+      ],
+      60
+    ],
+    "1628": [
+      "Right posterior basal segmental vein",
+      [
+        -3.296,
+        -2.748,
+        40.798
+      ],
+      60
+    ],
+    "1629": [
+      "Right lateral basal segmental vein",
+      [
+        -7.099,
+        -2.86,
+        41.005
+      ],
+      74
+    ],
+    "1630": [
+      "Right lateral basal segmental vein",
+      [
+        -7.387,
+        -1.894,
+        42.069
+      ],
+      60
+    ],
+    "1631": [
+      "Right lateral basal segmental vein",
+      [
+        -10.525,
+        -2.352,
+        40.86
+      ],
+      60
+    ],
+    "1632": [
+      "Right lateral basal segmental vein",
+      [
+        -9.602,
+        -2.537,
+        40.675
+      ],
+      60
+    ],
+    "1633": [
+      "Right superior segmental vein",
+      [
+        -3.003,
+        -3.274,
+        43.92
+      ],
+      60
+    ],
+    "1634": [
+      "Apical part of right apical segmental vein",
+      [
+        -2.781,
+        0.086,
+        53.913
+      ],
+      60
+    ],
+    "1635": [
+      "Right superior segmental vein",
+      [
+        -3.582,
+        -3.507,
+        43.927
+      ],
+      60
+    ],
+    "1636": [
+      "Right superior segmental vein",
+      [
+        -5.869,
+        -4.059,
+        43.315
+      ],
+      60
+    ],
+    "1637": [
+      "Apical part of right apical segmental vein",
+      [
+        -2.953,
+        -0.15,
+        54.62
+      ],
+      78
+    ],
+    "1638": [
+      "Apical part of right apical segmental vein",
+      [
+        -2.313,
+        0.043,
+        55.173
+      ],
+      60
+    ],
+    "1639": [
+      "Right posterior segmental vein",
+      [
+        -4.291,
+        -0.137,
+        48.363
+      ],
+      64
+    ],
+    "1640": [
+      "Right posterior segmental vein",
+      [
+        -5.438,
+        -2.169,
+        52.308
+      ],
+      60
+    ],
+    "1675": [
+      "Inferior vena cava",
+      [
+        -1.537,
+        1.503,
+        36.272
+      ],
+      248
+    ],
+    "1745": [
+      "Superior vena cava",
+      [
+        -1.543,
+        1.54,
+        51.231
+      ],
+      104
+    ],
+    "1937": [
+      "Anterior leaflet of mitral valve",
+      [
+        2.881,
+        1.736,
+        44.016
+      ],
+      3232
+    ],
+    "1939": [
+      "Cavity of left ventricle",
+      [
+        3.836,
+        2.247,
+        43.782
+      ],
+      736
+    ],
+    "1942": [
+      "Cavity of left atrium",
+      [
+        1.389,
+        -0.112,
+        45.737
+      ],
+      454
+    ],
+    "1945": [
+      "Wall of ventricle",
+      [
+        2.807,
+        2.985,
+        44.005
+      ],
+      15996
+    ],
+    "1947": [
+      "Posterior leaflet of mitral valve",
+      [
+        3.821,
+        0.433,
+        43.561
+      ],
+      1632
+    ],
+    "1952": [
+      "Wall of left atrium",
+      [
+        2.019,
+        1.064,
+        45.589
+      ],
+      3226
+    ],
+    "1953": [
+      "Wall of right atrium",
+      [
+        -1.477,
+        2.948,
+        45.128
+      ],
+      7606
+    ],
+    "1954": [
+      "Inferior lingular bronchial tree",
+      [
+        7.143,
+        2.581,
+        43.889
+      ],
+      484
+    ],
+    "1955": [
+      "Left medial basal segmental bronchial tree",
+      [
+        9.192,
+        -0.3,
+        40.849
+      ],
+      312
+    ],
+    "1956": [
+      "Left anterior segmental bronchial tree",
+      [
+        5.083,
+        0.856,
+        50.266
+      ],
+      188
+    ],
+    "1957": [
+      "Left apical segmental bronchial tree",
+      [
+        4.761,
+        -1.007,
+        53.24
+      ],
+      244
+    ],
+    "1958": [
+      "Left lateral basal segmental bronchial tree",
+      [
+        9.413,
+        -2.418,
+        39.666
+      ],
+      266
+    ],
+    "1959": [
+      "Left posterior basal segmental bronchial tree",
+      [
+        6.996,
+        -4.935,
+        40.052
+      ],
+      308
+    ],
+    "1960": [
+      "Left posterior segmental bronchial tree",
+      [
+        7.041,
+        -2.669,
+        52.448
+      ],
+      120
+    ],
+    "1961": [
+      "Left superior segmental bronchial tree",
+      [
+        4.636,
+        -4.704,
+        48.835
+      ],
+      188
+    ],
+    "1962": [
+      "Lateral segmental bronchial tree",
+      [
+        -6.894,
+        0.495,
+        44.164
+      ],
+      366
+    ],
+    "1963": [
+      "Left main bronchus",
+      [
+        3.639,
+        -2.287,
+        47.876
+      ],
+      1768
+    ],
+    "1964": [
+      "Medial segmental bronchial tree",
+      [
+        -4.469,
+        2.704,
+        42.788
+      ],
+      218
+    ],
+    "1965": [
+      "Right anterior basal segmental bronchial tree",
+      [
+        -7.041,
+        -3.236,
+        43.875
+      ],
+      224
+    ],
+    "1966": [
+      "Right anterior segmental bronchial tree",
+      [
+        -6.029,
+        -0.891,
+        50.504
+      ],
+      166
+    ],
+    "1967": [
+      "Right apical segmental bronchial tree",
+      [
+        -3.74,
+        -1.001,
+        52.969
+      ],
+      164
+    ],
+    "1968": [
+      "Right lateral basal segmental bronchial tree",
+      [
+        -7.603,
+        -3.055,
+        40.718
+      ],
+      278
+    ],
+    "1969": [
+      "Right medial basal segmental bronchial tree",
+      [
+        -2.344,
+        -1.468,
+        44.903
+      ],
+      72
+    ],
+    "1970": [
+      "Right posterior basal segmental bronchial tree",
+      [
+        -4.714,
+        -4.217,
+        40.343
+      ],
+      278
+    ],
+    "1971": [
+      "Right posterior segmental bronchial tree",
+      [
+        -5.038,
+        -3.381,
+        51.926
+      ],
+      218
+    ],
+    "1972": [
+      "Right superior segmental bronchial tree",
+      [
+        -5.452,
+        -4.717,
+        46.918
+      ],
+      220
+    ],
+    "2052": [
+      "Right main bronchus proper",
+      [
+        -2.54,
+        -2.01,
+        47.103
+      ],
+      1910
+    ],
+    "2053": [
+      "Superior lingular bronchial tree",
+      [
+        9.079,
+        0.964,
+        45.863
+      ],
+      156
+    ],
+    "2054": [
+      "Trachea",
+      [
+        -0.016,
+        -0.625,
+        56.028
+      ],
+      4700
+    ],
+    "2056": [
+      "Esophagus",
+      [
+        0.729,
+        -0.468,
+        47.331
+      ],
+      246
+    ],
+    "2140": [
+      "Pulmonary trunk",
+      [
+        2.668,
+        3.768,
+        49.502
+      ],
+      556
+    ],
+    "2242": [
+      "lung_1",
+      [
+        -5.546,
+        0.352,
+        51.709
+      ],
+      10004
+    ],
+    "2243": [
+      "lung_2",
+      [
+        -5.589,
+        2.985,
+        44.167
+      ],
+      8262
+    ],
+    "2244": [
+      "lung_3",
+      [
+        -6.625,
+        -3.852,
+        43.71
+      ],
+      10998
+    ],
+    "2245": [
+      "lung_4",
+      [
+        6.426,
+        0.981,
+        48.125
+      ],
+      12872
+    ],
+    "2246": [
+      "lung_5",
+      [
+        7.318,
+        -1.541,
+        44.265
+      ],
+      13580
+    ]
+  }
+}

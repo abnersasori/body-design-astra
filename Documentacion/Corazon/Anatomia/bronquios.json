@@ -1,0 +1,371 @@
+{
+ "fuente": {
+  "viscera.glb": "aec4cb01cc76b4d6478759f615e8e58ada21143bb0493fd9a292a2729a2daa54"
+ },
+ "sha256": "a44f6dd68a89defa5751184006443b921a722d831c16c1d89c6805b3289b9b08",
+ "mallas": 45,
+ "vertices": 2709,
+ "caras": 5238,
+ "piezas": [
+  {
+   "pieza": 1954,
+   "nombre": "Inferior lingular bronchial tree",
+   "vertices": 244,
+   "caras": 484,
+   "omitidas": 0,
+   "error_um": 8.27
+  },
+  {
+   "pieza": 1955,
+   "nombre": "Left medial basal segmental bronchial tree",
+   "vertices": 158,
+   "caras": 312,
+   "omitidas": 0,
+   "error_um": 7.625
+  },
+  {
+   "pieza": 1956,
+   "nombre": "Left anterior segmental bronchial tree",
+   "vertices": 96,
+   "caras": 188,
+   "omitidas": 0,
+   "error_um": 8.02
+  },
+  {
+   "pieza": 1957,
+   "nombre": "Left apical segmental bronchial tree",
+   "vertices": 124,
+   "caras": 244,
+   "omitidas": 0,
+   "error_um": 7.543
+  },
+  {
+   "pieza": 1958,
+   "nombre": "Left lateral basal segmental bronchial tree",
+   "vertices": 135,
+   "caras": 266,
+   "omitidas": 0,
+   "error_um": 7.725
+  },
+  {
+   "pieza": 1959,
+   "nombre": "Left posterior basal segmental bronchial tree",
+   "vertices": 156,
+   "caras": 308,
+   "omitidas": 0,
+   "error_um": 7.5
+  },
+  {
+   "pieza": 1960,
+   "nombre": "Left posterior segmental bronchial tree",
+   "vertices": 62,
+   "caras": 120,
+   "omitidas": 0,
+   "error_um": 7.772
+  },
+  {
+   "pieza": 1961,
+   "nombre": "Left superior segmental bronchial tree",
+   "vertices": 96,
+   "caras": 188,
+   "omitidas": 0,
+   "error_um": 7.053
+  },
+  {
+   "pieza": 1973,
+   "nombre": "Left apical segmental bronchial tree",
+   "vertices": 102,
+   "caras": 200,
+   "omitidas": 0,
+   "error_um": 7.428
+  },
+  {
+   "pieza": 1974,
+   "nombre": "Left apical segmental bronchial tree",
+   "vertices": 65,
+   "caras": 126,
+   "omitidas": 0,
+   "error_um": 7.594
+  },
+  {
+   "pieza": 1975,
+   "nombre": "Left apical segmental bronchial tree",
+   "vertices": 61,
+   "caras": 118,
+   "omitidas": 0,
+   "error_um": 7.831
+  },
+  {
+   "pieza": 1976,
+   "nombre": "Left apical segmental bronchial tree",
+   "vertices": 55,
+   "caras": 106,
+   "omitidas": 0,
+   "error_um": 7.142
+  },
+  {
+   "pieza": 1977,
+   "nombre": "Left apical segmental bronchial tree",
+   "vertices": 34,
+   "caras": 64,
+   "omitidas": 0,
+   "error_um": 6.904
+  },
+  {
+   "pieza": 1978,
+   "nombre": "Left posterior segmental bronchial tree",
+   "vertices": 32,
+   "caras": 60,
+   "omitidas": 0,
+   "error_um": 6.932
+  },
+  {
+   "pieza": 1979,
+   "nombre": "Left posterior segmental bronchial tree",
+   "vertices": 34,
+   "caras": 64,
+   "omitidas": 0,
+   "error_um": 6.952
+  },
+  {
+   "pieza": 1980,
+   "nombre": "Left anterior segmental bronchial tree",
+   "vertices": 91,
+   "caras": 178,
+   "omitidas": 0,
+   "error_um": 7.881
+  },
+  {
+   "pieza": 1981,
+   "nombre": "Left anterior segmental bronchial tree",
+   "vertices": 46,
+   "caras": 88,
+   "omitidas": 0,
+   "error_um": 7.111
+  },
+  {
+   "pieza": 1982,
+   "nombre": "Left anterior segmental bronchial tree",
+   "vertices": 32,
+   "caras": 60,
+   "omitidas": 0,
+   "error_um": 7.037
+  },
+  {
+   "pieza": 1984,
+   "nombre": "Left anterior segmental bronchial tree",
+   "vertices": 32,
+   "caras": 60,
+   "omitidas": 0,
+   "error_um": 7.806
+  },
+  {
+   "pieza": 1985,
+   "nombre": "Left anterior segmental bronchial tree",
+   "vertices": 32,
+   "caras": 60,
+   "omitidas": 0,
+   "error_um": 7.285
+  },
+  {
+   "pieza": 1986,
+   "nombre": "Left anterior segmental bronchial tree",
+   "vertices": 32,
+   "caras": 60,
+   "omitidas": 0,
+   "error_um": 7.15
+  },
+  {
+   "pieza": 1987,
+   "nombre": "Left anterior segmental bronchial tree",
+   "vertices": 32,
+   "caras": 60,
+   "omitidas": 0,
+   "error_um": 6.954
+  },
+  {
+   "pieza": 1988,
+   "nombre": "Inferior lingular bronchial tree",
+   "vertices": 47,
+   "caras": 90,
+   "omitidas": 0,
+   "error_um": 6.945
+  },
+  {
+   "pieza": 1989,
+   "nombre": "Superior lingular bronchial tree",
+   "vertices": 32,
+   "caras": 60,
+   "omitidas": 0,
+   "error_um": 7.417
+  },
+  {
+   "pieza": 1990,
+   "nombre": "Superior lingular bronchial tree",
+   "vertices": 39,
+   "caras": 74,
+   "omitidas": 0,
+   "error_um": 7.407
+  },
+  {
+   "pieza": 1991,
+   "nombre": "Superior lingular bronchial tree",
+   "vertices": 32,
+   "caras": 60,
+   "omitidas": 0,
+   "error_um": 7.959
+  },
+  {
+   "pieza": 1992,
+   "nombre": "Left superior segmental bronchial tree",
+   "vertices": 46,
+   "caras": 88,
+   "omitidas": 0,
+   "error_um": 7.205
+  },
+  {
+   "pieza": 1993,
+   "nombre": "Left superior segmental bronchial tree",
+   "vertices": 32,
+   "caras": 60,
+   "omitidas": 0,
+   "error_um": 7.329
+  },
+  {
+   "pieza": 1995,
+   "nombre": "Left superior segmental bronchial tree",
+   "vertices": 32,
+   "caras": 60,
+   "omitidas": 0,
+   "error_um": 7.536
+  },
+  {
+   "pieza": 1996,
+   "nombre": "Left superior segmental bronchial tree",
+   "vertices": 32,
+   "caras": 60,
+   "omitidas": 0,
+   "error_um": 6.778
+  },
+  {
+   "pieza": 1997,
+   "nombre": "Left superior segmental bronchial tree",
+   "vertices": 32,
+   "caras": 60,
+   "omitidas": 0,
+   "error_um": 7.431
+  },
+  {
+   "pieza": 1998,
+   "nombre": "Left superior segmental bronchial tree",
+   "vertices": 32,
+   "caras": 60,
+   "omitidas": 0,
+   "error_um": 7.302
+  },
+  {
+   "pieza": 2040,
+   "nombre": "Left posterior basal segmental bronchial tree",
+   "vertices": 46,
+   "caras": 88,
+   "omitidas": 0,
+   "error_um": 7.756
+  },
+  {
+   "pieza": 2041,
+   "nombre": "Left posterior basal segmental bronchial tree",
+   "vertices": 56,
+   "caras": 108,
+   "omitidas": 0,
+   "error_um": 6.916
+  },
+  {
+   "pieza": 2042,
+   "nombre": "Left posterior basal segmental bronchial tree",
+   "vertices": 32,
+   "caras": 60,
+   "omitidas": 0,
+   "error_um": 7.109
+  },
+  {
+   "pieza": 2043,
+   "nombre": "Left posterior basal segmental bronchial tree",
+   "vertices": 32,
+   "caras": 60,
+   "omitidas": 0,
+   "error_um": 6.8
+  },
+  {
+   "pieza": 2044,
+   "nombre": "Left posterior basal segmental bronchial tree",
+   "vertices": 31,
+   "caras": 58,
+   "omitidas": 0,
+   "error_um": 7.338
+  },
+  {
+   "pieza": 2045,
+   "nombre": "Left lateral basal segmental bronchial tree",
+   "vertices": 61,
+   "caras": 118,
+   "omitidas": 0,
+   "error_um": 7.187
+  },
+  {
+   "pieza": 2046,
+   "nombre": "Left lateral basal segmental bronchial tree",
+   "vertices": 34,
+   "caras": 64,
+   "omitidas": 0,
+   "error_um": 7.006
+  },
+  {
+   "pieza": 2047,
+   "nombre": "Left lateral basal segmental bronchial tree",
+   "vertices": 36,
+   "caras": 68,
+   "omitidas": 0,
+   "error_um": 7.775
+  },
+  {
+   "pieza": 2048,
+   "nombre": "Left anterior basal segmental bronchial tree",
+   "vertices": 65,
+   "caras": 126,
+   "omitidas": 0,
+   "error_um": 8.12
+  },
+  {
+   "pieza": 2049,
+   "nombre": "Left anterior basal segmental bronchial tree",
+   "vertices": 65,
+   "caras": 126,
+   "omitidas": 0,
+   "error_um": 7.187
+  },
+  {
+   "pieza": 2050,
+   "nombre": "Left medial basal segmental bronchial tree",
+   "vertices": 32,
+   "caras": 60,
+   "omitidas": 0,
+   "error_um": 7.418
+  },
+  {
+   "pieza": 2051,
+   "nombre": "Left anterior basal segmental bronchial tree",
+   "vertices": 32,
+   "caras": 60,
+   "omitidas": 0,
+   "error_um": 7.042
+  },
+  {
+   "pieza": 2053,
+   "nombre": "Superior lingular bronchial tree",
+   "vertices": 80,
+   "caras": 156,
+   "omitidas": 0,
+   "error_um": 8.158
+  }
+ ]
+}

@@ -1,0 +1,208 @@
+{
+ "huella_pdf": "341e0fa39f793a1c43f7e387e26ee8ca17c4e82f048644338425a56e8d01afd6",
+ "edicion": "b75c311e32dc916df245803c5a2fbb346fb7b0ebbfbcf054559b17562fb7a3c3",
+ "vistas": {
+  "64": [
+   "corazon descendente",
+   "01:21:51,586",
+   "79",
+   "940d8f61570f518af0d5127b6b7dea85a9d6db9fa3d5d95a367c49a072cd1613"
+  ],
+  "88": [
+   "corazon abdomen_3",
+   "01:43:55,507",
+   "107",
+   "bcffbd01a9b1e988eb4270b9faae677020e45f2e8a562598a1386cea7ea30a3b"
+  ],
+  "91": [
+   "corazon abdomen_6",
+   "01:45:49,925",
+   "110",
+   "8766cb11a5e7089511e371c1ff9d35e4d54e2f0b0f415cfd8bae68a9afa7bc78"
+  ],
+  "92": [
+   "corazon abdomen_7",
+   "01:46:40,445",
+   "111",
+   "f8de4e9dfb08db8f6b75d8d9551e173fa5640f726ce8c5f09001bffcc9ae6f9e"
+  ],
+  "105": [
+   "corazon clinica_11",
+   "01:59:18,527",
+   "126",
+   "d2cbc1af160e3919fa59eef686e436f9e2c13bbd3492c1dc3e057e0f99e1d1ff"
+  ],
+  "104": [
+   "corazon clinica_10",
+   "01:58:03,679",
+   "125",
+   "fee22c993e16cc55514e7b0d5aec2e8793df019c7d21b79bd97a19c5b785e9f7"
+  ],
+  "75": [
+   "corazon agregacion",
+   "01:31:41,662",
+   "92",
+   "fb2f9aaf2d3a719da2eff51cc8b8710feb4ab1f81f09fa2f2fe64951b4a05db9"
+  ],
+  "110": [
+   "corazon inhibicion_xa",
+   "02:03:49,874",
+   "132",
+   "e8fdac3c78a2eecd8a6a7b0a7e5117bb5f33f6a2c854fd3147388bf7b4486d80"
+  ],
+  "102": [
+   "corazon clinica_8",
+   "01:55:57,990",
+   "123",
+   "514eba5bdd1c111e8cd2498d026a461eb30e1d8a218258030acc8cd52bf201c0"
+  ],
+  "107": [
+   "corazon clinica_13",
+   "02:00:58,867",
+   "129",
+   "6b9d6c6abbc82d2cbacc9a441ac9745ef461bd15fe3c7d924b2b0ee599522aea"
+  ],
+  "109": [
+   "corazon clinica_15",
+   "02:02:53,629",
+   "131",
+   "ecce7ffd0b8d44362720db2c07c7fbcaaaf89c6b03309564442b85cf3fee1a1b"
+  ]
+ },
+ "fuentes": {
+  "vms": [
+   "Vena mesentérica",
+   "https://www.ncbi.nlm.nih.gov/books/NBK545162/"
+  ],
+  "lad": [
+   "Coronaria",
+   "https://www.ncbi.nlm.nih.gov/books/NBK482375/"
+  ],
+  "axial": [
+   "Plano axial",
+   "https://www.kenhub.com/en/library/anatomy/how-to-read-an-abdominal-ct"
+  ],
+  "causas": [
+   "NHLBI · Infarto",
+   "https://www.nhlbi.nih.gov/es/salud/ataque-cardiaco/causas"
+  ],
+  "atlas": [
+   "BodyParts3D · DBCLS",
+   "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+  ],
+  "caso": [
+   "Ahmad y cols. · 2026",
+   "https://doi.org/10.7759/cureus.106724"
+  ],
+  "licencia": [
+   "Licencia CC BY 4.0",
+   "https://creativecommons.org/licenses/by/4.0/"
+  ],
+  "tc": [
+   "RadiologyInfo · Contraste",
+   "https://www.radiologyinfo.org/es/info/angioct"
+  ],
+  "gen": [
+   "GeneReviews · F2",
+   "https://www.ncbi.nlm.nih.gov/books/NBK1148/"
+  ],
+  "hct": [
+   "MedlinePlus · Hematocrito",
+   "https://medlineplus.gov/spanish/pruebas-de-laboratorio/hematocrito/"
+  ],
+  "vis": [
+   "Nader y cols. · Viscosidad",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC6842957/"
+  ],
+  "asp": [
+   "Patrono y cols. · COX",
+   "https://pubmed.ncbi.nlm.nih.gov/3933848/"
+  ],
+  "xa": [
+   "DailyMed · Apixabán",
+   "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7be1f4c1-bb2f-4ded-ae9a-515d2a22f93e"
+  ],
+  "fibrina": [
+   "Coagulación y anticoagulación",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC5651323/"
+  ],
+  "isis": [
+   "ISIS-2 · Lancet, 1988",
+   "https://doi.org/10.1016/S0140-6736(88)92833-4"
+  ],
+  "amp": [
+   "AMPLIFY-EXT · NEJM, 2013",
+   "https://pubmed.ncbi.nlm.nih.gov/23216615/"
+  ],
+  "reg": [
+   "Registro NCT00633893",
+   "https://clinicaltrials.gov/study/NCT00633893?tab=results"
+  ],
+  "estructura": [
+   "RCSB PDB · 2P16",
+   "https://www.rcsb.org/structure/2P16"
+  ]
+ },
+ "ensayo": "NCT00633893",
+ "eficacia": [
+  [
+   32,
+   840
+  ],
+  [
+   34,
+   813
+  ],
+  [
+   96,
+   829
+  ]
+ ],
+ "observados": [
+  [
+   19,
+   840
+  ],
+  [
+   14,
+   813
+  ],
+  [
+   77,
+   829
+  ]
+ ],
+ "seguridad": [
+  [
+   2,
+   840
+  ],
+  [
+   1,
+   811
+  ],
+  [
+   4,
+   826
+  ]
+ ],
+ "intervalos": [
+  [
+   0.485,
+   0.0891,
+   2.6391
+  ],
+  [
+   0.2457,
+   0.0269,
+   2.2437
+  ]
+ ],
+ "isis_2": {
+  "aspirina": 0.09362990567136369,
+  "placebo": 0.11813953488372093,
+  "RR": 0.7925366031237477,
+  "OR": 0.7711052050653504,
+  "diferencia": 0.024509629212357248
+ }
+}

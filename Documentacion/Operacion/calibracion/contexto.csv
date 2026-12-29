@@ -1,0 +1,3 @@
+serie,PAM_media_mmHg,PAM_DE_mmHg,FC_mediana_lpm,FC_p25,FC_p75,PAS_mediana_mmHg,PAS_p25,PAS_p75,PAD_media_mmHg,PAD_DE_mmHg
+halfwerk_ocluida,66,8.6,63,56,72,101,93,108,51,7.9
+halfwerk_abierta,66,8.5,63,56,78,101,90,107,51,7.6

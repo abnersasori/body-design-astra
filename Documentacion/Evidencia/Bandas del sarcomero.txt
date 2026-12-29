@@ -1,0 +1,29 @@
+ANATOMY ASTRA
+Microscopía del tibial anterior de ratón · Figura 1C
+
+© Eng Kuan Moo y Walter Herzog, 2018
+Single sarcomere contraction dynamics in a whole muscle.
+Scientific Reports 8, artículo 15235 (2018), figura 1C y resultados de la figura 2A.
+https://doi.org/10.1038/s41598-018-33658-7
+https://pmc.ncbi.nlm.nih.gov/articles/PMC6189036/#Fig1
+PMID 30323321
+
+Licencia de la figura y del artículo
+Creative Commons Attribution 4.0 International, CC BY 4.0
+https://creativecommons.org/licenses/by/4.0/
+https://creativecommons.org/licenses/by/4.0/legalcode
+
+Procedencia del archivo
+La figura no presenta un crédito de terceros que la excluya de la licencia del artículo. PubMed Central la identifica como material de acceso abierto CC BY.
+https://pmc-oa-opendata.s3.amazonaws.com/PMC6189036.1/PMC6189036.1.json
+https://pmc-oa-opendata.s3.amazonaws.com/PMC6189036.1/PMC6189036.1.pdf
+
+El archivo ev_sarcomero.jpg conserva el flujo JPEG de la página 3 del PDF, objeto 53, sin recodificación. Contiene la imagen base completa de la figura 1. La aplicación encuadra únicamente el panel C mediante el visor de Unreal Engine. No muestra las fotografías A y B del montaje animal. No se han modificado ni generado píxeles de microscopía.
+Dimensiones de la imagen base   1617 × 1049 píxeles
+Longitud   203183 bytes
+SHA-256   c58c3130b28e181a44a03692f5301ef74accec24e97c8f79bb60b7caa9134f84
+
+Adaptaciones de Anatomy Astra
+Encuadre, ampliación, rótulos en español, transcripción de tiempos, medias y coeficientes de variación de la figura 1C, gráfico de puntos y regla horizontal sobre máximos de intensidad. El gráfico y las marcas son interpretaciones educativas de Anatomy Astra. No se atribuyen a los investigadores. Las personas citadas no avalan esta implementación.
+
+Los números de cada fila son los publicados en una serie representativa. La regla devuelve una estimación independiente sobre la imagen impresa. La medición científica original usó los datos instrumentales y una corrección de orientación. Los centros luminosos corresponden a las bandas A. La herramienta no mide directamente la separación de discos Z ni permite diagnosticar una patología.

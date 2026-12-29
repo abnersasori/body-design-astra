@@ -1,0 +1,15 @@
+exec(compile(open(D+'app.py',encoding='utf8').read().split('try: logica();')[0],'app.py','exec'))
+logica()
+print('listo')
+LS.load_level('/Game/Visor/Nivel')
+if not any(a.actor_has_tag('coagulo') for a in EA.get_all_level_actors()):
+    a=EA.spawn_actor_from_object(unreal.load_asset('/Engine/BasicShapes/Sphere'),unreal.Vector(0,0,-300))
+    a.set_actor_scale3d(unreal.Vector(.0052,.0052,.0075))
+    a.set_actor_label('coagulo')
+    a.set_editor_property('tags',['coagulo'])
+    c=a.static_mesh_component
+    c.set_mobility(unreal.ComponentMobility.MOVABLE)
+    c.set_material(0,unreal.load_asset('/Game/Visor/M_coagulo'))
+    c.set_collision_enabled(unreal.CollisionEnabled.NO_COLLISION)
+    c.set_cast_shadow(False)
+    print('coagulo',LS.save_current_level())

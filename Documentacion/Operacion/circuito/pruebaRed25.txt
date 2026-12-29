@@ -1,0 +1,3 @@
+Casos 2304. Muestras 460800. Maximo residuo de la suma regional 1.91846538655e-13 mL/min
+Referencia 35.4841. Tramo 5.9331. Menos presion en origen -8.1273 mL/min.
+Aporte 1035.7252 -> 651.0273 mL/min. Gradiente 89.0 -> 67.0 mmHg.

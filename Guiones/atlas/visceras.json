@@ -1,0 +1,512 @@
+[
+ {
+  "id": "v_digestivo_ruta",
+  "titulo": "Digestión y transporte",
+  "subtitulo": "Estómago, duodeno, páncreas y vía biliar",
+  "tipo": "anatomía",
+  "frases": [
+   "Esta reconstrucción de tomografía nos permite ubicar la salida del estómago y el primer tramo del intestino delgado, llamado duodeno.",
+   "El estómago mezcla el alimento y deja pasar su contenido al duodeno en pequeñas cantidades.",
+   "Desde el páncreas llegan bicarbonato, que ayuda a neutralizar el ácido, y enzimas que desarman los nutrientes.",
+   "El hígado produce bilis y la vesícula puede almacenarla y liberarla durante la digestión.",
+   "Las sales biliares facilitan la digestión y la absorción de las grasas.",
+   "En el intestino, la mayor parte de los azúcares simples pasa a la sangre, mientras que muchas grasas siguen primero la vía linfática."
+  ],
+  "fuentes": [
+   [
+    "NIDDK · Digestión y absorción",
+    "https://www.niddk.nih.gov/health-information/digestive-diseases/digestive-system-how-it-works"
+   ],
+   [
+    "Wasserthal y col. · TC s0667, CC BY 4.0",
+    "https://zenodo.org/records/10047292"
+   ],
+   [
+    "Creative Commons Atribución 4.0",
+    "https://creativecommons.org/licenses/by/4.0/"
+   ]
+  ]
+ },
+ {
+  "id": "v_digestivo_absorcion",
+  "titulo": "La pared intestinal",
+  "subtitulo": "Cómo la glucosa cruza un enterocito",
+  "tipo": "modelo",
+  "frases": [
+   "Al acercarnos a una vellosidad del intestino delgado encontramos células llamadas enterocitos.",
+   "En su superficie, miles de pequeñas prolongaciones aumentan el área disponible para absorber nutrientes.",
+   "Un transportador permite que dos iones de sodio entren en compañía de una molécula de glucosa.",
+   "El sodio se mueve a favor de su gradiente y ese movimiento puede impulsar la entrada de glucosa contra el suyo.",
+   "En la cara opuesta, una bomba gasta energía para sacar sodio y recuperar potasio, y así mantiene el gradiente.",
+   "La glucosa sale por otro transportador hacia el tejido, llega a los capilares y viaja por la vena porta al hígado."
+  ],
+  "fuentes": [
+   [
+    "NIDDK · Digestión y absorción",
+    "https://www.niddk.nih.gov/health-information/digestive-diseases/digestive-system-how-it-works"
+   ],
+   [
+    "Fisiología de los transportadores de glucosa",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC5425736/"
+   ],
+   [
+    "Transporte de glucosa en el enterocito",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC4137142/"
+   ]
+  ]
+ },
+ {
+  "id": "v_digestivo_pancreas",
+  "titulo": "La señal de insulina",
+  "subtitulo": "De la glucosa a la liberación de una hormona",
+  "tipo": "modelo",
+  "frases": [
+   "El páncreas también contiene pequeños grupos de células endocrinas llamados islotes.",
+   "Cuando aumenta la glucosa, la célula beta la metaboliza y sube la proporción de a te pe respecto al a de pe.",
+   "Ese cambio cierra canales de potasio sensibles a la energía disponible y modifica el voltaje de la membrana.",
+   "Se abren canales de calcio y el calcio que entra favorece la fusión de gránulos con la membrana.",
+   "Así se libera insulina a la sangre.",
+   "En el músculo facilita la entrada de glucosa, mientras que en el hígado ayuda a frenar la liberación de glucosa a la circulación."
+  ],
+  "fuentes": [
+   [
+    "Actividad eléctrica y secreción de insulina",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC5866358/"
+   ],
+   [
+    "NIDDK · Resistencia a la insulina",
+    "https://www.niddk.nih.gov/health-information/diabetes/overview/what-is-diabetes/prediabetes-insulin-resistance"
+   ]
+  ]
+ },
+ {
+  "id": "v_digestivo_diabetes",
+  "titulo": "Diabetes de tipo dos",
+  "subtitulo": "Qué cambia si el tejido responde menos a la insulina",
+  "tipo": "modelo",
+  "frases": [
+   "Ahora el músculo responde menos a la misma señal de insulina y el hígado sigue liberando más glucosa de la necesaria.",
+   "Durante un tiempo, el páncreas puede compensar liberando más insulina.",
+   "Si esa compensación resulta insuficiente, la glucosa se mantiene elevada y puede aparecer diabetes de tipo dos.",
+   "Con el paso del tiempo, la glucosa elevada puede dañar los pequeños vasos de los riñones y afectar su capacidad de filtración.",
+   "La hemoglobina glucosilada ayuda a estimar cómo estuvo la glucosa durante los últimos tres meses.",
+   "Para establecer el diagnóstico se usan pruebas de laboratorio y, en ausencia de síntomas claros, suele requerirse confirmación."
+  ],
+  "fuentes": [
+   [
+    "NIDDK · Resistencia a la insulina",
+    "https://www.niddk.nih.gov/health-information/diabetes/overview/what-is-diabetes/prediabetes-insulin-resistance"
+   ],
+   [
+    "NIDDK · Hemoglobina glucosilada",
+    "https://www.niddk.nih.gov/health-information/diagnostic-tests/a1c-test"
+   ],
+   [
+    "NIDDK · Causas de la enfermedad renal",
+    "https://www.niddk.nih.gov/health-information/kidney-disease/chronic-kidney-disease-ckd/causes"
+   ]
+  ],
+  "seccion": "patologias",
+  "caso": "diabetes"
+ },
+ {
+  "id": "v_digestivo_pinza",
+  "titulo": "Medir la resistencia",
+  "subtitulo": "Un experimento de control de glucosa de 1979",
+  "tipo": "experimento",
+  "frases": [
+   "En mil novecientos setenta y nueve, De Fronzo y su equipo describieron una forma de medir la respuesta de los tejidos a la insulina.",
+   "En una de sus pruebas elevaban la insulina y ajustaban el aporte de glucosa para mantener estable la concentración en la sangre.",
+   "El resultado interesante era cuánto aporte se necesitaba para sostener ese equilibrio.",
+   "Si la producción interna de glucosa está suprimida y el sistema está estable, ese aporte refleja la captación de los tejidos.",
+   "Con menos respuesta a la insulina, hace falta aportar menos glucosa para mantener la misma concentración.",
+   "Las dos curvas son ejemplos del principio y permiten distinguir una medición de sensibilidad de una medición aislada de glucosa."
+  ],
+  "fuentes": [
+   [
+    "DeFronzo y col. · Pinza de glucosa, 1979",
+    "https://pubmed.ncbi.nlm.nih.gov/382871/"
+   ],
+   [
+    "Cómo medir la resistencia a la insulina",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC9542105/"
+   ]
+  ],
+  "seccion": "historia"
+ },
+ {
+  "id": "v_endocrino_tiroides",
+  "titulo": "La tiroides",
+  "subtitulo": "Anatomía cervical y control desde la hipófisis",
+  "tipo": "anatomía",
+  "frases": [
+   "En esta tomografía, la tráquea sirve de referencia para localizar la tiroides.",
+   "Los dos lóbulos de la glándula se encuentran a los lados de la tráquea y están unidos por una banda llamada istmo.",
+   "Para regular su actividad, el hipotálamo envía una señal a la hipófisis.",
+   "La hipófisis libera tirotropina, una hormona que estimula la tiroides.",
+   "Las hormonas tiroideas viajan por la sangre e influyen en la producción de calor y en la actividad cardíaca.",
+   "Cuando sus niveles aumentan, disminuye el estímulo que reciben desde el hipotálamo y la hipófisis."
+  ],
+  "fuentes": [
+   [
+    "Endotext · Síntesis y secreción de hormonas tiroideas",
+    "https://www.ncbi.nlm.nih.gov/books/NBK285550/"
+   ],
+   [
+    "Endotext · Eje hipotálamo, hipófisis y tiroides",
+    "https://www.ncbi.nlm.nih.gov/books/NBK278958/"
+   ],
+   [
+    "Wasserthal y col. · TC s0667, CC BY 4.0",
+    "https://zenodo.org/records/10047292"
+   ],
+   [
+    "Creative Commons Atribución 4.0",
+    "https://creativecommons.org/licenses/by/4.0/"
+   ]
+  ]
+ },
+ {
+  "id": "v_endocrino_foliculo",
+  "titulo": "Dentro del folículo",
+  "subtitulo": "Dónde se incorporan y almacenan los átomos de yodo",
+  "tipo": "modelo",
+  "frases": [
+   "El folículo tiroideo se parece a una pequeña esfera hueca rodeada por una capa de células.",
+   "En el centro hay un material llamado coloide, rico en una proteína llamada tiroglobulina.",
+   "Las células captan yoduro de la sangre y lo transportan hasta el borde que mira al coloide.",
+   "Con ayuda de una enzima, el yodo se incorpora a ciertas partes de la tiroglobulina.",
+   "Al unirse residuos que contienen yodo se forman las hormonas tiroideas dentro de la proteína.",
+   "Cuando llega el estímulo, la célula recupera parte del coloide y descompone la proteína para liberar las hormonas a la sangre."
+  ],
+  "fuentes": [
+   [
+    "NCBI · La glándula tiroides",
+    "https://www.ncbi.nlm.nih.gov/books/NBK28/"
+   ],
+   [
+    "Endotext · Síntesis y secreción de hormonas tiroideas",
+    "https://www.ncbi.nlm.nih.gov/books/NBK285550/"
+   ]
+  ]
+ },
+ {
+  "id": "v_endocrino_hipo",
+  "titulo": "Hipotiroidismo primario",
+  "subtitulo": "Consecuencias de una tiroides con baja producción",
+  "tipo": "modelo",
+  "frases": [
+   "En la enfermedad de Hashimoto, una respuesta inmunitaria puede dañar los folículos de la tiroides.",
+   "Si se pierde suficiente tejido funcional, la glándula produce menos hormona.",
+   "Al disminuir la señal de retorno, la hipófisis suele responder liberando más tirotropina.",
+   "En el hipotiroidismo primario manifiesto es habitual encontrar tirotropina alta y tiroxina libre baja.",
+   "Entre las consecuencias posibles están una mayor sensibilidad al frío, cansancio y un ritmo cardíaco más lento.",
+   "Medir anticuerpos contra la peroxidasa tiroidea puede ayudar a investigar el origen autoinmunitario."
+  ],
+  "fuentes": [
+   [
+    "NIDDK · Enfermedad de Hashimoto",
+    "https://www.niddk.nih.gov/health-information/endocrine-diseases/hashimotos-disease"
+   ],
+   [
+    "NIDDK · Estudios de la tiroides",
+    "https://www.niddk.nih.gov/health-information/diagnostic-tests/thyroid"
+   ],
+   [
+    "Endotext · Eje hipotálamo, hipófisis y tiroides",
+    "https://www.ncbi.nlm.nih.gov/books/NBK278958/"
+   ]
+  ],
+  "seccion": "patologias",
+  "caso": "hipotiroidismo"
+ },
+ {
+  "id": "v_endocrino_yodo",
+  "titulo": "Seguir el yodo",
+  "subtitulo": "Captación, gammagrafía y ecografía de la glándula",
+  "tipo": "recreación",
+  "frases": [
+   "¿Cómo comprobar que el yodo se concentra en la tiroides?",
+   "En mil novecientos treinta y ocho, el equipo de Hertz ya había demostrado en conejos que la glándula captaba yodo radiactivo con rapidez.",
+   "La radiactividad servía como una marca detectable del recorrido del yodo.",
+   "Hoy una prueba de captación permite estimar qué fracción del trazador se acumula en la glándula en determinado tiempo.",
+   "Una gammacámara permite representar dónde se concentra, como ilustra este mapa esquemático.",
+   "La ecografía muestra la forma y la estructura de la glándula mediante ecos de ultrasonido.",
+   "Para conocer la concentración de hormonas circulantes se analiza una muestra de sangre."
+  ],
+  "fuentes": [
+   [
+    "Historia temprana de los estudios con radioyodo",
+    "https://pubmed.ncbi.nlm.nih.gov/9133679/"
+   ],
+   [
+    "RSNA y ACR · Captación y gammagrafía tiroidea",
+    "https://www.radiologyinfo.org/en/info/thyroiduptake"
+   ],
+   [
+    "NIDDK · Estudios de la tiroides",
+    "https://www.niddk.nih.gov/health-information/diagnostic-tests/thyroid"
+   ]
+  ],
+  "seccion": "analisis"
+ },
+ {
+  "id": "v_linfa_flujo",
+  "titulo": "El retorno linfático",
+  "subtitulo": "Del espacio entre las células al sistema venoso",
+  "tipo": "modelo",
+  "frases": [
+   "Parte del líquido que sale de los capilares sanguíneos queda en el espacio entre las células.",
+   "Los capilares linfáticos recogen líquido y proteínas de ese espacio.",
+   "Cuando la presión del tejido favorece la entrada, se separan los bordes superpuestos de sus células.",
+   "Más adelante, los vasos colectores se contraen y sus válvulas ayudan a que la linfa avance en una dirección.",
+   "El movimiento de los músculos vecinos también contribuye al transporte.",
+   "La linfa atraviesa ganglios y finalmente regresa a la circulación venosa cerca de la base del cuello."
+  ],
+  "fuentes": [
+   [
+    "Transporte y bombeo linfáticos",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC9899645/"
+   ],
+   [
+    "StatPearls · Sistema linfático",
+    "https://pubmed.ncbi.nlm.nih.gov/30020619/"
+   ],
+   [
+    "Transporte linfático humano y fluorescencia en el infrarrojo cercano",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC3000461/"
+   ]
+  ]
+ },
+ {
+  "id": "v_linfa_ganglio",
+  "titulo": "Un ganglio en tres ejes",
+  "subtitulo": "Microscopía tridimensional y vigilancia inmunitaria",
+  "tipo": "recreación",
+  "frases": [
+   "La linfa llega al ganglio por vasos de entrada y sale por una vía de drenaje.",
+   "En su interior, distintas regiones reúnen linfocitos y otras células que participan en la respuesta inmunitaria.",
+   "Algunas células dendríticas llegan desde los tejidos y presentan fragmentos de moléculas a los linfocitos.",
+   "Para observar esa organización en volumen, un equipo de investigación combinó el aclaramiento del tejido con microscopía de fluorescencia.",
+   "Al reducir la dispersión de la luz se pueden distinguir estructuras situadas a distinta profundidad.",
+   "Esta referencia tridimensional de un ganglio se basa en datos de ratón y sirve para estudiar su organización general."
+  ],
+  "fuentes": [
+   [
+    "Yao y Browne · Ganglio v1.4, CC BY 4.0",
+    "https://doi.org/10.48539/HBM532.TNXR.875"
+   ],
+   [
+    "Li, Germain y Gerner · Microscopía Ce3D, 2017",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC5584454/"
+   ],
+   [
+    "Transporte de células a los ganglios",
+    "https://pubmed.ncbi.nlm.nih.gov/34065513/"
+   ],
+   [
+    "Creative Commons Atribución 4.0",
+    "https://creativecommons.org/licenses/by/4.0/"
+   ]
+  ],
+  "seccion": "analisis"
+ },
+ {
+  "id": "v_linfa_bazo",
+  "titulo": "El filtro del bazo",
+  "subtitulo": "Sangre, elasticidad de los eritrocitos y defensa",
+  "tipo": "modelo",
+  "frases": [
+   "En el lado izquierdo del abdomen, cerca del estómago, se encuentra el bazo.",
+   "A diferencia de un ganglio, el bazo vigila directamente la sangre.",
+   "En la pulpa roja, muchos glóbulos rojos tienen que deformarse para atravesar hendiduras muy estrechas.",
+   "Los que han perdido flexibilidad pueden quedar retenidos y ser retirados por macrófagos.",
+   "En la pulpa blanca, los linfocitos participan en la respuesta frente a sustancias que llegan por la sangre.",
+   "Cuando el bazo funciona mal, pueden persistir pequeños restos de material nuclear dentro de algunos glóbulos rojos.",
+   "Un frotis de sangre observado al microscopio puede mostrar esos restos y orientar la investigación."
+  ],
+  "fuentes": [
+   [
+    "Biomecánica del eritrocito en el bazo humano",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC4948333/"
+   ],
+   [
+    "Compartimentos inmunitarios del bazo humano",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC12484289/"
+   ],
+   [
+    "Hipoesplenismo funcional y frotis",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC4103047/"
+   ],
+   [
+    "Wasserthal y col. · TC s0667, CC BY 4.0",
+    "https://zenodo.org/records/10047292"
+   ]
+  ]
+ },
+ {
+  "id": "v_linfa_edema",
+  "titulo": "Linfedema",
+  "subtitulo": "Qué ocurre al interrumpirse el drenaje de una región",
+  "tipo": "modelo",
+  "frases": [
+   "Imaginá que una parte de los colectores linfáticos queda dañada después de una intervención.",
+   "Si se retira menos líquido del que llega al tejido, se acumulan líquido y proteínas.",
+   "La zona se hincha, la piel puede cambiar y aumenta el riesgo de infecciones cutáneas.",
+   "Para estudiar el drenaje, una linfogammagrafía sigue el desplazamiento de un trazador hasta los ganglios regionales.",
+   "En la comparación vemos cómo la señal avanza por un lado y se retrasa en el otro.",
+   "La imagen es una recreación del mecanismo y el retraso se interpreta junto con el examen de la persona."
+  ],
+  "fuentes": [
+   [
+    "NCI · Linfedema y complicaciones",
+    "https://www.cancer.gov/about-cancer/treatment/side-effects/lymphedema"
+   ],
+   [
+    "RSNA y ACR · Linfogammagrafía",
+    "https://www.radiologyinfo.org/en/info/lympho"
+   ],
+   [
+    "Evaluación del drenaje por imagen",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC10827820/"
+   ]
+  ],
+  "seccion": "patologias",
+  "caso": "linfedema"
+ },
+ {
+  "id": "v_reproductor_testiculo",
+  "titulo": "Eje testicular",
+  "subtitulo": "Anatomía interna y regulación hormonal",
+  "tipo": "anatomía",
+  "frases": [
+   "En el testículo adulto, los túbulos seminíferos contienen células germinales y células de apoyo llamadas células de Sertoli.",
+   "El epidídimo continúa hacia el conducto deferente y participa en la maduración de los espermatozoides.",
+   "Otra función del testículo es producir testosterona en las células de Leydig.",
+   "Desde el hipotálamo llegan pulsos de una hormona que estimula la hipófisis.",
+   "La hipófisis responde con dos señales, una que estimula las células de Leydig y otra que actúa sobre las células de Sertoli.",
+   "La testosterona y la inhibina participan en la regulación de esas señales por retroalimentación."
+  ],
+  "fuentes": [
+   [
+    "StatPearls · Sistema reproductor masculino",
+    "https://www.ncbi.nlm.nih.gov/books/NBK538429/"
+   ],
+   [
+    "StatPearls · Fisiología de la testosterona",
+    "https://www.ncbi.nlm.nih.gov/books/NBK526128/"
+   ]
+  ]
+ },
+ {
+  "id": "v_reproductor_ovario",
+  "titulo": "Ciclo ovárico",
+  "subtitulo": "Ovarios, trompas, útero y cambios hormonales",
+  "tipo": "anatomía",
+  "frases": [
+   "Esta referencia anatómica muestra el útero, las trompas uterinas y los dos ovarios.",
+   "Al comienzo de un ciclo ovárico, la hormona foliculoestimulante favorece el desarrollo de un grupo de folículos.",
+   "El folículo dominante produce estradiol y el revestimiento interno del útero aumenta de espesor.",
+   "Una elevación sostenida del estradiol favorece un pico de hormona luteinizante que desencadena la ovulación.",
+   "Después, el folículo se transforma en cuerpo lúteo y produce progesterona, que modifica el endometrio.",
+   "Si no hay embarazo, el cuerpo lúteo pierde actividad, bajan las hormonas y comienza la menstruación."
+  ],
+  "fuentes": [
+   [
+    "Endotext · Folículos y ovulación",
+    "https://www.ncbi.nlm.nih.gov/books/NBK279054/"
+   ],
+   [
+    "Browne y Schlehlein · HuBMAP, CC BY 4.0",
+    "https://humanatlas.io/3d-reference-library"
+   ],
+   [
+    "Browne y Schlehlein · Útero, 2024",
+    "https://doi.org/10.48539/HBM627.VTKD.892"
+   ],
+   [
+    "Creative Commons Atribución 4.0",
+    "https://creativecommons.org/licenses/by/4.0/"
+   ]
+  ]
+ },
+ {
+  "id": "v_reproductor_hipo",
+  "titulo": "Hipogonadismo primario",
+  "subtitulo": "Cuando el testículo responde menos al estímulo",
+  "tipo": "modelo",
+  "frases": [
+   "Si el testículo responde poco al estímulo de la hipófisis, puede disminuir la producción de testosterona.",
+   "Al debilitarse la señal de retorno, la hipófisis suele liberar más hormona luteinizante.",
+   "Con el tiempo pueden disminuir la masa muscular y la densidad del hueso.",
+   "Para evaluar un posible hipogonadismo se consideran los signos y síntomas y se confirma la testosterona baja en mediciones matutinas repetidas.",
+   "Los niveles de hormona luteinizante y foliculoestimulante ayudan a distinguir una falla del testículo de un problema en los centros que lo regulan."
+  ],
+  "fuentes": [
+   [
+    "Endocrine Society · Hipogonadismo masculino",
+    "https://www.endocrine.org/clinical-practice-guidelines/testosterone-therapy"
+   ],
+   [
+    "Endocrine Society · Testosterona y hueso",
+    "https://www.endocrine.org/patient-engagement/endocrine-library/hypogonadism"
+   ],
+   [
+    "StatPearls · Fisiología de la testosterona",
+    "https://www.ncbi.nlm.nih.gov/books/NBK526128/"
+   ]
+  ],
+  "seccion": "patologias",
+  "caso": "hipogonadismo"
+ },
+ {
+  "id": "v_reproductor_insuf",
+  "titulo": "Insuficiencia ovárica",
+  "subtitulo": "Cambios en los ciclos, las hormonas y el hueso",
+  "tipo": "modelo",
+  "frases": [
+   "En la insuficiencia ovárica primaria se altera la función de los ovarios antes de los cuarenta años.",
+   "Los ciclos menstruales pueden hacerse irregulares o desaparecer y la actividad ovárica puede fluctuar.",
+   "Al reducirse la respuesta del ovario, suele aumentar la hormona foliculoestimulante.",
+   "Una exposición prolongada a niveles bajos de estrógenos puede afectar la densidad del hueso.",
+   "La evaluación considera la historia de los ciclos y pruebas hormonales, y descarta otras causas de la ausencia de menstruación.",
+   "Cuando hay dudas, repetir la medición puede ayudar a aclarar el resultado."
+  ],
+  "fuentes": [
+   [
+    "ASRM y ESHRE · Insuficiencia ovárica primaria",
+    "https://www.asrm.org/practice-guidance/practice-committee-documents/evidence-based-guideline-premature-ovarian-insufficiency--2024/"
+   ],
+   [
+    "Endotext · Folículos y ovulación",
+    "https://www.ncbi.nlm.nih.gov/books/NBK279054/"
+   ]
+  ],
+  "seccion": "patologias"
+ },
+ {
+  "id": "v_reproductor_pulsos",
+  "titulo": "Pulsos y respuesta",
+  "subtitulo": "Un experimento sobre el ritmo de la señal hormonal",
+  "tipo": "experimento",
+  "frases": [
+   "En mil novecientos setenta y ocho, Belchetz y su equipo investigaron si importaba el ritmo con que una hormona llegaba a la hipófisis.",
+   "Estudiaron macacos cuya señal normal desde el hipotálamo se había interrumpido.",
+   "Cuando administraban la señal de manera intermitente, la hipófisis recuperaba la liberación de gonadotropinas.",
+   "Con una señal continua la respuesta no se mantenía, incluso cuando el estímulo seguía presente.",
+   "Esta recreación compara las dos pautas sin atribuir valores medidos a las curvas.",
+   "El resultado indica que la distribución del estímulo en el tiempo también contiene información biológica."
+  ],
+  "fuentes": [
+   [
+    "Belchetz y col. · Science, 1978",
+    "https://pubmed.ncbi.nlm.nih.gov/100883/"
+   ],
+   [
+    "StatPearls · Fisiología de la testosterona",
+    "https://www.ncbi.nlm.nih.gov/books/NBK526128/"
+   ]
+  ],
+  "seccion": "historia"
+ }
+]

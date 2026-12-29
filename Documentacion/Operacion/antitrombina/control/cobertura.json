@@ -1,0 +1,386 @@
+[
+  {
+    "formato": "cine 16:9",
+    "muestras": 401,
+    "margen_minimo_anclas_requeridas": 74.09,
+    "margen_minimo_centros_requeridos": 75.94,
+    "margen_inicial_cuerpos": 72.31,
+    "fraccion_ancho_inicial": 0.8113,
+    "pruebas_z": [
+      {
+        "frase": 2.0,
+        "rotulos": [
+          0,
+          1,
+          2
+        ],
+        "centros_en_foco": 278,
+        "bolas_con_pixeles_visibles": 269
+      },
+      {
+        "frase": 2.83,
+        "rotulos": [
+          0,
+          1,
+          2
+        ],
+        "centros_en_foco": 278,
+        "bolas_con_pixeles_visibles": 275
+      },
+      {
+        "frase": 3.0,
+        "rotulos": [
+          0,
+          1,
+          2
+        ],
+        "centros_en_foco": 278,
+        "bolas_con_pixeles_visibles": 275
+      },
+      {
+        "frase": 3.3,
+        "rotulos": [
+          0,
+          2
+        ],
+        "centros_en_foco": 90,
+        "bolas_con_pixeles_visibles": 90
+      },
+      {
+        "frase": 3.38,
+        "rotulos": [
+          0,
+          2
+        ],
+        "centros_en_foco": 90,
+        "bolas_con_pixeles_visibles": 90
+      },
+      {
+        "frase": 3.55,
+        "rotulos": [
+          0,
+          1,
+          2
+        ],
+        "centros_en_foco": 278,
+        "bolas_con_pixeles_visibles": 277
+      },
+      {
+        "frase": 3.72,
+        "rotulos": [
+          1,
+          2
+        ],
+        "centros_en_foco": 73,
+        "bolas_con_pixeles_visibles": 73
+      },
+      {
+        "frase": 3.78,
+        "rotulos": [
+          1,
+          2
+        ],
+        "centros_en_foco": 73,
+        "bolas_con_pixeles_visibles": 73
+      },
+      {
+        "frase": 3.95,
+        "rotulos": [
+          0,
+          1,
+          2
+        ],
+        "centros_en_foco": 278,
+        "bolas_con_pixeles_visibles": 274
+      }
+    ]
+  },
+  {
+    "formato": "cine 16:10",
+    "muestras": 401,
+    "margen_minimo_anclas_requeridas": 69.25,
+    "margen_minimo_centros_requeridos": 33.6,
+    "margen_inicial_cuerpos": 24.77,
+    "fraccion_ancho_inicial": 0.9088,
+    "pruebas_z": [
+      {
+        "frase": 2.0,
+        "rotulos": [
+          0,
+          1,
+          2
+        ],
+        "centros_en_foco": 278,
+        "bolas_con_pixeles_visibles": 269
+      },
+      {
+        "frase": 2.83,
+        "rotulos": [
+          0,
+          1,
+          2
+        ],
+        "centros_en_foco": 278,
+        "bolas_con_pixeles_visibles": 275
+      },
+      {
+        "frase": 3.0,
+        "rotulos": [
+          0,
+          1,
+          2
+        ],
+        "centros_en_foco": 278,
+        "bolas_con_pixeles_visibles": 275
+      },
+      {
+        "frase": 3.3,
+        "rotulos": [
+          0,
+          2
+        ],
+        "centros_en_foco": 90,
+        "bolas_con_pixeles_visibles": 90
+      },
+      {
+        "frase": 3.38,
+        "rotulos": [
+          0,
+          2
+        ],
+        "centros_en_foco": 90,
+        "bolas_con_pixeles_visibles": 90
+      },
+      {
+        "frase": 3.55,
+        "rotulos": [
+          0,
+          1,
+          2
+        ],
+        "centros_en_foco": 278,
+        "bolas_con_pixeles_visibles": 277
+      },
+      {
+        "frase": 3.72,
+        "rotulos": [
+          1,
+          2
+        ],
+        "centros_en_foco": 73,
+        "bolas_con_pixeles_visibles": 73
+      },
+      {
+        "frase": 3.78,
+        "rotulos": [
+          1,
+          2
+        ],
+        "centros_en_foco": 73,
+        "bolas_con_pixeles_visibles": 73
+      },
+      {
+        "frase": 3.95,
+        "rotulos": [
+          0,
+          1,
+          2
+        ],
+        "centros_en_foco": 278,
+        "bolas_con_pixeles_visibles": 273
+      }
+    ]
+  },
+  {
+    "formato": "app 16:9",
+    "muestras": 401,
+    "margen_minimo_anclas_requeridas": 59.59,
+    "margen_minimo_centros_requeridos": 62.96,
+    "margen_inicial_cuerpos": 97.25,
+    "fraccion_ancho_inicial": 0.7068,
+    "pruebas_z": [
+      {
+        "frase": 2.0,
+        "rotulos": [
+          0,
+          1,
+          2
+        ],
+        "centros_en_foco": 278,
+        "bolas_con_pixeles_visibles": 270
+      },
+      {
+        "frase": 2.83,
+        "rotulos": [
+          0,
+          1,
+          2
+        ],
+        "centros_en_foco": 278,
+        "bolas_con_pixeles_visibles": 275
+      },
+      {
+        "frase": 3.0,
+        "rotulos": [
+          0,
+          1,
+          2
+        ],
+        "centros_en_foco": 278,
+        "bolas_con_pixeles_visibles": 276
+      },
+      {
+        "frase": 3.3,
+        "rotulos": [
+          0,
+          2
+        ],
+        "centros_en_foco": 90,
+        "bolas_con_pixeles_visibles": 90
+      },
+      {
+        "frase": 3.38,
+        "rotulos": [
+          0,
+          2
+        ],
+        "centros_en_foco": 90,
+        "bolas_con_pixeles_visibles": 90
+      },
+      {
+        "frase": 3.55,
+        "rotulos": [
+          0,
+          1,
+          2
+        ],
+        "centros_en_foco": 278,
+        "bolas_con_pixeles_visibles": 276
+      },
+      {
+        "frase": 3.72,
+        "rotulos": [
+          1,
+          2
+        ],
+        "centros_en_foco": 73,
+        "bolas_con_pixeles_visibles": 73
+      },
+      {
+        "frase": 3.78,
+        "rotulos": [
+          1,
+          2
+        ],
+        "centros_en_foco": 73,
+        "bolas_con_pixeles_visibles": 73
+      },
+      {
+        "frase": 3.95,
+        "rotulos": [
+          0,
+          1,
+          2
+        ],
+        "centros_en_foco": 278,
+        "bolas_con_pixeles_visibles": 274
+      }
+    ]
+  },
+  {
+    "formato": "app 16:10",
+    "muestras": 401,
+    "margen_minimo_anclas_requeridas": 63.26,
+    "margen_minimo_centros_requeridos": 66.03,
+    "margen_inicial_cuerpos": 73.76,
+    "fraccion_ancho_inicial": 0.7953,
+    "pruebas_z": [
+      {
+        "frase": 2.0,
+        "rotulos": [
+          0,
+          1,
+          2
+        ],
+        "centros_en_foco": 278,
+        "bolas_con_pixeles_visibles": 268
+      },
+      {
+        "frase": 2.83,
+        "rotulos": [
+          0,
+          1,
+          2
+        ],
+        "centros_en_foco": 278,
+        "bolas_con_pixeles_visibles": 276
+      },
+      {
+        "frase": 3.0,
+        "rotulos": [
+          0,
+          1,
+          2
+        ],
+        "centros_en_foco": 278,
+        "bolas_con_pixeles_visibles": 276
+      },
+      {
+        "frase": 3.3,
+        "rotulos": [
+          0,
+          2
+        ],
+        "centros_en_foco": 90,
+        "bolas_con_pixeles_visibles": 90
+      },
+      {
+        "frase": 3.38,
+        "rotulos": [
+          0,
+          2
+        ],
+        "centros_en_foco": 90,
+        "bolas_con_pixeles_visibles": 90
+      },
+      {
+        "frase": 3.55,
+        "rotulos": [
+          0,
+          1,
+          2
+        ],
+        "centros_en_foco": 278,
+        "bolas_con_pixeles_visibles": 275
+      },
+      {
+        "frase": 3.72,
+        "rotulos": [
+          1,
+          2
+        ],
+        "centros_en_foco": 73,
+        "bolas_con_pixeles_visibles": 73
+      },
+      {
+        "frase": 3.78,
+        "rotulos": [
+          1,
+          2
+        ],
+        "centros_en_foco": 73,
+        "bolas_con_pixeles_visibles": 73
+      },
+      {
+        "frase": 3.95,
+        "rotulos": [
+          0,
+          1,
+          2
+        ],
+        "centros_en_foco": 278,
+        "bolas_con_pixeles_visibles": 274
+      }
+    ]
+  }
+]

@@ -1,0 +1,1503 @@
+{
+  "id": "abdomen",
+  "capitulo": "by_abdomen",
+  "modo": "F7",
+  "titulo": "Del estómago al pulmón",
+  "origen": "AstraPresionAbdominal.h, abdomen.py, abdomen.json y contraste.json",
+  "reloj": {
+    "cuadros": 7893,
+    "fps": 24,
+    "duracion_s": 328.875,
+    "muestras_s_original": 24000,
+    "muestras_s_aplicacion": 22050,
+    "huella_original": "f1c343976be603df6e7a54702cfc018c4f095b64932a68acc3fe4e7489e88926",
+    "huella_aplicacion": "9c817f9549748e284ba1b73571bd669bbfed23ac8aaa25cd8ca8fec6bcdb453b",
+    "regla": "Cada frase incluye su inicio. El fin de cuadro y muestra es exclusivo. El punto limite se lee por la izquierda antes de entrar en la frase siguiente."
+  },
+  "lectura": "Los minutos de T1 a T4 pertenecen al estudio. Los segundos de la lección ubican frases. La fase, la carga abdominal y la curva de cada respiración son ilustrativas. El ciclo visual dura 4,5 segundos.",
+  "experimento": "Los índices 16 a 21 son simulaciones. En 19 se vuelve a la referencia. La lectura publicada de T2 se recupera en 22. En las simulaciones solo se comparan dos presiones de la vía aérea y su diferencia.",
+  "frases": [
+    {
+      "indice": 0,
+      "numero": 1,
+      "titulo": "Una cirugía del estómago",
+      "plano": 0,
+      "inicio_s": 0.0,
+      "fin_s": 9.183416666666666,
+      "muestra_inicio": 0,
+      "muestra_fin": 220402,
+      "cuadro_inicio": 0,
+      "cuadro_fin": 221,
+      "huella": "b52ae5e6b551099428ea5d4f0cbcd23bb9385f34f6bb5f5d6a65f13bfa0d0125",
+      "puntos": {
+        "inicio": {
+          "origen": "media",
+          "toma": "T1",
+          "pico_cmH2O": 26.2,
+          "meseta_cmH2O": 22.5,
+          "separacion_cmH2O": 3.7,
+          "reloj_visual_s": 0.0,
+          "fase_visual": 0.0,
+          "carga_ilustrativa": 0.0
+        },
+        "mitad": {
+          "origen": "media",
+          "toma": "T1",
+          "pico_cmH2O": 26.2,
+          "meseta_cmH2O": 22.5,
+          "separacion_cmH2O": 3.7,
+          "reloj_visual_s": 4.591708333,
+          "fase_visual": 0.02037963,
+          "carga_ilustrativa": 0.0
+        },
+        "limite": {
+          "origen": "media",
+          "toma": "T1",
+          "pico_cmH2O": 26.2,
+          "meseta_cmH2O": 22.5,
+          "separacion_cmH2O": 3.7,
+          "reloj_visual_s": 9.183416667,
+          "fase_visual": 0.040759259,
+          "carga_ilustrativa": 0.0
+        }
+      }
+    },
+    {
+      "indice": 1,
+      "numero": 2,
+      "titulo": "¿Dónde queda el estómago?",
+      "plano": 0,
+      "inicio_s": 9.183416666666666,
+      "fin_s": 18.458083333333335,
+      "muestra_inicio": 220402,
+      "muestra_fin": 442994,
+      "cuadro_inicio": 221,
+      "cuadro_fin": 443,
+      "huella": "a71af87431cdebc29216f32933c2d897c4ca87a701d5b6fb0ce2012009257ac6",
+      "puntos": {
+        "inicio": {
+          "origen": "media",
+          "toma": "T1",
+          "pico_cmH2O": 26.2,
+          "meseta_cmH2O": 22.5,
+          "separacion_cmH2O": 3.7,
+          "reloj_visual_s": 9.183416667,
+          "fase_visual": 0.040759259,
+          "carga_ilustrativa": 0.0
+        },
+        "mitad": {
+          "origen": "media",
+          "toma": "T1",
+          "pico_cmH2O": 26.2,
+          "meseta_cmH2O": 22.5,
+          "separacion_cmH2O": 3.7,
+          "reloj_visual_s": 13.82075,
+          "fase_visual": 0.071277778,
+          "carga_ilustrativa": 0.0
+        },
+        "limite": {
+          "origen": "media",
+          "toma": "T1",
+          "pico_cmH2O": 26.2,
+          "meseta_cmH2O": 22.5,
+          "separacion_cmH2O": 3.7,
+          "reloj_visual_s": 18.458083333,
+          "fase_visual": 0.101796296,
+          "carga_ilustrativa": 0.0
+        }
+      }
+    },
+    {
+      "indice": 2,
+      "numero": 3,
+      "titulo": "El techo del abdomen",
+      "plano": 1,
+      "inicio_s": 18.458083333333335,
+      "fin_s": 27.74075,
+      "muestra_inicio": 442994,
+      "muestra_fin": 665778,
+      "cuadro_inicio": 443,
+      "cuadro_fin": 666,
+      "huella": "5507374f18c940a53bd128247b687747a15edf431531a74a0d46658f0812defb",
+      "puntos": {
+        "inicio": {
+          "origen": "media",
+          "toma": "T1",
+          "pico_cmH2O": 26.2,
+          "meseta_cmH2O": 22.5,
+          "separacion_cmH2O": 3.7,
+          "reloj_visual_s": 18.458083333,
+          "fase_visual": 0.101796296,
+          "carga_ilustrativa": 0.0
+        },
+        "mitad": {
+          "origen": "media",
+          "toma": "T1",
+          "pico_cmH2O": 26.2,
+          "meseta_cmH2O": 22.5,
+          "separacion_cmH2O": 3.7,
+          "reloj_visual_s": 23.099416667,
+          "fase_visual": 0.133203704,
+          "carga_ilustrativa": 0.0
+        },
+        "limite": {
+          "origen": "media",
+          "toma": "T1",
+          "pico_cmH2O": 26.2,
+          "meseta_cmH2O": 22.5,
+          "separacion_cmH2O": 3.7,
+          "reloj_visual_s": 27.74075,
+          "fase_visual": 0.164611111,
+          "carga_ilustrativa": 0.0
+        }
+      }
+    },
+    {
+      "indice": 3,
+      "numero": 4,
+      "titulo": "Un gesto en otro lugar",
+      "plano": 1,
+      "inicio_s": 27.74075,
+      "fin_s": 37.909666666666666,
+      "muestra_inicio": 665778,
+      "muestra_fin": 909832,
+      "cuadro_inicio": 666,
+      "cuadro_fin": 910,
+      "huella": "7412b554739dcc2416acc4fb34a4f27d9a844c116ac714eed081b456ccc7e8d0",
+      "puntos": {
+        "inicio": {
+          "origen": "media",
+          "toma": "T1",
+          "pico_cmH2O": 26.2,
+          "meseta_cmH2O": 22.5,
+          "separacion_cmH2O": 3.7,
+          "reloj_visual_s": 27.74075,
+          "fase_visual": 0.164611111,
+          "carga_ilustrativa": 0.0
+        },
+        "mitad": {
+          "origen": "media",
+          "toma": "T1",
+          "pico_cmH2O": 26.2,
+          "meseta_cmH2O": 22.5,
+          "separacion_cmH2O": 3.7,
+          "reloj_visual_s": 32.825208333,
+          "fase_visual": 0.294490741,
+          "carga_ilustrativa": 0.0
+        },
+        "limite": {
+          "origen": "media",
+          "toma": "T1",
+          "pico_cmH2O": 26.2,
+          "meseta_cmH2O": 22.5,
+          "separacion_cmH2O": 3.7,
+          "reloj_visual_s": 37.909666667,
+          "fase_visual": 0.42437037,
+          "carga_ilustrativa": 0.0
+        }
+      }
+    },
+    {
+      "indice": 4,
+      "numero": 5,
+      "titulo": "El gas queda fuera del estómago",
+      "plano": 2,
+      "inicio_s": 37.909666666666666,
+      "fin_s": 47.781416666666665,
+      "muestra_inicio": 909832,
+      "muestra_fin": 1146754,
+      "cuadro_inicio": 910,
+      "cuadro_fin": 1147,
+      "huella": "511c09c5a67ee26de579abdb6bd6c61694311415bb1d175b905f583563c9d6c7",
+      "puntos": {
+        "inicio": {
+          "origen": "media",
+          "toma": "T1",
+          "pico_cmH2O": 26.2,
+          "meseta_cmH2O": 22.5,
+          "separacion_cmH2O": 3.7,
+          "reloj_visual_s": 37.909666667,
+          "fase_visual": 0.42437037,
+          "carga_ilustrativa": 0.0
+        },
+        "mitad": {
+          "origen": "media",
+          "toma": "T1",
+          "pico_cmH2O": 26.2,
+          "meseta_cmH2O": 22.5,
+          "separacion_cmH2O": 3.7,
+          "reloj_visual_s": 42.845541667,
+          "fase_visual": 0.521231481,
+          "carga_ilustrativa": 0.434132576
+        },
+        "limite": {
+          "origen": "media",
+          "toma": "T1",
+          "pico_cmH2O": 26.2,
+          "meseta_cmH2O": 22.5,
+          "separacion_cmH2O": 3.7,
+          "reloj_visual_s": 47.781416667,
+          "fase_visual": 0.618092593,
+          "carga_ilustrativa": 0.52
+        }
+      },
+      "rampa_s": [
+        38.15646041666667,
+        44.47438041666666
+      ]
+    },
+    {
+      "indice": 5,
+      "numero": 6,
+      "titulo": "Una pregunta de mecánica",
+      "plano": 2,
+      "inicio_s": 47.781416666666665,
+      "fin_s": 57.22958333333333,
+      "muestra_inicio": 1146754,
+      "muestra_fin": 1373510,
+      "cuadro_inicio": 1147,
+      "cuadro_fin": 1374,
+      "huella": "4ffe8d9fcde7cd0cc1e95e9ec0377d1c315c186f8fc2478ed218955190529716",
+      "puntos": {
+        "inicio": {
+          "origen": "media",
+          "toma": "T1",
+          "pico_cmH2O": 26.2,
+          "meseta_cmH2O": 22.5,
+          "separacion_cmH2O": 3.7,
+          "reloj_visual_s": 47.781416667,
+          "fase_visual": 0.618092593,
+          "carga_ilustrativa": 0.52
+        },
+        "mitad": {
+          "origen": "media",
+          "toma": "T1",
+          "pico_cmH2O": 26.2,
+          "meseta_cmH2O": 22.5,
+          "separacion_cmH2O": 3.7,
+          "reloj_visual_s": 52.5055,
+          "fase_visual": 0.667888889,
+          "carga_ilustrativa": 0.849383069
+        },
+        "limite": {
+          "origen": "media",
+          "toma": "T1",
+          "pico_cmH2O": 26.2,
+          "meseta_cmH2O": 22.5,
+          "separacion_cmH2O": 3.7,
+          "reloj_visual_s": 57.229583333,
+          "fase_visual": 0.717685185,
+          "carga_ilustrativa": 1.0
+        }
+      },
+      "rampa_s": [
+        48.53727,
+        54.86754166666667
+      ]
+    },
+    {
+      "indice": 6,
+      "numero": 7,
+      "titulo": "Un volumen, otro esfuerzo",
+      "plano": 3,
+      "inicio_s": 57.22958333333333,
+      "fin_s": 67.138625,
+      "muestra_inicio": 1373510,
+      "muestra_fin": 1611327,
+      "cuadro_inicio": 1374,
+      "cuadro_fin": 1612,
+      "huella": "0d4463d1ab4e8a5641cf5407180c3f50b9c52544f11249f99a61b1e8af61247f",
+      "puntos": {
+        "inicio": {
+          "origen": "media",
+          "toma": "T1",
+          "pico_cmH2O": 26.2,
+          "meseta_cmH2O": 22.5,
+          "separacion_cmH2O": 3.7,
+          "reloj_visual_s": 57.229583333,
+          "fase_visual": 0.717685185,
+          "carga_ilustrativa": 1.0
+        },
+        "mitad": {
+          "origen": "media",
+          "toma": "T1",
+          "pico_cmH2O": 26.2,
+          "meseta_cmH2O": 22.5,
+          "separacion_cmH2O": 3.7,
+          "reloj_visual_s": 62.184104167,
+          "fase_visual": 0.818689815,
+          "carga_ilustrativa": 1.0
+        },
+        "limite": {
+          "origen": "media",
+          "toma": "T1",
+          "pico_cmH2O": 26.2,
+          "meseta_cmH2O": 22.5,
+          "separacion_cmH2O": 3.7,
+          "reloj_visual_s": 67.138625,
+          "fase_visual": 0.919694444,
+          "carga_ilustrativa": 1.0
+        }
+      }
+    },
+    {
+      "indice": 7,
+      "numero": 8,
+      "titulo": "Qué podemos comprobar",
+      "plano": 3,
+      "inicio_s": 67.138625,
+      "fin_s": 78.71579166666666,
+      "muestra_inicio": 1611327,
+      "muestra_fin": 1889179,
+      "cuadro_inicio": 1612,
+      "cuadro_fin": 1890,
+      "huella": "55309f6e9fdf1687a284e697649015ab68021ea14a6bb83474e23f6c921e3c65",
+      "puntos": {
+        "inicio": {
+          "origen": "media",
+          "toma": "T1",
+          "pico_cmH2O": 26.2,
+          "meseta_cmH2O": 22.5,
+          "separacion_cmH2O": 3.7,
+          "reloj_visual_s": 67.138625,
+          "fase_visual": 0.919694444,
+          "carga_ilustrativa": 1.0
+        },
+        "mitad": {
+          "origen": "media",
+          "toma": "T1",
+          "pico_cmH2O": 26.2,
+          "meseta_cmH2O": 22.5,
+          "separacion_cmH2O": 3.7,
+          "reloj_visual_s": 72.927208333,
+          "fase_visual": 0.206046296,
+          "carga_ilustrativa": 1.0
+        },
+        "limite": {
+          "origen": "media",
+          "toma": "T1",
+          "pico_cmH2O": 26.2,
+          "meseta_cmH2O": 22.5,
+          "separacion_cmH2O": 3.7,
+          "reloj_visual_s": 78.715791667,
+          "fase_visual": 0.492398148,
+          "carga_ilustrativa": 0.0
+        }
+      },
+      "rampa_s": [
+        74.54801166666667,
+        78.48424833333333
+      ]
+    },
+    {
+      "indice": 8,
+      "numero": 9,
+      "titulo": "El punto de partida",
+      "plano": 2,
+      "inicio_s": 78.71579166666666,
+      "fin_s": 88.44691666666667,
+      "muestra_inicio": 1889179,
+      "muestra_fin": 2122726,
+      "cuadro_inicio": 1890,
+      "cuadro_fin": 2123,
+      "huella": "1431264aba32cd1f3162a3254ed5fe426596e1e95df4f651c458a59506d0c72c",
+      "puntos": {
+        "inicio": {
+          "origen": "media",
+          "toma": "T1",
+          "pico_cmH2O": 26.2,
+          "meseta_cmH2O": 22.5,
+          "separacion_cmH2O": 3.7,
+          "reloj_visual_s": 78.715791667,
+          "fase_visual": 0.492398148,
+          "carga_ilustrativa": 0.0
+        },
+        "mitad": {
+          "origen": "media",
+          "toma": "T1",
+          "pico_cmH2O": 26.2,
+          "meseta_cmH2O": 22.5,
+          "separacion_cmH2O": 3.7,
+          "reloj_visual_s": 83.581354167,
+          "fase_visual": 0.573634259,
+          "carga_ilustrativa": 0.0
+        },
+        "limite": {
+          "origen": "media",
+          "toma": "T1",
+          "pico_cmH2O": 26.2,
+          "meseta_cmH2O": 22.5,
+          "separacion_cmH2O": 3.7,
+          "reloj_visual_s": 88.446916667,
+          "fase_visual": 0.65487037,
+          "carga_ilustrativa": 0.0
+        }
+      }
+    },
+    {
+      "indice": 9,
+      "numero": 10,
+      "titulo": "Leé primero el pico",
+      "plano": 2,
+      "inicio_s": 88.44691666666667,
+      "fin_s": 98.65416666666667,
+      "muestra_inicio": 2122726,
+      "muestra_fin": 2367700,
+      "cuadro_inicio": 2123,
+      "cuadro_fin": 2368,
+      "huella": "98cb6ab84665c1c644b8906c4a3708fc0934555aa7c130d84217d79e52672b3b",
+      "puntos": {
+        "inicio": {
+          "origen": "media",
+          "toma": "T1",
+          "pico_cmH2O": 26.2,
+          "meseta_cmH2O": 22.5,
+          "separacion_cmH2O": 3.7,
+          "reloj_visual_s": 88.446916667,
+          "fase_visual": 0.65487037,
+          "carga_ilustrativa": 0.0
+        },
+        "mitad": {
+          "origen": "media",
+          "toma": "T1",
+          "pico_cmH2O": 26.2,
+          "meseta_cmH2O": 22.5,
+          "separacion_cmH2O": 3.7,
+          "reloj_visual_s": 93.550541667,
+          "fase_visual": 0.789009259,
+          "carga_ilustrativa": 0.0
+        },
+        "limite": {
+          "origen": "media",
+          "toma": "T1",
+          "pico_cmH2O": 26.2,
+          "meseta_cmH2O": 22.5,
+          "separacion_cmH2O": 3.7,
+          "reloj_visual_s": 98.654166667,
+          "fase_visual": 0.923148148,
+          "carga_ilustrativa": 0.0
+        }
+      }
+    },
+    {
+      "indice": 10,
+      "numero": 11,
+      "titulo": "El abdomen se expande",
+      "plano": 2,
+      "inicio_s": 98.65416666666667,
+      "fin_s": 109.82595833333333,
+      "muestra_inicio": 2367700,
+      "muestra_fin": 2635823,
+      "cuadro_inicio": 2368,
+      "cuadro_fin": 2636,
+      "huella": "f1cac936cc7efb094ce52e7d91ecdcf233a6f739eebc1d56b3ad591762c205f2",
+      "puntos": {
+        "inicio": {
+          "origen": "media",
+          "toma": "T1",
+          "pico_cmH2O": 26.2,
+          "meseta_cmH2O": 22.5,
+          "separacion_cmH2O": 3.7,
+          "reloj_visual_s": 98.654166667,
+          "fase_visual": 0.923148148,
+          "carga_ilustrativa": 0.0
+        },
+        "mitad": {
+          "origen": "media",
+          "toma": "T1",
+          "pico_cmH2O": 26.2,
+          "meseta_cmH2O": 22.5,
+          "separacion_cmH2O": 3.7,
+          "reloj_visual_s": 104.2400625,
+          "fase_visual": 0.164458333,
+          "carga_ilustrativa": 0.942683696
+        },
+        "limite": {
+          "origen": "media",
+          "toma": "T2",
+          "pico_cmH2O": 30.3,
+          "meseta_cmH2O": 26.1,
+          "separacion_cmH2O": 4.2,
+          "reloj_visual_s": 109.825958333,
+          "fase_visual": 0.405768519,
+          "carga_ilustrativa": 1.0
+        }
+      },
+      "rampa_s": [
+        98.98932041666667,
+        105.13380583333333
+      ],
+      "cambio_de_toma_s": 105.35724166666667
+    },
+    {
+      "indice": 11,
+      "numero": 12,
+      "titulo": "Compará las dos medidas",
+      "plano": 3,
+      "inicio_s": 109.82595833333333,
+      "fin_s": 119.94629166666667,
+      "muestra_inicio": 2635823,
+      "muestra_fin": 2878711,
+      "cuadro_inicio": 2636,
+      "cuadro_fin": 2879,
+      "huella": "15c0f4d56896e7e85f40d855ca34d638577040e1fd8f76bec5f5d04fc92db211",
+      "puntos": {
+        "inicio": {
+          "origen": "media",
+          "toma": "T2",
+          "pico_cmH2O": 30.3,
+          "meseta_cmH2O": 26.1,
+          "separacion_cmH2O": 4.2,
+          "reloj_visual_s": 109.825958333,
+          "fase_visual": 0.405768519,
+          "carga_ilustrativa": 1.0
+        },
+        "mitad": {
+          "origen": "media",
+          "toma": "T2",
+          "pico_cmH2O": 30.3,
+          "meseta_cmH2O": 26.1,
+          "separacion_cmH2O": 4.2,
+          "reloj_visual_s": 114.886125,
+          "fase_visual": 0.53025,
+          "carga_ilustrativa": 1.0
+        },
+        "limite": {
+          "origen": "media",
+          "toma": "T2",
+          "pico_cmH2O": 30.3,
+          "meseta_cmH2O": 26.1,
+          "separacion_cmH2O": 4.2,
+          "reloj_visual_s": 119.946291667,
+          "fase_visual": 0.654731481,
+          "carga_ilustrativa": 1.0
+        }
+      }
+    },
+    {
+      "indice": 12,
+      "numero": 13,
+      "titulo": "Dos motivos para necesitar presión",
+      "plano": 3,
+      "inicio_s": 119.94629166666667,
+      "fin_s": 129.37854166666668,
+      "muestra_inicio": 2878711,
+      "muestra_fin": 3105085,
+      "cuadro_inicio": 2879,
+      "cuadro_fin": 3106,
+      "huella": "2d166f1f8e00c13df25e50c3f4dd7e844e25095a9d87dd2a8bc6f3dcbf7aae65",
+      "puntos": {
+        "inicio": {
+          "origen": "media",
+          "toma": "T2",
+          "pico_cmH2O": 30.3,
+          "meseta_cmH2O": 26.1,
+          "separacion_cmH2O": 4.2,
+          "reloj_visual_s": 119.946291667,
+          "fase_visual": 0.654731481,
+          "carga_ilustrativa": 1.0
+        },
+        "mitad": {
+          "origen": "media",
+          "toma": "T2",
+          "pico_cmH2O": 30.3,
+          "meseta_cmH2O": 26.1,
+          "separacion_cmH2O": 4.2,
+          "reloj_visual_s": 124.662416667,
+          "fase_visual": 0.702759259,
+          "carga_ilustrativa": 1.0
+        },
+        "limite": {
+          "origen": "media",
+          "toma": "T2",
+          "pico_cmH2O": 30.3,
+          "meseta_cmH2O": 26.1,
+          "separacion_cmH2O": 4.2,
+          "reloj_visual_s": 129.378541667,
+          "fase_visual": 0.750787037,
+          "carga_ilustrativa": 1.0
+        }
+      }
+    },
+    {
+      "indice": 13,
+      "numero": 14,
+      "titulo": "Qué ocurre si cesa el flujo",
+      "plano": 3,
+      "inicio_s": 129.37854166666668,
+      "fin_s": 140.54116666666667,
+      "muestra_inicio": 3105085,
+      "muestra_fin": 3372988,
+      "cuadro_inicio": 3106,
+      "cuadro_fin": 3373,
+      "huella": "336e253916d37b2904edaef5bf312dc2b45649166a199bbb08c5ab2b6775bf79",
+      "puntos": {
+        "inicio": {
+          "origen": "media",
+          "toma": "T2",
+          "pico_cmH2O": 30.3,
+          "meseta_cmH2O": 26.1,
+          "separacion_cmH2O": 4.2,
+          "reloj_visual_s": 129.378541667,
+          "fase_visual": 0.750787037,
+          "carga_ilustrativa": 1.0
+        },
+        "mitad": {
+          "origen": "media",
+          "toma": "T2",
+          "pico_cmH2O": 30.3,
+          "meseta_cmH2O": 26.1,
+          "separacion_cmH2O": 4.2,
+          "reloj_visual_s": 134.959854167,
+          "fase_visual": 0.991078704,
+          "carga_ilustrativa": 1.0
+        },
+        "limite": {
+          "origen": "media",
+          "toma": "T2",
+          "pico_cmH2O": 30.3,
+          "meseta_cmH2O": 26.1,
+          "separacion_cmH2O": 4.2,
+          "reloj_visual_s": 140.541166667,
+          "fase_visual": 0.23137037,
+          "carga_ilustrativa": 1.0
+        }
+      }
+    },
+    {
+      "indice": 14,
+      "numero": 15,
+      "titulo": "La meseta",
+      "plano": 3,
+      "inicio_s": 140.54116666666667,
+      "fin_s": 151.83966666666666,
+      "muestra_inicio": 3372988,
+      "muestra_fin": 3644152,
+      "cuadro_inicio": 3373,
+      "cuadro_fin": 3645,
+      "huella": "52156f77328a6e0ba62d1f01ecefe146250d8352253e29e392db01fb09478001",
+      "puntos": {
+        "inicio": {
+          "origen": "media",
+          "toma": "T2",
+          "pico_cmH2O": 30.3,
+          "meseta_cmH2O": 26.1,
+          "separacion_cmH2O": 4.2,
+          "reloj_visual_s": 140.541166667,
+          "fase_visual": 0.23137037,
+          "carga_ilustrativa": 1.0
+        },
+        "mitad": {
+          "origen": "media",
+          "toma": "T2",
+          "pico_cmH2O": 30.3,
+          "meseta_cmH2O": 26.1,
+          "separacion_cmH2O": 4.2,
+          "reloj_visual_s": 146.190416667,
+          "fase_visual": 0.486759259,
+          "carga_ilustrativa": 1.0
+        },
+        "limite": {
+          "origen": "media",
+          "toma": "T2",
+          "pico_cmH2O": 30.3,
+          "meseta_cmH2O": 26.1,
+          "separacion_cmH2O": 4.2,
+          "reloj_visual_s": 151.839666667,
+          "fase_visual": 0.742148148,
+          "carga_ilustrativa": 1.0
+        }
+      }
+    },
+    {
+      "indice": 15,
+      "numero": 16,
+      "titulo": "Una resta útil",
+      "plano": 3,
+      "inicio_s": 151.83966666666666,
+      "fin_s": 163.06454166666666,
+      "muestra_inicio": 3644152,
+      "muestra_fin": 3913549,
+      "cuadro_inicio": 3645,
+      "cuadro_fin": 3914,
+      "huella": "bb44551f305527c8d2b5bf48c7577e4caed36fa54793e10bd8c2f0a7beb7466d",
+      "puntos": {
+        "inicio": {
+          "origen": "media",
+          "toma": "T1",
+          "pico_cmH2O": 26.2,
+          "meseta_cmH2O": 22.5,
+          "separacion_cmH2O": 3.7,
+          "reloj_visual_s": 151.839666667,
+          "fase_visual": 0.742148148,
+          "carga_ilustrativa": 1.0
+        },
+        "mitad": {
+          "origen": "media",
+          "toma": "T1",
+          "pico_cmH2O": 26.2,
+          "meseta_cmH2O": 22.5,
+          "separacion_cmH2O": 3.7,
+          "reloj_visual_s": 157.452104167,
+          "fase_visual": 0.989356481,
+          "carga_ilustrativa": 0.0
+        },
+        "limite": {
+          "origen": "media",
+          "toma": "T1",
+          "pico_cmH2O": 26.2,
+          "meseta_cmH2O": 22.5,
+          "separacion_cmH2O": 3.7,
+          "reloj_visual_s": 163.064541667,
+          "fase_visual": 0.236564815,
+          "carga_ilustrativa": 0.0
+        }
+      },
+      "rampa_s": [
+        151.83966666666666,
+        154.53363666666667
+      ]
+    },
+    {
+      "indice": 16,
+      "numero": 17,
+      "titulo": "Dos recorridos posibles",
+      "plano": 2,
+      "inicio_s": 163.06454166666666,
+      "fin_s": 173.439875,
+      "muestra_inicio": 3913549,
+      "muestra_fin": 4162557,
+      "cuadro_inicio": 3914,
+      "cuadro_fin": 4163,
+      "huella": "d9b5b3b69369fa30c7983ff28bb12458e6edcc5b9689f5abcade9f6398357911",
+      "puntos": {
+        "inicio": {
+          "origen": "simulacion",
+          "toma": null,
+          "pico_cmH2O": 26.2,
+          "meseta_cmH2O": 22.5,
+          "separacion_cmH2O": 3.7,
+          "reloj_visual_s": 0.0,
+          "fase_visual": 0.0,
+          "carga_ilustrativa": 0.0
+        },
+        "mitad": {
+          "origen": "simulacion",
+          "toma": null,
+          "pico_cmH2O": 26.2,
+          "meseta_cmH2O": 22.5,
+          "separacion_cmH2O": 3.7,
+          "reloj_visual_s": 5.187666667,
+          "fase_visual": 0.152814815,
+          "carga_ilustrativa": 0.0
+        },
+        "limite": {
+          "origen": "simulacion",
+          "toma": null,
+          "pico_cmH2O": 26.2,
+          "meseta_cmH2O": 22.5,
+          "separacion_cmH2O": 3.7,
+          "reloj_visual_s": 10.375333333,
+          "fase_visual": 0.30562963,
+          "carga_ilustrativa": 0.0
+        }
+      }
+    },
+    {
+      "indice": 17,
+      "numero": 18,
+      "titulo": "Primera hipótesis",
+      "plano": 2,
+      "inicio_s": 173.439875,
+      "fin_s": 183.74158333333332,
+      "muestra_inicio": 4162557,
+      "muestra_fin": 4409798,
+      "cuadro_inicio": 4163,
+      "cuadro_fin": 4410,
+      "huella": "7c5256c201f41a8f36617828feb8d2eff803a9be34a74e922f65d9917f33f55c",
+      "puntos": {
+        "inicio": {
+          "origen": "simulacion",
+          "toma": null,
+          "pico_cmH2O": 26.2,
+          "meseta_cmH2O": 22.5,
+          "separacion_cmH2O": 3.7,
+          "reloj_visual_s": 10.375333333,
+          "fase_visual": 0.30562963,
+          "carga_ilustrativa": 0.0
+        },
+        "mitad": {
+          "origen": "simulacion",
+          "toma": null,
+          "pico_cmH2O": 29.194417216,
+          "meseta_cmH2O": 22.5,
+          "separacion_cmH2O": 6.694417216,
+          "reloj_visual_s": 15.5261875,
+          "fase_visual": 0.450263889,
+          "carga_ilustrativa": 0.0
+        },
+        "limite": {
+          "origen": "simulacion",
+          "toma": null,
+          "pico_cmH2O": 30.3,
+          "meseta_cmH2O": 22.5,
+          "separacion_cmH2O": 7.8,
+          "reloj_visual_s": 20.677041667,
+          "fase_visual": 0.594898148,
+          "carga_ilustrativa": 0.0
+        }
+      },
+      "rampa_s": [
+        174.212503125,
+        180.857105
+      ]
+    },
+    {
+      "indice": 18,
+      "numero": 19,
+      "titulo": "Dónde mirar en la curva",
+      "plano": 2,
+      "inicio_s": 183.74158333333332,
+      "fin_s": 194.06316666666666,
+      "muestra_inicio": 4409798,
+      "muestra_fin": 4657516,
+      "cuadro_inicio": 4410,
+      "cuadro_fin": 4658,
+      "huella": "c9ae3c6d487ec80af4751d13b291099867e06a8a44ef7d027d8fe127d86f2a65",
+      "puntos": {
+        "inicio": {
+          "origen": "simulacion",
+          "toma": null,
+          "pico_cmH2O": 30.3,
+          "meseta_cmH2O": 22.5,
+          "separacion_cmH2O": 7.8,
+          "reloj_visual_s": 20.677041667,
+          "fase_visual": 0.594898148,
+          "carga_ilustrativa": 0.0
+        },
+        "mitad": {
+          "origen": "simulacion",
+          "toma": null,
+          "pico_cmH2O": 30.3,
+          "meseta_cmH2O": 22.5,
+          "separacion_cmH2O": 7.8,
+          "reloj_visual_s": 25.837833333,
+          "fase_visual": 0.741740741,
+          "carga_ilustrativa": 0.0
+        },
+        "limite": {
+          "origen": "simulacion",
+          "toma": null,
+          "pico_cmH2O": 30.3,
+          "meseta_cmH2O": 22.5,
+          "separacion_cmH2O": 7.8,
+          "reloj_visual_s": 30.998625,
+          "fase_visual": 0.888583333,
+          "carga_ilustrativa": 0.0
+        }
+      }
+    },
+    {
+      "indice": 19,
+      "numero": 20,
+      "titulo": "Rebobinamos",
+      "plano": 2,
+      "inicio_s": 194.06316666666666,
+      "fin_s": 200.78770833333334,
+      "muestra_inicio": 4657516,
+      "muestra_fin": 4818905,
+      "cuadro_inicio": 4658,
+      "cuadro_fin": 4819,
+      "huella": "7a14ebe54066b55003c93dfcafebbdb601c35065a213115a8355012f3d0e4588",
+      "puntos": {
+        "inicio": {
+          "origen": "simulacion",
+          "toma": null,
+          "pico_cmH2O": 30.3,
+          "meseta_cmH2O": 22.5,
+          "separacion_cmH2O": 7.8,
+          "reloj_visual_s": 3.998625,
+          "fase_visual": 0.888583333,
+          "carga_ilustrativa": 0.0
+        },
+        "mitad": {
+          "origen": "simulacion",
+          "toma": null,
+          "pico_cmH2O": 27.343026218,
+          "meseta_cmH2O": 22.5,
+          "separacion_cmH2O": 4.843026218,
+          "reloj_visual_s": 1.114764198,
+          "fase_visual": 0.247725377,
+          "carga_ilustrativa": 0.0
+        },
+        "limite": {
+          "origen": "simulacion",
+          "toma": null,
+          "pico_cmH2O": 26.2,
+          "meseta_cmH2O": 22.5,
+          "separacion_cmH2O": 3.7,
+          "reloj_visual_s": 0.0,
+          "fase_visual": 0.0,
+          "carga_ilustrativa": 0.0
+        }
+      },
+      "rampa_s": [
+        194.39939375,
+        199.0393275
+      ]
+    },
+    {
+      "indice": 20,
+      "numero": 21,
+      "titulo": "Segunda hipótesis",
+      "plano": 3,
+      "inicio_s": 200.78770833333334,
+      "fin_s": 210.87654166666667,
+      "muestra_inicio": 4818905,
+      "muestra_fin": 5061037,
+      "cuadro_inicio": 4819,
+      "cuadro_fin": 5062,
+      "huella": "79186b66cdb4105bd8c55ff4626b2e1c706abd55477157ff23ebff5b60ec6930",
+      "puntos": {
+        "inicio": {
+          "origen": "simulacion",
+          "toma": null,
+          "pico_cmH2O": 26.2,
+          "meseta_cmH2O": 22.5,
+          "separacion_cmH2O": 3.7,
+          "reloj_visual_s": 0.0,
+          "fase_visual": 0.0,
+          "carga_ilustrativa": 0.0
+        },
+        "mitad": {
+          "origen": "simulacion",
+          "toma": null,
+          "pico_cmH2O": 29.194417216,
+          "meseta_cmH2O": 25.494417216,
+          "separacion_cmH2O": 3.7,
+          "reloj_visual_s": 5.044416667,
+          "fase_visual": 0.120981481,
+          "carga_ilustrativa": 0.730345663
+        },
+        "limite": {
+          "origen": "simulacion",
+          "toma": null,
+          "pico_cmH2O": 30.3,
+          "meseta_cmH2O": 26.6,
+          "separacion_cmH2O": 3.7,
+          "reloj_visual_s": 10.088833333,
+          "fase_visual": 0.241962963,
+          "carga_ilustrativa": 1.0
+        }
+      },
+      "rampa_s": [
+        201.54437083333335,
+        208.05166833333334
+      ]
+    },
+    {
+      "indice": 21,
+      "numero": 22,
+      "titulo": "El mismo pico",
+      "plano": 3,
+      "inicio_s": 210.87654166666667,
+      "fin_s": 221.79275,
+      "muestra_inicio": 5061037,
+      "muestra_fin": 5323026,
+      "cuadro_inicio": 5062,
+      "cuadro_fin": 5324,
+      "huella": "7d259ac0b716fac61820d527d1eb6e71297ef9e360b12b9104438910c1f5c8f8",
+      "puntos": {
+        "inicio": {
+          "origen": "simulacion",
+          "toma": null,
+          "pico_cmH2O": 30.3,
+          "meseta_cmH2O": 26.6,
+          "separacion_cmH2O": 3.7,
+          "reloj_visual_s": 10.088833333,
+          "fase_visual": 0.241962963,
+          "carga_ilustrativa": 1.0
+        },
+        "mitad": {
+          "origen": "simulacion",
+          "toma": null,
+          "pico_cmH2O": 30.3,
+          "meseta_cmH2O": 26.6,
+          "separacion_cmH2O": 3.7,
+          "reloj_visual_s": 15.5469375,
+          "fase_visual": 0.454875,
+          "carga_ilustrativa": 1.0
+        },
+        "limite": {
+          "origen": "simulacion",
+          "toma": null,
+          "pico_cmH2O": 30.3,
+          "meseta_cmH2O": 26.6,
+          "separacion_cmH2O": 3.7,
+          "reloj_visual_s": 21.005041667,
+          "fase_visual": 0.667787037,
+          "carga_ilustrativa": 1.0
+        }
+      }
+    },
+    {
+      "indice": 22,
+      "numero": 23,
+      "titulo": "¿Qué midió el equipo?",
+      "plano": 3,
+      "inicio_s": 221.79275,
+      "fin_s": 233.3705,
+      "muestra_inicio": 5323026,
+      "muestra_fin": 5600892,
+      "cuadro_inicio": 5324,
+      "cuadro_fin": 5601,
+      "huella": "0946f27b782ed65c1f0058c980aa198f81c96e1e49fe0fe2a7fb1baad0299b08",
+      "puntos": {
+        "inicio": {
+          "origen": "media",
+          "toma": "T2",
+          "pico_cmH2O": 30.3,
+          "meseta_cmH2O": 26.1,
+          "separacion_cmH2O": 4.2,
+          "reloj_visual_s": 21.005041667,
+          "fase_visual": 0.667787037,
+          "carga_ilustrativa": 1.0
+        },
+        "mitad": {
+          "origen": "media",
+          "toma": "T2",
+          "pico_cmH2O": 30.3,
+          "meseta_cmH2O": 26.1,
+          "separacion_cmH2O": 4.2,
+          "reloj_visual_s": 26.793916667,
+          "fase_visual": 0.954203704,
+          "carga_ilustrativa": 1.0
+        },
+        "limite": {
+          "origen": "media",
+          "toma": "T2",
+          "pico_cmH2O": 30.3,
+          "meseta_cmH2O": 26.1,
+          "separacion_cmH2O": 4.2,
+          "reloj_visual_s": 32.582791667,
+          "fase_visual": 0.24062037,
+          "carga_ilustrativa": 1.0
+        }
+      }
+    },
+    {
+      "indice": 23,
+      "numero": 24,
+      "titulo": "Del modelo al grupo",
+      "plano": 3,
+      "inicio_s": 233.3705,
+      "fin_s": 242.929875,
+      "muestra_inicio": 5600892,
+      "muestra_fin": 5830317,
+      "cuadro_inicio": 5601,
+      "cuadro_fin": 5831,
+      "huella": "c97e974f50185ccae1c1dcc207682cb358e303e4ecd96c4414bb78ffc543023b",
+      "puntos": {
+        "inicio": {
+          "origen": "media",
+          "toma": "T2",
+          "pico_cmH2O": 30.3,
+          "meseta_cmH2O": 26.1,
+          "separacion_cmH2O": 4.2,
+          "reloj_visual_s": 32.582791667,
+          "fase_visual": 0.24062037,
+          "carga_ilustrativa": 1.0
+        },
+        "mitad": {
+          "origen": "media",
+          "toma": "T2",
+          "pico_cmH2O": 30.3,
+          "meseta_cmH2O": 26.1,
+          "separacion_cmH2O": 4.2,
+          "reloj_visual_s": 37.362479167,
+          "fase_visual": 0.302773148,
+          "carga_ilustrativa": 1.0
+        },
+        "limite": {
+          "origen": "media",
+          "toma": "T2",
+          "pico_cmH2O": 30.3,
+          "meseta_cmH2O": 26.1,
+          "separacion_cmH2O": 4.2,
+          "reloj_visual_s": 42.142166667,
+          "fase_visual": 0.364925926,
+          "carga_ilustrativa": 1.0
+        }
+      }
+    },
+    {
+      "indice": 24,
+      "numero": 25,
+      "titulo": "Lo que la curva deja abierto",
+      "plano": 3,
+      "inicio_s": 242.929875,
+      "fin_s": 252.04370833333334,
+      "muestra_inicio": 5830317,
+      "muestra_fin": 6049049,
+      "cuadro_inicio": 5831,
+      "cuadro_fin": 6050,
+      "huella": "caf75f18991ed351164585c059adba00a70b18a221bb8e58eff4048cbc30da2b",
+      "puntos": {
+        "inicio": {
+          "origen": "media",
+          "toma": "T2",
+          "pico_cmH2O": 30.3,
+          "meseta_cmH2O": 26.1,
+          "separacion_cmH2O": 4.2,
+          "reloj_visual_s": 42.142166667,
+          "fase_visual": 0.364925926,
+          "carga_ilustrativa": 1.0
+        },
+        "mitad": {
+          "origen": "media",
+          "toma": "T2",
+          "pico_cmH2O": 30.3,
+          "meseta_cmH2O": 26.1,
+          "separacion_cmH2O": 4.2,
+          "reloj_visual_s": 46.699083333,
+          "fase_visual": 0.377574074,
+          "carga_ilustrativa": 1.0
+        },
+        "limite": {
+          "origen": "media",
+          "toma": "T2",
+          "pico_cmH2O": 30.3,
+          "meseta_cmH2O": 26.1,
+          "separacion_cmH2O": 4.2,
+          "reloj_visual_s": 51.256,
+          "fase_visual": 0.390222222,
+          "carga_ilustrativa": 1.0
+        }
+      }
+    },
+    {
+      "indice": 25,
+      "numero": 26,
+      "titulo": "Otra señal en la sangre",
+      "plano": 3,
+      "inicio_s": 252.04370833333334,
+      "fin_s": 262.2789583333333,
+      "muestra_inicio": 6049049,
+      "muestra_fin": 6294695,
+      "cuadro_inicio": 6050,
+      "cuadro_fin": 6295,
+      "huella": "eb439138d16516a0060c0afe9300429488f4c054d89ba4e45eb5c25ec8e22473",
+      "puntos": {
+        "inicio": {
+          "origen": "media",
+          "toma": "T2",
+          "pico_cmH2O": 30.3,
+          "meseta_cmH2O": 26.1,
+          "separacion_cmH2O": 4.2,
+          "reloj_visual_s": 51.256,
+          "fase_visual": 0.390222222,
+          "carga_ilustrativa": 1.0
+        },
+        "mitad": {
+          "origen": "media",
+          "toma": "T2",
+          "pico_cmH2O": 30.3,
+          "meseta_cmH2O": 26.1,
+          "separacion_cmH2O": 4.2,
+          "reloj_visual_s": 56.373625,
+          "fase_visual": 0.527472222,
+          "carga_ilustrativa": 1.0
+        },
+        "limite": {
+          "origen": "media",
+          "toma": "T2",
+          "pico_cmH2O": 30.3,
+          "meseta_cmH2O": 26.1,
+          "separacion_cmH2O": 4.2,
+          "reloj_visual_s": 61.49125,
+          "fase_visual": 0.664722222,
+          "carga_ilustrativa": 1.0
+        }
+      }
+    },
+    {
+      "indice": 26,
+      "numero": 27,
+      "titulo": "Dos instrumentos diferentes",
+      "plano": 3,
+      "inicio_s": 262.2789583333333,
+      "fin_s": 272.8772916666667,
+      "muestra_inicio": 6294695,
+      "muestra_fin": 6549055,
+      "cuadro_inicio": 6295,
+      "cuadro_fin": 6550,
+      "huella": "67f1c2dff339b980acae807f42218fc9d50bc55fed9f4c796b095d4b076a78d2",
+      "puntos": {
+        "inicio": {
+          "origen": "media",
+          "toma": "T2",
+          "pico_cmH2O": 30.3,
+          "meseta_cmH2O": 26.1,
+          "separacion_cmH2O": 4.2,
+          "reloj_visual_s": 61.49125,
+          "fase_visual": 0.664722222,
+          "carga_ilustrativa": 1.0
+        },
+        "mitad": {
+          "origen": "media",
+          "toma": "T2",
+          "pico_cmH2O": 30.3,
+          "meseta_cmH2O": 26.1,
+          "separacion_cmH2O": 4.2,
+          "reloj_visual_s": 66.790416667,
+          "fase_visual": 0.842314815,
+          "carga_ilustrativa": 1.0
+        },
+        "limite": {
+          "origen": "media",
+          "toma": "T2",
+          "pico_cmH2O": 30.3,
+          "meseta_cmH2O": 26.1,
+          "separacion_cmH2O": 4.2,
+          "reloj_visual_s": 72.089583333,
+          "fase_visual": 0.019907407,
+          "carga_ilustrativa": 1.0
+        }
+      }
+    },
+    {
+      "indice": 27,
+      "numero": 28,
+      "titulo": "Después de retirar el gas",
+      "plano": 4,
+      "inicio_s": 272.8772916666667,
+      "fin_s": 283.17945833333334,
+      "muestra_inicio": 6549055,
+      "muestra_fin": 6796307,
+      "cuadro_inicio": 6550,
+      "cuadro_fin": 6797,
+      "huella": "e7789b63ee220fbdd97ac34f998457312662b2b11eb8ee4727844caca4f19603",
+      "puntos": {
+        "inicio": {
+          "origen": "media",
+          "toma": "T2",
+          "pico_cmH2O": 30.3,
+          "meseta_cmH2O": 26.1,
+          "separacion_cmH2O": 4.2,
+          "reloj_visual_s": 72.089583333,
+          "fase_visual": 0.019907407,
+          "carga_ilustrativa": 1.0
+        },
+        "mitad": {
+          "origen": "media",
+          "toma": "T2",
+          "pico_cmH2O": 30.3,
+          "meseta_cmH2O": 26.1,
+          "separacion_cmH2O": 4.2,
+          "reloj_visual_s": 77.240666667,
+          "fase_visual": 0.164592593,
+          "carga_ilustrativa": 0.0
+        },
+        "limite": {
+          "origen": "media",
+          "toma": "T3",
+          "pico_cmH2O": 24.5,
+          "meseta_cmH2O": 21.3,
+          "separacion_cmH2O": 3.2,
+          "reloj_visual_s": 82.39175,
+          "fase_visual": 0.309277778,
+          "carga_ilustrativa": 0.0
+        }
+      },
+      "rampa_s": [
+        273.18635666666665,
+        277.77082083333335
+      ],
+      "cambio_de_toma_s": 278.028375
+    },
+    {
+      "indice": 28,
+      "numero": 29,
+      "titulo": "Volver a medir",
+      "plano": 4,
+      "inicio_s": 283.17945833333334,
+      "fin_s": 293.3272083333333,
+      "muestra_inicio": 6796307,
+      "muestra_fin": 7039853,
+      "cuadro_inicio": 6797,
+      "cuadro_fin": 7040,
+      "huella": "535186bf23bb8a7578ba4ffe026789929ab132c2f445822418e204b8fb0a5d85",
+      "puntos": {
+        "inicio": {
+          "origen": "media",
+          "toma": "T3",
+          "pico_cmH2O": 24.5,
+          "meseta_cmH2O": 21.3,
+          "separacion_cmH2O": 3.2,
+          "reloj_visual_s": 82.39175,
+          "fase_visual": 0.309277778,
+          "carga_ilustrativa": 0.0
+        },
+        "mitad": {
+          "origen": "media",
+          "toma": "T3",
+          "pico_cmH2O": 24.5,
+          "meseta_cmH2O": 21.3,
+          "separacion_cmH2O": 3.2,
+          "reloj_visual_s": 87.465625,
+          "fase_visual": 0.436805556,
+          "carga_ilustrativa": 0.0
+        },
+        "limite": {
+          "origen": "media",
+          "toma": "T3",
+          "pico_cmH2O": 24.5,
+          "meseta_cmH2O": 21.3,
+          "separacion_cmH2O": 3.2,
+          "reloj_visual_s": 92.5395,
+          "fase_visual": 0.564333333,
+          "carga_ilustrativa": 0.0
+        }
+      }
+    },
+    {
+      "indice": 29,
+      "numero": 30,
+      "titulo": "Qué significa recuperar",
+      "plano": 4,
+      "inicio_s": 293.3272083333333,
+      "fin_s": 305.40904166666667,
+      "muestra_inicio": 7039853,
+      "muestra_fin": 7329817,
+      "cuadro_inicio": 7040,
+      "cuadro_fin": 7330,
+      "huella": "51823f03fca7dc34a53879c64995e04e4cebceba8bb679cc20d0b5a52208aabd",
+      "puntos": {
+        "inicio": {
+          "origen": "media",
+          "toma": "T4",
+          "pico_cmH2O": 25.0,
+          "meseta_cmH2O": 21.8,
+          "separacion_cmH2O": 3.2,
+          "reloj_visual_s": 92.5395,
+          "fase_visual": 0.564333333,
+          "carga_ilustrativa": 0.0
+        },
+        "mitad": {
+          "origen": "media",
+          "toma": "T4",
+          "pico_cmH2O": 25.0,
+          "meseta_cmH2O": 21.8,
+          "separacion_cmH2O": 3.2,
+          "reloj_visual_s": 98.580416667,
+          "fase_visual": 0.906759259,
+          "carga_ilustrativa": 0.0
+        },
+        "limite": {
+          "origen": "media",
+          "toma": "T4",
+          "pico_cmH2O": 25.0,
+          "meseta_cmH2O": 21.8,
+          "separacion_cmH2O": 3.2,
+          "reloj_visual_s": 104.621333333,
+          "fase_visual": 0.249185185,
+          "carga_ilustrativa": 0.0
+        }
+      }
+    },
+    {
+      "indice": 30,
+      "numero": 31,
+      "titulo": "La escala del tiempo",
+      "plano": 4,
+      "inicio_s": 305.40904166666667,
+      "fin_s": 317.42808333333335,
+      "muestra_inicio": 7329817,
+      "muestra_fin": 7618274,
+      "cuadro_inicio": 7330,
+      "cuadro_fin": 7619,
+      "huella": "13e0a895023694886716452097d699093c842f0f91d4eef5b4c88fe46700a3ad",
+      "puntos": {
+        "inicio": {
+          "origen": "media",
+          "toma": "T4",
+          "pico_cmH2O": 25.0,
+          "meseta_cmH2O": 21.8,
+          "separacion_cmH2O": 3.2,
+          "reloj_visual_s": 104.621333333,
+          "fase_visual": 0.249185185,
+          "carga_ilustrativa": 0.0
+        },
+        "mitad": {
+          "origen": "media",
+          "toma": "T4",
+          "pico_cmH2O": 25.0,
+          "meseta_cmH2O": 21.8,
+          "separacion_cmH2O": 3.2,
+          "reloj_visual_s": 110.630854167,
+          "fase_visual": 0.584634259,
+          "carga_ilustrativa": 0.0
+        },
+        "limite": {
+          "origen": "media",
+          "toma": "T4",
+          "pico_cmH2O": 25.0,
+          "meseta_cmH2O": 21.8,
+          "separacion_cmH2O": 3.2,
+          "reloj_visual_s": 116.640375,
+          "fase_visual": 0.920083333,
+          "carga_ilustrativa": 0.0
+        }
+      }
+    },
+    {
+      "indice": 31,
+      "numero": 32,
+      "titulo": "Probalo en Conexiones",
+      "plano": 4,
+      "inicio_s": 317.42808333333335,
+      "fin_s": 328.875,
+      "muestra_inicio": 7618274,
+      "muestra_fin": 7893000,
+      "cuadro_inicio": 7619,
+      "cuadro_fin": 7893,
+      "huella": "32f8fee88f157777d70886dcc6a9e786b46ca11d5e07619788ad2d0ede014108",
+      "puntos": {
+        "inicio": {
+          "origen": "media",
+          "toma": "T2",
+          "pico_cmH2O": 30.3,
+          "meseta_cmH2O": 26.1,
+          "separacion_cmH2O": 4.2,
+          "reloj_visual_s": 116.640375,
+          "fase_visual": 0.920083333,
+          "carga_ilustrativa": 0.0
+        },
+        "mitad": {
+          "origen": "media",
+          "toma": "T2",
+          "pico_cmH2O": 30.3,
+          "meseta_cmH2O": 26.1,
+          "separacion_cmH2O": 4.2,
+          "reloj_visual_s": 122.363833333,
+          "fase_visual": 0.191962963,
+          "carga_ilustrativa": 0.885697624
+        },
+        "limite": {
+          "origen": "media",
+          "toma": "T2",
+          "pico_cmH2O": 30.3,
+          "meseta_cmH2O": 26.1,
+          "separacion_cmH2O": 4.2,
+          "reloj_visual_s": 128.087291667,
+          "fase_visual": 0.463842593,
+          "carga_ilustrativa": 1.0
+        }
+      },
+      "rampa_s": [
+        318.00042916666666,
+        324.52517166666667
+      ]
+    }
+  ]
+}

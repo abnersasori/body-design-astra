@@ -1,0 +1,156 @@
+{
+  "pdb": "1TB6",
+  "metodo": "Difracción de rayos X",
+  "resolucion_A": 2.5,
+  "sha256": {
+    "1TB6.pdb": "0a491111f6b73402d17de0d16118f88c67f6f7795bbebae067217595fdd66b83",
+    "1TB6.cif": "17c7deb587582a598271708ca41018e7a7541851c240f93712ccff0699cbf177",
+    "antitrombina.bin": "a2774a7e05d617b1ee2deb29c6bcfedfcc76b51727bfa34e5f17ff22919ad58a"
+  },
+  "bytes": 4110028,
+  "suma_adler32": "0896b89f",
+  "atomos": {
+    "I": 3271,
+    "H_y_L": 2413,
+    "B": 278
+  },
+  "distancias": {
+    "enlaces_en_B": 293,
+    "intervalo_enlaces_A": [
+      1.225699800114204,
+      1.5344018378508328
+    ],
+    "antitrombina": {
+      "unidades_cercanas_3_5A": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "par_mas_cercano": [
+        "B:GU1-4.O6A",
+        "I:LYS-125.NZ"
+      ],
+      "distancia_A": 2.495559255958466
+    },
+    "trombina": {
+      "unidades_cercanas_3_5A": [
+        14,
+        15,
+        16
+      ],
+      "par_mas_cercano": [
+        "B:GU0-14.O25",
+        "H:ARG-93.NH2"
+      ],
+      "distancia_A": 2.589560194318723
+    }
+  },
+  "topologia": [
+    {
+      "grupo": "antitrombina",
+      "vertices": 32326,
+      "caras": 64660,
+      "aristas": 96990,
+      "coseno_normal_minimo": 0.70939,
+      "area_minima_dibujo_A2": 0.012163
+    },
+    {
+      "grupo": "trombina",
+      "vertices": 23312,
+      "caras": 46628,
+      "aristas": 69942,
+      "coseno_normal_minimo": 0.81526,
+      "area_minima_dibujo_A2": 0.01205
+    },
+    {
+      "grupo": "bolas",
+      "vertices": 23908,
+      "caras": 46704,
+      "aristas": 70056,
+      "coseno_normal_minimo": 0.99171,
+      "area_minima_dibujo_A2": 0.00957
+    },
+    {
+      "grupo": "varillas",
+      "vertices": 6446,
+      "caras": 11720,
+      "aristas": 17580,
+      "coseno_normal_minimo": 0.46532,
+      "area_minima_dibujo_A2": 0.015682
+    }
+  ],
+  "geometria": {
+    "antitrombina": {
+      "centros_dentro": 3271,
+      "vertices_ajenos_dentro": 0,
+      "correcciones_ambiguedad": 36,
+      "voxeles_internos_cerrados": 246
+    },
+    "trombina": {
+      "centros_dentro": 2413,
+      "vertices_ajenos_dentro": 0,
+      "correcciones_ambiguedad": 26,
+      "voxeles_internos_cerrados": 396
+    },
+    "maximo_error_centro_bolas_A": 4.4571332342490706e-07
+  },
+  "anclas": [
+    {
+      "rotulo": "Antitrombina",
+      "vertice": 300,
+      "fuente": "I:LYS-11.CD",
+      "color_sRGB": "#72E9D1"
+    },
+    {
+      "rotulo": "Trombina",
+      "vertice": 32404,
+      "fuente": "H:GLN-244.OE1",
+      "color_sRGB": "#FFB574"
+    },
+    {
+      "rotulo": "Mimético SR123781",
+      "vertice": 67463,
+      "fuente": "B:GU9-9.C9",
+      "color_sRGB": "#D0BDFF"
+    }
+  ],
+  "rechazos": [
+    "truncado",
+    "longitud sobrante",
+    "magia",
+    "versión",
+    "integridad",
+    "cantidad",
+    "ancla",
+    "coordenada",
+    "normal",
+    "origen",
+    "índice",
+    "cámara"
+  ],
+  "camara_muestras": 401,
+  "origen_PDB_A": [
+    43.0,
+    14.0,
+    13.0
+  ],
+  "matriz_de_PDB_a_Unreal": [
+    [
+      -0.4746145322252848,
+      0.8792858702278961,
+      0.03996753955581346
+    ],
+    [
+      0.40674886639473035,
+      0.17883078799797766,
+      0.8958654524819136
+    ],
+    [
+      -0.780574407399561,
+      -0.4414475140734103,
+      0.4425242217452399
+    ]
+  ]
+}

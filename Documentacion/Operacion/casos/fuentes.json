@@ -1,0 +1,290 @@
+[
+  {
+    "id": "pdb_1tb6",
+    "titulo": "Complejo de antitrombina, trombina y un mimético de heparina",
+    "url": "https://www.rcsb.org/structure/1TB6",
+    "referencia": "Li y cols., 2004 · cristal 1TB6 · difracción a 2,5 Å · DOI 10.1038/nsmb811",
+    "ruta": "Content/Datos/Astra/operacion/antitrombina.bin",
+    "sha256": "a2774a7e05d617b1ee2deb29c6bcfedfcc76b51727bfa34e5f17ff22919ad58a",
+    "descripcion": "Reconstrucción propia de dos superficies moleculares y los enlaces del imitador sintético.",
+    "fragmentos": [
+      {
+        "id": "pdb_1tb6_1",
+        "texto": "La cadena SR123781 que se ve en el cristal 1TB6 tiene 16 azúcares. Es un imitador sintético de la heparina. El preparado clínico contiene cadenas de longitudes diversas.",
+        "destino": "bypass heparina",
+        "frase_operacion": 2,
+        "tipo": "epigrafe_propio"
+      },
+      {
+        "id": "pdb_1tb6_2",
+        "texto": "En el cristal, la cadena del mimético enlaza la antitrombina y la trombina. La variante S195A de trombina está inactiva. El factor Xa no está en esa estructura.",
+        "destino": "bypass heparina",
+        "frase_operacion": 3,
+        "tipo": "epigrafe_propio"
+      },
+      {
+        "id": "pdb_1tb6_3",
+        "texto": "La difracción de rayos X da acceso a la disposición de las proteínas. La cámara recorre el complejo cristalográfico. El experimento no midió la velocidad de la reacción en el paciente.",
+        "destino": "bypass heparina",
+        "frase_operacion": 3,
+        "tipo": "epigrafe_propio"
+      }
+    ]
+  },
+  {
+    "id": "act_magnetico",
+    "titulo": "Tiempo de coagulación activado con detección magnética",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7965513/",
+    "referencia": "Point-of-Care Testing for Anticoagulation Monitoring in Neuroendovascular Procedures · apartado de dispositivos de ACT, tubo con imán",
+    "ruta": "Content/Datos/Astra/operacion/anticoagulacion.json",
+    "sha256": "c567f94e1d5bcc5f9e7e54afab96fd8e249d90d67e52d73fc6296c38464fe8e9",
+    "descripcion": "Corte animado del lector, sin valores de referencia clínica. El esquema comparte el método instrumental, sin trasladar indicaciones de otra especialidad.",
+    "fragmentos": [
+      {
+        "id": "act_magnetico_1",
+        "texto": "El imán de un tipo de lector de ACT se queda abajo mientras el tubo gira. Un detector fijo reconoce el campo magnético desde fuera del tubo.",
+        "destino": "bypass heparina",
+        "frase_operacion": 4,
+        "tipo": "epigrafe_propio"
+      },
+      {
+        "id": "act_magnetico_2",
+        "texto": "Al formarse el coágulo, el imán sube con el tubo y deja de detectarse. Ese cambio permite medir un intervalo en segundos desde la activación de la muestra.",
+        "destino": "bypass heparina",
+        "frase_operacion": 5,
+        "tipo": "epigrafe_propio"
+      },
+      {
+        "id": "act_magnetico_3",
+        "texto": "El activador y el instrumento cambian la interpretación del tiempo de coagulación activado. No se puede intercambiar automáticamente el resultado de dos técnicas.",
+        "destino": "bypass heparina",
+        "frase_operacion": 6,
+        "tipo": "epigrafe_propio"
+      },
+      {
+        "id": "act_magnetico_4",
+        "texto": "La sonda de flujo mide volumen por unidad de tiempo en un vaso. El ensayo de coagulación mide segundos en una muestra. Son observaciones distintas del mismo contexto quirúrgico.",
+        "destino": "bypass heparina",
+        "frase_operacion": 7,
+        "tipo": "epigrafe_propio"
+      }
+    ]
+  },
+  {
+    "id": "gong_2026_fig1",
+    "titulo": "Flujos de mamaria y safena antes y después de la reconstrucción",
+    "url": "https://doi.org/10.3389/fcvm.2026.1766112",
+    "referencia": "Gong, Zhang y Wang, 2026 · figura 1, paneles a y b",
+    "ruta": "Content/Datos/Astra/operacion/gong_01.png",
+    "sha256": "1b9d9b5a9415568c8aed8a668b276cd509676b18d5fd2f132873ebf284b0dcd1",
+    "descripcion": "Cuatro curvas de flujo por tiempo de tránsito. Dos conductos y dos momentos del mismo paciente.",
+    "fragmentos": [
+      {
+        "id": "gong_2026_fig1_1",
+        "texto": "El eje vertical de la gráfica TTFM está en mL/min. El cero separa el flujo hacia la coronaria del flujo que vuelve hacia la subclavia en el registro de la mamaria.",
+        "destino": "bypass inversion",
+        "frase_operacion": 2,
+        "tipo": "epigrafe_propio"
+      },
+      {
+        "id": "gong_2026_fig1_2",
+        "texto": "Durante el robo coronario subclavio, el equipo informó −15 mL/min de media en la mamaria. La traza pasa repetidas veces por debajo de cero.",
+        "destino": "bypass inversion",
+        "frase_operacion": 3,
+        "tipo": "epigrafe_propio"
+      },
+      {
+        "id": "gong_2026_fig1_3",
+        "texto": "En el registro simultáneo del caso de Gong, la safena aportaba +107 mL/min. Las dos líneas pertenecen a dos injertos diferentes.",
+        "destino": "bypass inversion",
+        "frase_operacion": 4,
+        "tipo": "epigrafe_propio"
+      },
+      {
+        "id": "gong_2026_fig1_4",
+        "texto": "Tras cambiar el origen de la mamaria, el control por tiempo de tránsito indicó +49 mL/min en la mamaria y +72 mL/min en la safena.",
+        "destino": "bypass relectura",
+        "frase_operacion": 4,
+        "tipo": "epigrafe_propio"
+      },
+      {
+        "id": "gong_2026_fig1_5",
+        "texto": "El signo de la media en la mamaria cambió de negativo a positivo. Compará las dos gráficas ubicando el cero en la misma escala vertical.",
+        "destino": "bypass relectura",
+        "frase_operacion": 5,
+        "tipo": "epigrafe_propio"
+      }
+    ]
+  },
+  {
+    "id": "gong_2026_trazo",
+    "titulo": "Cómo se digitalizó una curva de caudal",
+    "url": "https://doi.org/10.3389/fcvm.2026.1766112",
+    "referencia": "Derivación de la figura 1 · trazo azul por columna · método y comparación de medias",
+    "ruta": "Content/Datos/Astra/operacion/ttfm_lectura.json",
+    "sha256": "c6f3b632b7c37ead4dc8b7075b0cbdffad3e84558384fee9ac7f40252ac4bc7d",
+    "descripcion": "La guía recorre el papel sin asignar segundos. Si la tinta azul no es distinguible se marca el intervalo.",
+    "fragmentos": [
+      {
+        "id": "gong_2026_trazo_1",
+        "texto": "El lector recupera las posiciones del trazo azul. Las columnas sin evidencia de tinta se marcan como interpoladas. El valor en el cursor es aproximado y la media publicada se mantiene por separado.",
+        "destino": "bypass inversion",
+        "frase_operacion": 3,
+        "tipo": "epigrafe_propio"
+      },
+      {
+        "id": "gong_2026_trazo_2",
+        "texto": "Las curvas de la publicación conservan el orden horizontal, sin escala temporal en segundos. El latido del atlas es independiente de la velocidad con que recorre la figura el cursor.",
+        "destino": "bypass relectura",
+        "frase_operacion": 5,
+        "tipo": "epigrafe_propio"
+      }
+    ]
+  },
+  {
+    "id": "gong_2026_fig2",
+    "titulo": "Fotografía de una conexión en Y del injerto",
+    "url": "https://doi.org/10.3389/fcvm.2026.1766112",
+    "referencia": "Gong, Zhang y Wang, 2026 · figura 2, foto operatoria opcional",
+    "ruta": "Content/Datos/Astra/operacion/gong_02.png",
+    "sha256": "093d9276184375b947eac4623018cded9e7bac12b7b04ab50b8e5c10eb6820d2",
+    "descripcion": "La fotografía clínica se consulta voluntariamente desde Explorar caso, con la mamaria o la safena en Y seleccionada.",
+    "fragmentos": [
+      {
+        "id": "gong_2026_fig2_1",
+        "texto": "En la foto quirúrgica de la unión en Y, el extremo superior del paciente queda a la izquierda. La rama de la torácica interna (LIMA) nace de la vena safena (SVG). Ubicá primero la aorta.",
+        "destino": "bypass relectura",
+        "frase_operacion": 2,
+        "tipo": "epigrafe_propio"
+      },
+      {
+        "id": "gong_2026_fig2_2",
+        "texto": "Al tomar la alimentación de un injerto de safena, la mamaria se independizó de la baja presión al otro lado de la estrechez subclavia. La unión coronaria se mantuvo.",
+        "destino": "bypass relectura",
+        "frase_operacion": 3,
+        "tipo": "epigrafe_propio"
+      }
+    ]
+  },
+  {
+    "id": "gong_2026_fig4",
+    "titulo": "El origen de la mamaria y la estrechez subclavia",
+    "url": "https://doi.org/10.3389/fcvm.2026.1766112",
+    "referencia": "Gong, Zhang y Wang, 2026 · figura 4, esquemas a y b",
+    "ruta": "Content/Datos/Astra/operacion/gong_04.png",
+    "sha256": "a2f74744cad1f0b80055b3a90d24784d142e6bb636f7ec90d22ca5c68b9abe1c",
+    "descripcion": "El dibujo de los autores se conserva separado de la fotografía y del modelo interactivo.",
+    "fragmentos": [
+      {
+        "id": "gong_2026_fig4_1",
+        "texto": "La estenosis de la subclavia se ubica antes del origen de la torácica interna izquierda. El origen del injerto puede quedar con poca presión.",
+        "destino": "bypass inversion",
+        "frase_operacion": 6,
+        "tipo": "epigrafe_propio"
+      },
+      {
+        "id": "gong_2026_fig4_2",
+        "texto": "La figura de la reconstrucción esquematiza la nueva fuente de sangre para el extremo proximal del injerto. El desvío cambia el camino sin quitar la estrechez subclavia.",
+        "destino": "bypass relectura",
+        "frase_operacion": 2,
+        "tipo": "epigrafe_propio"
+      }
+    ]
+  },
+  {
+    "id": "vyas_fig2",
+    "titulo": "Electrocardiograma inicial y evolución de un espasmo del injerto",
+    "url": "https://doi.org/10.7759/cureus.7045",
+    "referencia": "Vyas, Khan y Singh, 2020 · figura 2 y párrafo clínico posterior a la figura 4",
+    "ruta": "Content/Datos/Astra/operacion/Vyas2.jpg",
+    "sha256": "a78960e607ff9ae30fcc5e113d91e6e63d3e222ff192171f6f95342425d8235c",
+    "descripcion": "Se destaca la ubicación de V2, V3 y V4 en el registro temprano. Los hallazgos posteriores constan por escrito.",
+    "fragmentos": [
+      {
+        "id": "vyas_fig2_1",
+        "texto": "La figura 2 recoge el electrocardiograma de las primeras dos horas después del bypass. Hay que separar el momento del registro del día siguiente que describe el texto.",
+        "destino": "bypass reevaluacion",
+        "frase_operacion": 0,
+        "tipo": "epigrafe_propio"
+      },
+      {
+        "id": "vyas_fig2_2",
+        "texto": "Al día siguiente volvió la angina y persistían alteraciones del ST en V2, V3 y V4. Este dato procede del informe de seguimiento. El ECG visible es anterior.",
+        "destino": "bypass reevaluacion",
+        "frase_operacion": 2,
+        "tipo": "epigrafe_propio"
+      },
+      {
+        "id": "vyas_fig2_3",
+        "texto": "El caso de Vyas continuó con otro bypass usando un injerto de vena safena. El desenlace de esa persona no indica qué intervención corresponde en otra situación.",
+        "destino": "bypass reevaluacion",
+        "frase_operacion": 4,
+        "tipo": "epigrafe_propio"
+      }
+    ]
+  },
+  {
+    "id": "vyas_fig3",
+    "titulo": "Espasmo del injerto en angiografía",
+    "url": "https://doi.org/10.7759/cureus.7045",
+    "referencia": "Vyas, Khan y Singh, 2020 · figura 3, antes de la nitroglicerina",
+    "ruta": "Content/Datos/Astra/operacion/Vyas3.jpg",
+    "sha256": "705f3ff736e6a800830f5fba5c2060f4ed43a7e86b3af915972a5b11c9c7576d",
+    "descripcion": "La flecha roja señala el vaso. El círculo de orientación y la ampliación son del atlas.",
+    "fragmentos": [
+      {
+        "id": "vyas_fig3_1",
+        "texto": "Una angiografía usa rayos X y contraste para mostrar el interior del vaso. El dibujo de la columna de contraste orienta sobre la luz del injerto.",
+        "destino": "bypass espasmo",
+        "frase_operacion": 2,
+        "tipo": "epigrafe_propio"
+      },
+      {
+        "id": "vyas_fig3_2",
+        "texto": "Cerca de la flecha roja en la angiografía previa se afina la columna opacificada de la torácica interna izquierda.",
+        "destino": "bypass espasmo",
+        "frase_operacion": 3,
+        "tipo": "epigrafe_propio"
+      },
+      {
+        "id": "vyas_fig3_3",
+        "texto": "Los autores identificaron un espasmo difuso de la mamaria. El corte de la capa media ilustra músculo liso contraído, que la angiografía no resuelve por separado.",
+        "destino": "bypass espasmo",
+        "frase_operacion": 4,
+        "tipo": "epigrafe_propio"
+      }
+    ]
+  },
+  {
+    "id": "vyas_fig4",
+    "titulo": "Respuesta inmediata al nitrato y límites de la comparación",
+    "url": "https://doi.org/10.7759/cureus.7045",
+    "referencia": "Vyas, Khan y Singh, 2020 · figura 4, después de nitroglicerina",
+    "ruta": "Content/Datos/Astra/operacion/Vyas4.jpg",
+    "sha256": "0333e2878bd9bf35f04a1abda69852c3045ef2e2b7e982610b8ca438d75a6434",
+    "descripcion": "Comparación cualitativa de dos proyecciones distintas del mismo caso.",
+    "fragmentos": [
+      {
+        "id": "vyas_fig4_1",
+        "texto": "En la segunda angiografía el equipo observó alivio del espasmo después de la nitroglicerina. La respuesta inmediata al fármaco puede ser transitoria.",
+        "destino": "bypass nitrato",
+        "frase_operacion": 1,
+        "tipo": "epigrafe_propio"
+      },
+      {
+        "id": "vyas_fig4_2",
+        "texto": "Ubicá los alambres del esternón para ver que cambió el ángulo de la proyección. Las dos fotos del injerto no permiten cuantificar el cambio de diámetro contando píxeles.",
+        "destino": "bypass nitrato",
+        "frase_operacion": 3,
+        "tipo": "epigrafe_propio"
+      },
+      {
+        "id": "vyas_fig4_3",
+        "texto": "Que la luz parezca más amplia en la imagen de control no asegura una recuperación sostenida. Seguí el caso hasta el relato del dolor y el nuevo control.",
+        "destino": "bypass nitrato",
+        "frase_operacion": 5,
+        "tipo": "epigrafe_propio"
+      }
+    ]
+  }
+]

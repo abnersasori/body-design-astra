@@ -1,0 +1,55 @@
+Anatomy Astra · Laboratorio de cine-RM del ventrículo izquierdo
+
+Datos utilizados
+
+Schilling, Martin, Uecker, Martin y Unterberg-Buchwald, Christina (2024).
+Cine and real-time free-breathing CMR at rest and under exercise stress of healthy volunteers.
+Versión 1.1.0. Zenodo. https://doi.org/10.5281/zenodo.10639392
+Registro y condiciones de uso https://zenodo.org/records/10639392
+
+Creative Commons Atribución 4.0 Internacional (CC BY 4.0)
+https://creativecommons.org/licenses/by/4.0/
+Los datos y sus adaptaciones visuales en ventriculo.astra se ofrecen bajo esa licencia.
+No se implica respaldo de los autores al programa ni a sus interpretaciones.
+
+Miembros originales empleados
+images/vol14/cine.hdr
+images/vol14/cine.cfl
+contour_files/vol14_cine_manual.txt
+
+La RM se adquirió en reposo con una secuencia bSSFP sincronizada con ECG en un
+equipo de 3 T. El conjunto incluye 15 personas. Este panel utiliza la serie
+desidentificada vol 14. El artículo declara consentimiento para publicación.
+No se incorporan datos identificatorios, datos demográficos ni cabeceras clínicas.
+
+Cambios introducidos por Anatomy Astra
+
+Se seleccionó una ventana central de 128 por 128 píxeles en los 24 cortes y
+25 fases del cine. Se aplicó la misma ventana de magnitud a todos los cuadros y
+se codificó en 8 bits con compresión sin pérdidas tras esa cuantización.
+Se trasladaron las coordenadas de los contornos ventriculares izquierdos al
+recorte. Se añadieron colores, reglas, proyección espacial, controles y cálculos.
+Los contornos proceden de la salida automática revisada por un lector en las
+dos fases anotadas. La pila 3D conserva los contornos medidos y deja abiertos
+los espacios entre niveles. No se infieren trazos intermedios. La reproducción
+a seis fases por segundo es didáctica. No equivale al pulso de la persona.
+
+Método y comparaciones
+
+Schilling M, Unterberg-Buchwald C, Lotz J, Uecker M (2024).
+Assessment of deep learning segmentation for real-time free-breathing cardiac
+magnetic resonance imaging at rest and under exercise stress. Scientific Reports.
+https://doi.org/10.1038/s41598-024-54164-z
+Suplemento del artículo, tablas S1 y S5, columna cine, fila vol 14.
+https://pmc.ncbi.nlm.nih.gov/articles/PMC10866998/
+Información técnica del conjunto y del sistema de coordenadas
+https://github.com/mrirecon/dl-segmentation-realtime-cmr/tree/3b7e0be82f4e1bafcff691975d92858bfb8ea7fc
+
+Schulz-Menger J y colaboradores. Guía SCMR de interpretación y posprocesado.
+https://doi.org/10.1186/s12968-020-00610-6
+
+Se usa la convención del estudio, con músculos papilares incluidos en la cavidad.
+Se calcula el volumen a partir de la suma de áreas internas de los cortes por la
+distancia entre sus centros. El caso solo ilustra una medición con fines educativos.
+La ventana de visualización de 8 bits y el trazo en pantalla no sirven para lectura clínica.
+

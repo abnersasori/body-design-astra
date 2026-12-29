@@ -1,0 +1,736 @@
+﻿origen,id_atlas_a,id_atlas_b,estructura_a,estructura_b,interseccion_ml,pct_del_menor,voxeles_compartidos_mascaras
+atlas,83,615,Glúteo medio izquierdo,Hueso coxal izquierdo,7.691431632,3.66052939,
+atlas,480,493,Hueso coxal derecho,Vértebra lumbar cuarta,0.0,0.0,
+atlas,480,496,Hueso coxal derecho,Vértebra lumbar quinta,0.0,0.0,
+atlas,480,2166,Hueso coxal derecho,Próstata,0.0,0.0,
+atlas,482,483,Vértebra torácica décima,Vértebra torácica undécima,0.0,0.0,
+atlas,482,484,Vértebra torácica décima,Vértebra torácica duodécima,0.0,0.0,
+atlas,482,502,Vértebra torácica décima,Vértebra torácica octava,0.0,0.0,
+atlas,482,503,Vértebra torácica décima,Vértebra torácica novena,0.0,0.0,
+atlas,482,553,Vértebra torácica décima,Costilla décima izquierda,0.035066619,0.20745759,
+atlas,482,554,Vértebra torácica décima,Costilla undécima izquierda,0.0,0.0,
+atlas,482,561,Vértebra torácica décima,Costilla sexta izquierda,0.0,0.0,
+atlas,482,562,Vértebra torácica décima,Costilla séptima izquierda,0.0,0.0,
+atlas,482,563,Vértebra torácica décima,Costilla octava izquierda,0.0,0.0,
+atlas,482,564,Vértebra torácica décima,Costilla novena izquierda,0.0,0.0,
+atlas,482,657,Vértebra torácica décima,Costilla décima derecha,0.037282467,0.22034222,
+atlas,482,658,Vértebra torácica décima,Costilla undécima derecha,0.0,0.0,
+atlas,482,671,Vértebra torácica décima,Costilla sexta derecha,0.0,0.0,
+atlas,482,673,Vértebra torácica décima,Costilla séptima derecha,0.0,0.0,
+atlas,482,674,Vértebra torácica décima,Costilla octava derecha,0.0,0.0,
+atlas,482,675,Vértebra torácica décima,Costilla novena derecha,0.0,0.0,
+atlas,482,2157,Vértebra torácica décima,Glándula suprarrenal izquierda,0.0,0.0,
+atlas,482,2244,Vértebra torácica décima,"Pulmón derecho, lóbulo inferior",0.0,0.0,
+atlas,482,2246,Vértebra torácica décima,"Pulmón izquierdo, lóbulo inferior",0.0,0.0,
+atlas,483,484,Vértebra torácica undécima,Vértebra torácica duodécima,0.0,0.0,
+atlas,483,503,Vértebra torácica undécima,Vértebra torácica novena,0.0,0.0,
+atlas,483,553,Vértebra torácica undécima,Costilla décima izquierda,0.0,0.0,
+atlas,483,554,Vértebra torácica undécima,Costilla undécima izquierda,0.007385821,0.06603189,
+atlas,483,555,Vértebra torácica undécima,Costilla duodécima izquierda,0.0,0.0,
+atlas,483,562,Vértebra torácica undécima,Costilla séptima izquierda,0.0,0.0,
+atlas,483,563,Vértebra torácica undécima,Costilla octava izquierda,0.0,0.0,
+atlas,483,564,Vértebra torácica undécima,Costilla novena izquierda,0.0,0.0,
+atlas,483,657,Vértebra torácica undécima,Costilla décima derecha,0.0,0.0,
+atlas,483,658,Vértebra torácica undécima,Costilla undécima derecha,0.006738064,0.06031692,
+atlas,483,659,Vértebra torácica undécima,Costilla duodécima derecha,0.0,0.0,
+atlas,483,673,Vértebra torácica undécima,Costilla séptima derecha,0.0,0.0,
+atlas,483,674,Vértebra torácica undécima,Costilla octava derecha,0.0,0.0,
+atlas,483,675,Vértebra torácica undécima,Costilla novena derecha,0.0,0.0,
+atlas,483,2244,Vértebra torácica undécima,"Pulmón derecho, lóbulo inferior",0.0,0.0,
+atlas,483,2246,Vértebra torácica undécima,"Pulmón izquierdo, lóbulo inferior",0.0,0.0,
+atlas,484,485,Vértebra torácica duodécima,Vértebra lumbar primera,0.0,0.0,
+atlas,484,553,Vértebra torácica duodécima,Costilla décima izquierda,0.0,0.0,
+atlas,484,554,Vértebra torácica duodécima,Costilla undécima izquierda,0.0,0.0,
+atlas,484,555,Vértebra torácica duodécima,Costilla duodécima izquierda,0.002563516,0.04055282,
+atlas,484,563,Vértebra torácica duodécima,Costilla octava izquierda,0.0,0.0,
+atlas,484,564,Vértebra torácica duodécima,Costilla novena izquierda,0.0,0.0,
+atlas,484,657,Vértebra torácica duodécima,Costilla décima derecha,0.0,0.0,
+atlas,484,658,Vértebra torácica duodécima,Costilla undécima derecha,0.0,0.0,
+atlas,484,659,Vértebra torácica duodécima,Costilla duodécima derecha,0.001004386,0.01583702,
+atlas,484,674,Vértebra torácica duodécima,Costilla octava derecha,0.0,0.0,
+atlas,484,675,Vértebra torácica duodécima,Costilla novena derecha,0.0,0.0,
+atlas,484,1930,Vértebra torácica duodécima,Páncreas,0.0,0.0,
+atlas,485,553,Vértebra lumbar primera,Costilla décima izquierda,0.0,0.0,
+atlas,485,554,Vértebra lumbar primera,Costilla undécima izquierda,0.0,0.0,
+atlas,485,555,Vértebra lumbar primera,Costilla duodécima izquierda,0.0,0.0,
+atlas,485,564,Vértebra lumbar primera,Costilla novena izquierda,0.0,0.0,
+atlas,485,657,Vértebra lumbar primera,Costilla décima derecha,0.0,0.0,
+atlas,485,658,Vértebra lumbar primera,Costilla undécima derecha,0.0,0.0,
+atlas,485,659,Vértebra lumbar primera,Costilla duodécima derecha,0.0,0.0,
+atlas,485,675,Vértebra lumbar primera,Costilla novena derecha,0.0,0.0,
+atlas,485,1930,Vértebra lumbar primera,Páncreas,0.0,0.0,
+atlas,485,2157,Vértebra lumbar primera,Glándula suprarrenal izquierda,0.0,0.0,
+atlas,485,2158,Vértebra lumbar primera,Glándula suprarrenal derecha,0.0,0.0,
+atlas,485,2172,Vértebra lumbar primera,Riñón izquierdo,0.0,0.0,
+atlas,485,2174,Vértebra lumbar primera,Riñón derecho,0.0,0.0,
+atlas,486,488,Vértebra torácica primera,Vértebra torácica segunda,0.0,0.0,
+atlas,486,556,Vértebra torácica primera,Costilla primera izquierda,0.001109565,0.0182601,
+atlas,486,557,Vértebra torácica primera,Costilla segunda izquierda,0.0,0.0,
+atlas,486,565,Vértebra torácica primera,Clavícula izquierda,0.0,0.0,
+atlas,486,661,Vértebra torácica primera,Costilla primera derecha,0.000695625,0.01143508,
+atlas,486,663,Vértebra torácica primera,Costilla segunda derecha,0.000400353,0.00279673,
+atlas,486,689,Vértebra torácica primera,Clavícula derecha,0.0,0.0,
+atlas,486,2242,Vértebra torácica primera,"Pulmón derecho, lóbulo superior",0.0,0.0,
+atlas,486,2245,Vértebra torácica primera,"Pulmón izquierdo, lóbulo superior",0.0,0.0,
+atlas,488,491,Vértebra torácica segunda,Vértebra torácica tercera,0.0,0.0,
+atlas,488,556,Vértebra torácica segunda,Costilla primera izquierda,0.0,0.0,
+atlas,488,557,Vértebra torácica segunda,Costilla segunda izquierda,0.010146751,0.07088873,
+atlas,488,558,Vértebra torácica segunda,Costilla tercera izquierda,0.0,0.0,
+atlas,488,565,Vértebra torácica segunda,Clavícula izquierda,0.0,0.0,
+atlas,488,661,Vértebra torácica segunda,Costilla primera derecha,0.0,0.0,
+atlas,488,663,Vértebra torácica segunda,Costilla segunda derecha,0.010939045,0.07641657,
+atlas,488,665,Vértebra torácica segunda,Costilla tercera derecha,0.0,0.0,
+atlas,488,689,Vértebra torácica segunda,Clavícula derecha,0.0,0.0,
+atlas,488,2242,Vértebra torácica segunda,"Pulmón derecho, lóbulo superior",0.0,0.0,
+atlas,488,2245,Vértebra torácica segunda,"Pulmón izquierdo, lóbulo superior",0.0,0.0,
+atlas,490,493,Vértebra lumbar tercera,Vértebra lumbar cuarta,0.0,0.0,
+atlas,490,554,Vértebra lumbar tercera,Costilla undécima izquierda,0.0,0.0,
+atlas,490,658,Vértebra lumbar tercera,Costilla undécima derecha,0.0,0.0,
+atlas,490,1930,Vértebra lumbar tercera,Páncreas,0.0,0.0,
+atlas,490,2172,Vértebra lumbar tercera,Riñón izquierdo,0.0,0.0,
+atlas,490,2174,Vértebra lumbar tercera,Riñón derecho,0.0,0.0,
+atlas,491,494,Vértebra torácica tercera,Vértebra torácica cuarta,0.0,0.0,
+atlas,491,556,Vértebra torácica tercera,Costilla primera izquierda,0.0,0.0,
+atlas,491,557,Vértebra torácica tercera,Costilla segunda izquierda,0.0,0.0,
+atlas,491,558,Vértebra torácica tercera,Costilla tercera izquierda,0.005444524,0.0306078,
+atlas,491,565,Vértebra torácica tercera,Clavícula izquierda,0.0,0.0,
+atlas,491,661,Vértebra torácica tercera,Costilla primera derecha,0.0,0.0,
+atlas,491,663,Vértebra torácica tercera,Costilla segunda derecha,0.0,0.0,
+atlas,491,665,Vértebra torácica tercera,Costilla tercera derecha,0.005458569,0.03070348,
+atlas,491,667,Vértebra torácica tercera,Costilla cuarta derecha,0.0,0.0,
+atlas,491,689,Vértebra torácica tercera,Clavícula derecha,0.0,0.0,
+atlas,491,2242,Vértebra torácica tercera,"Pulmón derecho, lóbulo superior",0.0,0.0,
+atlas,491,2244,Vértebra torácica tercera,"Pulmón derecho, lóbulo inferior",0.0,0.0,
+atlas,491,2245,Vértebra torácica tercera,"Pulmón izquierdo, lóbulo superior",0.0,0.0,
+atlas,491,2246,Vértebra torácica tercera,"Pulmón izquierdo, lóbulo inferior",0.0,0.0,
+atlas,493,496,Vértebra lumbar cuarta,Vértebra lumbar quinta,0.0,0.0,
+atlas,493,615,Vértebra lumbar cuarta,Hueso coxal izquierdo,0.0,0.0,
+atlas,493,2174,Vértebra lumbar cuarta,Riñón derecho,0.0,0.0,
+atlas,494,497,Vértebra torácica cuarta,Vértebra torácica quinta,0.0,0.0,
+atlas,494,556,Vértebra torácica cuarta,Costilla primera izquierda,0.0,0.0,
+atlas,494,557,Vértebra torácica cuarta,Costilla segunda izquierda,0.0,0.0,
+atlas,494,558,Vértebra torácica cuarta,Costilla tercera izquierda,0.0,0.0,
+atlas,494,560,Vértebra torácica cuarta,Costilla quinta izquierda,0.0,0.0,
+atlas,494,565,Vértebra torácica cuarta,Clavícula izquierda,0.0,0.0,
+atlas,494,661,Vértebra torácica cuarta,Costilla primera derecha,0.0,0.0,
+atlas,494,663,Vértebra torácica cuarta,Costilla segunda derecha,0.0,0.0,
+atlas,494,665,Vértebra torácica cuarta,Costilla tercera derecha,0.0,0.0,
+atlas,494,667,Vértebra torácica cuarta,Costilla cuarta derecha,0.002494034,0.0133852,
+atlas,494,669,Vértebra torácica cuarta,Costilla quinta derecha,0.0,0.0,
+atlas,494,689,Vértebra torácica cuarta,Clavícula derecha,0.0,0.0,
+atlas,494,2242,Vértebra torácica cuarta,"Pulmón derecho, lóbulo superior",0.0,0.0,
+atlas,494,2244,Vértebra torácica cuarta,"Pulmón derecho, lóbulo inferior",0.0,0.0,
+atlas,494,2245,Vértebra torácica cuarta,"Pulmón izquierdo, lóbulo superior",0.0,0.0,
+atlas,494,2246,Vértebra torácica cuarta,"Pulmón izquierdo, lóbulo inferior",0.0,0.0,
+atlas,496,615,Vértebra lumbar quinta,Hueso coxal izquierdo,0.0,0.0,
+atlas,497,499,Vértebra torácica quinta,Vértebra torácica sexta,0.0,0.0,
+atlas,497,501,Vértebra torácica quinta,Vértebra torácica séptima,0.0,0.0,
+atlas,497,557,Vértebra torácica quinta,Costilla segunda izquierda,0.0,0.0,
+atlas,497,558,Vértebra torácica quinta,Costilla tercera izquierda,0.0,0.0,
+atlas,497,560,Vértebra torácica quinta,Costilla quinta izquierda,0.002367078,0.01119571,
+atlas,497,561,Vértebra torácica quinta,Costilla sexta izquierda,0.00016502,0.00078051,
+atlas,497,562,Vértebra torácica quinta,Costilla séptima izquierda,0.0,0.0,
+atlas,497,663,Vértebra torácica quinta,Costilla segunda derecha,0.0,0.0,
+atlas,497,665,Vértebra torácica quinta,Costilla tercera derecha,0.0,0.0,
+atlas,497,667,Vértebra torácica quinta,Costilla cuarta derecha,0.0,0.0,
+atlas,497,669,Vértebra torácica quinta,Costilla quinta derecha,0.016976204,0.08029333,
+atlas,497,671,Vértebra torácica quinta,Costilla sexta derecha,0.0,0.0,
+atlas,497,673,Vértebra torácica quinta,Costilla séptima derecha,0.0,0.0,
+atlas,497,2242,Vértebra torácica quinta,"Pulmón derecho, lóbulo superior",0.0,0.0,
+atlas,497,2243,Vértebra torácica quinta,"Pulmón derecho, lóbulo medio",0.0,0.0,
+atlas,497,2244,Vértebra torácica quinta,"Pulmón derecho, lóbulo inferior",0.0,0.0,
+atlas,497,2245,Vértebra torácica quinta,"Pulmón izquierdo, lóbulo superior",0.0,0.0,
+atlas,497,2246,Vértebra torácica quinta,"Pulmón izquierdo, lóbulo inferior",0.0,0.0,
+atlas,499,501,Vértebra torácica sexta,Vértebra torácica séptima,0.0,0.0,
+atlas,499,502,Vértebra torácica sexta,Vértebra torácica octava,0.0,0.0,
+atlas,499,558,Vértebra torácica sexta,Costilla tercera izquierda,0.0,0.0,
+atlas,499,560,Vértebra torácica sexta,Costilla quinta izquierda,0.0,0.0,
+atlas,499,561,Vértebra torácica sexta,Costilla sexta izquierda,0.019487518,0.08454709,
+atlas,499,562,Vértebra torácica sexta,Costilla séptima izquierda,3.5268e-05,0.00015301,
+atlas,499,563,Vértebra torácica sexta,Costilla octava izquierda,0.0,0.0,
+atlas,499,665,Vértebra torácica sexta,Costilla tercera derecha,0.0,0.0,
+atlas,499,667,Vértebra torácica sexta,Costilla cuarta derecha,0.0,0.0,
+atlas,499,669,Vértebra torácica sexta,Costilla quinta derecha,0.0,0.0,
+atlas,499,671,Vértebra torácica sexta,Costilla sexta derecha,0.015260649,0.06620871,
+atlas,499,673,Vértebra torácica sexta,Costilla séptima derecha,0.0,0.0,
+atlas,499,674,Vértebra torácica sexta,Costilla octava derecha,0.0,0.0,
+atlas,499,2242,Vértebra torácica sexta,"Pulmón derecho, lóbulo superior",0.0,0.0,
+atlas,499,2243,Vértebra torácica sexta,"Pulmón derecho, lóbulo medio",0.0,0.0,
+atlas,499,2244,Vértebra torácica sexta,"Pulmón derecho, lóbulo inferior",0.0,0.0,
+atlas,499,2245,Vértebra torácica sexta,"Pulmón izquierdo, lóbulo superior",0.0,0.0,
+atlas,499,2246,Vértebra torácica sexta,"Pulmón izquierdo, lóbulo inferior",0.0,0.0,
+atlas,501,502,Vértebra torácica séptima,Vértebra torácica octava,0.0,0.0,
+atlas,501,503,Vértebra torácica séptima,Vértebra torácica novena,0.0,0.0,
+atlas,501,560,Vértebra torácica séptima,Costilla quinta izquierda,0.0,0.0,
+atlas,501,561,Vértebra torácica séptima,Costilla sexta izquierda,0.0,0.0,
+atlas,501,562,Vértebra torácica séptima,Costilla séptima izquierda,0.05295523,0.19335291,
+atlas,501,563,Vértebra torácica séptima,Costilla octava izquierda,0.008358036,0.03500063,
+atlas,501,564,Vértebra torácica séptima,Costilla novena izquierda,0.0,0.0,
+atlas,501,667,Vértebra torácica séptima,Costilla cuarta derecha,0.0,0.0,
+atlas,501,669,Vértebra torácica séptima,Costilla quinta derecha,0.0,0.0,
+atlas,501,671,Vértebra torácica séptima,Costilla sexta derecha,0.0,0.0,
+atlas,501,673,Vértebra torácica séptima,Costilla séptima derecha,0.044799574,0.16357455,
+atlas,501,674,Vértebra torácica séptima,Costilla octava derecha,0.003694125,0.01546997,
+atlas,501,675,Vértebra torácica séptima,Costilla novena derecha,0.0,0.0,
+atlas,501,2242,Vértebra torácica séptima,"Pulmón derecho, lóbulo superior",0.0,0.0,
+atlas,501,2243,Vértebra torácica séptima,"Pulmón derecho, lóbulo medio",0.0,0.0,
+atlas,501,2244,Vértebra torácica séptima,"Pulmón derecho, lóbulo inferior",0.0,0.0,
+atlas,501,2245,Vértebra torácica séptima,"Pulmón izquierdo, lóbulo superior",0.0,0.0,
+atlas,501,2246,Vértebra torácica séptima,"Pulmón izquierdo, lóbulo inferior",0.0,0.0,
+atlas,502,503,Vértebra torácica octava,Vértebra torácica novena,0.0,0.0,
+atlas,502,553,Vértebra torácica octava,Costilla décima izquierda,0.0,0.0,
+atlas,502,560,Vértebra torácica octava,Costilla quinta izquierda,0.0,0.0,
+atlas,502,561,Vértebra torácica octava,Costilla sexta izquierda,0.0,0.0,
+atlas,502,562,Vértebra torácica octava,Costilla séptima izquierda,0.0,0.0,
+atlas,502,563,Vértebra torácica octava,Costilla octava izquierda,0.01141313,0.04779433,
+atlas,502,564,Vértebra torácica octava,Costilla novena izquierda,0.004457422,0.02137403,
+atlas,502,657,Vértebra torácica octava,Costilla décima derecha,0.0,0.0,
+atlas,502,667,Vértebra torácica octava,Costilla cuarta derecha,0.0,0.0,
+atlas,502,669,Vértebra torácica octava,Costilla quinta derecha,0.0,0.0,
+atlas,502,671,Vértebra torácica octava,Costilla sexta derecha,0.0,0.0,
+atlas,502,673,Vértebra torácica octava,Costilla séptima derecha,0.0,0.0,
+atlas,502,674,Vértebra torácica octava,Costilla octava derecha,0.008253042,0.03456144,
+atlas,502,675,Vértebra torácica octava,Costilla novena derecha,0.004906156,0.02350936,
+atlas,502,2243,Vértebra torácica octava,"Pulmón derecho, lóbulo medio",0.0,0.0,
+atlas,502,2244,Vértebra torácica octava,"Pulmón derecho, lóbulo inferior",0.0,0.0,
+atlas,502,2245,Vértebra torácica octava,"Pulmón izquierdo, lóbulo superior",0.0,0.0,
+atlas,502,2246,Vértebra torácica octava,"Pulmón izquierdo, lóbulo inferior",0.0,0.0,
+atlas,503,553,Vértebra torácica novena,Costilla décima izquierda,3.3412e-05,0.00019767,
+atlas,503,560,Vértebra torácica novena,Costilla quinta izquierda,0.0,0.0,
+atlas,503,561,Vértebra torácica novena,Costilla sexta izquierda,0.0,0.0,
+atlas,503,562,Vértebra torácica novena,Costilla séptima izquierda,0.0,0.0,
+atlas,503,563,Vértebra torácica novena,Costilla octava izquierda,0.0,0.0,
+atlas,503,564,Vértebra torácica novena,Costilla novena izquierda,0.013742779,0.06589876,
+atlas,503,657,Vértebra torácica novena,Costilla décima derecha,0.000187849,0.0011102,
+atlas,503,669,Vértebra torácica novena,Costilla quinta derecha,0.0,0.0,
+atlas,503,671,Vértebra torácica novena,Costilla sexta derecha,0.0,0.0,
+atlas,503,673,Vértebra torácica novena,Costilla séptima derecha,0.0,0.0,
+atlas,503,674,Vértebra torácica novena,Costilla octava derecha,0.0,0.0,
+atlas,503,675,Vértebra torácica novena,Costilla novena derecha,0.010943857,0.05244087,
+atlas,503,2243,Vértebra torácica novena,"Pulmón derecho, lóbulo medio",0.0,0.0,
+atlas,503,2244,Vértebra torácica novena,"Pulmón derecho, lóbulo inferior",0.0,0.0,
+atlas,503,2245,Vértebra torácica novena,"Pulmón izquierdo, lóbulo superior",0.0,0.0,
+atlas,503,2246,Vértebra torácica novena,"Pulmón izquierdo, lóbulo inferior",0.0,0.0,
+atlas,553,554,Costilla décima izquierda,Costilla undécima izquierda,0.0,0.0,
+atlas,553,555,Costilla décima izquierda,Costilla duodécima izquierda,0.0,0.0,
+atlas,553,561,Costilla décima izquierda,Costilla sexta izquierda,0.0,0.0,
+atlas,553,562,Costilla décima izquierda,Costilla séptima izquierda,0.0,0.0,
+atlas,553,563,Costilla décima izquierda,Costilla octava izquierda,0.0,0.0,
+atlas,553,564,Costilla décima izquierda,Costilla novena izquierda,0.0,0.0,
+atlas,553,1930,Costilla décima izquierda,Páncreas,0.0,0.0,
+atlas,553,2055,Costilla décima izquierda,Bazo,0.0,0.0,
+atlas,553,2157,Costilla décima izquierda,Glándula suprarrenal izquierda,0.0,0.0,
+atlas,553,2172,Costilla décima izquierda,Riñón izquierdo,0.0,0.0,
+atlas,553,2246,Costilla décima izquierda,"Pulmón izquierdo, lóbulo inferior",0.0,0.0,
+atlas,554,555,Costilla undécima izquierda,Costilla duodécima izquierda,0.0,0.0,
+atlas,554,562,Costilla undécima izquierda,Costilla séptima izquierda,0.0,0.0,
+atlas,554,563,Costilla undécima izquierda,Costilla octava izquierda,0.0,0.0,
+atlas,554,564,Costilla undécima izquierda,Costilla novena izquierda,0.0,0.0,
+atlas,554,1930,Costilla undécima izquierda,Páncreas,0.0,0.0,
+atlas,554,2055,Costilla undécima izquierda,Bazo,0.0,0.0,
+atlas,554,2157,Costilla undécima izquierda,Glándula suprarrenal izquierda,0.0,0.0,
+atlas,554,2172,Costilla undécima izquierda,Riñón izquierdo,0.0,0.0,
+atlas,555,563,Costilla duodécima izquierda,Costilla octava izquierda,0.0,0.0,
+atlas,555,564,Costilla duodécima izquierda,Costilla novena izquierda,0.0,0.0,
+atlas,555,2055,Costilla duodécima izquierda,Bazo,0.0,0.0,
+atlas,555,2157,Costilla duodécima izquierda,Glándula suprarrenal izquierda,0.0,0.0,
+atlas,555,2172,Costilla duodécima izquierda,Riñón izquierdo,0.0,0.0,
+atlas,556,557,Costilla primera izquierda,Costilla segunda izquierda,0.0,0.0,
+atlas,556,558,Costilla primera izquierda,Costilla tercera izquierda,0.0,0.0,
+atlas,556,565,Costilla primera izquierda,Clavícula izquierda,0.0,0.0,
+atlas,556,606,Costilla primera izquierda,Escápula izquierda,0.0,0.0,
+atlas,556,2245,Costilla primera izquierda,"Pulmón izquierdo, lóbulo superior",0.0,0.0,
+atlas,556,2246,Costilla primera izquierda,"Pulmón izquierdo, lóbulo inferior",0.0,0.0,
+atlas,557,558,Costilla segunda izquierda,Costilla tercera izquierda,0.0,0.0,
+atlas,557,560,Costilla segunda izquierda,Costilla quinta izquierda,0.0,0.0,
+atlas,557,565,Costilla segunda izquierda,Clavícula izquierda,0.0,0.0,
+atlas,557,606,Costilla segunda izquierda,Escápula izquierda,0.0,0.0,
+atlas,557,2245,Costilla segunda izquierda,"Pulmón izquierdo, lóbulo superior",0.0,0.0,
+atlas,557,2246,Costilla segunda izquierda,"Pulmón izquierdo, lóbulo inferior",0.0,0.0,
+atlas,558,560,Costilla tercera izquierda,Costilla quinta izquierda,0.0,0.0,
+atlas,558,561,Costilla tercera izquierda,Costilla sexta izquierda,0.0,0.0,
+atlas,558,565,Costilla tercera izquierda,Clavícula izquierda,0.0,0.0,
+atlas,558,606,Costilla tercera izquierda,Escápula izquierda,0.0,0.0,
+atlas,558,2245,Costilla tercera izquierda,"Pulmón izquierdo, lóbulo superior",0.0,0.0,
+atlas,558,2246,Costilla tercera izquierda,"Pulmón izquierdo, lóbulo inferior",0.0,0.0,
+atlas,560,561,Costilla quinta izquierda,Costilla sexta izquierda,0.0,0.0,
+atlas,560,562,Costilla quinta izquierda,Costilla séptima izquierda,0.0,0.0,
+atlas,560,563,Costilla quinta izquierda,Costilla octava izquierda,0.0,0.0,
+atlas,560,564,Costilla quinta izquierda,Costilla novena izquierda,0.0,0.0,
+atlas,560,606,Costilla quinta izquierda,Escápula izquierda,0.0,0.0,
+atlas,560,2245,Costilla quinta izquierda,"Pulmón izquierdo, lóbulo superior",0.0,0.0,
+atlas,560,2246,Costilla quinta izquierda,"Pulmón izquierdo, lóbulo inferior",0.0,0.0,
+atlas,561,562,Costilla sexta izquierda,Costilla séptima izquierda,0.0,0.0,
+atlas,561,563,Costilla sexta izquierda,Costilla octava izquierda,0.0,0.0,
+atlas,561,564,Costilla sexta izquierda,Costilla novena izquierda,0.0,0.0,
+atlas,561,606,Costilla sexta izquierda,Escápula izquierda,0.0,0.0,
+atlas,561,2245,Costilla sexta izquierda,"Pulmón izquierdo, lóbulo superior",0.0,0.0,
+atlas,561,2246,Costilla sexta izquierda,"Pulmón izquierdo, lóbulo inferior",0.0,0.0,
+atlas,562,563,Costilla séptima izquierda,Costilla octava izquierda,0.0,0.0,
+atlas,562,564,Costilla séptima izquierda,Costilla novena izquierda,0.0,0.0,
+atlas,562,606,Costilla séptima izquierda,Escápula izquierda,0.0,0.0,
+atlas,562,2055,Costilla séptima izquierda,Bazo,0.0,0.0,
+atlas,562,2157,Costilla séptima izquierda,Glándula suprarrenal izquierda,0.0,0.0,
+atlas,562,2245,Costilla séptima izquierda,"Pulmón izquierdo, lóbulo superior",0.0,0.0,
+atlas,562,2246,Costilla séptima izquierda,"Pulmón izquierdo, lóbulo inferior",0.0,0.0,
+atlas,563,564,Costilla octava izquierda,Costilla novena izquierda,0.0,0.0,
+atlas,563,606,Costilla octava izquierda,Escápula izquierda,0.0,0.0,
+atlas,563,1930,Costilla octava izquierda,Páncreas,0.0,0.0,
+atlas,563,2055,Costilla octava izquierda,Bazo,0.0,0.0,
+atlas,563,2157,Costilla octava izquierda,Glándula suprarrenal izquierda,0.0,0.0,
+atlas,563,2172,Costilla octava izquierda,Riñón izquierdo,0.0,0.0,
+atlas,563,2245,Costilla octava izquierda,"Pulmón izquierdo, lóbulo superior",0.0,0.0,
+atlas,563,2246,Costilla octava izquierda,"Pulmón izquierdo, lóbulo inferior",0.0,0.0,
+atlas,564,606,Costilla novena izquierda,Escápula izquierda,0.0,0.0,
+atlas,564,1930,Costilla novena izquierda,Páncreas,0.0,0.0,
+atlas,564,2055,Costilla novena izquierda,Bazo,0.0,0.0,
+atlas,564,2157,Costilla novena izquierda,Glándula suprarrenal izquierda,0.0,0.0,
+atlas,564,2172,Costilla novena izquierda,Riñón izquierdo,0.0,0.0,
+atlas,564,2245,Costilla novena izquierda,"Pulmón izquierdo, lóbulo superior",0.0,0.0,
+atlas,564,2246,Costilla novena izquierda,"Pulmón izquierdo, lóbulo inferior",0.0,0.0,
+atlas,565,606,Clavícula izquierda,Escápula izquierda,0.0,0.0,
+atlas,565,2245,Clavícula izquierda,"Pulmón izquierdo, lóbulo superior",0.0,0.0,
+atlas,565,2246,Clavícula izquierda,"Pulmón izquierdo, lóbulo inferior",0.0,0.0,
+atlas,606,2245,Escápula izquierda,"Pulmón izquierdo, lóbulo superior",0.0,0.0,
+atlas,606,2246,Escápula izquierda,"Pulmón izquierdo, lóbulo inferior",0.0,0.0,
+atlas,615,2166,Hueso coxal izquierdo,Próstata,0.0,0.0,
+atlas,657,658,Costilla décima derecha,Costilla undécima derecha,0.0,0.0,
+atlas,657,659,Costilla décima derecha,Costilla duodécima derecha,0.0,0.0,
+atlas,657,671,Costilla décima derecha,Costilla sexta derecha,0.0,0.0,
+atlas,657,673,Costilla décima derecha,Costilla séptima derecha,0.0,0.0,
+atlas,657,674,Costilla décima derecha,Costilla octava derecha,0.0,0.0,
+atlas,657,675,Costilla décima derecha,Costilla novena derecha,0.0,0.0,
+atlas,657,1930,Costilla décima derecha,Páncreas,0.0,0.0,
+atlas,657,2158,Costilla décima derecha,Glándula suprarrenal derecha,0.0,0.0,
+atlas,657,2174,Costilla décima derecha,Riñón derecho,0.0,0.0,
+atlas,657,2244,Costilla décima derecha,"Pulmón derecho, lóbulo inferior",0.0,0.0,
+atlas,658,659,Costilla undécima derecha,Costilla duodécima derecha,0.0,0.0,
+atlas,658,673,Costilla undécima derecha,Costilla séptima derecha,0.0,0.0,
+atlas,658,674,Costilla undécima derecha,Costilla octava derecha,0.0,0.0,
+atlas,658,675,Costilla undécima derecha,Costilla novena derecha,0.0,0.0,
+atlas,658,1930,Costilla undécima derecha,Páncreas,0.0,0.0,
+atlas,658,2158,Costilla undécima derecha,Glándula suprarrenal derecha,0.0,0.0,
+atlas,658,2174,Costilla undécima derecha,Riñón derecho,0.0,0.0,
+atlas,659,674,Costilla duodécima derecha,Costilla octava derecha,0.0,0.0,
+atlas,659,675,Costilla duodécima derecha,Costilla novena derecha,0.0,0.0,
+atlas,659,2174,Costilla duodécima derecha,Riñón derecho,0.0,0.0,
+atlas,661,663,Costilla primera derecha,Costilla segunda derecha,0.0,0.0,
+atlas,661,665,Costilla primera derecha,Costilla tercera derecha,0.0,0.0,
+atlas,661,667,Costilla primera derecha,Costilla cuarta derecha,0.0,0.0,
+atlas,661,689,Costilla primera derecha,Clavícula derecha,0.0,0.0,
+atlas,661,2242,Costilla primera derecha,"Pulmón derecho, lóbulo superior",0.0,0.0,
+atlas,663,665,Costilla segunda derecha,Costilla tercera derecha,0.0,0.0,
+atlas,663,667,Costilla segunda derecha,Costilla cuarta derecha,0.0,0.0,
+atlas,663,669,Costilla segunda derecha,Costilla quinta derecha,0.0,0.0,
+atlas,663,689,Costilla segunda derecha,Clavícula derecha,0.0,0.0,
+atlas,663,2242,Costilla segunda derecha,"Pulmón derecho, lóbulo superior",0.0,0.0,
+atlas,663,2244,Costilla segunda derecha,"Pulmón derecho, lóbulo inferior",0.0,0.0,
+atlas,665,667,Costilla tercera derecha,Costilla cuarta derecha,0.0,0.0,
+atlas,665,669,Costilla tercera derecha,Costilla quinta derecha,0.0,0.0,
+atlas,665,671,Costilla tercera derecha,Costilla sexta derecha,0.0,0.0,
+atlas,665,689,Costilla tercera derecha,Clavícula derecha,0.0,0.0,
+atlas,665,2242,Costilla tercera derecha,"Pulmón derecho, lóbulo superior",0.0,0.0,
+atlas,665,2243,Costilla tercera derecha,"Pulmón derecho, lóbulo medio",0.0,0.0,
+atlas,665,2244,Costilla tercera derecha,"Pulmón derecho, lóbulo inferior",0.0,0.0,
+atlas,667,669,Costilla cuarta derecha,Costilla quinta derecha,0.0,0.0,
+atlas,667,671,Costilla cuarta derecha,Costilla sexta derecha,0.0,0.0,
+atlas,667,673,Costilla cuarta derecha,Costilla séptima derecha,0.0,0.0,
+atlas,667,674,Costilla cuarta derecha,Costilla octava derecha,0.0,0.0,
+atlas,667,689,Costilla cuarta derecha,Clavícula derecha,0.0,0.0,
+atlas,667,2242,Costilla cuarta derecha,"Pulmón derecho, lóbulo superior",0.0,0.0,
+atlas,667,2243,Costilla cuarta derecha,"Pulmón derecho, lóbulo medio",0.0,0.0,
+atlas,667,2244,Costilla cuarta derecha,"Pulmón derecho, lóbulo inferior",0.0,0.0,
+atlas,669,671,Costilla quinta derecha,Costilla sexta derecha,0.0,0.0,
+atlas,669,673,Costilla quinta derecha,Costilla séptima derecha,0.0,0.0,
+atlas,669,674,Costilla quinta derecha,Costilla octava derecha,0.0,0.0,
+atlas,669,675,Costilla quinta derecha,Costilla novena derecha,0.0,0.0,
+atlas,669,2242,Costilla quinta derecha,"Pulmón derecho, lóbulo superior",0.0,0.0,
+atlas,669,2243,Costilla quinta derecha,"Pulmón derecho, lóbulo medio",0.0,0.0,
+atlas,669,2244,Costilla quinta derecha,"Pulmón derecho, lóbulo inferior",0.0,0.0,
+atlas,671,673,Costilla sexta derecha,Costilla séptima derecha,0.0,0.0,
+atlas,671,674,Costilla sexta derecha,Costilla octava derecha,0.0,0.0,
+atlas,671,675,Costilla sexta derecha,Costilla novena derecha,0.0,0.0,
+atlas,671,2242,Costilla sexta derecha,"Pulmón derecho, lóbulo superior",0.0,0.0,
+atlas,671,2243,Costilla sexta derecha,"Pulmón derecho, lóbulo medio",0.0,0.0,
+atlas,671,2244,Costilla sexta derecha,"Pulmón derecho, lóbulo inferior",0.0,0.0,
+atlas,673,674,Costilla séptima derecha,Costilla octava derecha,0.0,0.0,
+atlas,673,675,Costilla séptima derecha,Costilla novena derecha,0.0,0.0,
+atlas,673,2242,Costilla séptima derecha,"Pulmón derecho, lóbulo superior",0.0,0.0,
+atlas,673,2243,Costilla séptima derecha,"Pulmón derecho, lóbulo medio",0.0,0.0,
+atlas,673,2244,Costilla séptima derecha,"Pulmón derecho, lóbulo inferior",0.0,0.0,
+atlas,674,675,Costilla octava derecha,Costilla novena derecha,0.0,0.0,
+atlas,674,1930,Costilla octava derecha,Páncreas,0.0,0.0,
+atlas,674,2158,Costilla octava derecha,Glándula suprarrenal derecha,0.0,0.0,
+atlas,674,2243,Costilla octava derecha,"Pulmón derecho, lóbulo medio",0.0,0.0,
+atlas,674,2244,Costilla octava derecha,"Pulmón derecho, lóbulo inferior",0.0,0.0,
+atlas,675,1930,Costilla novena derecha,Páncreas,0.0,0.0,
+atlas,675,2158,Costilla novena derecha,Glándula suprarrenal derecha,0.0,0.0,
+atlas,675,2174,Costilla novena derecha,Riñón derecho,0.0,0.0,
+atlas,675,2243,Costilla novena derecha,"Pulmón derecho, lóbulo medio",0.0,0.0,
+atlas,675,2244,Costilla novena derecha,"Pulmón derecho, lóbulo inferior",0.0,0.0,
+atlas,689,2242,Clavícula derecha,"Pulmón derecho, lóbulo superior",0.0,0.0,
+atlas,1930,2055,Páncreas,Bazo,0.013239542,0.02057006,
+atlas,1930,2158,Páncreas,Glándula suprarrenal derecha,0.0,0.0,
+atlas,1930,2172,Páncreas,Riñón izquierdo,0.0,0.0,
+atlas,1930,2174,Páncreas,Riñón derecho,0.0,0.0,
+atlas,2055,2157,Bazo,Glándula suprarrenal izquierda,1.937068697,19.61796575,
+atlas,2055,2172,Bazo,Riñón izquierdo,0.315767909,0.30745866,
+atlas,2157,2172,Glándula suprarrenal izquierda,Riñón izquierdo,1.852698471,18.76349311,
+atlas,2158,2174,Glándula suprarrenal derecha,Riñón derecho,1.000912394,17.81072466,
+atlas,2242,2243,"Pulmón derecho, lóbulo superior","Pulmón derecho, lóbulo medio",4.058e-06,9.5e-07,
+atlas,2242,2244,"Pulmón derecho, lóbulo superior","Pulmón derecho, lóbulo inferior",0.0,0.0,
+atlas,2243,2244,"Pulmón derecho, lóbulo medio","Pulmón derecho, lóbulo inferior",2.034e-06,4.8e-07,
+atlas,2245,2246,"Pulmón izquierdo, lóbulo superior","Pulmón izquierdo, lóbulo inferior",2.5204e-05,4.83e-06,
+tc,83,615,Glúteo medio izquierdo,Hueso coxal izquierdo,0.000554017,0.00016729,0
+tc,480,490,Hueso coxal derecho,Vértebra lumbar tercera,0.0,0.0,0
+tc,480,493,Hueso coxal derecho,Vértebra lumbar cuarta,0.0,0.0,0
+tc,480,496,Hueso coxal derecho,Vértebra lumbar quinta,0.0,0.0,0
+tc,480,615,Hueso coxal derecho,Hueso coxal izquierdo,0.0,0.0,0
+tc,480,2166,Hueso coxal derecho,Próstata,0.0,0.0,0
+tc,482,483,Vértebra torácica décima,Vértebra torácica undécima,0.00410484,0.00687527,0
+tc,482,502,Vértebra torácica décima,Vértebra torácica octava,0.0,0.0,0
+tc,482,503,Vértebra torácica décima,Vértebra torácica novena,0.003024792,0.00594078,0
+tc,482,657,Vértebra torácica décima,Costilla décima derecha,0.0,0.0,0
+tc,482,658,Vértebra torácica décima,Costilla undécima derecha,0.0,0.0,0
+tc,482,675,Vértebra torácica décima,Costilla novena derecha,0.0,0.0,0
+tc,482,2242,Vértebra torácica décima,"Pulmón derecho, lóbulo superior",0.0,0.0,0
+tc,482,2244,Vértebra torácica décima,"Pulmón derecho, lóbulo inferior",2.606e-06,4.37e-06,0
+tc,482,2245,Vértebra torácica décima,"Pulmón izquierdo, lóbulo superior",0.0,0.0,0
+tc,482,2246,Vértebra torácica décima,"Pulmón izquierdo, lóbulo inferior",0.0,0.0,0
+tc,483,484,Vértebra torácica undécima,Vértebra torácica duodécima,0.005711474,0.00880551,0
+tc,483,657,Vértebra torácica undécima,Costilla décima derecha,0.0,0.0,0
+tc,483,658,Vértebra torácica undécima,Costilla undécima derecha,0.0,0.0,0
+tc,483,674,Vértebra torácica undécima,Costilla octava derecha,0.0,0.0,0
+tc,483,675,Vértebra torácica undécima,Costilla novena derecha,0.0,0.0,0
+tc,483,2158,Vértebra torácica undécima,Glándula suprarrenal derecha,0.0,0.0,0
+tc,483,2243,Vértebra torácica undécima,"Pulmón derecho, lóbulo medio",0.0,0.0,0
+tc,483,2244,Vértebra torácica undécima,"Pulmón derecho, lóbulo inferior",2.1361e-05,3.293e-05,0
+tc,483,2245,Vértebra torácica undécima,"Pulmón izquierdo, lóbulo superior",0.0,0.0,0
+tc,483,2246,Vértebra torácica undécima,"Pulmón izquierdo, lóbulo inferior",0.0,0.0,0
+tc,484,485,Vértebra torácica duodécima,Vértebra lumbar primera,0.001994094,0.00276739,0
+tc,484,657,Vértebra torácica duodécima,Costilla décima derecha,0.0,0.0,0
+tc,484,658,Vértebra torácica duodécima,Costilla undécima derecha,0.0,0.0,0
+tc,484,674,Vértebra torácica duodécima,Costilla octava derecha,0.0,0.0,0
+tc,484,675,Vértebra torácica duodécima,Costilla novena derecha,0.0,0.0,0
+tc,484,2157,Vértebra torácica duodécima,Glándula suprarrenal izquierda,0.0,0.0,0
+tc,484,2158,Vértebra torácica duodécima,Glándula suprarrenal derecha,0.0,0.0,0
+tc,484,2243,Vértebra torácica duodécima,"Pulmón derecho, lóbulo medio",0.0,0.0,0
+tc,484,2244,Vértebra torácica duodécima,"Pulmón derecho, lóbulo inferior",0.0,0.0,0
+tc,484,2245,Vértebra torácica duodécima,"Pulmón izquierdo, lóbulo superior",0.0,0.0,0
+tc,484,2246,Vértebra torácica duodécima,"Pulmón izquierdo, lóbulo inferior",0.0,0.0,0
+tc,485,553,Vértebra lumbar primera,Costilla décima izquierda,0.0,0.0,0
+tc,485,554,Vértebra lumbar primera,Costilla undécima izquierda,0.0,0.0,0
+tc,485,555,Vértebra lumbar primera,Costilla duodécima izquierda,0.0,0.0,0
+tc,485,657,Vértebra lumbar primera,Costilla décima derecha,0.0,0.0,0
+tc,485,658,Vértebra lumbar primera,Costilla undécima derecha,0.0,0.0,0
+tc,485,659,Vértebra lumbar primera,Costilla duodécima derecha,0.0,0.0,0
+tc,485,673,Vértebra lumbar primera,Costilla séptima derecha,0.0,0.0,0
+tc,485,674,Vértebra lumbar primera,Costilla octava derecha,0.0,0.0,0
+tc,485,675,Vértebra lumbar primera,Costilla novena derecha,0.0,0.0,0
+tc,485,2157,Vértebra lumbar primera,Glándula suprarrenal izquierda,0.0,0.0,0
+tc,485,2158,Vértebra lumbar primera,Glándula suprarrenal derecha,0.0,0.0,0
+tc,485,2245,Vértebra lumbar primera,"Pulmón izquierdo, lóbulo superior",0.0,0.0,0
+tc,486,488,Vértebra torácica primera,Vértebra torácica segunda,0.003137465,0.00952876,0
+tc,486,491,Vértebra torácica primera,Vértebra torácica tercera,0.0,0.0,0
+tc,486,494,Vértebra torácica primera,Vértebra torácica cuarta,0.0,0.0,0
+tc,486,556,Vértebra torácica primera,Costilla primera izquierda,0.0,0.0,0
+tc,486,557,Vértebra torácica primera,Costilla segunda izquierda,0.0,0.0,0
+tc,486,558,Vértebra torácica primera,Costilla tercera izquierda,0.0,0.0,0
+tc,486,565,Vértebra torácica primera,Clavícula izquierda,0.0,0.0,0
+tc,486,661,Vértebra torácica primera,Costilla primera derecha,3.071e-06,2.003e-05,0
+tc,486,663,Vértebra torácica primera,Costilla segunda derecha,0.0,0.0,0
+tc,486,665,Vértebra torácica primera,Costilla tercera derecha,0.0,0.0,0
+tc,486,667,Vértebra torácica primera,Costilla cuarta derecha,0.0,0.0,0
+tc,486,689,Vértebra torácica primera,Clavícula derecha,0.0,0.0,0
+tc,486,2242,Vértebra torácica primera,"Pulmón derecho, lóbulo superior",0.0,0.0,0
+tc,486,2245,Vértebra torácica primera,"Pulmón izquierdo, lóbulo superior",0.0,0.0,0
+tc,488,491,Vértebra torácica segunda,Vértebra torácica tercera,0.005659614,0.01718874,0
+tc,488,494,Vértebra torácica segunda,Vértebra torácica cuarta,0.0,0.0,0
+tc,488,556,Vértebra torácica segunda,Costilla primera izquierda,0.0,0.0,0
+tc,488,557,Vértebra torácica segunda,Costilla segunda izquierda,0.0,0.0,0
+tc,488,565,Vértebra torácica segunda,Clavícula izquierda,0.0,0.0,0
+tc,488,661,Vértebra torácica segunda,Costilla primera derecha,0.0,0.0,0
+tc,488,663,Vértebra torácica segunda,Costilla segunda derecha,0.0,0.0,0
+tc,488,665,Vértebra torácica segunda,Costilla tercera derecha,0.0,0.0,0
+tc,488,669,Vértebra torácica segunda,Costilla quinta derecha,0.0,0.0,0
+tc,488,689,Vértebra torácica segunda,Clavícula derecha,0.0,0.0,0
+tc,488,2242,Vértebra torácica segunda,"Pulmón derecho, lóbulo superior",0.0,0.0,0
+tc,488,2245,Vértebra torácica segunda,"Pulmón izquierdo, lóbulo superior",0.0,0.0,0
+tc,488,2246,Vértebra torácica segunda,"Pulmón izquierdo, lóbulo inferior",0.0,0.0,0
+tc,490,493,Vértebra lumbar tercera,Vértebra lumbar cuarta,0.0,0.0,0
+tc,490,615,Vértebra lumbar tercera,Hueso coxal izquierdo,0.0,0.0,0
+tc,490,1930,Vértebra lumbar tercera,Páncreas,0.0,0.0,0
+tc,490,2174,Vértebra lumbar tercera,Riñón derecho,0.0,0.0,0
+tc,491,494,Vértebra torácica tercera,Vértebra torácica cuarta,2.2417e-05,6.736e-05,0
+tc,491,497,Vértebra torácica tercera,Vértebra torácica quinta,0.0,0.0,0
+tc,491,557,Vértebra torácica tercera,Costilla segunda izquierda,0.0,0.0,0
+tc,491,2242,Vértebra torácica tercera,"Pulmón derecho, lóbulo superior",0.0,0.0,0
+tc,491,2245,Vértebra torácica tercera,"Pulmón izquierdo, lóbulo superior",0.0,0.0,0
+tc,491,2246,Vértebra torácica tercera,"Pulmón izquierdo, lóbulo inferior",0.0,0.0,0
+tc,493,496,Vértebra lumbar cuarta,Vértebra lumbar quinta,0.002583287,0.00282954,0
+tc,493,615,Vértebra lumbar cuarta,Hueso coxal izquierdo,0.0,0.0,0
+tc,493,2174,Vértebra lumbar cuarta,Riñón derecho,0.0,0.0,0
+tc,494,497,Vértebra torácica cuarta,Vértebra torácica quinta,0.000294901,0.00084664,0
+tc,494,499,Vértebra torácica cuarta,Vértebra torácica sexta,0.0,0.0,0
+tc,494,557,Vértebra torácica cuarta,Costilla segunda izquierda,0.0,0.0,0
+tc,494,2242,Vértebra torácica cuarta,"Pulmón derecho, lóbulo superior",0.0,0.0,0
+tc,494,2244,Vértebra torácica cuarta,"Pulmón derecho, lóbulo inferior",0.0,0.0,0
+tc,494,2245,Vértebra torácica cuarta,"Pulmón izquierdo, lóbulo superior",0.0,0.0,0
+tc,494,2246,Vértebra torácica cuarta,"Pulmón izquierdo, lóbulo inferior",0.0,0.0,0
+tc,496,615,Vértebra lumbar quinta,Hueso coxal izquierdo,0.0,0.0,0
+tc,497,499,Vértebra torácica quinta,Vértebra torácica sexta,0.010008628,0.02525351,0
+tc,497,501,Vértebra torácica quinta,Vértebra torácica séptima,0.0,0.0,0
+tc,497,663,Vértebra torácica quinta,Costilla segunda derecha,0.0,0.0,0
+tc,497,673,Vértebra torácica quinta,Costilla séptima derecha,0.0,0.0,0
+tc,497,2242,Vértebra torácica quinta,"Pulmón derecho, lóbulo superior",0.0,0.0,0
+tc,497,2244,Vértebra torácica quinta,"Pulmón derecho, lóbulo inferior",0.0,0.0,0
+tc,497,2245,Vértebra torácica quinta,"Pulmón izquierdo, lóbulo superior",0.0,0.0,0
+tc,497,2246,Vértebra torácica quinta,"Pulmón izquierdo, lóbulo inferior",0.0,0.0,0
+tc,499,501,Vértebra torácica sexta,Vértebra torácica séptima,0.04299469,0.10520258,0
+tc,499,502,Vértebra torácica sexta,Vértebra torácica octava,0.0,0.0,0
+tc,499,674,Vértebra torácica sexta,Costilla octava derecha,0.0,0.0,0
+tc,499,2242,Vértebra torácica sexta,"Pulmón derecho, lóbulo superior",0.0,0.0,0
+tc,499,2243,Vértebra torácica sexta,"Pulmón derecho, lóbulo medio",0.0,0.0,0
+tc,499,2244,Vértebra torácica sexta,"Pulmón derecho, lóbulo inferior",0.000221721,0.00054252,0
+tc,499,2245,Vértebra torácica sexta,"Pulmón izquierdo, lóbulo superior",0.0,0.0,0
+tc,499,2246,Vértebra torácica sexta,"Pulmón izquierdo, lóbulo inferior",0.0,0.0,0
+tc,501,502,Vértebra torácica séptima,Vértebra torácica octava,0.004711561,0.00981589,0
+tc,501,503,Vértebra torácica séptima,Vértebra torácica novena,0.0,0.0,0
+tc,501,558,Vértebra torácica séptima,Costilla tercera izquierda,0.0,0.0,0
+tc,501,673,Vértebra torácica séptima,Costilla séptima derecha,0.0,0.0,0
+tc,501,674,Vértebra torácica séptima,Costilla octava derecha,0.0,0.0,0
+tc,501,675,Vértebra torácica séptima,Costilla novena derecha,0.0,0.0,0
+tc,501,2242,Vértebra torácica séptima,"Pulmón derecho, lóbulo superior",0.0,0.0,0
+tc,501,2244,Vértebra torácica séptima,"Pulmón derecho, lóbulo inferior",0.000155911,0.00030388,0
+tc,501,2245,Vértebra torácica séptima,"Pulmón izquierdo, lóbulo superior",0.0,0.0,0
+tc,501,2246,Vértebra torácica séptima,"Pulmón izquierdo, lóbulo inferior",0.0,0.0,0
+tc,502,503,Vértebra torácica octava,Vértebra torácica novena,0.00433711,0.00903577,0
+tc,502,558,Vértebra torácica octava,Costilla tercera izquierda,0.0,0.0,0
+tc,502,675,Vértebra torácica octava,Costilla novena derecha,0.0,0.0,0
+tc,502,2242,Vértebra torácica octava,"Pulmón derecho, lóbulo superior",0.0,0.0,0
+tc,502,2244,Vértebra torácica octava,"Pulmón derecho, lóbulo inferior",1.37e-07,2.9e-07,0
+tc,502,2245,Vértebra torácica octava,"Pulmón izquierdo, lóbulo superior",0.0,0.0,0
+tc,502,2246,Vértebra torácica octava,"Pulmón izquierdo, lóbulo inferior",0.0,0.0,0
+tc,503,553,Vértebra torácica novena,Costilla décima izquierda,0.0,0.0,0
+tc,503,558,Vértebra torácica novena,Costilla tercera izquierda,0.0,0.0,0
+tc,503,675,Vértebra torácica novena,Costilla novena derecha,0.0,0.0,0
+tc,503,2242,Vértebra torácica novena,"Pulmón derecho, lóbulo superior",0.0,0.0,0
+tc,503,2244,Vértebra torácica novena,"Pulmón derecho, lóbulo inferior",0.0,0.0,0
+tc,503,2245,Vértebra torácica novena,"Pulmón izquierdo, lóbulo superior",0.0,0.0,0
+tc,503,2246,Vértebra torácica novena,"Pulmón izquierdo, lóbulo inferior",0.0,0.0,0
+tc,553,554,Costilla décima izquierda,Costilla undécima izquierda,0.0,0.0,0
+tc,553,555,Costilla décima izquierda,Costilla duodécima izquierda,0.0,0.0,0
+tc,553,560,Costilla décima izquierda,Costilla quinta izquierda,0.0,0.0,0
+tc,553,561,Costilla décima izquierda,Costilla sexta izquierda,0.0,0.0,0
+tc,553,562,Costilla décima izquierda,Costilla séptima izquierda,0.0,0.0,0
+tc,553,563,Costilla décima izquierda,Costilla octava izquierda,0.0,0.0,0
+tc,553,564,Costilla décima izquierda,Costilla novena izquierda,0.0,0.0,0
+tc,553,1930,Costilla décima izquierda,Páncreas,0.0,0.0,0
+tc,553,2055,Costilla décima izquierda,Bazo,0.0,0.0,0
+tc,553,2157,Costilla décima izquierda,Glándula suprarrenal izquierda,0.0,0.0,0
+tc,553,2172,Costilla décima izquierda,Riñón izquierdo,0.0,0.0,0
+tc,553,2245,Costilla décima izquierda,"Pulmón izquierdo, lóbulo superior",0.0,0.0,0
+tc,553,2246,Costilla décima izquierda,"Pulmón izquierdo, lóbulo inferior",5.1117e-05,0.0002824,0
+tc,554,555,Costilla undécima izquierda,Costilla duodécima izquierda,0.0,0.0,0
+tc,554,560,Costilla undécima izquierda,Costilla quinta izquierda,0.0,0.0,0
+tc,554,561,Costilla undécima izquierda,Costilla sexta izquierda,0.0,0.0,0
+tc,554,562,Costilla undécima izquierda,Costilla séptima izquierda,0.0,0.0,0
+tc,554,563,Costilla undécima izquierda,Costilla octava izquierda,0.0,0.0,0
+tc,554,564,Costilla undécima izquierda,Costilla novena izquierda,0.0,0.0,0
+tc,554,2055,Costilla undécima izquierda,Bazo,0.0,0.0,0
+tc,554,2157,Costilla undécima izquierda,Glándula suprarrenal izquierda,0.0,0.0,0
+tc,554,2172,Costilla undécima izquierda,Riñón izquierdo,0.0,0.0,0
+tc,554,2245,Costilla undécima izquierda,"Pulmón izquierdo, lóbulo superior",0.0,0.0,0
+tc,554,2246,Costilla undécima izquierda,"Pulmón izquierdo, lóbulo inferior",1.7571e-05,0.00017164,0
+tc,555,561,Costilla duodécima izquierda,Costilla sexta izquierda,0.0,0.0,0
+tc,555,562,Costilla duodécima izquierda,Costilla séptima izquierda,0.0,0.0,0
+tc,555,563,Costilla duodécima izquierda,Costilla octava izquierda,0.0,0.0,0
+tc,555,564,Costilla duodécima izquierda,Costilla novena izquierda,0.0,0.0,0
+tc,555,2246,Costilla duodécima izquierda,"Pulmón izquierdo, lóbulo inferior",0.0,0.0,0
+tc,556,557,Costilla primera izquierda,Costilla segunda izquierda,0.0,0.0,0
+tc,556,558,Costilla primera izquierda,Costilla tercera izquierda,0.0,0.0,0
+tc,556,560,Costilla primera izquierda,Costilla quinta izquierda,0.0,0.0,0
+tc,556,561,Costilla primera izquierda,Costilla sexta izquierda,0.0,0.0,0
+tc,556,565,Costilla primera izquierda,Clavícula izquierda,0.0,0.0,0
+tc,556,2245,Costilla primera izquierda,"Pulmón izquierdo, lóbulo superior",0.000978529,0.00570515,0
+tc,556,2246,Costilla primera izquierda,"Pulmón izquierdo, lóbulo inferior",0.0,0.0,0
+tc,557,558,Costilla segunda izquierda,Costilla tercera izquierda,0.0,0.0,0
+tc,557,560,Costilla segunda izquierda,Costilla quinta izquierda,0.0,0.0,0
+tc,557,561,Costilla segunda izquierda,Costilla sexta izquierda,0.0,0.0,0
+tc,557,562,Costilla segunda izquierda,Costilla séptima izquierda,0.0,0.0,0
+tc,557,565,Costilla segunda izquierda,Clavícula izquierda,0.0,0.0,0
+tc,557,606,Costilla segunda izquierda,Escápula izquierda,0.0,0.0,0
+tc,557,2245,Costilla segunda izquierda,"Pulmón izquierdo, lóbulo superior",0.000395446,0.00216029,0
+tc,557,2246,Costilla segunda izquierda,"Pulmón izquierdo, lóbulo inferior",0.0,0.0,0
+tc,558,560,Costilla tercera izquierda,Costilla quinta izquierda,0.0,0.0,0
+tc,558,561,Costilla tercera izquierda,Costilla sexta izquierda,0.0,0.0,0
+tc,558,562,Costilla tercera izquierda,Costilla séptima izquierda,0.0,0.0,0
+tc,558,563,Costilla tercera izquierda,Costilla octava izquierda,0.0,0.0,0
+tc,558,565,Costilla tercera izquierda,Clavícula izquierda,0.0,0.0,0
+tc,558,606,Costilla tercera izquierda,Escápula izquierda,0.0,0.0,0
+tc,558,2245,Costilla tercera izquierda,"Pulmón izquierdo, lóbulo superior",0.000875159,0.00378709,0
+tc,558,2246,Costilla tercera izquierda,"Pulmón izquierdo, lóbulo inferior",0.0,0.0,0
+tc,560,561,Costilla quinta izquierda,Costilla sexta izquierda,0.0,0.0,0
+tc,560,562,Costilla quinta izquierda,Costilla séptima izquierda,0.0,0.0,0
+tc,560,563,Costilla quinta izquierda,Costilla octava izquierda,0.0,0.0,0
+tc,560,564,Costilla quinta izquierda,Costilla novena izquierda,0.0,0.0,0
+tc,560,565,Costilla quinta izquierda,Clavícula izquierda,0.0,0.0,0
+tc,560,606,Costilla quinta izquierda,Escápula izquierda,0.0,0.0,0
+tc,560,2055,Costilla quinta izquierda,Bazo,0.0,0.0,0
+tc,560,2245,Costilla quinta izquierda,"Pulmón izquierdo, lóbulo superior",0.003325099,0.0107657,0
+tc,560,2246,Costilla quinta izquierda,"Pulmón izquierdo, lóbulo inferior",0.0,0.0,0
+tc,561,562,Costilla sexta izquierda,Costilla séptima izquierda,0.005590232,0.01891458,0
+tc,561,563,Costilla sexta izquierda,Costilla octava izquierda,0.0,0.0,0
+tc,561,564,Costilla sexta izquierda,Costilla novena izquierda,0.0,0.0,0
+tc,561,606,Costilla sexta izquierda,Escápula izquierda,0.0,0.0,0
+tc,561,2055,Costilla sexta izquierda,Bazo,0.0,0.0,0
+tc,561,2245,Costilla sexta izquierda,"Pulmón izquierdo, lóbulo superior",0.003093899,0.00974932,0
+tc,561,2246,Costilla sexta izquierda,"Pulmón izquierdo, lóbulo inferior",1.3357e-05,4.209e-05,0
+tc,562,563,Costilla séptima izquierda,Costilla octava izquierda,0.009359726,0.03341315,0
+tc,562,564,Costilla séptima izquierda,Costilla novena izquierda,0.0,0.0,0
+tc,562,606,Costilla séptima izquierda,Escápula izquierda,0.0,0.0,0
+tc,562,1930,Costilla séptima izquierda,Páncreas,0.0,0.0,0
+tc,562,2055,Costilla séptima izquierda,Bazo,0.0,0.0,0
+tc,562,2157,Costilla séptima izquierda,Glándula suprarrenal izquierda,0.0,0.0,0
+tc,562,2172,Costilla séptima izquierda,Riñón izquierdo,0.0,0.0,0
+tc,562,2245,Costilla séptima izquierda,"Pulmón izquierdo, lóbulo superior",4.7004e-05,0.00015904,0
+tc,562,2246,Costilla séptima izquierda,"Pulmón izquierdo, lóbulo inferior",0.002390619,0.00808867,0
+tc,563,564,Costilla octava izquierda,Costilla novena izquierda,4.428e-06,1.863e-05,0
+tc,563,606,Costilla octava izquierda,Escápula izquierda,0.0,0.0,0
+tc,563,1930,Costilla octava izquierda,Páncreas,0.0,0.0,0
+tc,563,2055,Costilla octava izquierda,Bazo,0.0,0.0,0
+tc,563,2157,Costilla octava izquierda,Glándula suprarrenal izquierda,0.0,0.0,0
+tc,563,2172,Costilla octava izquierda,Riñón izquierdo,0.0,0.0,0
+tc,563,2245,Costilla octava izquierda,"Pulmón izquierdo, lóbulo superior",0.0,0.0,0
+tc,563,2246,Costilla octava izquierda,"Pulmón izquierdo, lóbulo inferior",0.00230513,0.00822905,0
+tc,564,1930,Costilla novena izquierda,Páncreas,0.0,0.0,0
+tc,564,2055,Costilla novena izquierda,Bazo,0.0,0.0,0
+tc,564,2157,Costilla novena izquierda,Glándula suprarrenal izquierda,0.0,0.0,0
+tc,564,2172,Costilla novena izquierda,Riñón izquierdo,0.0,0.0,0
+tc,564,2245,Costilla novena izquierda,"Pulmón izquierdo, lóbulo superior",0.0,0.0,0
+tc,564,2246,Costilla novena izquierda,"Pulmón izquierdo, lóbulo inferior",0.000331732,0.00139545,0
+tc,565,606,Clavícula izquierda,Escápula izquierda,0.0,0.0,0
+tc,565,2245,Clavícula izquierda,"Pulmón izquierdo, lóbulo superior",0.0,0.0,0
+tc,565,2246,Clavícula izquierda,"Pulmón izquierdo, lóbulo inferior",0.0,0.0,0
+tc,606,2245,Escápula izquierda,"Pulmón izquierdo, lóbulo superior",0.0,0.0,0
+tc,606,2246,Escápula izquierda,"Pulmón izquierdo, lóbulo inferior",0.0,0.0,0
+tc,615,2166,Hueso coxal izquierdo,Próstata,0.0,0.0,0
+tc,657,658,Costilla décima derecha,Costilla undécima derecha,0.0,0.0,0
+tc,657,659,Costilla décima derecha,Costilla duodécima derecha,0.0,0.0,0
+tc,657,667,Costilla décima derecha,Costilla cuarta derecha,0.0,0.0,0
+tc,657,669,Costilla décima derecha,Costilla quinta derecha,0.0,0.0,0
+tc,657,671,Costilla décima derecha,Costilla sexta derecha,0.0,0.0,0
+tc,657,673,Costilla décima derecha,Costilla séptima derecha,0.0,0.0,0
+tc,657,674,Costilla décima derecha,Costilla octava derecha,0.0,0.0,0
+tc,657,675,Costilla décima derecha,Costilla novena derecha,0.0,0.0,0
+tc,657,1930,Costilla décima derecha,Páncreas,0.0,0.0,0
+tc,657,2158,Costilla décima derecha,Glándula suprarrenal derecha,0.0,0.0,0
+tc,657,2174,Costilla décima derecha,Riñón derecho,0.0,0.0,0
+tc,657,2242,Costilla décima derecha,"Pulmón derecho, lóbulo superior",0.0,0.0,0
+tc,657,2243,Costilla décima derecha,"Pulmón derecho, lóbulo medio",0.0,0.0,0
+tc,657,2244,Costilla décima derecha,"Pulmón derecho, lóbulo inferior",8.0797e-05,0.00045141,0
+tc,658,659,Costilla undécima derecha,Costilla duodécima derecha,0.0,0.0,0
+tc,658,669,Costilla undécima derecha,Costilla quinta derecha,0.0,0.0,0
+tc,658,671,Costilla undécima derecha,Costilla sexta derecha,0.0,0.0,0
+tc,658,673,Costilla undécima derecha,Costilla séptima derecha,0.0,0.0,0
+tc,658,674,Costilla undécima derecha,Costilla octava derecha,0.0,0.0,0
+tc,658,675,Costilla undécima derecha,Costilla novena derecha,0.0,0.0,0
+tc,658,2158,Costilla undécima derecha,Glándula suprarrenal derecha,0.0,0.0,0
+tc,658,2174,Costilla undécima derecha,Riñón derecho,0.0,0.0,0
+tc,658,2244,Costilla undécima derecha,"Pulmón derecho, lóbulo inferior",1.3903e-05,0.00012378,0
+tc,659,671,Costilla duodécima derecha,Costilla sexta derecha,0.0,0.0,0
+tc,659,673,Costilla duodécima derecha,Costilla séptima derecha,0.0,0.0,0
+tc,659,674,Costilla duodécima derecha,Costilla octava derecha,0.0,0.0,0
+tc,659,675,Costilla duodécima derecha,Costilla novena derecha,0.0,0.0,0
+tc,659,2244,Costilla duodécima derecha,"Pulmón derecho, lóbulo inferior",0.0,0.0,0
+tc,661,663,Costilla primera derecha,Costilla segunda derecha,0.0,0.0,0
+tc,661,665,Costilla primera derecha,Costilla tercera derecha,0.0,0.0,0
+tc,661,667,Costilla primera derecha,Costilla cuarta derecha,0.0,0.0,0
+tc,661,669,Costilla primera derecha,Costilla quinta derecha,0.0,0.0,0
+tc,661,671,Costilla primera derecha,Costilla sexta derecha,0.0,0.0,0
+tc,661,689,Costilla primera derecha,Clavícula derecha,0.0,0.0,0
+tc,661,2242,Costilla primera derecha,"Pulmón derecho, lóbulo superior",9.9759e-05,0.00065062,0
+tc,661,2244,Costilla primera derecha,"Pulmón derecho, lóbulo inferior",0.0,0.0,0
+tc,663,665,Costilla segunda derecha,Costilla tercera derecha,0.0,0.0,0
+tc,663,667,Costilla segunda derecha,Costilla cuarta derecha,0.0,0.0,0
+tc,663,669,Costilla segunda derecha,Costilla quinta derecha,0.0,0.0,0
+tc,663,671,Costilla segunda derecha,Costilla sexta derecha,0.0,0.0,0
+tc,663,673,Costilla segunda derecha,Costilla séptima derecha,0.0,0.0,0
+tc,663,689,Costilla segunda derecha,Clavícula derecha,0.0,0.0,0
+tc,663,2242,Costilla segunda derecha,"Pulmón derecho, lóbulo superior",0.000161216,0.00089529,0
+tc,663,2244,Costilla segunda derecha,"Pulmón derecho, lóbulo inferior",0.0,0.0,0
+tc,665,667,Costilla tercera derecha,Costilla cuarta derecha,0.0,0.0,0
+tc,665,669,Costilla tercera derecha,Costilla quinta derecha,0.0,0.0,0
+tc,665,671,Costilla tercera derecha,Costilla sexta derecha,0.0,0.0,0
+tc,665,673,Costilla tercera derecha,Costilla séptima derecha,0.0,0.0,0
+tc,665,674,Costilla tercera derecha,Costilla octava derecha,0.0,0.0,0
+tc,665,675,Costilla tercera derecha,Costilla novena derecha,0.0,0.0,0
+tc,665,689,Costilla tercera derecha,Clavícula derecha,0.0,0.0,0
+tc,665,2242,Costilla tercera derecha,"Pulmón derecho, lóbulo superior",4.9535e-05,0.0002287,0
+tc,665,2243,Costilla tercera derecha,"Pulmón derecho, lóbulo medio",0.0,0.0,0
+tc,665,2244,Costilla tercera derecha,"Pulmón derecho, lóbulo inferior",0.0,0.0,0
+tc,667,669,Costilla cuarta derecha,Costilla quinta derecha,0.0,0.0,0
+tc,667,671,Costilla cuarta derecha,Costilla sexta derecha,0.0,0.0,0
+tc,667,673,Costilla cuarta derecha,Costilla séptima derecha,0.0,0.0,0
+tc,667,674,Costilla cuarta derecha,Costilla octava derecha,0.0,0.0,0
+tc,667,675,Costilla cuarta derecha,Costilla novena derecha,0.0,0.0,0
+tc,667,689,Costilla cuarta derecha,Clavícula derecha,0.0,0.0,0
+tc,667,2242,Costilla cuarta derecha,"Pulmón derecho, lóbulo superior",4.8449e-05,0.00017786,0
+tc,667,2243,Costilla cuarta derecha,"Pulmón derecho, lóbulo medio",7.507e-05,0.00027559,0
+tc,667,2244,Costilla cuarta derecha,"Pulmón derecho, lóbulo inferior",0.0,0.0,0
+tc,669,671,Costilla quinta derecha,Costilla sexta derecha,0.0,0.0,0
+tc,669,673,Costilla quinta derecha,Costilla séptima derecha,0.0,0.0,0
+tc,669,674,Costilla quinta derecha,Costilla octava derecha,0.0,0.0,0
+tc,669,675,Costilla quinta derecha,Costilla novena derecha,0.0,0.0,0
+tc,669,689,Costilla quinta derecha,Clavícula derecha,0.0,0.0,0
+tc,669,2242,Costilla quinta derecha,"Pulmón derecho, lóbulo superior",0.000504138,0.00158705,0
+tc,669,2243,Costilla quinta derecha,"Pulmón derecho, lóbulo medio",0.000169837,0.00053466,0
+tc,669,2244,Costilla quinta derecha,"Pulmón derecho, lóbulo inferior",0.0,0.0,0
+tc,671,673,Costilla sexta derecha,Costilla séptima derecha,0.0,0.0,0
+tc,671,674,Costilla sexta derecha,Costilla octava derecha,0.0,0.0,0
+tc,671,675,Costilla sexta derecha,Costilla novena derecha,0.0,0.0,0
+tc,671,2158,Costilla sexta derecha,Glándula suprarrenal derecha,0.0,0.0,0
+tc,671,2242,Costilla sexta derecha,"Pulmón derecho, lóbulo superior",0.000248038,0.00081366,0
+tc,671,2243,Costilla sexta derecha,"Pulmón derecho, lóbulo medio",0.00309013,0.01013681,0
+tc,671,2244,Costilla sexta derecha,"Pulmón derecho, lóbulo inferior",2.3e-08,7e-08,0
+tc,673,674,Costilla séptima derecha,Costilla octava derecha,0.0,0.0,0
+tc,673,675,Costilla séptima derecha,Costilla novena derecha,0.0,0.0,0
+tc,673,1930,Costilla séptima derecha,Páncreas,0.0,0.0,0
+tc,673,2158,Costilla séptima derecha,Glándula suprarrenal derecha,0.0,0.0,0
+tc,673,2174,Costilla séptima derecha,Riñón derecho,0.0,0.0,0
+tc,673,2242,Costilla séptima derecha,"Pulmón derecho, lóbulo superior",0.0,0.0,0
+tc,673,2243,Costilla séptima derecha,"Pulmón derecho, lóbulo medio",0.0,0.0,0
+tc,673,2244,Costilla séptima derecha,"Pulmón derecho, lóbulo inferior",0.002460076,0.00762675,0
+tc,674,675,Costilla octava derecha,Costilla novena derecha,0.0,0.0,0
+tc,674,1930,Costilla octava derecha,Páncreas,0.0,0.0,0
+tc,674,2158,Costilla octava derecha,Glándula suprarrenal derecha,0.0,0.0,0
+tc,674,2174,Costilla octava derecha,Riñón derecho,0.0,0.0,0
+tc,674,2242,Costilla octava derecha,"Pulmón derecho, lóbulo superior",0.0,0.0,0
+tc,674,2243,Costilla octava derecha,"Pulmón derecho, lóbulo medio",0.0,0.0,0
+tc,674,2244,Costilla octava derecha,"Pulmón derecho, lóbulo inferior",0.001760776,0.0062565,0
+tc,675,1930,Costilla novena derecha,Páncreas,0.0,0.0,0
+tc,675,2158,Costilla novena derecha,Glándula suprarrenal derecha,0.0,0.0,0
+tc,675,2174,Costilla novena derecha,Riñón derecho,0.0,0.0,0
+tc,675,2242,Costilla novena derecha,"Pulmón derecho, lóbulo superior",0.0,0.0,0
+tc,675,2243,Costilla novena derecha,"Pulmón derecho, lóbulo medio",0.0,0.0,0
+tc,675,2244,Costilla novena derecha,"Pulmón derecho, lóbulo inferior",6.7315e-05,0.0002886,0
+tc,689,2242,Clavícula derecha,"Pulmón derecho, lóbulo superior",0.0,0.0,0
+tc,1930,2055,Páncreas,Bazo,0.0,0.0,0
+tc,1930,2157,Páncreas,Glándula suprarrenal izquierda,0.0,0.0,0
+tc,1930,2158,Páncreas,Glándula suprarrenal derecha,0.0,0.0,0
+tc,1930,2172,Páncreas,Riñón izquierdo,0.0,0.0,0
+tc,2055,2172,Bazo,Riñón izquierdo,0.0,0.0,0
+tc,2055,2245,Bazo,"Pulmón izquierdo, lóbulo superior",0.0,0.0,0
+tc,2055,2246,Bazo,"Pulmón izquierdo, lóbulo inferior",2.51e-07,1.7e-07,0
+tc,2157,2172,Glándula suprarrenal izquierda,Riñón izquierdo,0.0,0.0,0
+tc,2157,2245,Glándula suprarrenal izquierda,"Pulmón izquierdo, lóbulo superior",0.0,0.0,0
+tc,2157,2246,Glándula suprarrenal izquierda,"Pulmón izquierdo, lóbulo inferior",0.0,0.0,0
+tc,2158,2174,Glándula suprarrenal derecha,Riñón derecho,0.0,0.0,0
+tc,2158,2244,Glándula suprarrenal derecha,"Pulmón derecho, lóbulo inferior",0.0,0.0,0
+tc,2242,2243,"Pulmón derecho, lóbulo superior","Pulmón derecho, lóbulo medio",0.208797177,0.04712927,0
+tc,2242,2244,"Pulmón derecho, lóbulo superior","Pulmón derecho, lóbulo inferior",0.313302338,0.02979252,0
+tc,2242,2245,"Pulmón derecho, lóbulo superior","Pulmón izquierdo, lóbulo superior",0.0,0.0,0
+tc,2243,2244,"Pulmón derecho, lóbulo medio","Pulmón derecho, lóbulo inferior",0.149282171,0.03369566,0
+tc,2243,2245,"Pulmón derecho, lóbulo medio","Pulmón izquierdo, lóbulo superior",0.0,0.0,0
+tc,2244,2245,"Pulmón derecho, lóbulo inferior","Pulmón izquierdo, lóbulo superior",0.0,0.0,0
+tc,2245,2246,"Pulmón izquierdo, lóbulo superior","Pulmón izquierdo, lóbulo inferior",0.66418821,0.06603977,0

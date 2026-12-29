@@ -1,0 +1,487 @@
+﻿ANATOMY ASTRA    /    Imágenes, mediciones y procedencia
+Aplicación, guía y película. Los créditos se aplican al recurso identificado en cada entrada. Las ediciones y las interpretaciones son de Anatomy Astra. Los autores originales no patrocinan las adaptaciones.
+
+01    Modelos anatómicos y datos tridimensionales
+
+BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International
+https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html
+Base anatómica procedente del proyecto Body Design del usuario. Simplificación, traducción de etiquetas, colores y reagrupación por sistemas. El original de Body Design ya incluía piezas reconstruidas, entre ellas partes del cuello y los pulmones. El atlas funcional ofrece además una segunda representación derivada de TC.
+
+Human Reference Atlas, HuBMAP, CC BY 4.0
+https://humanatlas.io/3d-reference-library
+Yao y Browne, ganglio de referencia, v1.4, https://doi.org/10.48539/HBM532.TNXR.875
+Browne y Schlehlein, anatomía de referencia del ovario, https://humanatlas.io/3d-reference-library
+Selección, simplificación y adaptación para las vistas interactivas.
+
+Jakob Wasserthal y colaboradores, TotalSegmentator 2.0.1, CC BY 4.0
+https://zenodo.org/records/10047292
+https://pubmed.ncbi.nlm.nih.gov/37795137/
+Selección de s0667 y s0187, remuestreo de referencia, cortes, contornos y 110 superficies simplificadas. Las dos adquisiciones pertenecen a sujetos distintos. Las referencias quirúrgicas son una ilustración, y las alteraciones no describen a las personas del estudio.
+
+Rodero y colaboradores, modelo estadístico de corazón, CC BY 4.0
+https://doi.org/10.5281/zenodo.4593739
+https://doi.org/10.1371/journal.pcbi.1008851
+Malla promedio. Conversión de ejes y reducción de caras. El movimiento ilustrativo se calcula en la aplicación.
+
+Salditt, Frohn y colaboradores (2020), microtomografía de pulmón humano, CC BY 4.0
+https://zenodo.org/records/3892637
+https://elifesciences.org/articles/60408
+Control CTR2. Selección de subvolumen, reducción de resolución, conversión del contraste y extracción de superficie. Los cortes de referencia y la malla ilustrativa se presentan por separado.
+
+Filimonova, Leone, Carbone y colaboradores. Glioblastoma MRI Dataset, OpenNeuro ds007045, v3.0.0. Datos CC0 1.0.
+https://doi.org/10.18112/openneuro.ds007045.v3.0.0
+https://doi.org/10.1038/s41597-026-07953-2
+Selección de cortes, contornos y estimaciones volumétricas. Las variantes de contorno son ejercicios de sensibilidad.
+
+02    Señales y movimiento
+
+P. Wagner, N. Strodthoff, R. Bousseljot, W. Samek y T. Schaeffter.
+PTB-XL, versión 1.0.3, PhysioNet, 2022, CC BY 4.0.
+https://doi.org/10.13026/kfzx-aw45
+Se seleccionó y dibujó una derivación del registro indicado en la lección. La animación de conducción es independiente.
+
+Yasaman Torabi, Shahram Shirani, James P. Reilly · HLS-CMDS. Revisión por Konstantinos Evgenikos y Dimitrios Papageorgiou · UNIWA ICU-LAB.
+https://doi.org/10.5281/zenodo.20027993
+https://creativecommons.org/licenses/by/4.0/
+Maniquí clínico. Región anterior superior derecha. Fragmentos desde 2 s. Filtro paso alto, normalización, recorte y fundidos.
+HLS_v1/lung_set/respiratory/normal/M_N_RUA.wav
+HLS_v1/lung_set/respiratory/rhonchi/M_R_RUA.wav
+HLS_v1/lung_set/respiratory/wheeze/M_W_RUA.wav
+HLS_v1/lung_set/respiratory/fine_crackles/M_FC_RUA.wav
+
+Normal and shear strains of the left ventricle in healthy human subjects measured by two-dimensional speckle tracking echocardiography
+Li-Jun Yuan, Katsu Takenaka, Kansei Uno, Aya Ebihara, Kazuno Sasaki, Takako Komuro, Makoto Sonoda y Ryozo Nagai
+Cardiovascular Ultrasound 12, 7 (2014). Material suplementario 2, figura 2 y tabla 2.
+© 2014 Yuan et al. Licenciataria original BioMed Central Ltd.
+https://doi.org/10.1186/1476-7120-12-7
+https://pmc.ncbi.nlm.nih.gov/articles/PMC4016487/
+https://pmc-oa-opendata.s3.amazonaws.com/PMC4016487.1/1476-7120-12-7-S2.mov
+https://commons.wikimedia.org/wiki/File:Normal-and-shear-strains-of-the-left-ventricle-in-healthy-human-subjects-measured-by-two-1476-7120-12-7-S2.ogv
+Creative Commons Atribución 2.0 Genérica
+https://creativecommons.org/licenses/by/2.0/
+https://cardiovascularultrasound.biomedcentral.com/articles/10.1186/1476-7120-12-7/tables/2
+Recorte del sector ecográfico, conversión a BGRA y compresión sin pérdida. Se conserva el orden de los fotogramas. El visor ralentiza el cine, sigue las marcas de la consola y redibuja las curvas a partir del gráfico publicado.
+Las curvas siguen el gráfico del ejemplo y son aproximadas. Las cifras del grupo proceden de la tabla 2, zona media del eje largo paraesternal. La película y las curvas no permiten reconstruir un volumen individual.
+Las adaptaciones son responsabilidad de Anatomy Astra. Los autores originales no patrocinan ni avalan esta versión.
+
+Ecografía pulmonar · Licencia y procedencia
+Gillman, L. M. y Kirkpatrick, A. W. (2012). Portable bedside ultrasound: the visual stethoscope of the 21st century. Scand J Trauma Resusc Emerg Med 20, 18. Suplemento 1, Normal lung sliding.
+https://doi.org/10.1186/1757-7241-20-18
+https://commons.wikimedia.org/wiki/File:Portable-bedside-ultrasound-the-visual-stethoscope-of-the-21st-century-1757-7241-20-18-S1.ogv
+https://creativecommons.org/licenses/by/2.0/
+Licencia de la ecografía original y del recorte CC BY 2.0. Los autores no patrocinan ni certifican esta aplicación.
+Cambios de Anatomy Astra. Se recortó exclusivamente el campo de ultrasonido (372 × 350 píxeles a partir de x 154, y 56). Se retiraron bordes de consola y sonido. Conversión a escala de grises con FFmpeg y compresión sin pérdidas de cada plano. 166 cuadros a 30000/1001 por segundo. Repetición y opción de reproducción lenta. El panel de la izquierda añade indicaciones aproximadas desactivables, separadas del registro. El esquema de la derecha se calcula en Unreal y representa un mecanismo general, sin intentar ajustar el movimiento ni la anatomía del caso.
+Contenido ecográfico sin rótulos, SHA-256 de planos extraídos y concatenados 39403bc18ae1434058dcdc6c87184ca5d6381032fdb29b510c0d3da022d04720.
+Contenedor local, SHA-256 42ebf346d29a9673142d10e168cbe7de3c9ad6d8e83b97299885049d528f4d14.
+
+Anatomy Astra · Laboratorio de cine-RM del ventrículo izquierdo
+
+Datos utilizados
+
+Schilling, Martin, Uecker, Martin y Unterberg-Buchwald, Christina (2024).
+Cine and real-time free-breathing CMR at rest and under exercise stress of healthy volunteers.
+Versión 1.1.0. Zenodo. https://doi.org/10.5281/zenodo.10639392
+Registro y condiciones de uso https://zenodo.org/records/10639392
+
+Creative Commons Atribución 4.0 Internacional (CC BY 4.0)
+https://creativecommons.org/licenses/by/4.0/
+Los datos y sus adaptaciones visuales en ventriculo.astra se ofrecen bajo esa licencia.
+No se implica respaldo de los autores al programa ni a sus interpretaciones.
+
+Miembros originales empleados
+images/vol14/cine.hdr
+images/vol14/cine.cfl
+contour_files/vol14_cine_manual.txt
+
+La RM se adquirió en reposo con una secuencia bSSFP sincronizada con ECG en un
+equipo de 3 T. El conjunto incluye 15 personas. Este panel utiliza la serie
+desidentificada vol 14. El artículo declara consentimiento para publicación.
+No se incorporan datos identificatorios, datos demográficos ni cabeceras clínicas.
+
+Cambios introducidos por Anatomy Astra
+
+Se seleccionó una ventana central de 128 por 128 píxeles en los 24 cortes y
+25 fases del cine. Se aplicó la misma ventana de magnitud a todos los cuadros y
+se codificó en 8 bits con compresión sin pérdidas tras esa cuantización.
+Se trasladaron las coordenadas de los contornos ventriculares izquierdos al
+recorte. Se añadieron colores, reglas, proyección espacial, controles y cálculos.
+Los contornos proceden de la salida automática revisada por un lector en las
+dos fases anotadas. La pila 3D conserva los contornos medidos y deja abiertos
+los espacios entre niveles. No se infieren trazos intermedios. La reproducción
+a seis fases por segundo es didáctica. No equivale al pulso de la persona.
+
+Método y comparaciones
+
+Schilling M, Unterberg-Buchwald C, Lotz J, Uecker M (2024).
+Assessment of deep learning segmentation for real-time free-breathing cardiac
+magnetic resonance imaging at rest and under exercise stress. Scientific Reports.
+https://doi.org/10.1038/s41598-024-54164-z
+Suplemento del artículo, tablas S1 y S5, columna cine, fila vol 14.
+https://pmc.ncbi.nlm.nih.gov/articles/PMC10866998/
+Información técnica del conjunto y del sistema de coordenadas
+https://github.com/mrirecon/dl-segmentation-realtime-cmr/tree/3b7e0be82f4e1bafcff691975d92858bfb8ea7fc
+
+Schulz-Menger J y colaboradores. Guía SCMR de interpretación y posprocesado.
+https://doi.org/10.1186/s12968-020-00610-6
+
+Se usa la convención del estudio, con músculos papilares incluidos en la cavidad.
+Se calcula el volumen a partir de la suma de áreas internas de los cortes por la
+distancia entre sus centros. El caso solo ilustra una medición con fines educativos.
+La ventana de visualización de 8 bits y el trazo en pantalla no sirven para lectura clínica.
+
+03    Radiología y microscopía
+
+Radiografías y TC de Mikael Häggström. Preparación para el visor. Las fotografías de Yale Rosen y sus reproducciones en las vistas mantienen la licencia CC BY-SA 2.0. Las indicaciones del visor se superponen por separado. La ilustración del podocito procede de Cunanan y colaboradores.
+
+frente  ·  Mikael Häggström · CC0 1.0
+https://commons.wikimedia.org/wiki/File%3ANormal_posteroanterior_%28PA%29_chest_radiograph_%28X-ray%29.jpg
+https://creativecommons.org/publicdomain/zero/1.0/
+
+lado  ·  Mikael Häggström · CC0 1.0
+https://commons.wikimedia.org/wiki/File%3ANormal_lateral_chest_radiograph_%28X-ray%29.jpg
+https://creativecommons.org/publicdomain/zero/1.0/
+
+alveolo  ·  Yale Rosen · CC BY-SA 2.0
+https://commons.wikimedia.org/wiki/File%3ANormal_lung_Alveoli_%283678762542%29.jpg
+https://creativecommons.org/licenses/by-sa/2.0/
+
+pulmon  ·  Yale Rosen · CC BY-SA 2.0
+https://commons.wikimedia.org/wiki/File%3ANormal_lung_%283661494812%29.jpg
+https://creativecommons.org/licenses/by-sa/2.0/
+
+corte  ·  Yale Rosen · CC BY-SA 2.0
+https://commons.wikimedia.org/wiki/File%3ANormal_lung_%283661495238%29.jpg
+https://creativecommons.org/licenses/by-sa/2.0/
+
+ct80  ·  Mikael Häggström · CC0 1.0
+https://commons.wikimedia.org/wiki/File%3AHigh-resolution_computed_tomograph_of_a_normal_thorax%2C_axial_plane_%2880%29.jpg
+https://creativecommons.org/publicdomain/zero/1.0/
+
+podocito  ·  Cunanan, Zhang, Peired y Barua · 2025 · CC BY 4.0
+https://doi.org/10.3389/fcell.2025.1564847
+https://creativecommons.org/licenses/by/4.0/
+
+ANATOMY ASTRA    •    Micrografías y microtomografías de mucosa y bazo
+
+Material de PubMed Central y Frontiers. El JPEG de la figura de Scientific Reports corresponde al archivo íntegro incorporado al PDF de la revista en la página 8 (objeto de imagen Im0), extraído sin volver a codificar. Los derechos pertenecen a sus respectivos autores.
+Creative Commons Atribución 4.0 Internacional (CC BY 4.0). https://creativecommons.org/licenses/by/4.0/
+
+Los archivos JPEG originales se conservan íntegros, sin retoques. Durante la presentación, el visor encuadra paneles, permite ampliación y añade rótulos en español fuera de la fotografía. Los esquemas tridimensionales se generan aparte y no se adjudican a los autores.
+La figura de Qiang y colaboradores conserva las flechas, colores, anotaciones y escalas de la publicación original. Los autores colorearon el panel A para diferenciar células.
+
+ev_visceral_corte.jpg   •   Figura 1   •   CC BY 4.0
+Validation of the X-ray microtomography in the assessment of duodenal morphometry and surface area in celiac disease
+Frontiers in Immunology (2022). © 2022 Johannes Virta, Markus Hannula, Katri Lindfors, Ilmari Tamminen, Juha Taavela, Heini Huhtala, Katri Kaukinen, Päivi Saavalainen, Jari Hyttinen, Kalle Kurppa.
+https://doi.org/10.3389/fimmu.2022.945197
+https://pmc.ncbi.nlm.nih.gov/articles/PMC9539806/#f1
+https://www.frontiersin.org/files/Articles/945197/fimmu-13-945197-HTML/image_m/fimmu-13-945197-g001.jpg
+SHA-256 5a67d43d42ec5ebca81d77a10bc4e45623ecc6f6a3dcc6914952d21843477e7a
+
+ev_visceral_relieve.jpg   •   Figura 4   •   CC BY 4.0
+X-ray microtomography is a novel method for accurate evaluation of small-bowel mucosal morphology and surface area
+Scientific Reports (2020). © 2020 Johannes Virta, Markus Hannula, Ilmari Tamminen, Katri Lindfors, Katri Kaukinen, Alina Popp, Juha Taavela, Päivi Saavalainen, Pauliina Hiltunen, Jari Hyttinen, Kalle Kurppa.
+https://doi.org/10.1038/s41598-020-69487-w
+https://pmc.ncbi.nlm.nih.gov/articles/PMC7403326/#Fig4
+https://pmc-oa-opendata.s3.amazonaws.com/PMC7403326.1/PMC7403326.1.pdf#page=8
+SHA-256 d864cce0e7d392b4765cc3f33eec8bc234799f69941fe0939d9e519b24e0b596
+
+ev_visceral_bazo.jpg   •   Figura 2   •   CC BY 4.0
+Microfluidic study of retention and elimination of abnormal red blood cells by human spleen with implications for sickle cell disease
+Proceedings of the National Academy of Sciences of the United States of America (2023). © 2023 Yuhao Qiang, Abdoulaye Sissoko, Zixiang L. Liu, Ting Dong, Fuyin Zheng, Fang Kong, John M. Higgins, George E. Karniadakis, Pierre A. Buffet, Subra Suresh, Ming Dao.
+https://doi.org/10.1073/pnas.2217607120
+https://pmc.ncbi.nlm.nih.gov/articles/PMC9963977/#fig02
+https://pmc-oa-opendata.s3.amazonaws.com/PMC9963977.1/pnas.2217607120fig02.jpg
+SHA-256 047f813e48e9e541d6cc94a28734c4b6fb1cdea061c8993e40b091d76a36a9ed
+
+Microscopía y datos publicados en la lupa renal de Anatomy Astra
+
+© 2020 da Silva et al. | PLOS ONE 15(11), e0241745
+Crislaine Aparecida da Silva, Maria Luíza Gonçalves dos Reis Monteiro,
+Liliane Silvano Araújo, Monise Gini Urzedo, Lenaldo Branco Rocha,
+Marlene Antônia dos Reis y Juliana Reis Machado.
+In situ evaluation of podocytes in patients with focal segmental glomerulosclerosis
+and minimal change disease.
+https://doi.org/10.1371/journal.pone.0241745
+https://doi.org/10.1371/journal.pone.0241745.g001
+https://doi.org/10.1371/journal.pone.0241745.t002
+
+Licencia de la publicación e imagen original, CC BY 4.0
+https://creativecommons.org/licenses/by/4.0/
+Original disponible en
+https://journals.plos.org/plosone/article/figure/image?size=large&id=10.1371/journal.pone.0241745.g001
+
+El PNG conserva todos los bytes de la figura 1 publicada. La vista de Anatomy Astra
+encuadra los paneles B y D, iguala su escala física dentro de cada técnica y añade
+traducciones, rótulos, un instrumento de medida y gráficos basados en la tabla 2.
+Las capturas de prueba ilustran esa adaptación. Las distancias interactivas y los
+cálculos de sensibilidad son propios de Anatomy Astra. Los autores del trabajo no
+participaron en el montaje. No se sugiere su aval.
+
+ANATOMY ASTRA
+Microscopía del tibial anterior de ratón · Figura 1C
+
+© Eng Kuan Moo y Walter Herzog, 2018
+Single sarcomere contraction dynamics in a whole muscle.
+Scientific Reports 8, artículo 15235 (2018), figura 1C y resultados de la figura 2A.
+https://doi.org/10.1038/s41598-018-33658-7
+https://pmc.ncbi.nlm.nih.gov/articles/PMC6189036/#Fig1
+PMID 30323321
+
+Licencia de la figura y del artículo
+Creative Commons Attribution 4.0 International, CC BY 4.0
+https://creativecommons.org/licenses/by/4.0/
+https://creativecommons.org/licenses/by/4.0/legalcode
+
+Procedencia del archivo
+La figura no presenta un crédito de terceros que la excluya de la licencia del artículo. PubMed Central la identifica como material de acceso abierto CC BY.
+https://pmc-oa-opendata.s3.amazonaws.com/PMC6189036.1/PMC6189036.1.json
+https://pmc-oa-opendata.s3.amazonaws.com/PMC6189036.1/PMC6189036.1.pdf
+
+El archivo ev_sarcomero.jpg conserva el flujo JPEG de la página 3 del PDF, objeto 53, sin recodificación. Contiene la imagen base completa de la figura 1. La aplicación encuadra únicamente el panel C mediante el visor de Unreal Engine. No muestra las fotografías A y B del montaje animal. No se han modificado ni generado píxeles de microscopía.
+Dimensiones de la imagen base   1617 × 1049 píxeles
+Longitud   203183 bytes
+SHA-256   c58c3130b28e181a44a03692f5301ef74accec24e97c8f79bb60b7caa9134f84
+
+Adaptaciones de Anatomy Astra
+Encuadre, ampliación, rótulos en español, transcripción de tiempos, medias y coeficientes de variación de la figura 1C, gráfico de puntos y regla horizontal sobre máximos de intensidad. El gráfico y las marcas son interpretaciones educativas de Anatomy Astra. No se atribuyen a los investigadores. Las personas citadas no avalan esta implementación.
+
+Los números de cada fila son los publicados en una serie representativa. La regla devuelve una estimación independiente sobre la imagen impresa. La medición científica original usó los datos instrumentales y una corrección de orientación. Los centros luminosos corresponden a las bandas A. La herramienta no mide directamente la separación de discos Z ni permite diagnosticar una patología.
+
+Kolk y colaboradores, PLOS ONE (2019), figura 3. Sección correspondiente al sóleo durante la marcha. Recorte y anotaciones en la vista de captación de glucosa. CC BY 4.0.
+https://doi.org/10.1371/journal.pone.0215276.g003
+
+04    Estructuras moleculares
+
+Oxihemoglobina humana, ensamblaje biológico 1. Park, Yokoyama, Shibayama, Shiro y Tame (2006).
+https://www.rcsb.org/structure/2DN1
+https://doi.org/10.1016/j.jmb.2006.05.036
+ATP sintasa humana. Lai y colaboradores (2023).
+https://www.rcsb.org/structure/8H9S
+https://doi.org/10.1016/j.molcel.2023.04.029
+Archivo PDB, coordenadas CC0. Selección de átomos, simplificación y animación esquemática en el visor.
+https://www.rcsb.org/pages/usage-policy
+
+05    Producción
+
+Anatomy Astra, derivado de Body Design, proyecto local. Aplicación y encuadres generados en Unreal Engine. 
+Unreal® Engine, Copyright 1998 – 2026, Epic Games, Inc. All rights reserved. Unreal® is a trademark or registered trademark of Epic Games, Inc. in the United States of America and elsewhere.
+Se conservan los avisos del entorno de ejecución en NOTICES.txt de la distribución Windows.
+
+Voz sintética del modelo Piper es_MX-claude-high, 22.050 Hz. Ficha del modelo y licencia del conjunto de entrenamiento
+https://huggingface.co/rhasspy/piper-voices/blob/main/es/es_MX/claude/high/MODEL_CARD
+https://huggingface.co/spaces/HirCoir/Piper-TTS-Spanish
+Índice multilingüe precalculado con paraphrase-multilingual-MiniLM-L12-v2, Apache 2.0
+https://huggingface.co/sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2
+FFmpeg se usó para preparar y montar el vídeo. https://ffmpeg.org/
+El paquete de ejecución incluye narraciones e índice ya preparados, sin modelos de síntesis o de lenguaje para inferencia local.
+
+Licencias de referencia
+CC BY 4.0    https://creativecommons.org/licenses/by/4.0/
+CC BY 2.0    https://creativecommons.org/licenses/by/2.0/
+CC BY-SA 2.0    https://creativecommons.org/licenses/by-sa/2.0/
+CC0 1.0    https://creativecommons.org/publicdomain/zero/1.0/
+Apache 2.0    https://www.apache.org/licenses/LICENSE-2.0
+
+El material es educativo. El contenido incluye figuras de estudios, fragmentos audiovisuales, modelos reducidos y recreaciones. Las capturas y la película no constituyen una consulta clínica ni una guía para efectuar intervenciones.
+
+06    Visualizaciones adicionales y material histórico
+
+El rastro sanguíneo del pulmón de rana es una interpretación dinámica basada en textos históricos y en una red geométrica calculada. La lámina del siglo XVII y la del experimento de Ringer son reproducciones de publicaciones distintas. Los tiempos de las animaciones son ilustrativos.
+Chrystyna Martyniuk, Yana Kovalova y Dmytro Marchuk, Comparative Analysis of Frog Blood and Human Blood. La comparación de frotis se presenta mediante selección, ampliación y rótulos superpuestos. La fotografía y esta adaptación conservan la licencia CC BY-SA 4.0.
+https://commons.wikimedia.org/wiki/File:Comparative_Analysis_of_Frog_Blood_and_Human_Blood.jpg
+https://creativecommons.org/licenses/by-sa/4.0/
+
+Marcello Malpighi, De pulmonibus observationes anatomicae, 1661. Edición digital en Internet Archive.
+https://archive.org/details/bub_gb_oivCmt0NzbQC/page/n29/mode/1up
+Sydney Ringer, A further contribution regarding the influence of the different constituents of the blood on the contraction of the heart, 1883, lámina I. Se seleccionó una región de los trazados para la explicación.
+https://archive.org/details/sim_journal-of-physiology_the-journal-of-physiology_1882_4/page/n48/mode/1up
+https://doi.org/10.1113/jphysiol.1883.sp000120
+
+Cinco secuencias sin sonido se produjeron en Google Flow con Veo 3.1 Lite para el audiovisual. Recrean el contexto de una observación antigua, una radiografía, el quirófano, la auscultación y la circulación venosa. La interfaz identifica estas secuencias como recreaciones. Para obtener datos se usan los registros y publicaciones citados en cada capítulo.
+
+Las superficies de la luz aérea, los ensayos de umbral, los cortes sobre el marcador y las comparaciones de volumen o de forma reutilizan los conjuntos identificados en 01. Las comparaciones incluyen un atlas y adquisiciones distintas. Solo se muestran relaciones uno a uno en la selección indicada. La alineación de superficies no es un registro entre personas.
+
+Presión y flujo respiratorios. Ciclos seleccionados, recorte temporal, integración de caudal y representación de curvas.
+J. A. Clifton, E. F. S. Guy, T. Caljé-van der Klei, J. Knopp y J. G. Chase (2023). Simulated Obstructive Disease Respiratory Pressure and Flow v1.0.0. PhysioNet.
+https://doi.org/10.13026/xczc-3662
+https://pubmed.ncbi.nlm.nih.gov/38161653/
+https://creativecommons.org/licenses/by/4.0/
+
+07    Moléculas, datos experimentales y predicción
+
+Los enlaces siguientes identifican las entradas estructurales consultadas en las lecciones. Algunas se usan como referencia para un esquema, otras se reconstruyen a partir de coordenadas. Se indica en pantalla qué se representa.
+https://www.wwpdb.org/about/usage-policies
+https://www.ebi.ac.uk/pdbe/about/public-data-access-statement
+
+PDB 1FMW · Sitio del ATP en miosina II de Dictyostelium, 2,15 Å
+https://www.rcsb.org/structure/1FMW
+Mioglobina oxigenada de cachalote · 1MBO
+https://www.rcsb.org/structure/1MBO
+Pepsina humana · PDB 1PSN
+https://www.rcsb.org/structure/1PSN
+RCSB PDB · 2A45, forma de la trombina humana inhibida
+https://www.rcsb.org/structure/2A45
+RCSB PDB · Oxihemoglobina humana 2DN1, difracción a 1,25 Å
+https://www.rcsb.org/structure/2DN1
+PDB 2P16 · Apixabán unido al factor Xa humano, rayos X a 2,30 Å
+https://www.rcsb.org/structure/2P16
+PDB 37PY · Miosina aislada antes del tirón, 3,2 Å
+https://www.rcsb.org/structure/37PY
+RCSB PDB · 3GHG, estructura y péptidos sintéticos
+https://www.rcsb.org/structure/3GHG
+RCSB · Bomba gástrica porcina modificada, 6JXH
+https://www.rcsb.org/structure/6JXH
+PDB 7DHI · Receptor β2 humano modificado con salbutamol, crio-ME a 3,26 Å
+https://www.rcsb.org/structure/7DHI
+Estructura experimental de GLUT4 humano en nanodisco
+https://www.rcsb.org/structure/7WSM
+PDB 8EFD · Palanca y cadena ligera en rigor, 3,8 Å
+https://www.rcsb.org/structure/8EFD
+PDB 8EFE · Palanca y cadena ligera con ADP, 3,8 Å
+https://www.rcsb.org/structure/8EFE
+PDB 8EFH · Complejo con ADP y magnesio, 3,3 Å
+https://www.rcsb.org/structure/8EFH
+PDB 8EFI · Complejo en rigor con actina y tropomiosina, 3,4 Å
+https://www.rcsb.org/structure/8EFI
+RCSB PDB · 8H9S, estado 1, datos CC0
+https://www.rcsb.org/structure/8H9S
+RCSB PDB · ATP sintasa humana, 8H9T
+https://www.rcsb.org/structure/8H9T
+RCSB PDB · ATP sintasa humana, 8H9U
+https://www.rcsb.org/structure/8H9U
+RCSB PDB · ATP sintasa humana, 8H9V
+https://www.rcsb.org/structure/8H9V
+
+La mioglobina de cachalote se presenta como cadena madura experimental y predicción separada. Coordenadas de AlphaFold DB, Google DeepMind y EMBL-EBI. Modelo AF-P02185-F1 v6 adaptado para superposición y lectura del nivel de confianza. CC BY 4.0.
+Phillips · Cristalografía de la oximioglobina a 1,6 Å
+https://pubmed.ncbi.nlm.nih.gov/7463482/
+UniProt P02185 · Cachalote, metionina inicial y cadena madura
+https://www.uniprot.org/uniprotkb/P02185/entry
+RCSB · Mapas de densidad electrónica y coeficientes de validación
+https://www.rcsb.org/docs/general-help/electron-density-maps-and-coefficient-files
+Google DeepMind y EMBL-EBI · AlphaFold DB P02185, vista adaptada
+https://alphafold.ebi.ac.uk/entry/P02185
+Jumper y cols. · AlphaFold 2, datos de entrenamiento y método
+https://doi.org/10.1038/s41586-021-03819-2
+Varadi y cols. · AlphaFold Protein Structure Database
+https://doi.org/10.1093/nar/gkab1061
+Varadi y cols. · Actualización de AlphaFold DB de 2024
+https://doi.org/10.1093/nar/gkad1011
+EMBL-EBI · Alcance y limitaciones de AlphaFold 2
+https://www.ebi.ac.uk/training/online/courses/alphafold/an-introductory-guide-to-its-strengths-and-limitations/strengths-and-limitations-of-alphafold/
+EMBL-EBI · Cómo interpretar la confianza local pLDDT
+https://www.ebi.ac.uk/training/online/courses/alphafold/inputs-and-outputs/evaluating-alphafolds-predicted-structures-using-confidence-scores/plddt-understanding-local-confidence/
+Licencia de la predicción adaptada · CC BY 4.0
+https://creativecommons.org/licenses/by/4.0/
+
+Transportador de glucosa, recorte de la reconstrucción y coordenadas del depósito.
+https://www.ebi.ac.uk/emdb/EMD-32760
+https://doi.org/10.1038/s41467-022-30235-5
+
+Visor de sitios de unión. Adaptación de coordenadas, reducción de superficie y recorte de mapas. Las coordenadas del PDB se distribuyen bajo CC0. Los mapas proceden del archivo EMDB y de PDBe según cada entrada. Se conservan las referencias a los artículos y a sus depositantes en la propia aplicación. En los datos de difracción se presenta un mapa calculado mediante coeficientes. Los mapas de criomicroscopía son reconstrucciones.
+
+7DHI    Salbutamol en Receptor adrenérgico β2 · Humana
+RCSB PDB · 7DHI
+https://www.rcsb.org/structure/7DHI
+EMDB · EMD-30681
+https://www.ebi.ac.uk/emdb/EMD-30681
+Yang y colaboradores · Salbutamol, β2 y Gs
+https://doi.org/10.1093/nsr/nwaa284
+https://files.wwpdb.org/pub/emdb/structures/EMD-30681/map/emd_30681.map.gz
+
+2P16    Apixabán en Factor Xa de la coagulación · Humana
+RCSB PDB · 2P16
+https://www.rcsb.org/structure/2P16
+PDBe · 2P16
+https://www.ebi.ac.uk/pdbe/entry/pdb/2p16
+Pinto y colaboradores · Apixabán y factor Xa
+https://doi.org/10.1021/jm070245n
+https://www.ebi.ac.uk/pdbe/coordinates/files/2p16.ccp4
+
+4AMJ    Carvedilol en Receptor adrenérgico β1 · Pavo
+RCSB PDB · 4AMJ
+https://www.rcsb.org/structure/4AMJ
+PDBe · 4AMJ
+https://www.ebi.ac.uk/pdbe/entry/pdb/4amj
+Warne y colaboradores · Receptor β1 y carvedilol
+https://doi.org/10.1016/j.str.2012.03.014
+https://www.ebi.ac.uk/pdbe/coordinates/files/4amj.ccp4
+
+7VSI    Empagliflozina en Cotransportador SGLT2 · Humana
+RCSB PDB · 7VSI
+https://www.rcsb.org/structure/7VSI
+EMDB · EMD-31558
+https://www.ebi.ac.uk/emdb/EMD-31558
+Niu y colaboradores · SGLT2 y empagliflozina
+https://doi.org/10.1038/s41586-021-04212-9
+https://files.wwpdb.org/pub/emdb/structures/EMD-31558/map/emd_31558.map.gz
+
+9EAI    Losartán en Receptor AT1 de angiotensina · Humana
+RCSB PDB · 9EAI
+https://www.rcsb.org/structure/9EAI
+EMDB · EMD-47832
+https://www.ebi.ac.uk/emdb/EMD-47832
+Skiba y colaboradores · Losartán, AT1 y AT206
+https://doi.org/10.1073/pnas.2423931122
+https://files.wwpdb.org/pub/emdb/structures/EMD-47832/map/emd_47832.map.gz
+
+9BWT    Hidroclorotiazida en Cotransportador de sal NCC · Humana
+RCSB PDB · 9BWT
+https://www.rcsb.org/structure/9BWT
+EMDB · EMD-44979
+https://www.ebi.ac.uk/emdb/EMD-44979
+Zhao y colaboradores · Tiazidas y NCC
+https://doi.org/10.1038/s41467-024-51381-y
+https://files.wwpdb.org/pub/emdb/structures/EMD-44979/map/emd_44979.map.gz
+
+2F92    Alendronato en Farnesil difosfato sintasa · Humana
+RCSB PDB · 2F92
+https://www.rcsb.org/structure/2F92
+PDBe · 2F92
+https://www.ebi.ac.uk/pdbe/entry/pdb/2f92
+Rondeau y col. · Estructura del complejo humano
+https://doi.org/10.1002/cmdc.200500059
+https://www.ebi.ac.uk/pdbe/coordinates/files/2f92.ccp4
+
+8SC4    Metformina en Transportador OCT1 · Humana
+RCSB PDB · 8SC4
+https://www.rcsb.org/structure/8SC4
+EMDB · EMD-40337
+https://www.ebi.ac.uk/emdb/EMD-40337
+Zeng y col. · Metformina en el transportador OCT1
+https://doi.org/10.1038/s41467-023-42086-9
+https://files.wwpdb.org/pub/emdb/structures/EMD-40337/map/emd_40337.map.gz
+
+1XZX    Triyodotironina (T3) en Receptor tiroideo beta uno · Humana
+RCSB PDB · 1XZX
+https://www.rcsb.org/structure/1XZX
+PDBe · 1XZX
+https://www.ebi.ac.uk/pdbe/entry/pdb/1xzx
+Sandler y col. · Cristales separados con T3 y T4
+https://doi.org/10.1074/jbc.M410124200
+https://www.ebi.ac.uk/pdbe/coordinates/files/1xzx.ccp4
+
+2AM9    Testosterona en Receptor de andrógenos · Humana
+RCSB PDB · 2AM9
+https://www.rcsb.org/structure/2AM9
+PDBe · 2AM9
+https://www.ebi.ac.uk/pdbe/entry/pdb/2am9
+Pereira de Jesus-Tran y col. · Testosterona y receptor
+https://doi.org/10.1110/ps.051905906
+https://www.ebi.ac.uk/pdbe/coordinates/files/2am9.ccp4
+
+1GWR    Estradiol en Receptor de estrógenos alfa · Humana
+RCSB PDB · 1GWR
+https://www.rcsb.org/structure/1GWR
+PDBe · 1GWR
+https://www.ebi.ac.uk/pdbe/entry/pdb/1gwr
+Wärnmark y col. · Receptor alfa con estradiol y TIF2
+https://doi.org/10.1074/jbc.M200764200
+https://www.ebi.ac.uk/pdbe/coordinates/files/1gwr.ccp4
+
+08    Seguimiento local y marcadores
+
+OpenCV 4.5.5. Biblioteca incluida con el complemento de Unreal. Licencia Apache 2.0 en Licencia OpenCV.txt.
+https://opencv.org/license/
+https://github.com/opencv/opencv/blob/4.5.5/LICENSE
+El marcador sigue el diccionario ArUco DICT_4X4_50, ID 23. El ensayo reproduce una trayectoria sintética. La opción de cámara usa Windows y requiere una acción expresa. No se usa la imagen del equipo para entrenar modelos ni generar los vídeos de esta entrega.

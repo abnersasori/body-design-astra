@@ -1,0 +1,58 @@
+{
+  "equipo": {
+    "sistema": "Windows AMD64",
+    "python": "3.13.2",
+    "compilador": "g++ (Rev5, Built by MSYS2 project) 13.2.0",
+    "bibliotecas": {
+      "numpy": "2.2.3",
+      "scipy": "1.18.1",
+      "scikit-image": "0.26.0",
+      "pymeshlab": "2025.7.post1",
+      "manifold3d": "4.0.0"
+    },
+    "procesadores_logicos_asignados": 1
+  },
+  "comparaciones": 57,
+  "rotulos_tc": 110,
+  "archivos_doble_ejecucion": [
+    "Comparacion.csv",
+    "Componentes.csv",
+    "Contactos.csv",
+    "Contactos_reticula.csv",
+    "Cortes.csv",
+    "Distancias.csv",
+    "Fidelidad.csv",
+    "Integracion.csv",
+    "Lectura.csv",
+    "Lobulos.svg",
+    "Orientacion.csv",
+    "Parenquima.csv",
+    "Perfiles.csv",
+    "Revision.csv",
+    "Rinones.svg",
+    "Sectores.csv",
+    "Solapamiento.csv",
+    "Uniones.csv",
+    "formas.json"
+  ],
+  "iguales_byte_a_byte": true,
+  "pruebas_superadas": [
+    "test_arbol_contra_busqueda_exhaustiva",
+    "test_autointerseccion",
+    "test_bordes_y_orientacion",
+    "test_cortes_y_cavidad",
+    "test_distancia_a_cubo",
+    "test_dos_planos",
+    "test_integrales",
+    "test_muestreo_por_area",
+    "test_percentil_direccional",
+    "test_proyeccion",
+    "test_rayos_tres_ejes",
+    "test_solidos",
+    "test_traslacion_y_escala"
+  ],
+  "cuaderno": {
+    "celdas_codigo_ejecutadas": 9,
+    "celdas_totales": 18
+  }
+}

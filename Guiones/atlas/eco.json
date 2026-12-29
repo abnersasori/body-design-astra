@@ -1,0 +1,58 @@
+[
+ {
+  "id": "eco_latido",
+  "titulo": "El latido en ecografía",
+  "subtitulo": "Eje largo paraesternal y movimiento de la pared",
+  "seccion": "analisis",
+  "tipo": "ecografía real",
+  "credito": "Yuan y col. · Cardiovascular Ultrasound, 2014 · Suplemento 2 · CC BY 2.0 · Recorte y reproducción lenta",
+  "frases": [
+   "Fijate en el espacio oscuro que cambia de tamaño en el centro de la imagen.",
+   "Estamos viendo un latido real, repetido a cámara lenta, en un corte longitudinal del corazón.",
+   "La sonda, junto al esternón, envía pulsos de ultrasonido y recibe los ecos que vuelven de los tejidos.",
+   "Con el tiempo de ida y vuelta y la velocidad del sonido, el equipo calcula a qué profundidad se originó cada eco.",
+   "En el estudio de la Universidad de Tokio, los investigadores siguieron dos zonas del músculo que rodea al ventrículo izquierdo.",
+   "La marca de arriba señala el tabique que separa los dos ventrículos.",
+   "La de abajo señala la pared posterior del ventrículo izquierdo.",
+   "Cuando el ventrículo expulsa sangre, la cavidad se estrecha y las paredes se engrosan.",
+   "Al relajarse el músculo, el ventrículo puede volver a llenarse.",
+   "Este plano deja fuera parte del corazón, así que por sí solo no determina la forma tridimensional de la cavidad.",
+   "Para estimar el volumen por el método de dos planos, se trazan los bordes en otras dos vistas, tomadas desde la punta del corazón."
+  ],
+  "fuentes": [
+   ["Yuan y col. · Ecocardiografía de seguimiento de moteado, 2014", "https://doi.org/10.1186/1476-7120-12-7"],
+   ["Yuan y col. · Secuencia del suplemento 2 y licencia de uso", "https://commons.wikimedia.org/wiki/File:Normal-and-shear-strains-of-the-left-ventricle-in-healthy-human-subjects-measured-by-two-1476-7120-12-7-S2.ogv"],
+   ["NIBIB · Distancia y eco en la formación de la imagen", "https://www.nibib.nih.gov/science-education/science-topics/ultrasound"],
+   ["Lang y col. · Cuantificación de cavidades, ASE y EACVI", "https://www.asecho.org/wp-content/uploads/2025/04/2015_ChamberQuantificationREV.pdf"],
+   ["Licencia Creative Commons Atribución 2.0", "https://creativecommons.org/licenses/by/2.0/"]
+  ]
+ },
+ {
+  "id": "eco_pared",
+  "titulo": "Medir el engrosamiento",
+  "subtitulo": "Dos regiones del ventrículo, dos tiempos distintos",
+  "seccion": "analisis",
+  "tipo": "ecografía real",
+  "credito": "Yuan y col. · Cardiovascular Ultrasound, 2014 · Suplemento 2 · CC BY 2.0 · Recorte y curvas redibujadas",
+  "frases": [
+   "¿El tabique y la pared posterior se engrosan al mismo tiempo?",
+   "Para averiguarlo, el equipo siguió pequeños patrones de ecos, parecidos a un granulado, de una imagen a la siguiente.",
+   "Cada par de puntos permite observar cómo cambia el espesor de una región durante el latido.",
+   "Si una pared mide diez milímetros al inicio y alcanza quince, su espesor aumenta un cincuenta por ciento.",
+   "Las curvas reproducen, de forma aproximada, el engrosamiento que muestra el registro publicado.",
+   "Seguí primero la curva del tabique y buscá el punto donde deja de subir.",
+   "En este ejemplo, la pared posterior alcanza su máximo después y se engrosa más.",
+   "Veamos ahora los resultados del grupo de treinta voluntarios del estudio.",
+   "En la zona media, el aumento máximo fue en promedio del treinta y cinco por ciento en el tabique y del cincuenta por ciento en la pared posterior.",
+   "También hubo una diferencia de cincuenta y un milisegundos entre los tiempos medios hasta esos máximos.",
+   "Estas cifras describen a ese grupo y dependen de la vista y del método de medición.",
+   "Si el tejido sale del plano o el borde se ve mal, seguir el mismo punto de una imagen a la siguiente se vuelve más difícil."
+  ],
+  "fuentes": [
+   ["Yuan y col. · Método y límites de la medición de la pared", "https://doi.org/10.1186/1476-7120-12-7"],
+   ["Yuan y col. · Tabla 2, eje largo paraesternal", "https://cardiovascularultrasound.biomedcentral.com/articles/10.1186/1476-7120-12-7/tables/2"],
+   ["Yuan y col. · Imagen y curvas originales del suplemento 2", "https://commons.wikimedia.org/wiki/File:Normal-and-shear-strains-of-the-left-ventricle-in-healthy-human-subjects-measured-by-two-1476-7120-12-7-S2.ogv"],
+   ["Licencia Creative Commons Atribución 2.0", "https://creativecommons.org/licenses/by/2.0/"]
+  ]
+ }
+]

@@ -1,0 +1,82 @@
+[
+ {
+  "id": "v_linfa_asplenia",
+  "titulo": "Cuando falta el bazo",
+  "subtitulo": "Del filtro esplénico a la defensa de la sangre",
+  "tipo": "modelo",
+  "seccion": "patologias",
+  "frases": [
+   "Podemos perder el bazo tras una operación, y también puede ocurrir que siga en su sitio pero haya dejado de funcionar.",
+   "Para entender las consecuencias, sigamos primero un glóbulo rojo que conserva un pequeño resto de material nuclear.",
+   "Al pasar por el bazo, ese resto puede quedar retenido y el glóbulo rojo vuelve a circular.",
+   "Cuando falla el filtro, a veces vemos el resto como un punto oscuro dentro del glóbulo rojo en una muestra de sangre teñida.",
+   "Es una pista de la pérdida de función esplénica, aunque por sí sola no mide todas las defensas del paciente.",
+   "El bazo también ayuda a retirar de la sangre bacterias recubiertas por una cápsula, como el neumococo.",
+   "En ese proceso colaboran los anticuerpos y unas células capaces de engullir partículas, los macrófagos.",
+   "Sin un bazo funcional, aumenta el riesgo de que una infección se vuelva invasiva.",
+   "Si la respuesta del organismo a la infección causa una sepsis, pueden fallar otros órganos.",
+   "Así, una alteración del sistema linfático deja señales en la sangre y cambia la protección del cuerpo entero."
+  ],
+  "fuentes": [
+   ["Luu, Spelman y Woolley · Funciones del bazo y sepsis tras esplenectomía", "https://pmc.ncbi.nlm.nih.gov/articles/PMC6748314/"],
+   ["Kirkineska y col. · Hipoesplenismo funcional y cuerpos de Howell y Jolly", "https://pmc.ncbi.nlm.nih.gov/articles/PMC4103047/"],
+   ["CDC · Asplenia funcional o anatómica y enfermedad neumocócica invasiva", "https://www.cdc.gov/mmwr/volumes/72/rr/rr7203a1.htm"],
+   ["CDC · Sepsis y disfunción de órganos", "https://www.cdc.gov/sepsis/about/index.html"],
+   ["Wasserthal y col. · Bazo de la tomografía s0667, CC BY 4.0", "https://zenodo.org/records/10047292"]
+  ]
+ },
+ {
+  "id": "v_digestivo_celiaquia",
+  "titulo": "Celiaquía y anemia",
+  "subtitulo": "Cómo la lesión intestinal reduce la entrada de hierro",
+  "tipo": "modelo",
+  "seccion": "patologias",
+  "frases": [
+   "En el duodeno, la primera parte del intestino delgado, se absorbe buena parte del hierro de la dieta.",
+   "Al acercarnos a la pared vemos las vellosidades, que amplían la superficie de contacto con el alimento digerido.",
+   "En una persona predispuesta a la enfermedad celíaca, el gluten puede desencadenar una respuesta inmunitaria que lesiona esa superficie.",
+   "Compará los dos lados del corte y fijate cómo se acortan las vellosidades del lado afectado.",
+   "Con menos superficie absorbente puede entrar menos hierro en la sangre, y la inflamación también altera su aprovechamiento.",
+   "Si las reservas se agotan, la médula ósea dispone de menos hierro para fabricar hemoglobina.",
+   "Puede aparecer anemia y disminuir la cantidad de oxígeno que transporta cada volumen de sangre.",
+   "A veces el cansancio llama la atención antes que los síntomas digestivos.",
+   "Para investigar la causa, se pueden buscar anticuerpos contra la transglutaminasa en la sangre y examinar biopsias del duodeno.",
+   "Una revisión de dieciocho estudios investigó a personas con anemia por falta de hierro.",
+   "En ese grupo, la proporción estimada con celiaquía confirmada por biopsia fue del tres coma dos por ciento.",
+   "La anemia puede orientar la investigación, pero tiene muchas otras causas posibles."
+  ],
+  "fuentes": [
+   ["Stefanelli y col. · Atrofia de vellosidades, inflamación y hierro", "https://www.mdpi.com/2072-6643/12/8/2176"],
+   ["NIDDK · Anticuerpos y biopsia de intestino delgado", "https://www.niddk.nih.gov/health-information/professionals/clinical-tools-patient-management/digestive-diseases/celiac-disease-health-care-professionals"],
+   ["NHLBI · Anemia por deficiencia de hierro", "https://www.nhlbi.nih.gov/health/anemia/iron-deficiency-anemia"],
+   ["Mahadev y col. · Metanálisis de celiaquía en la anemia ferropénica", "https://pubmed.ncbi.nlm.nih.gov/29689265/"],
+   ["Wasserthal y col. · Duodeno de la tomografía s0667, CC BY 4.0", "https://zenodo.org/records/10047292"]
+  ]
+ },
+ {
+  "id": "c_regurgitacion",
+  "titulo": "Insuficiencia mitral",
+  "subtitulo": "Cuando parte de la sangre vuelve a la aurícula",
+  "tipo": "modelo",
+  "seccion": "patologias",
+  "frases": [
+   "Durante el llenado, la sangre pasa de la aurícula izquierda al ventrículo izquierdo por la válvula mitral.",
+   "Cuando el ventrículo empieza a contraerse, la presión empuja las dos hojas de la válvula hasta que sus bordes se encuentran.",
+   "Imaginemos ahora que queda una abertura entre las hojas.",
+   "Durante la contracción, una parte de la sangre sale hacia la aorta y otra vuelve a la aurícula.",
+   "Ese flujo hacia atrás se llama regurgitación mitral.",
+   "Para conocer el volumen que avanza hacia los órganos, hay que descontar del volumen total expulsado la parte que regresó.",
+   "La aurícula recibe esa sangre además de la que llega desde los pulmones.",
+   "Si aumenta la presión auricular, también puede elevarse la presión en las venas pulmonares.",
+   "En una fuga importante, el líquido puede acumularse en el pulmón y dificultar la respiración.",
+   "En la ecografía, el Doppler en color ayuda a localizar el chorro de regreso.",
+   "El tamaño de la mancha de color cambia según la dirección del chorro y los ajustes del equipo.",
+   "Por eso se combinan varias mediciones para valorar la gravedad y el efecto sobre el corazón."
+  ],
+  "fuentes": [
+   ["American Heart Association · Regurgitación mitral y presión pulmonar", "https://www.heart.org/en/health-topics/heart-valve-problems-and-disease/heart-valve-problems-and-causes/problem-mitral-valve-regurgitation"],
+   ["Robinson y col. · Guía de la Sociedad Británica de Ecocardiografía sobre la mitral", "https://pmc.ncbi.nlm.nih.gov/articles/PMC8495880/"],
+   ["NHLBI · Recorrido de la sangre y válvulas cardíacas", "https://www.nhlbi.nih.gov/health/heart/blood-flow"]
+  ]
+ }
+]

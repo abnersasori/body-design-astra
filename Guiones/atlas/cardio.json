@@ -1,0 +1,666 @@
+[
+ {
+  "id": "c_venas",
+  "titulo": "Venas pulmonares",
+  "subtitulo": "Del alvéolo a la aurícula izquierda",
+  "tipo": "anatomía",
+  "frases": [
+   "Sigamos a un glóbulo rojo que acaba de pasar por los capilares de un alvéolo.",
+   "El oxígeno viaja en su mayor parte unido a la hemoglobina, dentro de ese glóbulo.",
+   "Los capilares se reúnen en vénulas, y éstas en venas cada vez mayores.",
+   "Al mirar el corazón por detrás, se distingue la entrada de las venas pulmonares en la aurícula izquierda.",
+   "El nombre de una vena indica que trae sangre al corazón, aunque aquí lleve mucho oxígeno.",
+   "Mientras el ventrículo expulsa sangre, la aurícula recibe parte de lo que sigue llegando desde los pulmones.",
+   "En la sección de imágenes podemos seguir ese movimiento con resonancia magnética."
+  ],
+  "fuentes": [
+   [
+    "NHLBI · Recorrido de la sangre",
+    "https://www.nhlbi.nih.gov/health/heart/blood-flow"
+   ],
+   [
+    "Gaeta y col. · Flujo auricular por RM, 2018",
+    "https://pubmed.ncbi.nlm.nih.gov/29217489/"
+   ]
+  ]
+ },
+ {
+  "id": "c_pulso",
+  "titulo": "El impulso eléctrico",
+  "subtitulo": "Del nodo sinusal a la red de Purkinje",
+  "tipo": "anatomía",
+  "frases": [
+   "El impulso que coordina este latido nace al otro lado del corazón, arriba, en la aurícula derecha.",
+   "En el nodo sinusal, el paso de iones por la membrana hace que ciertas células se activen por sí mismas.",
+   "La señal se propaga por las dos aurículas, que se contraen y completan el llenado de los ventrículos.",
+   "Al pasar por el nodo auriculoventricular, la conducción se hace más lenta.",
+   "Ese breve retraso permite que los ventrículos terminen de llenarse antes de contraerse.",
+   "La señal continúa por el haz de His, sus dos ramas y la red de Purkinje.",
+   "Fijate en el cambio de color de la pared, que representa cuándo se activa cada zona del músculo.",
+   "Una interrupción en ese camino puede dejar impulsos sin respuesta, como veremos en el bloqueo cardíaco."
+  ],
+  "fuentes": [
+   [
+    "NHLBI · Conducción y latido",
+    "https://www.nhlbi.nih.gov/health/heart/heart-beats"
+   ],
+   [
+    "Desarrollo del sistema de conducción",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC7706568/"
+   ],
+   [
+    "Durrer y col. · Circulation, 1970",
+    "https://doi.org/10.1161/01.CIR.41.6.899"
+   ]
+  ]
+ },
+ {
+  "id": "c_calcio",
+  "titulo": "Del voltaje a la fuerza",
+  "subtitulo": "De la vena cava a la activación de un cardiomiocito",
+  "tipo": "modelo",
+  "frases": [
+   "Ubicá el corazón entre los dos pulmones, detrás del esternón. Las costillas y los grandes vasos nos sirven de referencia en esta tomografía.",
+   "Seguí la vena cava superior. Trae sangre de la cabeza y los brazos hasta la aurícula derecha, una de las cuatro cavidades del corazón.",
+   "Cerca de esa unión, las células del nodo sinusal inician cada latido normal. Dibujamos su posición aproximada porque la tomografía no muestra esas células.",
+   "El impulso se extiende por las dos aurículas. Se demora en el nodo auriculoventricular y da tiempo a que los ventrículos completen su llenado.",
+   "Desde allí, el haz de Jis, sus dos ramas y las fibras de Purkinje distribuyen la señal por los ventrículos para coordinar la contracción.",
+   "Acerquémonos a la pared del ventrículo izquierdo. Cuando este músculo se contrae, impulsa sangre hacia la aorta y de ahí al resto del cuerpo.",
+   "Cada fibra está formada por células musculares llamadas cardiomiocitos. En los puntos de unión, pequeños canales dejan pasar corriente de una célula a la siguiente.",
+   "Seguimos la corriente hasta la membrana de una de estas células. Observá la zona donde la señal eléctrica empieza a modificar el movimiento del calcio.",
+   "¿Cómo se transforma una señal eléctrica en movimiento?",
+   "En una célula del corazón, el cambio de voltaje abre canales por donde entra una pequeña cantidad de calcio.",
+   "Esa entrada provoca una liberación mucho mayor desde un depósito interno, el retículo sarcoplásmico.",
+   "El calcio se une a la troponina y permite que la miosina se agarre a la actina.",
+   "Al repetir ese ciclo, los filamentos se deslizan unos sobre otros y la célula desarrolla fuerza.",
+   "Una parte del calcio vuelve al depósito y otra sale de la célula, de modo que el músculo puede relajarse.",
+   "Tanto los puentes entre los filamentos como la bomba que devuelve calcio al depósito consumen energía en forma de a te pe.",
+   "Por eso, si una coronaria se obstruye, también puede alterarse la capacidad del corazón para relajarse."
+  ],
+  "fuentes": [
+   [
+    "Durrer y col. · Tiempos de activación del corazón humano",
+    "https://doi.org/10.1161/01.CIR.41.6.899"
+   ],
+   [
+    "NHLBI · Origen de la señal del latido",
+    "https://www.nhlbi.nih.gov/health/heart/heart-beats"
+   ],
+   [
+    "Cine por resonancia y medición de los volúmenes ventriculares",
+    "https://doi.org/10.1038/s41598-024-54164-z"
+   ],
+   [
+    "Calcium Signaling in Cardiomyocyte Function",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC7050587/"
+   ],
+   [
+    "Cardiac muscle physiology",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC10435365/"
+   ]
+  ],
+  "via": [
+   0.0,
+   0.9,
+   1.67,
+   2.36,
+   2.88,
+   3.32,
+   3.94,
+   4.6,
+   5.0
+  ]
+ },
+ {
+  "id": "c_mitral",
+  "titulo": "Llenado del ventrículo",
+  "subtitulo": "El gradiente de presión decide cuándo abre la mitral",
+  "tipo": "modelo",
+  "frases": [
+   "Volvamos al glóbulo rojo que habíamos dejado en la aurícula izquierda.",
+   "Al relajarse el ventrículo, su presión baja hasta quedar por debajo de la presión en la aurícula.",
+   "La diferencia de presión empuja las dos hojas de la válvula mitral y la sangre entra al ventrículo.",
+   "En reposo, gran parte de ese llenado sucede antes de que la aurícula se contraiga.",
+   "La contracción de la aurícula aporta el último impulso.",
+   "Al empezar a contraerse el ventrículo, se invierte la diferencia de presión y la mitral se cierra.",
+   "Por un instante, ambas válvulas están cerradas, de modo que la presión aumenta sin que cambie el volumen."
+  ],
+  "fuentes": [
+   [
+    "StatPearls · Ciclo cardíaco",
+    "https://www.ncbi.nlm.nih.gov/books/NBK459327/"
+   ],
+   [
+    "NHLBI · Recorrido de la sangre",
+    "https://www.nhlbi.nih.gov/health/heart/blood-flow"
+   ]
+  ]
+ },
+ {
+  "id": "c_aorta",
+  "titulo": "Eyección a la aorta",
+  "subtitulo": "De la presión ventricular al gasto cardíaco",
+  "tipo": "modelo",
+  "frases": [
+   "Ahora fijate en la salida del ventrículo izquierdo.",
+   "Cuando la presión ventricular supera la de la aorta, las hojas de la válvula aórtica se apartan y la sangre sale.",
+   "La cavidad se hace más pequeña a medida que el corazón expulsa sangre.",
+   "Al terminar la eyección, la presión del ventrículo cae y la válvula aórtica se cierra.",
+   "La diferencia entre el volumen antes y después de la eyección es el volumen por latido.",
+   "Si lo multiplicamos por los latidos de un minuto, obtenemos el gasto cardíaco.",
+   "Una válvula que apenas se abre obliga al ventrículo a generar más presión para sostener el mismo flujo."
+  ],
+  "fuentes": [
+   [
+    "StatPearls · Ciclo cardíaco",
+    "https://www.ncbi.nlm.nih.gov/books/NBK459327/"
+   ],
+   [
+    "StatPearls · Fisiología cardiovascular",
+    "https://www.ncbi.nlm.nih.gov/books/NBK493197/"
+   ],
+   [
+    "BSE · Guía de ecocardiografía Doppler",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC8115410/"
+   ]
+  ]
+ },
+ {
+  "id": "c_coronarias",
+  "titulo": "El corazón se irriga",
+  "subtitulo": "El propio músculo necesita una red de arterias",
+  "tipo": "anatomía",
+  "frases": [
+   "La sangre dentro del ventrículo está muy cerca de su pared, pero la mayor parte del músculo necesita su propia irrigación.",
+   "Dos arterias coronarias nacen en la raíz de la aorta y se dividen sobre la superficie del corazón.",
+   "Sus ramas llevan oxígeno hasta los capilares que rodean las células musculares.",
+   "Cuando el ventrículo izquierdo se contrae, comprime los vasos que atraviesan su pared, sobre todo los más profundos.",
+   "Al relajarse, los libera, y buena parte del flujo coronario izquierdo ocurre durante esa pausa.",
+   "Las mitocondrias usan oxígeno para sostener la producción de a te pe que requiere cada latido.",
+   "En análisis instrumental vamos a comparar cuánto flujo llega a las capas interna y externa de la pared."
+  ],
+  "fuentes": [
+   [
+    "NHLBI · Recorrido de la sangre",
+    "https://www.nhlbi.nih.gov/health/heart/blood-flow"
+   ],
+   [
+    "Regulation of Coronary Blood Flow",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC5966026/"
+   ],
+   [
+    "Calcium Signaling in Cardiomyocyte Function",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC7050587/"
+   ]
+  ]
+ },
+ {
+  "id": "c_arterias",
+  "titulo": "La red arterial",
+  "subtitulo": "Aorta, ramas principales y distribución del flujo",
+  "tipo": "anatomía",
+  "frases": [
+   "La aorta forma un arco y desciende por el tórax hasta el abdomen.",
+   "Sus ramas distribuyen sangre a territorios que trabajan al mismo tiempo.",
+   "Un glóbulo rojo que va al cerebro sigue un camino distinto del que se dirige a una pierna.",
+   "Las arteriolas tienen músculo en la pared y pueden variar su calibre, modificando la resistencia al paso de la sangre.",
+   "En cada tejido, los capilares acercan los glóbulos rojos a las células que usan el oxígeno.",
+   "La sangre que regresa por las venas todavía contiene oxígeno, aunque en general lleva menos que a la entrada."
+  ],
+  "fuentes": [
+   [
+    "NHLBI · Recorrido de la sangre",
+    "https://www.nhlbi.nih.gov/health/heart/blood-flow"
+   ],
+   [
+    "StatPearls · Fisiología cardiovascular",
+    "https://www.ncbi.nlm.nih.gov/books/NBK493197/"
+   ],
+   [
+    "BMJ · Principios del transporte de oxígeno",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC1114207/"
+   ]
+  ]
+ },
+ {
+  "id": "c_territorios",
+  "titulo": "Destinos del oxígeno",
+  "subtitulo": "Encéfalo, riñones e hígado reciben sangre en paralelo",
+  "tipo": "anatomía",
+  "frases": [
+   "Sigamos primero las carótidas hacia el cerebro.",
+   "Las neuronas gastan energía para restablecer las diferencias de concentración de iones que hacen posible cada señal.",
+   "Más abajo, dos arterias renales se separan de la aorta y entran en los riñones.",
+   "Allí, una gran parte del oxígeno sostiene el transporte de sodio que permite recuperar sustancias del líquido filtrado.",
+   "El hígado tiene una particularidad, porque recibe sangre de la arteria hepática y también de la vena porta.",
+   "Por la porta llega sangre que ya pasó por los capilares del aparato digestivo y que todavía aporta oxígeno.",
+   "Los hepatocitos usan energía para tareas como transformar el amoníaco en urea.",
+   "Cada órgano tiene su propio consumo y su propia manera de ajustar el aporte."
+  ],
+  "fuentes": [
+   [
+    "Coste energético de las señales neuronales",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC2901447/"
+   ],
+   [
+    "Transporte de sodio en la nefrona",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC4386267/"
+   ],
+   [
+    "StatPearls · Sistema porta hepático",
+    "https://www.ncbi.nlm.nih.gov/books/NBK554589/"
+   ],
+   [
+    "StatPearls · Funciones del hígado",
+    "https://www.ncbi.nlm.nih.gov/books/NBK535438/"
+   ]
+  ]
+ },
+ {
+  "id": "c_fick",
+  "titulo": "Aporte y consumo",
+  "subtitulo": "Lo que llega, lo que regresa y lo que se utiliza",
+  "tipo": "modelo",
+  "frases": [
+   "Para saber cuánto oxígeno reciben los tejidos, hacen falta dos datos.",
+   "Uno es el volumen de sangre que el corazón bombea cada minuto.",
+   "El otro es el oxígeno contenido en cada volumen de sangre, que depende en gran parte de la cantidad de hemoglobina y de su saturación.",
+   "Al multiplicar esos valores, con las mismas unidades de volumen, obtenemos el aporte de oxígeno por minuto.",
+   "Parte vuelve al corazón sin haberse utilizado.",
+   "En condiciones estables, el gasto cardíaco multiplicado por la diferencia entre el contenido arterial y el venoso mixto da el consumo de oxígeno.",
+   "Ese balance se conoce como principio de Fick.",
+   "Por eso dos personas con la misma saturación pueden transportar cantidades distintas de oxígeno si una tiene anemia."
+  ],
+  "fuentes": [
+   [
+    "BMJ · Principios del transporte de oxígeno",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC1114207/"
+   ],
+   [
+    "StatPearls · Principio de Fick",
+    "https://www.ncbi.nlm.nih.gov/books/NBK606091/"
+   ],
+   [
+    "Transporte y oxigenación tisular",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC3261580/"
+   ]
+  ]
+ },
+ {
+  "id": "c_retorno",
+  "titulo": "La vuelta al pulmón",
+  "subtitulo": "Cavas, corazón derecho y arterias pulmonares",
+  "tipo": "anatomía",
+  "frases": [
+   "Las venas del cuerpo se reúnen en dos grandes vías de retorno.",
+   "La vena cava superior trae sangre de la cabeza y de los brazos, y la inferior recoge la de las piernas y del abdomen.",
+   "Ambas llegan a la aurícula derecha.",
+   "Al abrirse la tricúspide, la sangre pasa al ventrículo derecho, que la impulsa a través de la válvula pulmonar.",
+   "El tronco pulmonar se divide en una arteria para cada pulmón.",
+   "Por estas arterias circula sangre que necesita recargar oxígeno y eliminar parte del dióxido de carbono.",
+   "Una obstrucción en ese recorrido deja alvéolos con aire, pero con poco flujo de sangre.",
+   "En cada nueva vuelta, parte de la sangre que sale por la aorta se desvía hacia los músculos que están trabajando."
+  ],
+  "fuentes": [
+   [
+    "NHLBI · Recorrido de la sangre",
+    "https://www.nhlbi.nih.gov/health/heart/blood-flow"
+   ],
+   [
+    "StatPearls · Ciclo cardíaco",
+    "https://www.ncbi.nlm.nih.gov/books/NBK459327/"
+   ],
+   [
+    "NHLBI · Embolia pulmonar",
+    "https://www.nhlbi.nih.gov/health/pulmonary-embolism"
+   ]
+  ]
+ },
+ {
+  "id": "c_isquemia",
+  "titulo": "Obstrucción coronaria",
+  "subtitulo": "De la lesión de la placa al infarto",
+  "tipo": "modelo",
+  "frases": [
+   "En la pared de esta coronaria hay una placa que se ha formado a lo largo del tiempo.",
+   "Si la superficie se rompe, las plaquetas se adhieren y se agrupan en el lugar lesionado.",
+   "La coagulación produce una red de fibrina que ayuda a estabilizar ese conjunto.",
+   "A medida que crece el trombo, puede reducirse el paso de sangre hacia el músculo que depende de esa rama.",
+   "Cuando el aporte resulta insuficiente, hablamos de isquemia.",
+   "Si la falta de riego es intensa y se prolonga, mueren células del miocardio y puede producirse un infarto.",
+   "La animación comprime ese proceso y muestra cómo la pérdida de fuerza puede reducir el aporte de oxígeno a otros órganos.",
+   "Para evaluarlo se combinan los síntomas, el electrocardiograma y los cambios de la troponina en la sangre, entre otras pruebas."
+  ],
+  "fuentes": [
+   [
+    "NHLBI · Causas del infarto",
+    "https://www.nhlbi.nih.gov/health/heart-attack/causes"
+   ],
+   [
+    "NHLBI · Evaluación del infarto",
+    "https://www.nhlbi.nih.gov/health/heart-attack/diagnosis"
+   ],
+   [
+    "Regulation of Coronary Blood Flow",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC5966026/"
+   ]
+  ],
+  "seccion": "patologias",
+  "caso": "infarto"
+ },
+ {
+  "id": "c_estenosis",
+  "titulo": "Estenosis aórtica",
+  "subtitulo": "Una salida estrecha cambia la carga de la bomba",
+  "tipo": "modelo",
+  "frases": [
+   "La válvula aórtica normalmente deja una abertura amplia durante la eyección.",
+   "Ahora imaginá que sus hojas se endurecen con depósitos de calcio y que esa abertura se reduce.",
+   "Para que pase el mismo volumen en el mismo tiempo por un orificio menor, la sangre tiene que acelerar.",
+   "El ventrículo necesita generar una presión mayor que la de la aorta para vencer esa resistencia.",
+   "Con el tiempo, la pared del ventrículo puede engrosarse y perder capacidad de relajación.",
+   "Si el flujo no aumenta lo suficiente durante un esfuerzo, pueden aparecer falta de aire, dolor en el pecho o desmayo.",
+   "La ecografía Doppler permite medir la velocidad del chorro y estimar la diferencia de presión."
+  ],
+  "fuentes": [
+   [
+    "AHA · Estenosis aórtica",
+    "https://www.heart.org/en/health-topics/heart-valve-problems-and-disease/heart-valve-problems-and-causes/problem-aortic-valve-stenosis"
+   ],
+   [
+    "BSE · Guía de ecocardiografía Doppler",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC8115410/"
+   ]
+  ],
+  "seccion": "patologias",
+  "caso": "estenosis"
+ },
+ {
+  "id": "c_congestion",
+  "titulo": "Congestión pulmonar",
+  "subtitulo": "Cuando falla la bomba izquierda, sufre el pulmón",
+  "tipo": "modelo",
+  "frases": [
+   "¿Qué le ocurre al pulmón cuando al ventrículo izquierdo le cuesta expulsar sangre?",
+   "Si sube la presión de llenado, esa presión puede transmitirse a la aurícula izquierda y a las venas pulmonares.",
+   "En los capilares del pulmón aumenta la salida de líquido hacia el tejido.",
+   "Cuando el drenaje no alcanza a retirarlo, se acumula líquido alrededor de los alvéolos y puede llegar hasta su interior.",
+   "Esto dificulta la respiración y puede reducir la oxigenación de la sangre.",
+   "Si además el gasto cardíaco cae mucho, el riñón y el cerebro pueden recibir menos sangre de la que necesitan.",
+   "El mecanismo aquí empieza en el corazón, aunque la persona note antes que le falta el aire."
+  ],
+  "fuentes": [
+   [
+    "Edema pulmonar de origen cardíaco",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC4954483/"
+   ],
+   [
+    "NHLBI · Insuficiencia cardíaca",
+    "https://www.nhlbi.nih.gov/health/heart-failure/symptoms"
+   ],
+   [
+    "NHLBI · Choque cardiogénico",
+    "https://www.nhlbi.nih.gov/health/cardiogenic-shock"
+   ]
+  ],
+  "seccion": "patologias",
+  "caso": "bomba"
+ },
+ {
+  "id": "c_bloqueo",
+  "titulo": "Bloqueo dos a uno",
+  "subtitulo": "Una señal auricular puede quedarse sin respuesta",
+  "tipo": "recreación",
+  "frases": [
+   "Recordá la señal que pasa desde las aurículas hasta los ventrículos.",
+   "En la primera parte de esta recreación, cada activación auricular va seguida de una activación ventricular.",
+   "Ahora observá dos impulsos consecutivos.",
+   "El primero llega al ventrículo y el segundo se interrumpe en el camino.",
+   "En este ejemplo, las aurículas se activan ochenta veces por minuto y los ventrículos solo cuarenta.",
+   "Una frecuencia ventricular tan baja puede disminuir el flujo al cerebro y causar mareo o desmayo.",
+   "El electrocardiograma permite reconocer esa relación de dos a uno, aunque por sí sola no localiza el punto del bloqueo."
+  ],
+  "fuentes": [
+   [
+    "NHLBI · Trastornos de conducción",
+    "https://www.nhlbi.nih.gov/health/conduction-disorders"
+   ],
+   [
+    "Bloqueo auriculoventricular de segundo grado",
+    "https://pubmed.ncbi.nlm.nih.gov/23224264/"
+   ],
+   [
+    "NCBI · Ondas del electrocardiograma",
+    "https://www.ncbi.nlm.nih.gov/books/NBK594493/table/ch7basicecg.T.a_components_and_intervals/"
+   ]
+  ],
+  "seccion": "patologias"
+ },
+ {
+  "id": "c_embolia",
+  "titulo": "Embolia pulmonar",
+  "subtitulo": "De una vena profunda a la arteria pulmonar",
+  "tipo": "recreación",
+  "frases": [
+   "Esta vez el coágulo se origina en una vena profunda de la pierna.",
+   "Si se desprende un fragmento, la corriente puede llevarlo por la vena cava hasta la aurícula derecha.",
+   "Atraviesa el ventrículo derecho y acaba atrapado en una rama de la arteria pulmonar.",
+   "Los alvéolos de esa región pueden seguir recibiendo aire, pero llega menos sangre para recoger el oxígeno.",
+   "Una obstrucción extensa también aumenta el trabajo del ventrículo derecho y puede reducir el llenado del izquierdo.",
+   "La gammagrafía de ventilación y perfusión permite comparar dónde llega aire y dónde llega sangre.",
+   "Una diferencia entre los dos mapas orienta la evaluación y debe interpretarse junto con el resto de los hallazgos."
+  ],
+  "fuentes": [
+   [
+    "NHLBI · Embolia pulmonar",
+    "https://www.nhlbi.nih.gov/health/pulmonary-embolism"
+   ],
+   [
+    "Fisiopatología de la embolia pulmonar",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC9507564/"
+   ],
+   [
+    "EANM · Imagen de ventilación y perfusión",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC6813289/"
+   ]
+  ],
+  "seccion": "patologias"
+ },
+ {
+  "id": "c_tc",
+  "titulo": "Corazón por tomografía",
+  "subtitulo": "Una geometría media reconstruida con diecinueve casos",
+  "tipo": "modelo",
+  "frases": [
+   "Esta forma procede de tomografías cardíacas humanas.",
+   "El equipo de Rodero distinguió en los cortes la sangre, las paredes y los grandes vasos, y revisó los límites de cada región.",
+   "A ese proceso de asignar una etiqueta a cada parte de la imagen se le llama segmentación.",
+   "Después, los investigadores convirtieron las regiones en mallas y alinearon diecinueve corazones para estudiar la forma media.",
+   "Aquí separamos las cavidades y la pared para reconocerlas y luego las devolvemos a su posición.",
+   "La forma representa un momento de la diástole y se ha simplificado para mostrarla en tiempo real.",
+   "Algunas paredes se construyeron con un espesor supuesto, y las superficies de las válvulas representan límites aproximados.",
+   "Para saber cómo cambia el volumen de una cavidad al latir, harían falta imágenes de distintas fases del ciclo."
+  ],
+  "fuentes": [
+   [
+    "Rodero y col. · PLOS Comput Biol, 2021",
+    "https://doi.org/10.1371/journal.pcbi.1008851"
+   ],
+   [
+    "Rodero y col. · Malla media reducida, CC BY 4.0",
+    "https://doi.org/10.5281/zenodo.4593739"
+   ],
+   [
+    "Creative Commons Atribución 4.0",
+    "https://creativecommons.org/licenses/by/4.0/"
+   ]
+  ],
+  "seccion": "analisis"
+ },
+ {
+  "id": "c_resonancia",
+  "titulo": "Resonancia de flujo",
+  "subtitulo": "Qué se puede deducir del movimiento de la sangre",
+  "tipo": "recreación",
+  "frases": [
+   "Una medición de resonancia magnética permite estimar la velocidad de la sangre en tres direcciones y en distintas fases del latido.",
+   "El equipo de Gaeta estudió así la aurícula izquierda de tres voluntarios.",
+   "En cada entrada pulmonar, el equipo colocó partículas virtuales que representaban volúmenes iguales de sangre.",
+   "Al seguir el campo de velocidades, algunas partículas pasaban al ventrículo en el mismo latido.",
+   "Otras permanecían en la aurícula durante un ciclo, mezclándose con la sangre que ya estaba allí.",
+   "En esos voluntarios, el flujo directo representó entre el cuarenta y cuatro y el cincuenta y siete por ciento del volumen por latido.",
+   "Recreamos los dos recorridos para compararlos, sin atribuir a un glóbulo individual una trayectoria que el equipo no midió."
+  ],
+  "fuentes": [
+   [
+    "Gaeta y col. · Flujo auricular por RM, 2018",
+    "https://pubmed.ncbi.nlm.nih.gov/29217489/"
+   ],
+   [
+    "NHLBI · Recorrido de la sangre",
+    "https://www.nhlbi.nih.gov/health/heart/blood-flow"
+   ]
+  ],
+  "seccion": "analisis"
+ },
+ {
+  "id": "c_eco",
+  "titulo": "Doppler cardíaco",
+  "subtitulo": "Velocidad y presión a través de la válvula aórtica",
+  "tipo": "experimento",
+  "frases": [
+   "En una ecografía, el transductor emite ultrasonidos y recibe ecos.",
+   "Cuando los glóbulos rojos se mueven, cambia la frecuencia de los ecos que devuelven.",
+   "El efecto Doppler permite estimar la componente de la velocidad en la dirección del haz.",
+   "Si inclinamos el haz, la velocidad que vemos disminuye, aunque la sangre siga igual.",
+   "Por eso se buscan varias ventanas hasta alinear bien el haz con el chorro.",
+   "En un ejemplo simplificado, si la velocidad de entrada es pequeña, multiplicamos por cuatro el cuadrado de la velocidad máxima en metros por segundo.",
+   "Con tres metros por segundo, la diferencia máxima instantánea estimada es de treinta y seis milímetros de mercurio.",
+   "Esta estimación se interpreta junto a la diferencia media, el área de apertura y otros datos del corazón."
+  ],
+  "fuentes": [
+   [
+    "BSE · Guía de ecocardiografía Doppler",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC8115410/"
+   ],
+   [
+    "AHA · Estenosis aórtica",
+    "https://www.heart.org/en/health-topics/heart-valve-problems-and-disease/heart-valve-problems-and-causes/problem-aortic-valve-stenosis"
+   ]
+  ],
+  "seccion": "analisis"
+ },
+ {
+  "id": "c_pet",
+  "titulo": "Perfusión del miocardio",
+  "subtitulo": "Dos trazadores para distinguir flujo de extracción",
+  "tipo": "experimento",
+  "frases": [
+   "¿Cómo se mide cuánta sangre llega a cada capa del músculo cardíaco?",
+   "En un estudio con veintisiete personas sanas se usó agua marcada con oxígeno quince y tomografía por emisión de positrones.",
+   "El equipo registró cómo cambiaba la señal del trazador en el tiempo y estimó el flujo de sangre por gramo de tejido.",
+   "En reposo, la capa interna recibió en promedio uno coma cuarenta y seis mililitros por minuto y por gramo.",
+   "En la capa externa la media fue de uno coma catorce.",
+   "Las barras representan esas medias publicadas y permiten compararlas con la respuesta a la dilatación de los vasos.",
+   "Para estimar qué fracción del oxígeno se extrae, otro equipo combinó información de flujo con mediciones de oxígeno molecular marcado.",
+   "Conocer el riego y conocer la extracción responden a preguntas distintas."
+  ],
+  "fuentes": [
+   [
+    "Vermeltfoort y col. · Perfusión por capas, 2011",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC3143328/"
+   ],
+   [
+    "Lubberink y col. · Extracción miocárdica, 2011",
+    "https://pubmed.ncbi.nlm.nih.gov/21149492/"
+   ]
+  ],
+  "seccion": "analisis"
+ },
+ {
+  "id": "c_electro",
+  "titulo": "Un registro real",
+  "subtitulo": "Derivación II de un electrocardiograma humano",
+  "tipo": "experimento",
+  "frases": [
+   "Esta curva procede de un electrocardiograma humano disponible en la base pública de datos de PhysioNet.",
+   "La segunda derivación registra la diferencia de potencial entre electrodos de dos extremidades.",
+   "La pequeña onda pe corresponde a la activación de las aurículas.",
+   "El grupo de ondas llamado cu, erre, ese, refleja la activación de los ventrículos.",
+   "La onda te corresponde a la recuperación eléctrica de los ventrículos.",
+   "Entre las dos cimas señaladas hay noventa y tres centésimas de segundo en esta versión de la señal, muestreada cien veces por segundo.",
+   "El trazado muestra la actividad eléctrica, mientras que para ver cuánto se mueve la pared recurrimos, por ejemplo, a la ecografía."
+  ],
+  "fuentes": [
+   [
+    "Wagner y col. · PTB-XL 1.0.3, PhysioNet, CC BY 4.0",
+    "https://doi.org/10.13026/kfzx-aw45"
+   ],
+   [
+    "Creative Commons Atribución 4.0",
+    "https://creativecommons.org/licenses/by/4.0/"
+   ],
+   [
+    "NCBI · Ondas del electrocardiograma",
+    "https://www.ncbi.nlm.nih.gov/books/NBK594493/table/ch7basicecg.T.a_components_and_intervals/"
+   ]
+  ],
+  "seccion": "analisis"
+ },
+ {
+  "id": "c_cuerda",
+  "titulo": "El hilo de Einthoven",
+  "subtitulo": "Cómo se hizo visible una señal eléctrica",
+  "tipo": "recreación",
+  "frases": [
+   "A comienzos del siglo veinte, Willem Einthoven trabajó con un instrumento llamado galvanómetro de cuerda.",
+   "Un hilo muy fino de cuarzo recubierto de plata quedaba suspendido entre los polos de dos electroimanes.",
+   "Al pasar corriente, el hilo se desviaba en el campo magnético.",
+   "Una proyección óptica ampliaba la sombra del hilo y permitía registrar su desplazamiento con el paso del tiempo.",
+   "Al comparar varios latidos, se podían reconocer cambios de ritmo y de forma en el trazado.",
+   "Para recrear el movimiento del hilo usamos una señal humana moderna, que también podés examinar en análisis instrumental.",
+   "Quedaba otra pregunta, cómo averiguar en qué lugar del corazón comenzaba cada parte de la señal."
+  ],
+  "fuentes": [
+   [
+    "Einthoven · Conferencia Nobel",
+    "https://www.nobelprize.org/uploads/2018/06/einthoven-lecture.pdf"
+   ],
+   [
+    "El galvanómetro de cuerda de Einthoven",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC2435435/"
+   ],
+   [
+    "Wagner y col. · PTB-XL 1.0.3, PhysioNet, CC BY 4.0",
+    "https://doi.org/10.13026/kfzx-aw45"
+   ]
+  ],
+  "seccion": "historia"
+ },
+ {
+  "id": "c_durrer",
+  "titulo": "Mapa de activación",
+  "subtitulo": "El tiempo de llegada de la señal dentro de la pared",
+  "tipo": "recreación",
+  "frases": [
+   "En mil novecientos setenta, Durrer y su equipo publicaron un mapa de activación obtenido en siete corazones humanos aislados.",
+   "Mediante electrodos en distintos puntos de la pared compararon cuándo llegaba la activación a cada lugar.",
+   "En esta recreación, los puntos que se encienden al mismo tiempo pertenecen a la misma fase de activación.",
+   "Durante los primeros cinco milisegundos de actividad ventricular izquierda, ya se activaban tres regiones separadas de la superficie interna.",
+   "Esto ayuda a entender cómo una red de conducción rápida coordina una pared de gran tamaño.",
+   "Los electrodos daban información local que un único registro de superficie no podía proporcionar.",
+   "El modelo ilustra la secuencia publicada y sus tiempos iniciales, sin reproducir la geometría de un donante concreto."
+  ],
+  "fuentes": [
+   [
+    "Durrer y col. · Circulation, 1970",
+    "https://doi.org/10.1161/01.CIR.41.6.899"
+   ],
+   [
+    "NHLBI · Conducción y latido",
+    "https://www.nhlbi.nih.gov/health/heart/heart-beats"
+   ]
+  ],
+  "seccion": "historia"
+ }
+]

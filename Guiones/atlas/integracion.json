@@ -1,0 +1,95 @@
+[
+ {
+  "id": "c_conjunto",
+  "titulo": "Los órganos se comunican",
+  "subtitulo": "Capas de una misma tomografía y señales del modelo",
+  "tipo": "simulación integrada",
+  "seccion": "normal",
+  "frases": [
+   "Volvamos a tomar aire. Hasta ahora seguimos al oxígeno por partes. Miremos qué cambia cuando unimos la respiración, la circulación, la actividad muscular y el trabajo del riñón.",
+   "Las superficies pertenecen a una sola tomografía. Conservamos su posición relativa. Sobre esa geometría, el movimiento y los puntos luminosos representan los intercambios que calcula el modelo.",
+   "Encendemos la capa cardíaca. La sangre que vuelve por las venas pulmonares pasa por el lado izquierdo del corazón. El ventrículo la impulsa hacia la aorta.",
+   "En una rama del circuito aparece el riñón. Recibe un flujo de sangre que permite filtrar plasma. Sus túbulos consumen oxígeno al recuperar sustancias que el cuerpo conserva.",
+   "Más abajo aparecen dos músculos profundos, los iliopsoas. Nos sirven para señalar el destino muscular. Las cantidades que ves corresponden al conjunto del músculo esquelético representado en el modelo.",
+   "Ahora aumenta la demanda muscular. Observá qué pasa con el gasto del corazón y la cantidad de oxígeno que se entrega a los tejidos por minuto.",
+   "Las células toman una parte del oxígeno disponible. El resto regresa por las venas. Al medir la diferencia entre lo que entra y lo que sale podemos relacionar el consumo con el caudal de sangre.",
+   "Al mismo tiempo, el metabolismo produce dióxido de carbono. La ventilación y la circulación participan en retirarlo. Los valores que acabamos de calcular influyen en el instante siguiente.",
+   "Volvemos al reposo. Fijate en dos cifras que a veces se confunden. La saturación expresa qué fracción de los sitios de la hemoglobina lleva oxígeno. La entrega indica cuánto oxígeno llega por minuto."
+  ],
+  "fuentes": [
+   [
+    "BMJ · Principios del transporte de oxígeno",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC1114207/"
+   ],
+   [
+    "NCBI · Saturación, contenido y entrega de oxígeno",
+    "https://www.ncbi.nlm.nih.gov/books/NBK525974/"
+   ],
+   [
+    "Flujo renal y oxigenación · Pflügers Archiv",
+    "https://link.springer.com/article/10.1007/s00424-022-02690-y"
+   ],
+   [
+    "NCBI · Filtración y autorregulación renal",
+    "https://www.ncbi.nlm.nih.gov/books/NBK500032/"
+   ],
+   [
+    "Wasserthal y cols. · TotalSegmentator v2.0.1 · CC BY 4.0",
+    "https://zenodo.org/records/10047292"
+   ]
+  ]
+ },
+ {
+  "id": "c_reserva",
+  "titulo": "Cuando baja la entrega",
+  "subtitulo": "Dos causas, un mismo efecto y una diferencia medible",
+  "tipo": "comparación simulada",
+  "seccion": "patologias",
+  "frases": [
+   "Imaginá que solo conociéramos la saturación de la sangre arterial. ¿Alcanzaría para saber cuánto oxígeno recibe cada órgano? Vamos a cambiar una condición por vez.",
+   "Al principio, el corazón expulsa cierto volumen por minuto y cada decilitro de sangre transporta una cantidad de oxígeno. El producto de ambos, ajustando las unidades, nos da la entrega total.",
+   "En la primera comparación reducimos la concentración de hemoglobina. Es una forma sencilla de representar una anemia. Ahora hay menos sitios disponibles para transportar oxígeno.",
+   "La proporción de sitios ocupados puede seguir siendo alta. En cambio, el contenido por decilitro disminuye. Si el flujo no lo compensa, llega menos oxígeno a los tejidos.",
+   "Restablecemos la concentración inicial y dejamos que se estabilice el circuito. En el cuerpo, las respuestas a la anemia dependen de la causa y de la velocidad con la que aparece.",
+   "En la segunda comparación disminuimos la capacidad de bombeo. La sangre puede transportar casi la misma cantidad de oxígeno por decilitro, pero circulan menos decilitros por minuto.",
+   "Mirá ahora el riñón. Puede amortiguar ciertos cambios de presión. Si la perfusión cae lo suficiente, el filtrado también disminuye. Las cifras de esta escena pertenecen al modelo.",
+   "Para distinguir las causas se necesita más de una observación. La hemoglobina se determina en una muestra de sangre. La ecografía permite estudiar el movimiento del corazón y estimar el flujo.",
+   "Quitamos la alteración del modelo para comparar con el punto de partida. En una persona, recuperar una función puede tomar tiempo y requiere entender el problema que la modificó.",
+   "El viaje empezó con aire en el pulmón. Terminó en una célula que necesitaba energía. Entre los dos, cada órgano cambia las condiciones en que los demás pueden trabajar."
+  ],
+  "fuentes": [
+   [
+    "BMJ · Principios del transporte de oxígeno",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC1114207/"
+   ],
+   [
+    "NCBI · Saturación, contenido y entrega de oxígeno",
+    "https://www.ncbi.nlm.nih.gov/books/NBK525974/"
+   ],
+   [
+    "Flujo renal y oxigenación · Pflügers Archiv",
+    "https://link.springer.com/article/10.1007/s00424-022-02690-y"
+   ],
+   [
+    "NCBI · Filtración y autorregulación renal",
+    "https://www.ncbi.nlm.nih.gov/books/NBK500032/"
+   ],
+   [
+    "Wasserthal y cols. · TotalSegmentator v2.0.1 · CC BY 4.0",
+    "https://zenodo.org/records/10047292"
+   ],
+   [
+    "Hemodinámica y oxigenación renal · CJASN",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC8791344/"
+   ],
+   [
+    "Doppler y evaluación del volumen sistólico",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC5696447/"
+   ],
+   [
+    "NHLBI · Diagnóstico de anemia",
+    "https://www.nhlbi.nih.gov/health/anemia/diagnosis"
+   ]
+  ]
+ }
+]

@@ -1,0 +1,30 @@
+﻿ID A,ID B,Rótulo original A,Rótulo original B,Diferencia máxima entre extremos de cajas (mm),Mediana A hacia B (mm),Mediana B hacia A (mm),P95 A hacia B (mm),P95 B hacia A (mm)
+134,379,Left coccygeus,Left coccygeus,0.3508,0.804,0.801,3.066,3.024
+136,380,Músculo esfínter externo del ano,Músculo esfínter externo del ano,0.6335,1.146,1.135,2.719,3.116
+141,381,Left iliococcygeus,Left iliococcygeus,0.2181,0.865,0.971,3.013,3.116
+148,382,Left pubococcygeus,Left pubococcygeus,0.2339,0.964,1.029,2.664,2.794
+149,383,Left puborectalis,Left puborectalis,0.221,0.723,0.768,3.014,3.243
+135,385,anal part of perineum,Músculo esfínter externo del ano,0.0,0.0,0.0,0.0,0.0
+163,389,Tendinous arch of levator ani,Tendinous arch of levator ani,0.0957,0.982,0.983,3.451,2.899
+162,390,tendinous arch of levator ani,Tendinous arch of levator ani,0.2702,0.53,0.53,3.0,2.716
+414,423,Left oblique arytenoid,Right oblique arytenoid,0.3314,2.747,2.778,4.824,4.878
+460,463,Cámara anterior del globo ocular izquierdo,Córnea izquierda,0.8369,0.336,0.721,1.788,1.061
+877,900,Arteria mesentérica superior,Arteria mesentérica superior,0.286,0.343,0.147,4.65,3.381
+873,1264,Arteria celíaca,Tronco celíaco,0.1683,0.0,0.0,3.46,2.258
+901,1264,Arteria celíaca,Tronco celíaco,0.1683,0.0,0.0,3.46,2.258
+903,1271,Rama ileal de la rama inferior de la arteria ileocólica,Arteria ileal,0.6018,0.602,0.602,2.21,1.623
+902,1309,Arteria cólica marginal,Arteria marginal del colon,0.1584,0.0,0.0,1.259,0.926
+877,1354,Arteria mesentérica superior,Tronco de la arteria mesentérica superior,0.3925,1.673,1.759,3.531,3.415
+900,1354,Arteria mesentérica superior,Tronco de la arteria mesentérica superior,0.3514,1.398,1.736,3.803,4.398
+1494,1546,Hepatovenous segment VII,Hepatovenous segment VI,0.3117,1.548,2.37,6.563,7.666
+1357,1547,Hepatovenous segment IX,Hepatovenous segment VIII,0.3174,1.31,1.897,3.902,5.961
+1356,1643,Vena porta hepática,Pre-hepatic portal vein,0.0223,0.022,0.022,1.142,1.368
+1410,1737,Vena epigástrica superficial derecha,Vena epigástrica superior derecha,0.1336,0.524,1.004,1.905,3.098
+469,1770,Left vitreous body,Parte óptica de la retina izquierda,0.9616,0.44,0.799,4.311,1.271
+478,1788,Right vitreous body,Parte óptica de la retina derecha,0.9461,0.461,0.784,4.536,1.269
+468,1905,Suspensory ligament of left lens,Left corona ciliaris,0.3987,0.326,0.426,2.792,0.763
+472,1913,Córnea derecha,Cámara anterior del globo ocular derecho,0.8385,0.714,0.342,1.059,1.728
+477,1914,Suspensory ligament of right lens,Right corona ciliaris,0.4247,0.341,0.434,2.802,0.786
+1930,2122,Páncreas,Parenchyma of pancreas,0.1995,0.025,0.003,2.333,1.45
+1244,2147,Arteria hepática segmentaria superior lateral,Afluente superior lateral del árbol biliar hepático izquierdo,0.919,0.759,1.166,1.692,2.714
+1929,2148,Afluente de lóbulo caudado del árbol biliar hepático izquierdo,Conducto del lóbulo caudado del hígado izquierdo,0.0172,0.0,0.0,0.025,0.025

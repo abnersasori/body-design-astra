@@ -1,0 +1,174 @@
+{
+ "version": 1,
+ "unidad": "Å",
+ "cadenas": [
+  {
+   "pdb": "6JXH",
+   "cadena": "A",
+   "sha256": "cd40a86c1d7f7d451108970c701fa81843da855c02d59cec89fc64b4751c4d88",
+   "CA": 987,
+   "huecos": 0,
+   "referencia": "https://www.rcsb.org/structure/6JXH"
+  },
+  {
+   "pdb": "6JXH",
+   "cadena": "B",
+   "sha256": "cd40a86c1d7f7d451108970c701fa81843da855c02d59cec89fc64b4751c4d88",
+   "CA": 262,
+   "huecos": 0,
+   "referencia": "https://www.rcsb.org/structure/6JXH"
+  },
+  {
+   "pdb": "1PSN",
+   "cadena": "A",
+   "sha256": "a541cef737685a91444c1a2ca37f3a1644f283135c8bfb38adac7af3c575da5a",
+   "CA": 326,
+   "huecos": 0,
+   "referencia": "https://www.rcsb.org/structure/1PSN"
+  }
+ ],
+ "enlaces": [
+  {
+   "id": "6JXH A K1112 K",
+   "xyz": [
+    34.56,
+    -38.828,
+    -58.378
+   ]
+  },
+  {
+   "id": "6JXH A CYS813 CA",
+   "xyz": [
+    34.996,
+    -35.356,
+    -66.398
+   ]
+  },
+  {
+   "id": "6JXH A CYS813 CB",
+   "xyz": [
+    36.486,
+    -35.082,
+    -66.558
+   ]
+  },
+  {
+   "id": "6JXH A CYS813 SG",
+   "xyz": [
+    37.49,
+    -36.568,
+    -66.507
+   ]
+  },
+  {
+   "id": "6JXH A CYS892 CA",
+   "xyz": [
+    28.551,
+    -48.518,
+    -80.476
+   ]
+  },
+  {
+   "id": "6JXH A CYS892 CB",
+   "xyz": [
+    27.816,
+    -48.182,
+    -79.183
+   ]
+  },
+  {
+   "id": "6JXH A CYS892 SG",
+   "xyz": [
+    26.231,
+    -47.322,
+    -79.433
+   ]
+  },
+  {
+   "id": "1PSN A ASP32 CA",
+   "xyz": [
+    14.28,
+    21.94,
+    11.37
+   ]
+  },
+  {
+   "id": "1PSN A ASP32 CB",
+   "xyz": [
+    13.92,
+    20.48,
+    11.06
+   ]
+  },
+  {
+   "id": "1PSN A ASP32 CG",
+   "xyz": [
+    12.47,
+    20.09,
+    11.39
+   ]
+  },
+  {
+   "id": "1PSN A ASP32 OD1",
+   "xyz": [
+    11.66,
+    21.02,
+    11.58
+   ]
+  },
+  {
+   "id": "1PSN A ASP32 OD2",
+   "xyz": [
+    12.19,
+    18.87,
+    11.51
+   ]
+  },
+  {
+   "id": "1PSN A ASP215 CA",
+   "xyz": [
+    8.52,
+    25.28,
+    12.79
+   ]
+  },
+  {
+   "id": "1PSN A ASP215 CB",
+   "xyz": [
+    7.49,
+    24.15,
+    12.71
+   ]
+  },
+  {
+   "id": "1PSN A ASP215 CG",
+   "xyz": [
+    8.01,
+    22.8,
+    12.2
+   ]
+  },
+  {
+   "id": "1PSN A ASP215 OD1",
+   "xyz": [
+    9.24,
+    22.75,
+    11.96
+   ]
+  },
+  {
+   "id": "1PSN A ASP215 OD2",
+   "xyz": [
+    7.2,
+    21.85,
+    12.16
+   ]
+  }
+ ],
+ "avisos": [
+  "6JXH tiene cuatro sustituciones en A. Procede de cerdo. No se depositó con omeprazol.",
+  "Las coordenadas no son una serie temporal ni una simulación de dinámica molecular.",
+  "1PSN es pepsina humana nativa. No confundir con el complejo 1PSO."
+ ],
+ "sha256": "ed73b23104cfedc8cc7b3b1cac1b5be8e4b570b343ce2e486b8161737c16883b"
+}

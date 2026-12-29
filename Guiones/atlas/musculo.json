@@ -1,0 +1,762 @@
+[
+ {
+  "id": "m_pierna",
+  "titulo": "Una pierna en marcha",
+  "subtitulo": "De la arteria poplítea al músculo de la pantorrilla",
+  "tipo": "anatomía",
+  "frases": [
+   "Imaginá que te ponés de puntillas. Para elevar el talón, varios músculos de la pantorrilla tienen que tirar del tendón de Aquiles.",
+   "Mirá las dos cabezas del gastrocnemio. Debajo está el sóleo, que también trabaja cuando sostenés el cuerpo de pie.",
+   "Ahora seguí la arteria femoral. Tras pasar hacia la parte posterior de la rodilla, recibe el nombre de arteria poplítea.",
+   "De ella nacen ramas que irrigan el gastrocnemio. Las arterias de la pierna también envían ramas al sóleo.",
+   "Las ramas finas se dividen en arteriolas y después en capilares. Ahí ocurre el intercambio con las fibras musculares.",
+   "Al caminar más rápido, muchas fibras gastan más energía por segundo. Las arteriolas de los músculos activos pueden dilatarse y recibir más sangre.",
+   "Una parte del oxígeno sigue en la sangre que sale por las venas. Comparemos lo que entró con lo que salió."
+  ],
+  "fuentes": [
+   [
+    "NCBI · Arteria poplítea",
+    "https://www.ncbi.nlm.nih.gov/books/NBK537125/"
+   ],
+   [
+    "NCBI · Gastrocnemio, función e irrigación",
+    "https://www.ncbi.nlm.nih.gov/books/NBK532946/"
+   ],
+   [
+    "NCBI · Flujo durante el ejercicio",
+    "https://www.ncbi.nlm.nih.gov/books/NBK57139/"
+   ]
+  ]
+ },
+ {
+  "id": "m_balance",
+  "titulo": "Contar el oxígeno",
+  "subtitulo": "Principio de Fick aplicado a una región muscular",
+  "tipo": "modelo",
+  "frases": [
+   "En la pantalla, la sangre entra por la izquierda. Los puntos claros representan parte del oxígeno que abandona la sangre.",
+   "Para medir el consumo de una región estable necesitamos dos datos. Primero, cuánto volumen de sangre la atraviesa por minuto.",
+   "Después, cuánto oxígeno lleva cada volumen de sangre a la entrada y a la salida. Hay que comparar vasos que correspondan al mismo territorio.",
+   "Hagamos un ejemplo separado del modelo en vivo. Por cada cien mililitros de sangre entran veinte mililitros de oxígeno y salen quince.",
+   "Ese tejido retiró cinco mililitros de oxígeno de cada cien mililitros de sangre.",
+   "Si pasan trescientos mililitros de sangre en un minuto, multiplicamos cinco por tres. Obtenemos quince mililitros de oxígeno consumidos en ese minuto.",
+   "Eso expresa el principio de Fick. El flujo multiplica la diferencia entre el contenido arterial y el venoso.",
+   "Volvamos al modelo. La oferta es todo el oxígeno que llega al músculo. La extracción indica qué fracción de ese oxígeno utiliza.",
+   "Dos zonas del mismo músculo pueden tener consumos distintos. Una medida global no resuelve el flujo de cada capilar."
+  ],
+  "fuentes": [
+   [
+    "Fisiología aplicada · Heterogeneidad y principio de Fick",
+    "https://journals.physiology.org/doi/full/10.1152/japplphysiol.00739.2003"
+   ],
+   [
+    "Flujo femoral y consumo durante la recuperación",
+    "https://pubmed.ncbi.nlm.nih.gov/18515470/"
+   ]
+  ]
+ },
+ {
+  "id": "m_paso",
+  "titulo": "La última micra",
+  "subtitulo": "Del sóleo al capilar y a los transportadores de la fibra",
+  "tipo": "modelo",
+  "frases": [
+   "Mirá el cuerpo desde atrás. La marca señala la pantorrilla izquierda, entre la rodilla y el talón.",
+   "Las dos cabezas del gastrocnemio cubren parte del sóleo. Los dos músculos tiran del talón a través del tendón de Aquiles.",
+   "Detrás de la rodilla pasa la arteria poplítea. Una de las vías que llevan sangre al sóleo continúa por la arteria tibial posterior.",
+   "Ahora seguí el camino de vuelta. Parte de la sangre del sóleo entra en las venas tibiales posteriores y sube hacia la vena poplítea.",
+   "Vamos a entrar en la zona marcada del sóleo. A partir de aquí, ampliamos un modelo ilustrativo de su estructura interna.",
+   "Cada uno de estos haces se llama fascículo. Contiene muchas fibras musculares, y cada fibra es una célula alargada.",
+   "Una arteriola reparte la sangre entre los capilares que recorren las fibras. Al otro extremo, las vénulas recogen la sangre que sigue de vuelta al corazón.",
+   "Sigamos un capilar junto a una fibra. La sangre trae oxígeno y nutrientes, como la glucosa. Abrimos una ventana en la pared para ver el intercambio.",
+   "Acerquémonos al borde de un capilar. El glóbulo rojo pasa junto a las células planas que recubren el vaso. Se queda dentro de la circulación.",
+   "Hay oxígeno disuelto en el plasma. Cuando parte de ese oxígeno difunde al tejido, la hemoglobina del glóbulo rojo puede liberar más.",
+   "Las moléculas se mueven al azar en ambas direcciones. El balance favorece el paso hacia donde la presión parcial de oxígeno es menor.",
+   "Sigamos una de ellas. Cruza la pared del capilar, atraviesa el líquido entre las células y pasa por la membrana de una fibra muscular.",
+   "Dentro de una fibra oxidativa puede unirse a la mioglobina, una proteína con un sitio de unión para el oxígeno.",
+   "Esa unión es reversible. La mioglobina ofrece una pequeña reserva y puede ceder oxígeno cuando baja su presión parcial en la fibra.",
+   "Otras moléculas llegan a las mitocondrias sin unirse antes a la mioglobina.",
+   "En la cadena respiratoria, el oxígeno recibe electrones y participa en la formación de agua. Este consumo ayuda a mantener el gradiente de difusión.",
+   "El dibujo amplía las distancias y marca recorridos individuales para distinguir las barreras. En el tejido ocurren muchísimos cruces a la vez.",
+   "En el mismo capilar viaja otro pasajero. La glucosa está disuelta en el plasma. Los símbolos dorados representan moléculas de este azúcar.",
+   "Para llegar a la fibra, la glucosa debe atravesar la pared del capilar y recorrer el líquido que rodea las células. Todavía le falta cruzar la membrana muscular.",
+   "¿Ves esas pequeñas bolsas dentro de la fibra? Son vesículas. En su membrana llevan proteínas transportadoras llamadas glut cuatro.",
+   "Al contraerse el músculo, parte de esas vesículas se une a la membrana. También la insulina puede aumentar el número de transportadores en la superficie, mediante otra vía de señalización.",
+   "La glucosa se une al transportador. Al cambiar de forma, la proteína expone el sitio de unión hacia el interior y puede liberar allí la glucosa. Es una representación del mecanismo.",
+   "La entrada neta depende del gradiente de glucosa libre. El transportador facilita el paso sin gastar directamente una molécula de a te pe por cada cruce.",
+   "En el interior, la hexoquinasa utiliza un a te pe para añadir un fosfato a la glucosa. La molécula modificada ya no puede salir por ese mismo transportador.",
+   "Una parte puede guardarse como glucógeno. Sigamos otra que entra en la glucólisis. En el líquido de la célula, sus seis carbonos se reparten entre dos moléculas de piruvato.",
+   "La glucólisis deja una ganancia neta de dos a te pe por glucosa, y también forma ene a de hache, que transporta electrones.",
+   "Con capacidad oxidativa suficiente, el piruvato puede entrar en la mitocondria. Allí se forma acetil coenzima A y se libera dióxido de carbono. La oxidación continúa en el ciclo de Krebs.",
+   "Los electrones alimentan la cadena respiratoria. La energía de su transferencia permite mover protones a través de la membrana interna. Al final, el oxígeno acepta electrones y se forma agua.",
+   "Los protones pueden volver a través de una proteína que gira, la a te pe sintasa. El giro ayuda a unir fosfato y a de pe para producir nuevo a te pe.",
+   "La fibra utiliza a te pe para repetir el ciclo de los motores de miosina y para bombear calcio de vuelta a sus depósitos. Así puede desarrollar fuerza y después relajarse.",
+   "Ahora mirá el recorrido inverso. El dióxido de carbono producido en el tejido difunde hacia la sangre. Una parte importante se transporta como bicarbonato tras una reacción en los glóbulos rojos.",
+   "Las vénulas recogen la sangre de los capilares. Volvemos a las venas de la pantorrilla. La sangre conserva parte del oxígeno que traía y lleva más dióxido de carbono que al entrar.",
+   "Desde la pierna, la sangre llega por la vena cava inferior al lado derecho del corazón. De allí va a los pulmones, donde el dióxido de carbono puede pasar al aire y salir al espirar."
+  ],
+  "fuentes": [
+   [
+    "Vascularización del sóleo · estudio de 50 extremidades",
+    "https://pubmed.ncbi.nlm.nih.gov/12673820/"
+   ],
+   [
+    "Drenaje venoso del sóleo",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC5579784/"
+   ],
+   [
+    "Organización de las fibras musculares",
+    "https://www.ncbi.nlm.nih.gov/books/NBK537139/"
+   ],
+   [
+    "Alberts y col. · Cómo obtienen energía las células",
+    "https://www.ncbi.nlm.nih.gov/books/NBK26882/"
+   ],
+   [
+    "Transporte del dióxido de carbono",
+    "https://www.ncbi.nlm.nih.gov/books/NBK532988/"
+   ],
+   [
+    "Estructura experimental de GLUT4 humano en nanodisco",
+    "https://www.rcsb.org/structure/7WSM"
+   ],
+   [
+    "Yuan y col. · Criomicroscopía de GLUT4 y ensayo de transporte",
+    "https://doi.org/10.1038/s41467-022-30235-5"
+   ],
+   [
+    "Ejercicio y transporte de glucosa en músculo",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC6835691/"
+   ],
+   [
+    "NCBI Bookshelf · Transportador GLUT4",
+    "https://www.ncbi.nlm.nih.gov/books/NBK537322/"
+   ],
+   [
+    "Kolk y col. · Captación de FDG durante la marcha, 2019",
+    "https://doi.org/10.1371/journal.pone.0215276"
+   ],
+   [
+    "Colburn et al. · Gradiente a través del capilar",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC7677211/"
+   ],
+   [
+    "Richardson et al. · Mioglobina durante el ejercicio",
+    "https://pubmed.ncbi.nlm.nih.gov/7560083/"
+   ],
+   [
+    "NCBI · Mioglobina y unión del oxígeno",
+    "https://pubmed.ncbi.nlm.nih.gov/29262167/"
+   ],
+   [
+    "Alberts et al. · Cadena respiratoria",
+    "https://www.ncbi.nlm.nih.gov/books/NBK26894/"
+   ]
+  ],
+  "via": [
+   0.0,
+   0.82,
+   1.18,
+   1.45,
+   1.74,
+   2.28,
+   3.04,
+   3.66,
+   5.0
+  ]
+ },
+ {
+  "id": "m_cerebro",
+  "titulo": "Energía para la señal",
+  "subtitulo": "La bomba de sodio y potasio de la neurona",
+  "tipo": "modelo",
+  "frases": [
+   "En el cerebro, el oxígeno también alimenta la respiración celular. Cambia la tarea que consume la energía.",
+   "A cada lado de la membrana de esta neurona hay cantidades distintas de sodio y potasio. Esa diferencia permite generar señales eléctricas.",
+   "Durante un impulso entran iones de sodio y después salen iones de potasio a través de canales.",
+   "Para mantener las diferencias de concentración trabaja una proteína de la membrana, la bomba de sodio y potasio.",
+   "Por cada molécula de a te pe que hidroliza, la bomba expulsa tres iones de sodio e introduce dos de potasio.",
+   "Fijate en la secuencia. La proteína cambia de forma, libera sodio al exterior y vuelve con potasio hacia el interior.",
+   "La bomba trabaja de manera continua. Los canales producen los cambios eléctricos rápidos del impulso.",
+   "En condiciones habituales, la respiración mitocondrial repone gran parte del a te pe que sostiene esa actividad.",
+   "Por eso una interrupción del riego puede alterar una orden motora antes de que al propio músculo le falte oxígeno."
+  ],
+  "fuentes": [
+   [
+    "Attwell y Laughlin · Energía de la señal cerebral",
+    "https://doi.org/10.1097/00004647-200110000-00001"
+   ],
+   [
+    "Bomba de sodio y potasio · Transporte y gradientes",
+    "https://www.ncbi.nlm.nih.gov/books/NBK537088/"
+   ],
+   [
+    "NCBI · Potencial de acción de la neurona",
+    "https://www.ncbi.nlm.nih.gov/books/NBK546639/"
+   ]
+  ]
+ },
+ {
+  "id": "m_hepatico",
+  "titulo": "El hígado y el nitrógeno",
+  "subtitulo": "Del espacio porta a la vena central del lobulillo",
+  "tipo": "modelo",
+  "frases": [
+   "Entremos en un lobulillo del hígado. Por sus bordes llegan ramas de la arteria hepática y de la vena porta, que trae sangre desde el aparato digestivo.",
+   "Ambas corrientes se mezclan en unos canales llamados sinusoides y avanzan hacia la vena central.",
+   "Los hepatocitos consumen oxígeno a lo largo del recorrido. Cerca de la entrada hay más oxígeno disponible que cerca de la salida.",
+   "Parte del nitrógeno de los alimentos acaba en forma de amoníaco, que puede dañar al cerebro si se acumula.",
+   "Cerca de la entrada abundan enzimas que participan en el ciclo de la urea. Este ciclo incorpora nitrógeno en una molécula que el riñón puede eliminar.",
+   "La síntesis de una molécula de urea consume tres moléculas de a te pe. La respiración celular ayuda a reponerlas.",
+   "Más cerca de la vena central, otras células capturan parte del amoníaco restante al formar glutamina.",
+   "¿Cómo se localizaron estas funciones? Se marcaron enzimas específicas con anticuerpos en cortes de hígado humano.",
+   "Los colores recrean ese patrón de distribución. La tinción muestra dónde hay enzimas. Para medir cuánto producen hace falta otra prueba."
+  ],
+  "fuentes": [
+   [
+    "Moorman et al. · Enzimas en el hígado humano",
+    "https://pubmed.ncbi.nlm.nih.gov/2563984/"
+   ],
+   [
+    "NCBI · Fisiología del ciclo de la urea",
+    "https://www.ncbi.nlm.nih.gov/books/NBK513323/"
+   ],
+   [
+    "Metabolismo y distribución zonal del hígado",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC6540308/"
+   ]
+  ]
+ },
+ {
+  "id": "m_fibras",
+  "titulo": "Del músculo a la fibra",
+  "subtitulo": "Fascículos, células y miofibrillas en corte",
+  "tipo": "modelo",
+  "frases": [
+   "Volvamos a la pantorrilla. En el músculo que levanta el talón, ¿qué estructura tira realmente del tendón?",
+   "Este corte muestra un conjunto de fascículos. El tejido conectivo que los envuelve transmite parte de la fuerza hacia el tendón.",
+   "Separemos un fascículo. Cada uno de los cilindros que contiene representa una fibra muscular, una célula alargada con muchos núcleos.",
+   "Junto a las fibras corren capilares. La sangre aporta oxígeno y nutrientes. Una neurona motora indica cuándo debe activarse la fibra.",
+   "Dentro de la célula hay haces más finos que se llaman miofibrillas.",
+   "Si seguimos una miofibrilla a lo largo de su eje, se repite el dibujo de unas bandas claras y otras oscuras.",
+   "Entre dos discos llamados zeta se encuentra un sarcómero. Miles de estas unidades en serie pueden sumar pequeños desplazamientos.",
+   "Para entender cómo empiezan a trabajar, sigamos primero la señal que llega desde el nervio."
+  ],
+  "fuentes": [
+   [
+    "NCBI · Estructura y fisiología muscular",
+    "https://www.ncbi.nlm.nih.gov/books/NBK537139/"
+   ],
+   [
+    "NCBI · Contracción del músculo esquelético",
+    "https://www.ncbi.nlm.nih.gov/books/NBK559006/"
+   ]
+  ]
+ },
+ {
+  "id": "m_placa",
+  "titulo": "Del nervio a la fibra",
+  "subtitulo": "Acetilcolina y transmisión en la placa motora",
+  "tipo": "modelo",
+  "frases": [
+   "El extremo de la neurona se acerca mucho a la membrana del músculo, pero queda una pequeña separación entre ambas células.",
+   "Cuando llega un impulso eléctrico a la terminal nerviosa, se abren canales y entra calcio en la neurona.",
+   "El calcio facilita que unas vesículas se fusionen con la membrana y liberen acetilcolina.",
+   "Esa sustancia cruza el espacio entre las células y se une a receptores de la placa motora.",
+   "Los receptores abren canales para iones. En reposo predomina una corriente neta hacia dentro que despolariza la membrana.",
+   "Si se alcanza el umbral, se abren canales de sodio cercanos y nace un impulso en la fibra muscular.",
+   "Una enzima, la acetilcolinesterasa, descompone rápidamente la acetilcolina en la hendidura.",
+   "La señal ya avanza por la membrana del músculo. Ahora necesita llegar hasta el centro de la fibra."
+  ],
+  "fuentes": [
+   [
+    "NCBI · De la placa motora a la contracción",
+    "https://www.ncbi.nlm.nih.gov/books/NBK559006/"
+   ],
+   [
+    "NCBI · Receptores y transmisión neuromuscular",
+    "https://www.ncbi.nlm.nih.gov/books/NBK27923/"
+   ],
+   [
+    "Fatt y Katz · Potenciales espontáneos de placa, 1952",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC1392564/"
+   ]
+  ]
+ },
+ {
+  "id": "m_calcio",
+  "titulo": "La señal de calcio",
+  "subtitulo": "Túbulo T, depósitos y filamentos reguladores",
+  "tipo": "modelo",
+  "frases": [
+   "La membrana forma túneles que entran en la fibra. Se llaman túbulos transversos, o túbulos te.",
+   "El impulso se propaga por la pared del túnel y cambia la forma de unos sensores de voltaje.",
+   "En el músculo esquelético esos sensores están acoplados a canales del retículo sarcoplásmico, el depósito interno de calcio.",
+   "Los canales se abren. Esta vez, el calcio sale de un depósito dentro de la propia fibra.",
+   "El calcio se une a la troponina, una proteína asociada al filamento fino.",
+   "La tropomiosina se desplaza y quedan accesibles sitios de la actina donde pueden unirse las cabezas de miosina.",
+   "Cuando termina la activación, unas bombas gastan a te pe para guardar otra vez el calcio en el retículo.",
+   "El calcio se desprende de la troponina. La tropomiosina vuelve a limitar el contacto y la fibra puede relajarse.",
+   "Repetimos el movimiento más despacio para observar qué cambia entre una fase y la otra."
+  ],
+  "fuentes": [
+   [
+    "NCBI · Acoplamiento de excitación y contracción",
+    "https://www.ncbi.nlm.nih.gov/books/NBK537139/"
+   ],
+   [
+    "NCBI · Regulación por calcio y relajación",
+    "https://www.ncbi.nlm.nih.gov/books/NBK559006/"
+   ],
+   [
+    "Transitorios de calcio en fibras de anfibio · aequorina",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC1282390/"
+   ]
+  ]
+ },
+ {
+  "id": "m_motor",
+  "titulo": "El paso de la miosina",
+  "subtitulo": "Cómo una molécula de ATP permite otro ciclo",
+  "tipo": "modelo",
+  "frases": [
+   "Detengámonos en una sola cabeza de miosina. Empezamos al final de un tirón, cuando la cabeza todavía está unida a la actina.",
+   "Llega una molécula de a te pe y se une a la miosina. La cabeza pierde afinidad por la actina y se suelta.",
+   "La miosina separa el a te pe en a de pe y fosfato. Ambos productos permanecen unidos mientras la cabeza cambia de posición.",
+   "Si el calcio mantiene accesible la actina, la cabeza puede entrar en contacto con otro sitio del filamento fino.",
+   "La unión se refuerza. La liberación de fosfato se acopla a un cambio de ángulo que genera fuerza.",
+   "Si la carga lo permite, el filamento fino se desplaza hacia el centro del sarcómero. Después se libera el a de pe.",
+   "Para desprenderse y reiniciar el ciclo, la miosina necesita otra molécula de a te pe.",
+   "Muchas cabezas actúan en momentos distintos. Así pueden mantener tensión aunque algunas estén sueltas.",
+   "El oxígeno ayuda a reponer el a te pe en las mitocondrias. La cabeza de miosina utiliza directamente el a te pe."
+  ],
+  "fuentes": [
+   [
+    "NCBI · Ciclo de puentes de actina y miosina",
+    "https://www.ncbi.nlm.nih.gov/books/NBK537139/"
+   ],
+   [
+    "Finer, Simmons y Spudich · Una molécula de miosina",
+    "https://pubmed.ncbi.nlm.nih.gov/8139653/"
+   ],
+   [
+    "Doran y cols. · Giro al liberar ADP y reconstrucción de la actomiosina",
+    "https://pubmed.ncbi.nlm.nih.gov/36633586/"
+   ],
+   [
+    "PDB 8EFI · Complejo en rigor con actina y tropomiosina, 3,4 Å",
+    "https://www.rcsb.org/structure/8EFI"
+   ],
+   [
+    "PDB 8EFH · Complejo con ADP y magnesio, 3,3 Å",
+    "https://www.rcsb.org/structure/8EFH"
+   ],
+   [
+    "PDB 8EFD · Palanca y cadena ligera en rigor, 3,8 Å",
+    "https://www.rcsb.org/structure/8EFD"
+   ],
+   [
+    "PDB 8EFE · Palanca y cadena ligera con ADP, 3,8 Å",
+    "https://www.rcsb.org/structure/8EFE"
+   ],
+   [
+    "PDB 37PY · Miosina aislada antes del tirón, 3,2 Å",
+    "https://www.rcsb.org/structure/37PY"
+   ],
+   [
+    "PDB 1FMW · Sitio del ATP en miosina II de Dictyostelium, 2,15 Å",
+    "https://www.rcsb.org/structure/1FMW"
+   ],
+   [
+    "NCBI Gene · MYH7 en el ventrículo y en fibras musculares lentas",
+    "https://www.ncbi.nlm.nih.gov/gene/4625"
+   ],
+   [
+    "El papel de la superficie de actina y su polaridad en la generación de fuerza",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC8698748/"
+   ],
+   [
+    "Cooper · Filamentos y dirección del deslizamiento en el sarcómero",
+    "https://www.ncbi.nlm.nih.gov/books/NBK9961/"
+   ]
+  ]
+ },
+ {
+  "id": "m_bandas",
+  "titulo": "De un paso al talón",
+  "subtitulo": "Deslizamiento de actina y miosina en el sarcómero",
+  "tipo": "modelo",
+  "frases": [
+   "Abramos el campo hasta abarcar un sarcómero completo. Los dos discos de los extremos sirven como puntos de referencia.",
+   "Los filamentos finos de actina se anclan a esos discos y apuntan hacia dentro. Los gruesos de miosina ocupan el centro.",
+   "En cada mitad del sarcómero, las cabezas de miosina tiran de la actina hacia el centro.",
+   "Seguí ahora los extremos de un filamento. Mantiene casi la misma longitud mientras aumenta la zona de superposición.",
+   "Las distancias entre los discos disminuyen. Al sumarse esos acortamientos, el músculo puede mover el tendón y levantar el talón.",
+   "También puede haber tensión sin que el músculo cambie apreciablemente de longitud. Eso pasa al mantener una postura contra una carga.",
+   "Tanto la miosina como las bombas de calcio consumen energía. La fibra dispone de reservas inmediatas y de vías para regenerar el a te pe.",
+   "Nos queda una pregunta. ¿Cómo aprovecha la célula los combustibles y el oxígeno para sostener ese trabajo?"
+  ],
+  "fuentes": [
+   [
+    "Fisiología e historia de los filamentos deslizantes",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC5642817/"
+   ],
+   [
+    "NCBI · Contracción y fuerza muscular",
+    "https://www.ncbi.nlm.nih.gov/books/NBK559006/"
+   ]
+  ]
+ },
+ {
+  "id": "m_bomba",
+  "titulo": "Una bomba insuficiente",
+  "subtitulo": "Corazón, riego muscular y tolerancia al esfuerzo",
+  "tipo": "modelo",
+  "seccion": "patologias",
+  "caso": "bomba",
+  "frases": [
+   "Al subir una escalera, el músculo aumenta su demanda de oxígeno. Ahora el corazón tiene menos capacidad de elevar el volumen de sangre que impulsa por minuto.",
+   "Observá qué pasa entre la entrada y la salida del músculo. Con el mismo contenido arterial de oxígeno, un flujo menor reduce la oferta.",
+   "Al principio las fibras pueden retirar una fracción mayor del oxígeno disponible. Entonces queda menos oxígeno en la sangre venosa.",
+   "Esa compensación tiene un límite. Si la demanda supera el aporte aprovechable, cuesta sostener el mismo esfuerzo.",
+   "En la insuficiencia cardíaca también cambian los vasos y el propio músculo. La congestión pulmonar puede añadir dificultad para respirar.",
+   "La prueba de ejercicio cardiopulmonar relaciona carga, consumo de oxígeno y ventilación. El ecocardiograma ayuda a estudiar la función del corazón.",
+   "Aumentá el esfuerzo del modelo y compará oferta con consumo. Las cifras ilustran una limitación del bombeo, sin reproducir todos los mecanismos de la enfermedad."
+  ],
+  "fuentes": [
+   [
+    "JACC · Esfuerzo e insuficiencia cardíaca",
+    "https://doi.org/10.1016/j.jacc.2019.01.072"
+   ],
+   [
+    "Músculo y pulmón en la insuficiencia cardíaca",
+    "https://pubmed.ncbi.nlm.nih.gov/8049588/"
+   ],
+   [
+    "NHLBI · Evaluación de la insuficiencia cardíaca",
+    "https://www.nhlbi.nih.gov/health/heart-failure/diagnosis"
+   ],
+   [
+    "Prueba de ejercicio cardiopulmonar",
+    "https://pubmed.ncbi.nlm.nih.gov/15921786/"
+   ]
+  ]
+ },
+ {
+  "id": "m_anemia",
+  "titulo": "Anemia y saturación",
+  "subtitulo": "La diferencia entre llenar y tener capacidad",
+  "tipo": "modelo",
+  "seccion": "patologias",
+  "caso": "anemia",
+  "frases": [
+   "En este ejemplo conservamos el intercambio de gases del pulmón y reducimos la concentración de hemoglobina en la sangre.",
+   "Los dos grupos de sitios de unión tienen una proporción parecida de sitios ocupados. Esa proporción se llama saturación.",
+   "En el grupo de abajo queda menos hemoglobina por volumen de sangre. A igual saturación, transporta menos oxígeno en total.",
+   "Por eso una persona con anemia puede tener una lectura habitual en el oxímetro y, aun así, recibir menos oxígeno en el músculo.",
+   "El corazón puede aumentar el gasto y los tejidos pueden extraer una fracción mayor. Durante el esfuerzo, ese margen puede agotarse.",
+   "La persona puede notar fatiga, palpitaciones o falta de aire. Otras causas también producen esos síntomas.",
+   "El hemograma mide la concentración de hemoglobina. El oxímetro estima su saturación. Son dos preguntas diferentes.",
+   "Cada figura representa sitios de unión de forma simbólica. La anemia puede deberse a distintos cambios en el número de células o en la hemoglobina que contienen."
+  ],
+  "fuentes": [
+   [
+    "Saturación y contenido de oxígeno en la anemia",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC5790668/"
+   ],
+   [
+    "Respuesta cardiovascular y extracción de oxígeno",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC8026750/"
+   ],
+   [
+    "NCBI · Hemoglobina, anemia y síntomas",
+    "https://www.ncbi.nlm.nih.gov/books/NBK607436/"
+   ],
+   [
+    "Transporte y oxigenación tisular",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC3261580/"
+   ]
+  ]
+ },
+ {
+  "id": "m_ictus",
+  "titulo": "Isquemia cerebral",
+  "subtitulo": "Del vaso obstruido a la pérdida de función",
+  "tipo": "modelo",
+  "seccion": "patologias",
+  "frases": [
+   "Una arteria cerebral queda obstruida. Según las vías alternativas de circulación, la región que depende de ella recibe menos oxígeno y glucosa.",
+   "Cuando el aporte es insuficiente, baja la producción de a te pe. Las bombas de la membrana ya no sostienen bien las diferencias entre el interior y el exterior.",
+   "La membrana pierde su polarización normal. Se acumulan iones dentro de las células y entra agua. Las células se hinchan.",
+   "La resonancia de difusión puede detectar una disminución del movimiento del agua en la zona afectada. Se compara con el mapa del coeficiente de difusión.",
+   "La imagen registra un cambio en el agua. La explicación sobre el a te pe procede de experimentos celulares y otras mediciones.",
+   "Si la lesión afecta vías motoras, puede perderse fuerza en un lado del cuerpo aunque la sangre todavía llegue al músculo de ese lado.",
+   "Si afecta las redes que coordinan la deglución, parte del alimento puede entrar en la vía respiratoria y aumentar el riesgo de neumonía.",
+   "Una debilidad repentina de un lado o una dificultad súbita para hablar requieren atención de emergencia inmediata."
+  ],
+  "fuentes": [
+   [
+    "Alteraciones iónicas y edema en la isquemia",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC3978072/"
+   ],
+   [
+    "Resonancia de difusión en el ictus",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC5898964/"
+   ],
+   [
+    "Disfagia tras un accidente cerebrovascular",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC4608439/"
+   ],
+   [
+    "CDC · Signos de alarma de un derrame cerebral",
+    "https://www.cdc.gov/stroke/signs-symptoms/"
+   ]
+  ]
+ },
+ {
+  "id": "m_encefalo",
+  "titulo": "Del hígado al cerebro",
+  "subtitulo": "Amoníaco y encefalopatía hepática",
+  "tipo": "modelo",
+  "seccion": "patologias",
+  "frases": [
+   "Seguimos de nuevo la sangre que viene del intestino. En un hígado gravemente enfermo, las células pueden procesar menos amoníaco.",
+   "En algunas personas, parte de la sangre de la vena porta también encuentra caminos que evitan el paso por el tejido hepático.",
+   "La combinación puede aumentar la cantidad de amoníaco que llega al cerebro.",
+   "Unas células de apoyo llamadas astrocitos incorporan amoníaco a la glutamina. Si se acumula glutamina, cambia el equilibrio de agua y puede alterarse la función celular.",
+   "La inflamación y otros mecanismos también intervienen. Su peso depende del tipo y de la evolución de la enfermedad del hígado.",
+   "Puede cambiar la atención, el sueño o el nivel de conciencia. En conjunto, estas alteraciones pueden formar una encefalopatía hepática.",
+   "Una cifra alta de amoníaco por sí sola no establece el diagnóstico ni indica con precisión la gravedad.",
+   "Hay que evaluar el estado mental, la enfermedad hepática y otras posibles causas de confusión."
+  ],
+  "fuentes": [
+   [
+    "Encefalopatía hepática y alteraciones cerebrales",
+    "https://pubmed.ncbi.nlm.nih.gov/22489256/"
+   ],
+   [
+    "Amoníaco en cirrosis · Utilidad y limitaciones",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC9050925/"
+   ],
+   [
+    "Evaluación de la encefalopatía en cirrosis",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC9168742/"
+   ]
+  ]
+ },
+ {
+  "id": "m_miastenia",
+  "titulo": "Miastenia grave",
+  "subtitulo": "Una señal que pierde eficacia en la placa motora",
+  "tipo": "modelo",
+  "seccion": "patologias",
+  "frases": [
+   "El nervio sigue enviando impulsos y los capilares siguen trayendo oxígeno. El problema aparece en la unión entre el nervio y la fibra.",
+   "En una forma frecuente de miastenia grave, el sistema inmunitario produce anticuerpos contra los receptores de acetilcolina.",
+   "Se pierden receptores funcionales y puede dañarse la estructura de la placa motora.",
+   "A la misma cantidad de acetilcolina le cuesta más generar una respuesta suficiente. Algunos estímulos quedan por debajo del umbral.",
+   "Al repetir la actividad, más fibras pueden dejar de responder y se hace evidente la debilidad. Puede afectar los párpados, la masticación o la deglución.",
+   "Si se debilitan mucho el diafragma y otros músculos respiratorios, disminuye la ventilación. Una dificultad respiratoria aguda exige atención de emergencia.",
+   "En la estimulación nerviosa repetitiva se registra la respuesta eléctrica conjunta del músculo. Un descenso característico puede apoyar la sospecha.",
+   "Se compara ese resultado con los síntomas y las pruebas de anticuerpos. Otras formas de miastenia involucran proteínas diferentes."
+  ],
+  "fuentes": [
+   [
+    "NINDS · Crisis miasténica",
+    "https://www.ninds.nih.gov/health-information/disorders/myasthenia-gravis"
+   ],
+   [
+    "NCBI · Receptores y miastenia",
+    "https://www.ncbi.nlm.nih.gov/books/NBK27923/"
+   ],
+   [
+    "Miastenia grave · Pruebas y manifestaciones",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC9491427/"
+   ]
+  ]
+ },
+ {
+  "id": "m_miopatia",
+  "titulo": "Miopatía mitocondrial",
+  "subtitulo": "El músculo recibe oxígeno y aprovecha menos",
+  "tipo": "modelo",
+  "seccion": "patologias",
+  "caso": "miopatia",
+  "frases": [
+   "Comparemos dos limitaciones. Cuando la bomba cardíaca falla, puede llegar poca sangre. En esta miopatía se limita el uso del oxígeno dentro de la fibra.",
+   "Algunos defectos de la cadena respiratoria reducen la capacidad de las mitocondrias para regenerar a te pe mediante la fosforilación oxidativa.",
+   "La sangre puede pasar por el músculo y volver por las venas con más oxígeno del esperado para ese esfuerzo.",
+   "Los indicadores separan lo que llega de lo que se consume. La fracción de demanda cubierta por la vía aeróbica procede del modelo.",
+   "Otras vías aportan energía por un tiempo, pero puede aparecer fatiga temprana.",
+   "En pruebas de ejercicio de pacientes con miopatías mitocondriales se registraron aumentos de la circulación y la ventilación grandes en relación con el consumo de oxígeno.",
+   "Eso ayuda a entender por qué pueden coexistir falta de aire y una extracción muscular baja.",
+   "El patrón orienta una investigación. Para identificar la causa concreta se necesitan una evaluación clínica y estudios específicos."
+  ],
+  "fuentes": [
+   [
+    "Estudios de enfermedades mitocondriales primarias",
+    "https://pubmed.ncbi.nlm.nih.gov/40177789/"
+   ],
+   [
+    "Taivassalo et al. · Ejercicio en 40 pacientes",
+    "https://pubmed.ncbi.nlm.nih.gov/12538407/"
+   ],
+   [
+    "Miopatía mitocondrial y dificultad al esfuerzo",
+    "https://pubmed.ncbi.nlm.nih.gov/21813873/"
+   ]
+  ]
+ },
+ {
+  "id": "m_resonancia",
+  "titulo": "Mioglobina en vivo",
+  "subtitulo": "Espectroscopia de protones durante el ejercicio",
+  "tipo": "experimento",
+  "seccion": "analisis",
+  "frases": [
+   "¿Cómo se supo que la mioglobina de un músculo humano libera oxígeno durante el ejercicio?",
+   "En mil novecientos noventa y cinco, un equipo estudió a seis hombres entrenados mientras ejercitaban el cuádriceps.",
+   "Compararon el ejercicio respirando aire ambiente con el ejercicio respirando una mezcla con doce por ciento de oxígeno.",
+   "Midieron la presión de oxígeno en sangre arterial y venosa. Para estudiar el interior del músculo utilizaron espectroscopia de resonancia magnética de protones.",
+   "La mioglobina que ha soltado oxígeno produce una señal reconocible en el espectro. Esa señal permite estimar la proporción desoxigenada.",
+   "Durante los primeros veinte segundos de ejercicio ya se detectaba desoxigenación parcial.",
+   "El promedio de mioglobina desoxigenada fue del cincuenta y uno por ciento con aire ambiente y del sesenta por ciento con la mezcla de menor oxígeno.",
+   "Las barras muestran promedios de ese grupo, no valores universales. Tampoco representan la saturación de la hemoglobina en la sangre.",
+   "La comparación aporta evidencia de una diferencia de presión entre la sangre y el interior de las fibras que están trabajando."
+  ],
+  "fuentes": [
+   [
+    "Richardson et al. · Ejercicio y mioglobina, 1995",
+    "https://pubmed.ncbi.nlm.nih.gov/7560083/"
+   ],
+   [
+    "JCI · Métodos y resultados del estudio",
+    "https://www.jci.org/articles/view/118237"
+   ],
+   [
+    "Consenso · Espectroscopia muscular de protones",
+    "https://pubmed.ncbi.nlm.nih.gov/32022964/"
+   ]
+  ]
+ },
+ {
+  "id": "m_pet",
+  "titulo": "Riego y consumo cerebral",
+  "subtitulo": "Dos medidas distintas mediante trazadores de oxígeno",
+  "tipo": "experimento",
+  "seccion": "analisis",
+  "frases": [
+   "Una imagen muestra que llega más sangre a una zona activa del cerebro. ¿Eso significa que consume oxígeno en la misma proporción?",
+   "En mil novecientos ochenta y seis, dos investigadores utilizaron tomografía por emisión de positrones y trazadores marcados con oxígeno quince.",
+   "El equipo detecta pares de fotones que se originan cuando un positrón se encuentra con un electrón.",
+   "A partir de muchas detecciones se reconstruye la distribución del trazador. Distintas mediciones permiten estimar por separado flujo y consumo.",
+   "En reposo, las regiones con mayor riego tendían a consumir más oxígeno.",
+   "En nueve participantes compararon el reposo con una estimulación sensorial y observaron qué cambiaba en una región activada.",
+   "El flujo local aumentó en promedio un veintinueve por ciento. El consumo local de oxígeno aumentó un cinco por ciento.",
+   "Compará las dos barras. Cada porcentaje usa el valor de reposo de su propia medida como referencia.",
+   "Para interpretar un mapa de actividad es fundamental preguntar qué midió el instrumento y qué parte se dedujo mediante un modelo."
+  ],
+  "fuentes": [
+   [
+    "Fox y Raichle · Flujo y metabolismo cerebral, 1986",
+    "https://pubmed.ncbi.nlm.nih.gov/3485282/"
+   ],
+   [
+    "Fotones y detección de coincidencias en PET",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC8490278/"
+   ]
+  ]
+ },
+ {
+  "id": "m_pcr",
+  "titulo": "Recuperar la reserva",
+  "subtitulo": "Fósforo 31 en la pantorrilla tras el ejercicio",
+  "tipo": "experimento",
+  "seccion": "analisis",
+  "frases": [
+   "Cuando aumenta el trabajo, la fosfocreatina puede ceder un fosfato al a de pe para regenerar a te pe con rapidez.",
+   "Al terminar el esfuerzo, la energía obtenida sobre todo de la respiración celular ayuda a reponer la fosfocreatina.",
+   "La espectroscopia por resonancia magnética de fósforo treinta y uno permite seguir cómo cambia su señal con el tiempo.",
+   "En un estudio, catorce personas de control y veinte con enfermedad arterial periférica ejercitaron una pantorrilla dentro del equipo de resonancia.",
+   "Al detenerse, los investigadores registraron cómo volvía la señal de fosfocreatina y ajustaron una curva exponencial.",
+   "La constante de tiempo indica cuándo se ha recuperado cerca del sesenta y tres por ciento de la cantidad que faltaba al parar.",
+   "La mediana de esa constante fue de treinta y cuatro coma siete segundos en los controles y de noventa y un segundos en quienes tenían enfermedad arterial periférica.",
+   "Las curvas recrean esas dos medianas desde un mismo punto de partida. No son los registros completos de dos participantes.",
+   "Una recuperación más lenta puede reflejar dificultades del riego o del metabolismo del músculo. También influyen la acidez y el protocolo de ejercicio."
+  ],
+  "fuentes": [
+   [
+    "Isbell et al. · Recuperación de fosfocreatina, 2006",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC2933934/"
+   ],
+   [
+    "Consenso · Espectroscopia muscular de fósforo 31",
+    "https://pubmed.ncbi.nlm.nih.gov/32037688/"
+   ]
+  ]
+ },
+ {
+  "id": "m_huxley",
+  "titulo": "1954 · Bandas que viajan",
+  "subtitulo": "Dos equipos pusieron a prueba cómo se acorta la fibra",
+  "tipo": "recreación",
+  "seccion": "historia",
+  "frases": [
+   "En mil novecientos cincuenta y cuatro se publicaron dos trabajos que cambiaron la explicación del movimiento muscular.",
+   "Había una pregunta concreta. Al acortarse la fibra, ¿se acortaban por igual todas las bandas observables al microscopio?",
+   "Un equipo utilizó microscopía de interferencia para examinar fibras musculares vivas. Esa técnica convierte pequeñas diferencias del paso de la luz en contraste.",
+   "El otro equipo examinó miofibrillas aisladas mediante contraste de fases y relacionó el resultado con la estructura de los filamentos.",
+   "En esta recreación, la banda a corresponde a toda la longitud de los filamentos gruesos. La banda i contiene la región con filamentos finos sin superposición.",
+   "Tomemos como referencia los bordes de la banda a. Los discos zeta se acercan y la banda i se estrecha.",
+   "La anchura de la banda a permanece casi constante dentro del intervalo que estamos observando.",
+   "Ese resultado encaja con filamentos que se deslizan y cambian cuánto se superponen. Un acortamiento uniforme habría estrechado todas las bandas.",
+   "Se observó la distribución de las bandas. El movimiento de una sola cabeza de miosina quedaba fuera del alcance de esa imagen."
+  ],
+  "fuentes": [
+   [
+    "A. F. Huxley y Niedergerke · Interferencia, 1954",
+    "https://pubmed.ncbi.nlm.nih.gov/13165697/"
+   ],
+   [
+    "H. E. Huxley y Hanson · Estriaciones, 1954",
+    "https://www.nature.com/articles/173973a0"
+   ],
+   [
+    "Historia y límites del modelo de deslizamiento",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC5642817/"
+   ],
+   [
+    "Hugh Huxley · Microscopía y estructura muscular",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC4190654/"
+   ]
+  ]
+ },
+ {
+  "id": "m_laser",
+  "titulo": "1994 · Pinzas ópticas",
+  "subtitulo": "Medir el movimiento y la fuerza de una miosina",
+  "tipo": "recreación",
+  "seccion": "historia",
+  "frases": [
+   "Cuarenta años después, los investigadores podían hacer una pregunta a otra escala. ¿Cuánto puede mover una sola molécula de miosina?",
+   "En esta reconstrucción de las pinzas ópticas, dos haces de luz enfocados mantienen dos esferas microscópicas cerca de posiciones conocidas.",
+   "Un filamento de actina se extiende entre las esferas. Debajo, una molécula de miosina está fijada a un soporte.",
+   "Cuando la miosina se une y tira, la actina puede desplazar las esferas. La trampa tiende a llevarlas de vuelta al centro.",
+   "Al calibrar la respuesta de la trampa es posible relacionar pequeños desplazamientos con fuerzas.",
+   "En el trabajo de mil novecientos noventa y cuatro, con poca carga, se observaron desplazamientos de unos once nanómetros en promedio.",
+   "En una medición diferente, manteniendo la longitud prácticamente fija, los pulsos de fuerza promediaron entre tres y cuatro piconewtons.",
+   "Cada cifra corresponde a una condición distinta. El movimiento está muy ampliado para poder seguirlo.",
+   "La medida individual ayuda a explicar de dónde sale la fuerza. En una fibra completa intervienen muchísimas cabezas a la vez y la carga se distribuye entre ellas."
+  ],
+  "fuentes": [
+   [
+    "Finer, Simmons y Spudich · Pinzas ópticas, 1994",
+    "https://pubmed.ncbi.nlm.nih.gov/8139653/"
+   ],
+   [
+    "Del ensayo de tres esferas a la fibra muscular",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC6073448/"
+   ]
+  ]
+ }
+]

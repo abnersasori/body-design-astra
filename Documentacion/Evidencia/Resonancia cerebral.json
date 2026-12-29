@@ -1,0 +1,102 @@
+{
+  "titulo": "Resonancia cerebral y sensibilidad del volumen segmentado",
+  "credito": "Filimonova, E., Leone, A., Carbone, F. et al. Glioblastoma MRI Dataset with Standardized Preprocessing, Expert-Validated Segmentation, and MGMT Profiling. Scientific Data 13, 1213 (2026).",
+  "articulo": "https://doi.org/10.1038/s41597-026-07953-2",
+  "datos": "https://doi.org/10.18112/openneuro.ds007045.v3.0.0",
+  "licencia_datos": "CC0 1.0 Universal, https://creativecommons.org/publicdomain/zero/1.0/",
+  "declaracion": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds007045/main/dataset_description.json",
+  "metodo_origen": "https://github.com/OpenNeuroDatasets/ds007045",
+  "entradas": {
+    "T1ce": {
+      "url": "https://s3.amazonaws.com/openneuro.org/ds007045/derivatives/processing_MNI152_skull-stripped_N4/processing_MNI152_skull-stripped_N4/sub-BA2/sub-BA2_t1ce_MNI152_brain_n4.nii.gz",
+      "sha256": "f47086bbe3664c77167f3eaa5082eb915a66688bd8d8270ca5695867d257cd32"
+    },
+    "FLAIR": {
+      "url": "https://s3.amazonaws.com/openneuro.org/ds007045/derivatives/processing_MNI152_skull-stripped_N4/processing_MNI152_skull-stripped_N4/sub-BA2/sub-BA2_flair_MNI152_brain_n4.nii.gz",
+      "sha256": "6929f6e41424bf8e9765a82b7ec77d8815f59c7c66af1116b9d106a71e7feb05"
+    },
+    "etiquetas": {
+      "url": "https://s3.amazonaws.com/openneuro.org/ds007045/derivatives/segmentation/sub-BA2/sub-BA2_MNI152_tumor-mask.nii.gz",
+      "sha256": "63c2814a167bc9d64813a13da1d2c7279717b23868d8dc37699d8cd228843170"
+    }
+  },
+  "seleccion": "Un único caso anonimizado. Se usan solo dos derivados sin cráneo ni rostro, registrados a MNI152 con corrección N4, y sus etiquetas revisadas. No se incorporan imágenes originales de cabeza, fichas ni datos clínicos personales.",
+  "coordenadas": "Corte axial visto desde los pies. Izquierda de la imagen = derecha anatómica. Parte superior = anterior. La barra del visor representa 20 mm.",
+  "datos_dimensiones": [
+    182,
+    218,
+    182
+  ],
+  "afin_vóxel_a_RAS_mm": [
+    [
+      -1.0,
+      0.0,
+      0.0,
+      90.0
+    ],
+    [
+      0.0,
+      1.0,
+      0.0,
+      -126.0
+    ],
+    [
+      0.0,
+      0.0,
+      1.0,
+      -72.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "índices_z_inclusivos": [
+    9,
+    153
+  ],
+  "índice_z_de_máxima_área": 95,
+  "máxima_área_mm2": 2389,
+  "presentación": "Luminancia de pantalla de 20 a 255 dentro de la región retenida y 0 fuera. Ventanas fijas de [65, 1150] para T1 poscontraste y [230, 1800] para FLAIR. Sus intensidades relativas no son unidades de densidad.",
+  "segmentación": "Unión de las tres etiquetas positivas publicadas. Las partes pueden incluir edema y necrosis. Las fronteras en la imagen se calculan en cada plano con cuatro vecinos. La máscara se cuenta antes de simplificar.",
+  "ensayo": "Una iteración de dilatación binaria 3D, seis vecinos que comparten cara. El color dorado representa los vóxeles añadidos. Es una perturbación ilustrativa del contorno, no otro estudio ni un intervalo de confianza.",
+  "cambio_relativo_pct": 13.0322,
+  "superficies": "Isosuperficie de 0,5 con marching cubes y simplificación de la malla. La envolvente indica qué conservó la extracción, sin individualizar la corteza. Los recuentos de volumen proceden de las máscaras originales y del ensayo digital en MNI152. No equivalen a un volumen clínico nativo.",
+  "mediciones": [
+    {
+      "superficie": "Tejido y líquido conservados",
+      "vertices": 10483,
+      "triangulos": 20962,
+      "sigma_mm": 0.75,
+      "tolerancia_local_mm": 0.62,
+      "ml_voxeles": 1714.109,
+      "ml_malla": 1713.3008,
+      "diferencia_porcentual": -0.0471
+    },
+    {
+      "superficie": "Unión revisada",
+      "vertices": 5488,
+      "triangulos": 10968,
+      "sigma_mm": 0.43,
+      "tolerancia_local_mm": 0.4,
+      "ml_voxeles": 76.549,
+      "ml_malla": 76.435,
+      "diferencia_porcentual": -0.1489
+    },
+    {
+      "superficie": "Ensayo de dilatación",
+      "vertices": 5489,
+      "triangulos": 10970,
+      "sigma_mm": 0.43,
+      "tolerancia_local_mm": 0.4,
+      "ml_voxeles": 86.525,
+      "ml_malla": 86.4303,
+      "diferencia_porcentual": -0.1094
+    }
+  ],
+  "bytes": 18031444,
+  "sha256": "d1355d1b7fab1042ab55cf6852c93d3f09f34b111da818beee8c3c29f167d69a",
+  "alcance": "Demostración educativa de un estudio único. Sin uso diagnóstico."
+}

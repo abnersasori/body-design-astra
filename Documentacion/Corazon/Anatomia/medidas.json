@@ -1,0 +1,138 @@
+{
+  "sha256": "820874539ee63df372f284134ac73c192bafd193b9dfe5a8f2d4fdbedef01b7e",
+  "mallas": 123,
+  "vertices": 53519,
+  "triangulos": 106705,
+  "caras_degeneradas_omitidas": 3,
+  "error_maximo_cm": 0.0008443169134973432,
+  "bocas": [
+    {
+      "seleccion": 0,
+      "vena": 1549,
+      "rama": 1560,
+      "lobulo": 2245,
+      "ciclo": 48,
+      "vertices_cuello": 11,
+      "centro_cm": [
+        4.2963234882801435,
+        -1.2338114842437176,
+        47.44241252201361
+      ],
+      "normal_hacia_pulmon": [
+        0.9242846997859949,
+        -0.043042535861948894,
+        0.3792692102558373
+      ],
+      "radio_equivalente_cm": 0.3021659500390424,
+      "radio_inscrito_cm": 0.1939474444117529,
+      "inicio_marcador_cm": [
+        3.641036412684473,
+        -0.6262791648753644,
+        55.088815488771225
+      ],
+      "fin_marcador_cm": [
+        1.68,
+        -0.51,
+        44.84
+      ],
+      "distancia_pulmon_ostio_cm": 8.422178623437457,
+      "distancia_mostrada_cm": 12.680241006003989
+    },
+    {
+      "seleccion": 1,
+      "vena": 1579,
+      "rama": 1580,
+      "lobulo": 2246,
+      "ciclo": 192,
+      "vertices_cuello": 12,
+      "centro_cm": [
+        4.344978618119866,
+        -2.3893900376903745,
+        44.9644236740415
+      ],
+      "normal_hacia_pulmon": [
+        0.9328092206434535,
+        -0.29995845404647353,
+        -0.19972952643162792
+      ],
+      "radio_equivalente_cm": 0.32381821345207207,
+      "radio_inscrito_cm": 0.20198080274958893,
+      "inicio_marcador_cm": [
+        10.853318106594116,
+        1.2582682102057545,
+        38.60686583518216
+      ],
+      "fin_marcador_cm": [
+        1.68,
+        -0.51,
+        44.84
+      ],
+      "distancia_pulmon_ostio_cm": 10.168818499968966,
+      "distancia_mostrada_cm": 14.324478165316483
+    },
+    {
+      "seleccion": 2,
+      "vena": 1590,
+      "rama": 1601,
+      "lobulo": 2242,
+      "ciclo": 4,
+      "vertices_cuello": 12,
+      "centro_cm": [
+        -2.119838091010196,
+        -0.8305870097846536,
+        46.10250443363414
+      ],
+      "normal_hacia_pulmon": [
+        -0.9545513888317841,
+        0.2960803094963245,
+        0.03417742541316669
+      ],
+      "radio_equivalente_cm": 0.34301277439874395,
+      "radio_inscrito_cm": 0.23825797205551633,
+      "inicio_marcador_cm": [
+        -3.1645844263377305,
+        0.7728250212519738,
+        49.42468165549473
+      ],
+      "fin_marcador_cm": [
+        1.68,
+        -0.51,
+        44.84
+      ],
+      "distancia_pulmon_ostio_cm": 4.258603298753026,
+      "distancia_mostrada_cm": 8.498724862030201
+    },
+    {
+      "seleccion": 3,
+      "vena": 1610,
+      "rama": 1629,
+      "lobulo": 2244,
+      "ciclo": 2,
+      "vertices_cuello": 13,
+      "centro_cm": [
+        -1.8422587835560384,
+        -1.725918973133306,
+        44.13016467638221
+      ],
+      "normal_hacia_pulmon": [
+        -0.9600750330798725,
+        0.22465408916723625,
+        -0.1666927445245331
+      ],
+      "radio_equivalente_cm": 0.31405796802252206,
+      "radio_inscrito_cm": 0.2009918388367809,
+      "inicio_marcador_cm": [
+        -8.86523958730231,
+        -3.3898829804097947,
+        40.60809714154768
+      ],
+      "fin_marcador_cm": [
+        1.68,
+        -0.51,
+        44.84
+      ],
+      "distancia_pulmon_ostio_cm": 8.112866215101354,
+      "distancia_mostrada_cm": 12.35957688120919
+    }
+  ]
+}

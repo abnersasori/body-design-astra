@@ -1,0 +1,513 @@
+[
+ {
+  "id": "k_matriz",
+  "titulo": "Dentro de la fibra",
+  "subtitulo": "La mitocondria, desde la envoltura hasta las crestas",
+  "tipo": "modelo",
+  "frases": [
+   "Volvamos al músculo que acaba de contraerse. El oxígeno ya salió de la sangre y entró en la fibra.",
+   "Entre las estructuras que tiran de sus extremos hay mitocondrias. Acerquémonos a una y abramos un corte.",
+   "La primera envoltura es la membrana externa. Debajo hay una segunda membrana, con pliegues llamados crestas.",
+   "El estrecho espacio entre ambas membranas se continúa hacia el interior de esos pliegues.",
+   "El volumen encerrado por la membrana interna se llama matriz. Allí ocurre casi todo el ciclo de Krebs.",
+   "Una de sus ocho reacciones ocurre en la propia membrana interna. Eso conecta el ciclo con la cadena respiratoria.",
+   "Sigamos dos recorridos distintos. Uno es el de los carbonos del alimento. El otro es el de los electrones que acabarán en el oxígeno."
+  ],
+  "fuentes": [
+   [
+    "Alberts y cols. · La mitocondria",
+    "https://www.ncbi.nlm.nih.gov/books/NBK26894/"
+   ],
+   [
+    "Palade, 1952 · Ultraestructura mitocondrial",
+    "https://pubmed.ncbi.nlm.nih.gov/12996882/"
+   ],
+   [
+    "Haddad y Mohiuddin · Ciclo del ácido cítrico",
+    "https://www.ncbi.nlm.nih.gov/books/NBK541072/"
+   ]
+  ]
+ },
+ {
+  "id": "k_piruvato",
+  "titulo": "La entrada al ciclo",
+  "subtitulo": "Glucosa, piruvato y acetil-CoA",
+  "tipo": "modelo",
+  "frases": [
+   "Las esferas doradas representan carbonos. Para seguir la cuenta, dejamos fuera casi todos los demás átomos.",
+   "Esta glucosa tiene seis carbonos. En el líquido de la célula, una serie de reacciones llamada glucólisis la divide en dos piruvatos.",
+   "Cada piruvato conserva tres carbonos. La glucólisis deja, en total, una ganancia neta de dos moléculas de a te pe.",
+   "A te pe significa trifosfato de adenosina. Permite acoplar una reacción que libera energía con otra que la necesita. También se cargan dos transportadores de electrones.",
+   "Sigamos uno de los piruvatos. Cruza la envoltura de la mitocondria y llega a la matriz.",
+   "Allí, el complejo piruvato deshidrogenasa separa un carbono como dióxido de carbono.",
+   "Los dos restantes forman un grupo acetilo que se une a la coenzima A. A ese conjunto lo llamamos acetil coenzima A.",
+   "En la misma transformación, un aceptor llamado ene a de positivo recoge electrones y se convierte en ene a de hache.",
+   "El otro piruvato puede hacer el mismo recorrido. También podemos obtener grupos acetilo al degradar ácidos grasos."
+  ],
+  "fuentes": [
+   [
+    "Alberts y cols. · Energía de los nutrientes",
+    "https://www.ncbi.nlm.nih.gov/books/NBK26882/"
+   ],
+   [
+    "Haddad y Mohiuddin · Ciclo del ácido cítrico",
+    "https://www.ncbi.nlm.nih.gov/books/NBK541072/"
+   ],
+   [
+    "Alberts y cols. · La mitocondria",
+    "https://www.ncbi.nlm.nih.gov/books/NBK26894/"
+   ]
+  ]
+ },
+ {
+  "id": "k_citrato",
+  "titulo": "Krebs · primera mitad",
+  "subtitulo": "Cómo una molécula de seis carbonos vuelve a cuatro",
+  "tipo": "modelo",
+  "frases": [
+   "Vamos a seguir una sola vuelta. En azul hay cuatro carbonos del oxaloacetato. En dorado llegan los dos del grupo acetilo.",
+   "La citrato sintasa los une. Con la participación de agua se libera la coenzima A y queda citrato, con seis carbonos.",
+   "La aconitasa retira agua y vuelve a incorporarla en otra posición. Así reordena el citrato y forma isocitrato.",
+   "Parece una modificación pequeña. Cambia el lugar de un grupo químico y permite que la siguiente enzima lo oxide.",
+   "La isocitrato deshidrogenasa retira electrones y libera dióxido de carbono. Queda alfa cetoglutarato, con cinco carbonos.",
+   "El ene a de positivo recibe los electrones y se reduce a ene a de hache. Aún no llegan al oxígeno.",
+   "El complejo alfa cetoglutarato deshidrogenasa libera otro dióxido de carbono y forma un segundo ene a de hache.",
+   "Los cuatro carbonos restantes se unen a la coenzima A. El producto es succinil coenzima A.",
+   "¿Viste cuáles salieron? En la primera vuelta, los dos carbonos liberados venían del oxaloacetato. Los recién llegados siguen dentro."
+  ],
+  "fuentes": [
+   [
+    "Haddad y Mohiuddin · Ciclo del ácido cítrico",
+    "https://www.ncbi.nlm.nih.gov/books/NBK541072/"
+   ],
+   [
+    "MIT · Bioquímica, destino de los carbonos",
+    "https://ocw.mit.edu/courses/7-05-general-biochemistry-spring-2020/cd03756f9711294ddd0ab26ebd19a43f_3fSY92mJwQY.pdf#page=9"
+   ]
+  ],
+  "pausas": {
+   "5": 0.490294785
+  }
+ },
+ {
+  "id": "k_vuelta",
+  "titulo": "Krebs · segunda mitad",
+  "subtitulo": "Regenerar el oxaloacetato y transferir electrones",
+  "tipo": "modelo",
+  "frases": [
+   "Estamos a mitad de la vuelta. El grupo de cuatro carbonos sigue unido a la coenzima A mediante un enlace llamado tioéster.",
+   "La succinil coenzima A sintetasa aprovecha esa unión para incorporar fosfato a otra molécula. Se libera la coenzima y queda succinato.",
+   "Según la variante de la enzima, se forma a te pe o ge te pe. Es una ganancia directa, llamada fosforilación a nivel de sustrato.",
+   "La succinato deshidrogenasa está anclada en la membrana interna. Es también el complejo dos de la cadena respiratoria.",
+   "Al pasar de succinato a fumarato, dos electrones llegan a un cofactor llamado efe a de, unido a la enzima.",
+   "Esos electrones pasan a la coenzima cu. El cofactor se queda en su sitio, listo para recibir otro par.",
+   "La fumarasa añade agua al fumarato y forma malato. Seguimos con cuatro carbonos.",
+   "La malato deshidrogenasa oxida el malato. Forma el tercer ene a de hache y regenera oxaloacetato.",
+   "Ya puede entrar otro grupo acetilo. Se recuperó una molécula del mismo tipo, aunque sus carbonos cambiaron.",
+   "Por cada vuelta contamos dos dióxidos de carbono, tres transportadores reducidos de tipo ene a de, un par de electrones para la coenzima cu y una ganancia directa."
+  ],
+  "fuentes": [
+   [
+    "Haddad y Mohiuddin · Ciclo del ácido cítrico",
+    "https://www.ncbi.nlm.nih.gov/books/NBK541072/"
+   ],
+   [
+    "Lambeth y cols., 2004 · Dos variantes de la enzima",
+    "https://pubmed.ncbi.nlm.nih.gov/15234968/"
+   ],
+   [
+    "MIT · Bioquímica, destino de los carbonos",
+    "https://ocw.mit.edu/courses/7-05-general-biochemistry-spring-2020/cd03756f9711294ddd0ab26ebd19a43f_3fSY92mJwQY.pdf#page=9"
+   ],
+   [
+    "NCBI · Cadena respiratoria",
+    "https://www.ncbi.nlm.nih.gov/books/NBK526105/"
+   ]
+  ]
+ },
+ {
+  "id": "k_cadena",
+  "titulo": "El destino del oxígeno",
+  "subtitulo": "De los electrones del nutriente al agua",
+  "tipo": "modelo",
+  "frases": [
+   "Extendamos una pequeña zona de la membrana interna. Arriba queda el espacio entre membranas. Abajo, la matriz.",
+   "Los puntos amarillos representan electrones. Los verdes son protones, partículas con carga positiva.",
+   "El ene a de hache cede dos electrones al complejo uno. Al descargarse puede volver a aceptar otros durante el ciclo de Krebs.",
+   "La coenzima cu recoge electrones del complejo uno o del dos, y se desplaza por la membrana hasta el complejo tres.",
+   "Desde allí, el citocromo ce lleva los electrones de uno en uno hasta el complejo cuatro.",
+   "Parte de la energía de estas transferencias permite a los complejos uno, tres y cuatro mover protones hacia arriba. El dos no bombea protones.",
+   "Aquí reaparece el oxígeno que inspiramos. En el complejo cuatro, una molécula de oxígeno recibe cuatro electrones.",
+   "Al combinarse con cuatro protones de la matriz, sus dos átomos de oxígeno terminan en dos moléculas de agua.",
+   "El dióxido de carbono había salido antes, al transformar el piruvato y durante el ciclo. El oxígeno molecular se consume en este último tramo de la cadena.",
+   "Si falta oxígeno, cuesta volver a descargar los transportadores. Con menos aceptores disponibles, el ciclo pierde velocidad."
+  ],
+  "fuentes": [
+   [
+    "Alberts y cols. · La mitocondria",
+    "https://www.ncbi.nlm.nih.gov/books/NBK26894/"
+   ],
+   [
+    "NCBI · Cadena respiratoria",
+    "https://www.ncbi.nlm.nih.gov/books/NBK526105/"
+   ],
+   [
+    "Transporte de protones y electrones",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC6127682/"
+   ]
+  ]
+ },
+ {
+  "id": "k_sintasa",
+  "titulo": "El rotor molecular",
+  "subtitulo": "De una diferencia de carga a la formación de ATP",
+  "tipo": "modelo",
+  "frases": [
+   "Quedaron más protones y más carga positiva del lado de arriba. La concentración y el voltaje crean una fuerza que favorece el retorno de los protones.",
+   "Peter Mitchell propuso en mil novecientos sesenta y uno que esta diferencia podía enlazar la respiración con la síntesis de a te pe.",
+   "La membrana interna limita el paso de los protones. Una de sus rutas de regreso es esta proteína, la a te pe sintasa.",
+   "Los protones entran y salen por dos vías desplazadas. Se unen por un tiempo al anillo de la membrana y favorecen su giro.",
+   "El anillo mueve un eje central. Un soporte lateral mantiene en su lugar la cabeza que sobresale hacia la matriz.",
+   "El eje obliga a tres sitios de la cabeza a cambiar de forma por turnos. Uno acepta a de pe y fosfato, otro favorece su unión y otro libera a te pe.",
+   "Con una vuelta completa del eje se forman tres moléculas de a te pe. El ritmo aquí está muy reducido para poder seguirlo.",
+   "Un transportador intercambia el a te pe de la matriz por a de pe del resto de la célula. Otra proteína suministra fosfato.",
+   "Al aumentar el trabajo muscular, se consume más a te pe. El a de pe que queda disponible ayuda a acelerar la producción si llegan suficiente oxígeno y combustible."
+  ],
+  "fuentes": [
+   [
+    "Alberts y cols. · La mitocondria",
+    "https://www.ncbi.nlm.nih.gov/books/NBK26894/"
+   ],
+   [
+    "Mitchell, 1961 · Hipótesis quimiosmótica",
+    "https://pubmed.ncbi.nlm.nih.gov/13771349/"
+   ],
+   [
+    "Lai y cols., 2023 · ATP sintasa humana",
+    "https://doi.org/10.1016/j.molcel.2023.04.029"
+   ],
+   [
+    "Mecanismo rotatorio y balance de la ATP sintasa",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC7594442/"
+   ],
+   [
+    "RCSB PDB · ATP sintasa humana, 8H9S",
+    "https://www.rcsb.org/structure/8H9S"
+   ],
+   [
+    "RCSB PDB · ATP sintasa humana, 8H9T",
+    "https://www.rcsb.org/structure/8H9T"
+   ],
+   [
+    "RCSB PDB · ATP sintasa humana, 8H9V",
+    "https://www.rcsb.org/structure/8H9V"
+   ],
+   [
+    "RCSB PDB · ATP sintasa humana, 8H9U",
+    "https://www.rcsb.org/structure/8H9U"
+   ]
+  ]
+ },
+ {
+  "id": "k_balance",
+  "titulo": "De vuelta al músculo",
+  "subtitulo": "Trabajo, recuperación y retorno del carbono al pulmón",
+  "tipo": "modelo",
+  "frases": [
+   "Reunamos las cuentas. Una glucosa da dos piruvatos y, si ambos continúan por esta vía, entrega dos grupos acetilo al ciclo.",
+   "Se liberan dos dióxidos de carbono al transformar los piruvatos y otros cuatro en las dos vueltas del ciclo.",
+   "Para la oxidación completa de una glucosa, el balance global requiere seis moléculas de oxígeno.",
+   "En condiciones ideales se suelen estimar entre treinta y treinta y dos moléculas de a te pe por glucosa.",
+   "El resultado varía, entre otras razones, según cómo se transfieren a la mitocondria los electrones obtenidos fuera de ella.",
+   "Ahora el a te pe llega a la miosina. Al unirse, permite que la cabeza se suelte de la actina. Al descomponerse, prepara la cabeza para otro ciclo.",
+   "Para relajar el músculo también hace falta energía. Las bombas usan a te pe para devolver calcio al interior de su depósito.",
+   "El dióxido de carbono pasa a la sangre. Una gran parte viaja convertida en bicarbonato.",
+   "En los pulmones se recupera dióxido de carbono, que difunde hacia los alvéolos y sale al espirar. Con eso volvemos al lugar donde empezó el viaje."
+  ],
+  "fuentes": [
+   [
+    "Alberts y cols. · La mitocondria",
+    "https://www.ncbi.nlm.nih.gov/books/NBK26894/"
+   ],
+   [
+    "Oxidación completa y rendimiento teórico",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC7545035/"
+   ],
+   [
+    "NCBI · Contracción del músculo esquelético",
+    "https://www.ncbi.nlm.nih.gov/books/NBK559006/"
+   ],
+   [
+    "NCBI · Transporte del dióxido de carbono",
+    "https://www.ncbi.nlm.nih.gov/books/NBK532988/"
+   ]
+  ]
+ },
+ {
+  "id": "k_deficit",
+  "titulo": "Piruvato acumulado",
+  "subtitulo": "Cuando el piruvato se transforma con dificultad",
+  "tipo": "modelo",
+  "frases": [
+   "La glucólisis puede producir piruvato aunque funcione mal el complejo que lo transforma en acetil coenzima A.",
+   "En el déficit primario de piruvato deshidrogenasa, una alteración genética reduce la actividad de ese complejo.",
+   "Menos carbono procedente de la glucosa entra por esta vía al ciclo de Krebs. Parte del piruvato se desvía hacia lactato.",
+   "La conversión a lactato regenera el aceptor de electrones que necesita la glucólisis. Puede continuar, pero su ganancia energética es pequeña.",
+   "El cerebro es particularmente vulnerable. Pueden aparecer alteraciones del desarrollo y una disminución del tono muscular.",
+   "El laboratorio puede encontrar piruvato y lactato elevados. La resonancia cerebral puede revelar cambios en estructuras como el cuerpo calloso.",
+   "Los hallazgos se interpretan juntos, con el examen clínico y pruebas genéticas o enzimáticas. Un valor de lactato aislado tiene muchas causas posibles."
+  ],
+  "fuentes": [
+   [
+    "GeneReviews · Déficit de piruvato deshidrogenasa",
+    "https://www.ncbi.nlm.nih.gov/books/NBK571223/"
+   ],
+   [
+    "Alberts y cols. · Energía de los nutrientes",
+    "https://www.ncbi.nlm.nih.gov/books/NBK26882/"
+   ],
+   [
+    "Haddad y Mohiuddin · Ciclo del ácido cítrico",
+    "https://www.ncbi.nlm.nih.gov/books/NBK541072/"
+   ]
+  ],
+  "seccion": "patologias"
+ },
+ {
+  "id": "k_bombeo",
+  "titulo": "Poco flujo al músculo",
+  "subtitulo": "Menos aporte de oxígeno durante el esfuerzo",
+  "tipo": "modelo",
+  "frases": [
+   "Comparemos dos maneras de limitar el trabajo de una fibra. En la primera, la dificultad empieza en el corazón.",
+   "Si el corazón no puede aumentar bastante su gasto con el esfuerzo, llega menos sangre de la que necesita el músculo activo.",
+   "La saturación de la sangre arterial puede seguir alta. El aporte también depende de cuánta sangre pasa por minuto.",
+   "Al principio, el músculo puede retirar una fracción mayor del oxígeno que llega. Entonces vuelve menos oxígeno por las venas.",
+   "Si esa compensación deja de alcanzar, la cadena respiratoria no puede sostener toda la demanda de a te pe.",
+   "A corto plazo ayudan las reservas de fosfocreatina y la glucólisis. Al continuar el esfuerzo pueden aparecer fatiga y aumento de la ventilación.",
+   "En una prueba de ejercicio, el equipo compara el trabajo realizado, el oxígeno consumido y la respuesta circulatoria.",
+   "Acá el porcentaje indica qué parte de la demanda muscular cubre la vía aeróbica en el modelo. No es una medición de la fuerza de una persona."
+  ],
+  "fuentes": [
+   [
+    "Aporte de oxígeno en insuficiencia cardíaca",
+    "https://pubmed.ncbi.nlm.nih.gov/28679061/"
+   ],
+   [
+    "Ejercicio y transporte de oxígeno",
+    "https://pubmed.ncbi.nlm.nih.gov/6846163/"
+   ],
+   [
+    "Alberts y cols. · La mitocondria",
+    "https://www.ncbi.nlm.nih.gov/books/NBK26894/"
+   ],
+   [
+    "Músculo y reservas durante el ejercicio",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC10527431/"
+   ]
+  ],
+  "seccion": "patologias",
+  "caso": "bomba"
+ },
+ {
+  "id": "k_miopatia",
+  "titulo": "Miopatía mitocondrial",
+  "subtitulo": "Cuando llega oxígeno y cuesta aprovecharlo",
+  "tipo": "modelo",
+  "frases": [
+   "En el segundo caso, la sangre sí lleva oxígeno a la fibra. El problema está en cómo lo usa la mitocondria.",
+   "Algunas miopatías afectan proteínas de la cadena respiratoria. Pueden pasar menos electrones y se reduce la capacidad para producir a te pe por esta vía.",
+   "Con el esfuerzo puede quedar más oxígeno sin extraer en la sangre que sale del músculo, aun cuando aparece fatiga.",
+   "En un estudio de cuarenta pacientes se estimó la diferencia de contenido de oxígeno entre sangre arterial y venosa durante una prueba de ejercicio.",
+   "En el máximo esfuerzo, la diferencia media fue de siete coma siete mililitros de oxígeno por decilitro de sangre en los pacientes.",
+   "En el grupo de comparación fue de quince coma dos. Hubo mucha variación entre las personas.",
+   "La ventilación y el gasto cardíaco podían aumentar mucho en relación con el oxígeno consumido. El efecto de la alteración muscular se notaba también en el pulmón y el corazón.",
+   "Las barras muestran promedios publicados. La capacidad que cambia en la animación es un supuesto para ilustrar el mecanismo, y no un umbral diagnóstico."
+  ],
+  "fuentes": [
+   [
+    "Taivassalo y cols., 2003 · 40 pacientes",
+    "https://pubmed.ncbi.nlm.nih.gov/12538407/"
+   ],
+   [
+    "Miopatías mitocondriales · Evaluación clínica",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC10903095/"
+   ],
+   [
+    "Alberts y cols. · La mitocondria",
+    "https://www.ncbi.nlm.nih.gov/books/NBK26894/"
+   ]
+  ],
+  "seccion": "patologias",
+  "caso": "miopatia"
+ },
+ {
+  "id": "k_manometro",
+  "titulo": "1936 · Medir el aire",
+  "subtitulo": "El exceso de oxígeno que faltaba explicar",
+  "tipo": "experimento",
+  "frases": [
+   "¿Cómo se supo que las reacciones formaban un ciclo? La primera pista fue una diferencia de presión.",
+   "El músculo pectoral de paloma mantenía una intensa actividad respiratoria en las preparaciones de laboratorio.",
+   "Observá este manómetro recreado. El tejido consume oxígeno y el dióxido de carbono que libera queda retenido en un absorbente.",
+   "Al disminuir la presión del gas, sube el líquido en el brazo conectado al recipiente. La diferencia de altura permite calcular el consumo de oxígeno.",
+   "En mil novecientos treinta y seis, Stare y Baumann compararon la respiración del músculo con y sin una pequeña cantidad de fumarato.",
+   "Si el tejido solo hubiera oxidado ese fumarato adicional, habría consumido veinte microlitros extra de oxígeno.",
+   "El aumento medio observado fue de ciento cincuenta y un microlitros. Más de siete veces lo calculado.",
+   "El fumarato facilitaba la oxidación de otros materiales. ¿Cómo podía una cantidad pequeña volver a participar una y otra vez?",
+   "Los números proceden de una tabla publicada. El movimiento del líquido ilustra el método y su velocidad está recreada."
+  ],
+  "fuentes": [
+   [
+    "Stare y Baumann, 1936 · Tabla 1 de Krebs",
+    "https://www.nobelprize.org/uploads/2018/06/krebs-lecture.pdf#page=3"
+   ],
+   [
+    "Manometría · Fundamento de la medición",
+    "https://college.holycross.edu/faculty/kprestwi/physiology/phys_labs/phys_resting_metabolism_lab/phys_supplement_manometry.pdf"
+   ],
+   [
+    "Krebs, 1953 · Conferencia Nobel, figs. 2 y 3",
+    "https://www.nobelprize.org/uploads/2018/06/krebs-lecture.pdf#page=4"
+   ]
+  ],
+  "seccion": "historia"
+ },
+ {
+  "id": "k_descubrimiento",
+  "titulo": "1937 · Cerrar el ciclo",
+  "subtitulo": "Cómo se unieron reacciones que parecían aisladas",
+  "tipo": "recreación",
+  "frases": [
+   "En mil novecientos treinta y siete, Hans Krebs y William Johnson trabajaban en Sheffield. ¿Qué sustancias formaba el músculo y en qué orden?",
+   "Otros investigadores habían demostrado que del citrato se podía obtener alfa cetoglutarato. El equipo comprobó que esto ocurría con rapidez en el músculo.",
+   "Había otra pista. Cuando se frenaba la transformación del succinato en fumarato, se acumulaba succinato.",
+   "El compuesto acumulado permitía reconocer una etapa intermedia que normalmente era difícil de detectar.",
+   "Ya se conocía el camino que conectaba succinato, fumarato, malato y oxaloacetato. Faltaba saber si se podía volver al principio.",
+   "Al estudiar las preparaciones con oxaloacetato encontraron formación de citrato. Era posible cerrar el recorrido.",
+   "Si se regenera el oxaloacetato, una cantidad pequeña puede participar muchas veces. Eso da sentido al aumento de respiración que vimos en el manómetro.",
+   "En aquel esquema aún faltaban detalles. La identidad del grupo acetilo unido a la coenzima A se aclaró después.",
+   "El ciclo se dedujo combinando mediciones de gases y análisis químicos. Nadie vio una rueda girar dentro de una célula."
+  ],
+  "fuentes": [
+   [
+    "Krebs y Johnson, 1937 · Reedición de 1980",
+    "https://doi.org/10.1016/0014-5793(80)80564-3"
+   ],
+   [
+    "Krebs, 1953 · Conferencia Nobel, figs. 2 y 3",
+    "https://www.nobelprize.org/uploads/2018/06/krebs-lecture.pdf#page=4"
+   ],
+   [
+    "Stare y Baumann, 1936 · Tabla 1 de Krebs",
+    "https://www.nobelprize.org/uploads/2018/06/krebs-lecture.pdf#page=3"
+   ]
+  ],
+  "seccion": "historia"
+ },
+ {
+  "id": "k_giro",
+  "titulo": "1997 · Ver el giro",
+  "subtitulo": "Cómo se hizo visible el movimiento de una enzima",
+  "tipo": "experimento",
+  "frases": [
+   "¿Se puede observar el giro de una proteína tan pequeña? En mil novecientos noventa y siete, el equipo de Noji hizo visible ese movimiento.",
+   "En esta recreación, las seis piezas exteriores representan la cabeza catalítica de una enzima bacteriana. En el centro está su eje.",
+   "Un filamento de actina fluorescente unido al eje funcionó como indicador. Su extremo recorría una distancia mucho mayor que la superficie del eje.",
+   "El experimento utilizó la reacción inversa. La proteína consumía a te pe y esa energía hacía girar el filamento.",
+   "Mirando desde el lado que ocuparía la membrana, el filamento giró en sentido contrario a las agujas del reloj. Se observaron más de cien vueltas.",
+   "Acá vemos el movimiento en cámara lenta. Los colores y el contorno de la enzima sirven de guía para interpretar la señal fluorescente.",
+   "Esta prueba mostró una rotación durante el consumo de a te pe. Para explicar su síntesis en la mitocondria también hace falta el flujo de protones."
+  ],
+  "fuentes": [
+   [
+    "Noji y cols., 1997 · Observación de la rotación",
+    "https://pubmed.ncbi.nlm.nih.gov/9069291/"
+   ],
+   [
+    "Lai y cols., 2023 · ATP sintasa humana",
+    "https://doi.org/10.1016/j.molcel.2023.04.029"
+   ]
+  ],
+  "seccion": "historia"
+ },
+ {
+  "id": "k_crio",
+  "titulo": "De la imagen al modelo",
+  "subtitulo": "Criomicroscopía de la ATP sintasa humana",
+  "tipo": "modelo",
+  "frases": [
+   "En mil novecientos cincuenta y dos, George Palade describió la estructura interna de las mitocondrias mediante microscopía electrónica.",
+   "Décadas después, la criomicroscopía electrónica permitió estudiar una de las proteínas de las crestas con mucho más detalle.",
+   "Se registran muchas imágenes de partículas en distintas orientaciones. Al alinearlas y combinarlas se reconstruye un volumen tridimensional.",
+   "Un equipo publicó en dos mil veintitrés varios estados de la a te pe sintasa humana. Sobre los mapas experimentales ajustó modelos de las posiciones de sus átomos.",
+   "Lo que gira ahora es la vista de uno de esos modelos. Usamos las coordenadas de los átomos de proteína y suavizamos su contorno para mostrar la forma general.",
+   "En turquesa destaca el anillo de ocho piezas que se aloja en la membrana. En dorado, el eje. En azul y violeta, las subunidades de la cabeza.",
+   "La resolución global informada para este mapa fue de dos coma cincuenta y tres ángstroms. Un ángstrom equivale a una décima de nanómetro.",
+   "Los colores son nuestros. Esta superficie simplificada muestra un estado estructural y por sí sola no mide la velocidad de la reacción."
+  ],
+  "fuentes": [
+   [
+    "Palade, 1952 · Ultraestructura mitocondrial",
+    "https://pubmed.ncbi.nlm.nih.gov/12996882/"
+   ],
+   [
+    "Lai y cols., 2023 · ATP sintasa humana",
+    "https://doi.org/10.1016/j.molcel.2023.04.029"
+   ],
+   [
+    "RCSB PDB · 8H9S, estado 1, datos CC0",
+    "https://www.rcsb.org/structure/8H9S"
+   ],
+   [
+    "EMBL-EBI · Reconstrucción desde proyecciones",
+    "https://www.ebi.ac.uk/training/online/courses/structural-biology-learning-pathway/intro-to-cryoem-spa/image-processing/"
+   ],
+   [
+    "RCSB PDB · ATP sintasa humana, 8H9T",
+    "https://www.rcsb.org/structure/8H9T"
+   ],
+   [
+    "RCSB PDB · ATP sintasa humana, 8H9V",
+    "https://www.rcsb.org/structure/8H9V"
+   ],
+   [
+    "RCSB PDB · ATP sintasa humana, 8H9U",
+    "https://www.rcsb.org/structure/8H9U"
+   ]
+  ],
+  "seccion": "analisis"
+ },
+ {
+  "id": "k_resonancia",
+  "titulo": "Seguir el carbono",
+  "subtitulo": "Espectroscopia de resonancia magnética en músculo",
+  "tipo": "experimento",
+  "frases": [
+   "Una imagen anatómica ayuda a ubicar el músculo. Para saber cuánto carbono circula por el ciclo hace falta otra medición.",
+   "La espectroscopia de resonancia magnética distingue señales químicas. Aquí seguimos carbono trece, una forma estable del carbono.",
+   "Un grupo de investigadores estudió el músculo de la pantorrilla en reposo y siguió la marca del acetato hasta el glutamato.",
+   "El glutamato intercambia carbono con el alfa cetoglutarato, que participa en el ciclo. Por eso su señal nos da una pista indirecta de lo que pasa dentro.",
+   "Se mide cómo cambia la señal con el tiempo. Un modelo matemático traduce ese cambio en una estimación del flujo del ciclo.",
+   "En ocho participantes sedentarios, la media fue de cincuenta y nueve coma seis nanomoles por gramo de músculo y por minuto.",
+   "En siete participantes entrenados en resistencia, fue de noventa y uno coma siete en las mismas unidades.",
+   "El dibujo de la señal es ilustrativo. Las dos barras representan los promedios del estudio. Son grupos pequeños y su comparación por sí sola no demuestra causalidad.",
+   "En reposo, el paso de fosfato al a te pe fue similar entre grupos. Esta segunda medición incluye intercambios y por sí sola no indica cuánto a te pe neto produjo la mitocondria."
+  ],
+  "fuentes": [
+   [
+    "Befroy y cols., 2008 · Figura 1 y tabla 2",
+    "https://doi.org/10.1073/pnas.0808889105"
+   ],
+   [
+    "Espectroscopia de resonancia en músculo",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC4788529/"
+   ],
+   [
+    "Consenso sobre espectroscopia de fósforo en músculo · NMR in Biomedicine",
+    "https://doi.org/10.1002/nbm.4246"
+   ]
+  ],
+  "seccion": "analisis"
+ }
+]

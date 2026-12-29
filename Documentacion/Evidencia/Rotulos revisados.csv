@@ -1,0 +1,352 @@
+﻿ID original,Nombre heredado,Nombre mostrado,Motivo
+3,Left levator palpebrae superioris,Elevador del párpado superior izquierdo,Rótulo en español
+10,Right levator palpebrae superioris,Elevador del párpado superior derecho,Rótulo en español
+16,First plantar interosseous of right foot,Primer interóseo plantar del pie derecho,Rótulo en español
+17,First plantar interosseous of left foot,Primer interóseo plantar del pie izquierdo,Rótulo en español
+20,Second plantar interosseous of right foot,Segundo interóseo plantar del pie derecho,Rótulo en español
+21,Second plantar interosseous of left foot,Segundo interóseo plantar del pie izquierdo,Rótulo en español
+24,Third plantar interosseous of right foot,Tercer interóseo plantar del pie derecho,Rótulo en español
+25,Third plantar interosseous of left foot,Tercer interóseo plantar del pie izquierdo,Rótulo en español
+28,Abductor digiti minimi of right foot,Abductor del quinto dedo del pie derecho,Rótulo en español
+29,Abductor digiti minimi of left foot,Abductor del quinto dedo del pie izquierdo,Rótulo en español
+30,Flexor digiti minimi brevis of right foot,Flexor corto del quinto dedo del pie derecho,Rótulo en español
+31,Flexor digiti minimi brevis of left foot,Flexor corto del quinto dedo del pie izquierdo,Rótulo en español
+44,Opponens digiti minimi of right foot,Oponente del quinto dedo del pie derecho,Rótulo en español
+45,Opponens digiti minimi of left foot,Oponente del quinto dedo del pie izquierdo,Rótulo en español
+54,Right adductor minimus,Aductor mínimo derecho,Rótulo en español
+55,Left adductor minimus,Aductor mínimo izquierdo,Rótulo en español
+68,Right flexor accessorius,Flexor accesorio del pie derecho (cuadrado plantar),Rótulo en español
+69,Left flexor accessorius,Flexor accesorio del pie izquierdo (cuadrado plantar),Rótulo en español
+134,Left coccygeus,Coccígeo izquierdo,Rótulo en español
+135,anal part of perineum,Porción anal del periné,Rótulo en español
+141,Left iliococcygeus,Iliococcígeo izquierdo,Rótulo en español
+142,innermost intercostal muscle,Intercostal íntimo,Rótulo en español
+143,Innermost intercostal muscle,Intercostal íntimo,Rótulo en español
+148,Left pubococcygeus,Pubococcígeo izquierdo,Rótulo en español
+149,Left puborectalis,Puborrectal izquierdo,Rótulo en español
+154,Right transversus thoracis,Transverso del tórax derecho,Rótulo en español
+155,Left transversus thoracis,Transverso del tórax izquierdo,Rótulo en español
+156,Set of right levatores costarum breves,Conjunto de elevadores cortos de las costillas derechas,Rótulo en español
+157,Set of left levatores costarum breves,Conjunto de elevadores cortos de las costillas izquierdas,Rótulo en español
+158,Set of right levatores costarum longi,Conjunto de elevadores largos de las costillas derechas,Rótulo en español
+159,Set of left levatores costarum longi,Conjunto de elevadores largos de las costillas izquierdas,Rótulo en español
+160,Sternocostal part of right pectoralis major,Porción esternocostal del pectoral mayor derecho,Rótulo en español
+161,Sternocostal part of left pectoralis major,Porción esternocostal del pectoral mayor izquierdo,Rótulo en español
+162,tendinous arch of levator ani,Arco tendinoso del elevador del ano,Rótulo en español
+163,Tendinous arch of levator ani,Arco tendinoso del elevador del ano,Rótulo en español
+164,Abductor digiti minimi of right hand,Abductor del meñique de la mano derecha,Rótulo en español
+165,Abductor digiti minimi of left hand,Abductor del meñique de la mano izquierda,Rótulo en español
+170,Flexor corto del pulgar izquierdo,Flexor corto del pulgar derecho,Lateralidad según posición en el modelo
+171,Flexor corto del pulgar derecho,Flexor corto del pulgar izquierdo,Lateralidad según posición en el modelo
+172,Flexor digiti minimi brevis of right hand,Flexor corto del meñique de la mano derecha,Rótulo en español
+173,Flexor digiti minimi brevis of left hand,Flexor corto del meñique de la mano izquierda,Rótulo en español
+192,Opponens digiti minimi of right hand,Oponente del meñique de la mano derecha,Rótulo en español
+193,Opponens digiti minimi of left hand,Oponente del meñique de la mano izquierda,Rótulo en español
+210,Right extensor digiti minimi,Extensor del meñique derecho,Rótulo en español
+211,Left extensor digiti minimi,Extensor del meñique izquierdo,Rótulo en español
+214,Right extensor indicis,Extensor del índice derecho,Rótulo en español
+215,Left extensor indicis,Extensor del índice izquierdo,Rótulo en español
+228,Right infraspinatus muscle,Infraespinoso derecho,Rótulo en español
+229,Left infraspinatus muscle,Infraespinoso izquierdo,Rótulo en español
+246,Set of dorsal interossei of right hand,Interóseos dorsales de la mano derecha,Rótulo en español
+247,Set of dorsal interossei of left hand,Interóseos dorsales de la mano izquierda,Rótulo en español
+248,Set of lumbricals of right hand,Lumbricales de la mano derecha,Rótulo en español
+249,Set of lumbricals of left hand,Lumbricales de la mano izquierda,Rótulo en español
+250,Set of palmar interossei of right hand,Interóseos palmares de la mano derecha,Rótulo en español
+251,Set of palmar interossei of left hand,Interóseos palmares de la mano izquierda,Rótulo en español
+270,Right lumbar rotator,Rotador lumbar derecho,Rótulo en español
+271,Left lumbar rotator,Rotador lumbar izquierdo,Rótulo en español
+272,Right cervical rotator,Rotador cervical derecho,Rótulo en español
+273,Left cervical rotator,Rotador cervical izquierdo,Rótulo en español
+274,thoracic rotator,Rotador torácico,Rótulo en español
+275,Thoracic rotator,Rotador torácico,Rótulo en español
+304,spinalis,Músculo espinoso,Rótulo en español
+306,Right spinalis thoracis,Espinoso torácico derecho,Rótulo en español
+307,Left spinalis thoracis,Espinoso torácico izquierdo,Rótulo en español
+312,lateral lumbar intertransversarius,Intertransverso lumbar lateral,Rótulo en español
+313,Lateral lumbar intertransversarius,Intertransverso lumbar lateral,Rótulo en español
+314,medial lumbar intertransversarius,Intertransverso lumbar medial,Rótulo en español
+315,Medial lumbar intertransversarius,Intertransverso lumbar medial,Rótulo en español
+316,set of anterior cervical intertransversarii,Intertransversos cervicales anteriores,Rótulo en español
+317,Set of anterior cervical intertransversarii,Intertransversos cervicales anteriores,Rótulo en español
+318,set of interspinales lumborum,Interespinosos lumbares,Rótulo en español
+319,Set of interspinales lumborum,Interespinosos lumbares,Rótulo en español
+320,Right interspinalis thoracis,Interespinoso torácico derecho,Rótulo en español
+321,Left interspinalis thoracis,Interespinoso torácico izquierdo,Rótulo en español
+322,set of interspinales cervicis,Interespinosos cervicales,Rótulo en español
+323,Set of interspinales cervicis,Interespinosos cervicales,Rótulo en español
+324,set of posterior cervical intertransversarii,Intertransversos cervicales posteriores,Rótulo en español
+325,Set of posterior cervical intertransversarii,Intertransversos cervicales posteriores,Rótulo en español
+336,Left obliquus capitis inferior,Oblicuo inferior izquierdo de la cabeza,Rótulo en español
+337,Left obliquus capitis superior,Oblicuo superior izquierdo de la cabeza,Rótulo en español
+339,Left rectus capitis anterior,Recto anterior izquierdo de la cabeza,Rótulo en español
+340,Left rectus capitis posterior major,Recto posterior mayor izquierdo de la cabeza,Rótulo en español
+341,Left rectus capitis posterior minor,Recto posterior menor izquierdo de la cabeza,Rótulo en español
+342,Left rectus capitis lateralis,Recto lateral izquierdo de la cabeza,Rótulo en español
+356,Right obliquus capitis inferior,Oblicuo inferior derecho de la cabeza,Rótulo en español
+357,Right obliquus capitis superior,Oblicuo superior derecho de la cabeza,Rótulo en español
+360,Right rectus capitis anterior,Recto anterior derecho de la cabeza,Rótulo en español
+361,Right rectus capitis posterior major,Recto posterior mayor derecho de la cabeza,Rótulo en español
+362,Right rectus capitis posterior minor,Recto posterior menor derecho de la cabeza,Rótulo en español
+363,Right rectus capitis lateralis,Recto lateral derecho de la cabeza,Rótulo en español
+373,Vertical intermediate part of left longus colli,Porción vertical intermedia del músculo largo del cuello izquierdo,Rótulo en español
+374,Anterolateral head of lateral papillary muscle of left ventricle,Cabeza anterolateral del músculo papilar lateral del ventrículo izquierdo,Rótulo en español
+379,Left coccygeus,Coccígeo izquierdo,Rótulo en español
+381,Left iliococcygeus,Iliococcígeo izquierdo,Rótulo en español
+382,Left pubococcygeus,Pubococcígeo izquierdo,Rótulo en español
+383,Left puborectalis,Puborrectal izquierdo,Rótulo en español
+384,Right coccygeus,Coccígeo derecho,Rótulo en español
+386,Right iliococcygeus,Iliococcígeo derecho,Rótulo en español
+387,Right pubococcygeus,Pubococcígeo derecho,Rótulo en español
+388,Right puborectalis,Puborrectal derecho,Rótulo en español
+389,Tendinous arch of levator ani,Arco tendinoso del elevador del ano,Rótulo en español
+390,Tendinous arch of levator ani,Arco tendinoso del elevador del ano,Rótulo en español
+391,Left genioglossus,Geniogloso izquierdo,Rótulo en español
+392,Left hyoglossus,Hiogloso izquierdo,Rótulo en español
+393,Left inferior pharyngeal constrictor,Constrictor inferior izquierdo de la faringe,Rótulo en español
+394,Left levator veli palatini,Elevador del velo del paladar izquierdo,Rótulo en español
+395,Right middle pharyngeal constrictor,Constrictor medio izquierdo de la faringe,Lateralidad según posición en el modelo
+396,Left palatopharyngeus,Palatofaríngeo izquierdo,Rótulo en español
+397,Left salpingopharyngeus,Salpingofaríngeo izquierdo,Rótulo en español
+398,Left stylopharyngeus,Estilofaríngeo izquierdo,Rótulo en español
+399,Left superior pharyngeal constrictor,Constrictor superior izquierdo de la faringe,Rótulo en español
+400,Left tensor veli palatini,Tensor del velo del paladar izquierdo,Rótulo en español
+401,Right genioglossus,Geniogloso derecho,Rótulo en español
+402,Right hyoglossus,Hiogloso derecho,Rótulo en español
+403,Right inferior pharyngeal constrictor,Constrictor inferior derecho de la faringe,Rótulo en español
+404,Right levator veli palatini,Elevador del velo del paladar derecho,Rótulo en español
+405,Left middle pharyngeal constrictor,Constrictor medio derecho de la faringe,Lateralidad según posición en el modelo
+406,Right palatopharyngeus,Palatofaríngeo derecho,Rótulo en español
+407,Right salpingopharyngeus,Salpingofaríngeo derecho,Rótulo en español
+408,Right stylopharyngeus,Estilofaríngeo derecho,Rótulo en español
+409,Right superior pharyngeal constrictor,Constrictor superior derecho de la faringe,Rótulo en español
+410,Right tensor veli palatini,Tensor del velo del paladar derecho,Rótulo en español
+411,Uvular muscle,Músculo de la úvula,Rótulo en español
+412,Left aryepiglotticus,Ariepiglótico izquierdo,Rótulo en español
+413,Left lateral crico-arytenoid,Cricoaritenoideo lateral izquierdo,Rótulo en español
+414,Left oblique arytenoid,Aritenoideo oblicuo izquierdo,Rótulo en español
+416,Left posterior crico-arytenoid,Cricoaritenoideo posterior izquierdo,Rótulo en español
+418,Left thyro-arytenoid,Tiroaritenoideo izquierdo,Rótulo en español
+419,Left thyro-arytenoid,Tiroaritenoideo izquierdo,Rótulo en español
+420,Vocal izquierdo,Músculo vocal izquierdo,Rótulo en español
+421,Right aryepiglotticus,Ariepiglótico derecho,Rótulo en español
+422,Right lateral crico-arytenoid,Cricoaritenoideo lateral derecho,Rótulo en español
+423,Right oblique arytenoid,Aritenoideo oblicuo derecho,Rótulo en español
+425,Right posterior crico-arytenoid,Cricoaritenoideo posterior derecho,Rótulo en español
+427,Right thyro-arytenoid,Tiroaritenoideo derecho,Rótulo en español
+428,Right thyro-arytenoid,Tiroaritenoideo derecho,Rótulo en español
+429,Vocal derecho,Músculo vocal derecho,Rótulo en español
+461,Left choroid,Coroides izquierda,Rótulo en español
+462,Left choroid,Coroides izquierda,Rótulo en español
+468,Suspensory ligament of left lens,Ligamento suspensorio del cristalino izquierdo,Rótulo en español
+469,Left vitreous body,Cuerpo vítreo izquierdo,Rótulo en español
+470,Right choroid,Coroides derecha,Rótulo en español
+471,Right choroid,Coroides derecha,Rótulo en español
+477,Suspensory ligament of right lens,Ligamento suspensorio del cristalino derecho,Rótulo en español
+478,Right vitreous body,Cuerpo vítreo derecho,Rótulo en español
+504,Atlas,"Atlas (primera vértebra cervical, C1)",Rótulo en español
+505,Axis,"Axis (segunda vértebra cervical, C2)",Rótulo en español
+590,Left inferior nasal concha,Cornete nasal inferior izquierdo,Rótulo en español
+695,Right inferior nasal concha,Cornete nasal inferior derecho,Rótulo en español
+737,Anterolateral central branch of right middle cerebral artery,Rama central anterolateral de la arteria cerebral media derecha,Rótulo en español
+738,Anterolateral central branch of left middle cerebral artery,Rama central anterolateral de la arteria cerebral media izquierda,Rótulo en español
+739,Anterolateral central branch of right middle cerebral artery,Rama central anterolateral de la arteria cerebral media derecha,Rótulo en español
+740,Anterolateral central branch of left middle cerebral artery,Rama central anterolateral de la arteria cerebral media izquierda,Rótulo en español
+755,Precuneal branch of right pericallosal artery,Rama del precúneo de la arteria pericallosa derecha,Rótulo en español
+756,Precuneal branch of left pericallosal artery,Rama del precúneo de la arteria pericallosa izquierda,Rótulo en español
+758,Branch of right middle cerebral artery to right angular gyrus,Rama para el giro angular de la arteria cerebral media derecha,Rótulo en español
+759,Branch of left middle cerebral artery to left angular gyrus,Rama para el giro angular de la arteria cerebral media izquierda,Rótulo en español
+760,Branch of right anterior choroidal artery to posterior limb of right internal capsule,Rama de la arteria coroidea anterior derecha para el brazo posterior de la cápsula interna,Rótulo en español
+761,Branch of left anterior choroidal artery to posterior limb of left internal capsule,Rama de la arteria coroidea anterior izquierda para el brazo posterior de la cápsula interna,Rótulo en español
+762,Right thalamogeniculate artery,Arteria talamogeniculada derecha,Rótulo en español
+763,Left thalamogeniculate artery,Arteria talamogeniculada izquierda,Rótulo en español
+764,Right callosomarginal artery,Arteria callosomarginal derecha,Rótulo en español
+765,Left callosomarginal artery,Arteria callosomarginal izquierda,Rótulo en español
+766,Right splenial artery,Arteria del esplenio derecha,Rótulo en español
+767,Left splenial artery,Arteria del esplenio izquierda,Rótulo en español
+768,Right splenial artery,Arteria del esplenio derecha,Rótulo en español
+769,Left splenial artery,Arteria del esplenio izquierda,Rótulo en español
+770,Hypothalamic branch of right posterior communicating artery,Rama hipotalámica de la arteria comunicante posterior derecha,Rótulo en español
+771,Hypothalamic branch of left posterior communicating artery,Rama hipotalámica de la arteria comunicante posterior izquierda,Rótulo en español
+774,Intermediomedial branch of right callosomarginal artery,Rama intermediomedial de la arteria callosomarginal derecha,Rótulo en español
+775,Intermediomedial branch of left callosomarginal artery,Rama intermediomedial de la arteria callosomarginal izquierda,Rótulo en español
+782,Right lateral frontobasal artery,Arteria frontobasal lateral derecha,Rótulo en español
+783,Left lateral frontobasal artery,Arteria frontobasal lateral izquierda,Rótulo en español
+784,Right lateral frontobasal artery,Arteria frontobasal lateral derecha,Rótulo en español
+785,Left lateral frontobasal artery,Arteria frontobasal lateral izquierda,Rótulo en español
+792,Right medial frontobasal artery,Arteria frontobasal medial derecha,Rótulo en español
+793,Left medial frontobasal artery,Arteria frontobasal medial izquierda,Rótulo en español
+804,Paracentral branch of right callosomarginal artery,Rama paracentral de la arteria callosomarginal derecha,Rótulo en español
+805,Paracentral branch of left callosomarginal artery,Rama paracentral de la arteria callosomarginal izquierda,Rótulo en español
+806,Paracentral branch of right callosomarginal artery,Rama paracentral de la arteria callosomarginal derecha,Rótulo en español
+807,Paracentral branch of left callosomarginal artery,Rama paracentral de la arteria callosomarginal izquierda,Rótulo en español
+808,Paracentral branch of right callosomarginal artery,Rama paracentral de la arteria callosomarginal derecha,Rótulo en español
+809,Paracentral branch of left callosomarginal artery,Rama paracentral de la arteria callosomarginal izquierda,Rótulo en español
+810,Right pericallosal artery,Arteria pericallosa derecha,Rótulo en español
+811,Left pericallosal artery,Arteria pericallosa izquierda,Rótulo en español
+836,Right polar temporal artery,Arteria temporal polar derecha,Rótulo en español
+837,Left polar temporal artery,Arteria temporal polar izquierda,Rótulo en español
+840,Postcommunicating part of right posterior cerebral artery,Porción poscomunicante de la arteria cerebral posterior derecha,Rótulo en español
+841,Postcommunicating part of left posterior cerebral artery,Porción poscomunicante de la arteria cerebral posterior izquierda,Rótulo en español
+852,Right thalamoperforating artery,Arteria talamoperforante derecha,Rótulo en español
+853,Left thalamoperforating artery,Arteria talamoperforante izquierda,Rótulo en español
+854,Posteromedial central branch of right posterior cerebral artery,Rama central posteromedial de la arteria cerebral posterior derecha,Rótulo en español
+855,Posteromedial central branch of left posterior cerebral artery,Rama central posteromedial de la arteria cerebral posterior izquierda,Rótulo en español
+856,Posteromedial branch of right callosomarginal artery,Rama posteromedial de la arteria callosomarginal derecha,Rótulo en español
+857,Posteromedial branch of left callosomarginal artery,Rama posteromedial de la arteria callosomarginal izquierda,Rótulo en español
+858,Precommunicating part of right posterior cerebral artery,Porción precomunicante de la arteria cerebral posterior derecha,Rótulo en español
+859,Precommunicating part of left posterior cerebral artery,Porción precomunicante de la arteria cerebral posterior izquierda,Rótulo en español
+860,Right prefrontal artery,Arteria prefrontal derecha,Rótulo en español
+861,Left prefrontal artery,Arteria prefrontal izquierda,Rótulo en español
+868,Superior vermian branch of medial branch of right superior cerebellar artery,Rama vermiana superior de la rama medial de la arteria cerebelosa superior derecha,Rótulo en español
+869,Superior vermian branch of medial branch of left superior cerebellar artery,Rama vermiana superior de la rama medial de la arteria cerebelosa superior izquierda,Rótulo en español
+870,Temporo-occipital branch of right middle cerebral artery,Rama temporooccipital de la arteria cerebral media derecha,Rótulo en español
+871,Temporo-occipital branch of left middle cerebral artery,Rama temporooccipital de la arteria cerebral media izquierda,Rótulo en español
+881,Esophageal artery,Arteria esofágica,Rótulo en español
+915,Right dorsalis pedis artery,Arteria dorsal del pie derecho,Rótulo en español
+922,Left arcuate artery,Arteria arqueada izquierda,Rótulo en español
+926,Left dorsalis pedis artery,Arteria dorsal del pie izquierdo,Rótulo en español
+950,Right arcuate artery,Arteria arqueada derecha,Rótulo en español
+984,Left costocervical trunk,Tronco costocervical izquierdo,Rótulo en español
+987,Deltoid branch of left thoraco-acromial artery,Rama deltoidea de la arteria toracoacromial izquierda,Rótulo en español
+999,Left superficial palmar arterial arch,Arco arterial palmar superficial izquierdo,Rótulo en español
+1003,Left thyrocervical trunk,Tronco tirocervical izquierdo,Rótulo en español
+1018,Right costocervical trunk,Tronco costocervical derecho,Rótulo en español
+1021,Deltoid branch of right thoraco-acromial artery,Rama deltoidea de la arteria toracoacromial derecha,Rótulo en español
+1033,Right superficial palmar arterial arch,Arco arterial palmar superficial derecho,Rótulo en español
+1037,Right thyrocervical trunk,Tronco tirocervical derecho,Rótulo en español
+1042,Left arteria radialis indicis,Arteria radial del dedo índice izquierdo,Rótulo en español
+1047,Pectoral branch of left thoraco-acromial artery,Rama pectoral de la arteria toracoacromial izquierda,Rótulo en español
+1049,Left arteria radialis indicis,Arteria radial del dedo índice izquierdo,Rótulo en español
+1055,Left arteria princeps pollicis,Arteria principal del pulgar izquierdo,Rótulo en español
+1056,Left arteria princeps pollicis,Arteria principal del pulgar izquierdo,Rótulo en español
+1057,Right arteria radialis indicis,Arteria radial del dedo índice derecho,Rótulo en español
+1064,Pectoral branch of right thoraco-acromial artery,Rama pectoral de la arteria toracoacromial derecha,Rótulo en español
+1066,Right arteria radialis indicis,Arteria radial del dedo índice derecho,Rótulo en español
+1074,Right arteria princeps pollicis,Arteria principal del pulgar derecho,Rótulo en español
+1075,Right arteria princeps pollicis,Arteria principal del pulgar derecho,Rótulo en español
+1082,Rama anterior primera de la rama interventricular anterior de la arteria coronaria derecha,Primera rama anterior derecha de la rama interventricular anterior de la coronaria izquierda,Rama anterior derecha de la coronaria izquierda según inventario de origen
+1091,Rama anterior tercera de la rama interventricular anterior de la arteria coronaria derecha,Tercera rama anterior derecha de la rama interventricular anterior de la coronaria izquierda,Rama anterior derecha de la coronaria izquierda según inventario de origen
+1093,Conus branch of anterior interventricular branch of left coronary artery,Rama del cono de la rama interventricular anterior de la arteria coronaria izquierda,Rótulo en español
+1094,Conus branch of anterior interventricular branch of left coronary artery,Rama del cono de la rama interventricular anterior de la arteria coronaria izquierda,Rótulo en español
+1095,Rama anterior primera de la rama interventricular anterior de la arteria coronaria derecha,Primera rama anterior derecha de la rama interventricular anterior de la coronaria izquierda,Rama anterior derecha de la coronaria izquierda según inventario de origen
+1096,Rama anterior segunda de la rama interventricular anterior de la arteria coronaria derecha,Segunda rama anterior derecha de la rama interventricular anterior de la coronaria izquierda,Rama anterior derecha de la coronaria izquierda según inventario de origen
+1097,Rama anterior tercera de la rama interventricular anterior de la arteria coronaria derecha,Tercera rama anterior derecha de la rama interventricular anterior de la coronaria izquierda,Rama anterior derecha de la coronaria izquierda según inventario de origen
+1107,Right conus artery,Arteria del cono derecha,Rótulo en español
+1113,Right conus artery,Arteria del cono derecha,Rótulo en español
+1190,Right upper lobar artery,Arteria lobar superior derecha,Rótulo en español
+1225,Mediobasal branch of right posterior basal segmental artery,Rama mediobasal de la arteria segmentaria basal posterior derecha,Rótulo en español
+1226,Accessory subsuperior branch of right posterior basal segmental artery,Rama subsuperior accesoria de la arteria segmentaria basal posterior derecha,Rótulo en español
+1227,Accessory subsuperior branch of right posterior basal segmental artery,Rama subsuperior accesoria de la arteria segmentaria basal posterior derecha,Rótulo en español
+1229,Mediobasal branch of right posterior basal segmental artery,Rama mediobasal de la arteria segmentaria basal posterior derecha,Rótulo en español
+1230,Laterobasal branch of right posterior basal segmental artery,Rama laterobasal de la arteria segmentaria basal posterior derecha,Rótulo en español
+1231,Laterobasal branch of right posterior basal segmental artery,Rama laterobasal de la arteria segmentaria basal posterior derecha,Rótulo en español
+1262,Caudal pancreatic artery,Arteria pancreática caudal,Rótulo en español
+1269,Trunk of gastroduodenal artery,Tronco de la arteria gastroduodenal,Rótulo en español
+1292,Ureteric segment of left renal artery,Segmento ureteral de la arteria renal izquierda,Rótulo en español
+1298,Left gastro-epiploic artery,Arteria gastroepiploica izquierda,Rótulo en español
+1330,Ureteric segment of right renal artery,Segmento ureteral de la arteria renal derecha,Rótulo en español
+1331,Ureteric segment of right renal artery,Segmento ureteral de la arteria renal derecha,Rótulo en español
+1338,Right gastro-epiploic artery,Arteria gastroepiploica derecha,Rótulo en español
+1357,Hepatovenous segment IX,Segmento venoso hepático IX,Rótulo en español
+1416,Vena metacarpiana dorsal,Venas del dorso del pie izquierdo (identificación pendiente),"Región de la pieza, identificación pendiente"
+1420,Vena peronea derecha,Vena del muslo izquierdo (identificación pendiente),"Región de la pieza, identificación pendiente"
+1426,Vena metacarpiana dorsal,Venas del dorso del pie derecho (identificación pendiente),"Región de la pieza, identificación pendiente"
+1440,Left median antebrachial vein,Vena mediana del antebrazo izquierdo,Rótulo en español
+1441,Left median cubital vein,Vena mediana cubital izquierda,Rótulo en español
+1457,Right median antebrachial vein,Vena mediana del antebrazo derecho,Rótulo en español
+1458,Right median cubital vein,Vena mediana cubital derecha,Rótulo en español
+1494,Hepatovenous segment VII,Segmento venoso hepático VII,Rótulo en español
+1536,Anterior cardiac vein,Vena cardíaca anterior,Rótulo en español
+1540,Anterior cardiac vein,Vena cardíaca anterior,Rótulo en español
+1542,Hepatovenous segment II,Segmento venoso hepático II,Rótulo en español
+1543,Hepatovenous segment III,Segmento venoso hepático III,Rótulo en español
+1544,Hepatovenous segment IV,Segmento venoso hepático IV,Rótulo en español
+1545,Hepatovenous segment V,Segmento venoso hepático V,Rótulo en español
+1546,Hepatovenous segment VI,Segmento venoso hepático VI,Rótulo en español
+1547,Hepatovenous segment VIII,Segmento venoso hepático VIII,Rótulo en español
+1548,Hepatovenous segment VIII,Segmento venoso hepático VIII,Rótulo en español
+1643,Pre-hepatic portal vein,Tramo prehepático de la vena porta,Rótulo en español
+1694,Vena lumbar ascendente izquierda,Vena lumbar ascendente derecha,Lateralidad según posición en el modelo
+1697,Left gastroepiploic vein,Vena gastroepiploica izquierda,Rótulo en español
+1698,Left iliolumbar vein,Vena iliolumbar izquierda,Rótulo en español
+1704,Left internal pudendal vein,Vena pudenda interna izquierda,Rótulo en español
+1724,Vena lumbar ascendente derecha,Vena lumbar ascendente izquierda,Lateralidad según posición en el modelo
+1727,Right gastroepiploic vein,Vena gastroepiploica derecha,Rótulo en español
+1728,Right iliolumbar vein,Vena iliolumbar derecha,Rótulo en español
+1734,Right internal pudendal vein,Vena pudenda interna derecha,Rótulo en español
+1766,Communicating branch of left nasociliary nerve with left ciliary ganglion,Rama comunicante del nervio nasociliar izquierdo con el ganglio ciliar,Rótulo en español
+1774,Left supra-orbital nerve,Nervio supraorbitario izquierdo,Rótulo en español
+1784,Communicating branch of right nasociliary nerve with right ciliary ganglion,Rama comunicante del nervio nasociliar derecho con el ganglio ciliar,Rótulo en español
+1792,Right supra-orbital nerve,Nervio supraorbitario derecho,Rótulo en español
+1800,Brachium of left superior colliculus,Brazo del colículo superior derecho,Lateralidad según posición en el modelo
+1801,Brachium of right superior colliculus,Brazo del colículo superior izquierdo,Lateralidad según posición en el modelo
+1806,Commissure of fornix of forebrain,Comisura del fórnix,Rótulo en español
+1820,Left fornix of forebrain,Fórnix cerebral izquierdo,Rótulo en español
+1821,Left globus pallidus,Globo pálido izquierdo,Rótulo en español
+1825,Brachium of left inferior colliculus,Brazo del colículo inferior izquierdo,Rótulo en español
+1827,Interpeduncular fossa,Fosa interpeduncular,Rótulo en español
+1838,Left stria medullaris of thalamus,Estría medular del tálamo izquierdo,Rótulo en español
+1839,Left stria terminalis,Estría terminal izquierda,Rótulo en español
+1865,Right fornix of forebrain,Fórnix cerebral derecho,Rótulo en español
+1866,Right globus pallidus,Globo pálido derecho,Rótulo en español
+1870,Brachium of right inferior colliculus,Brazo del colículo inferior derecho,Rótulo en español
+1872,Interpeduncular fossa,Fosa interpeduncular,Rótulo en español
+1884,Right stria medullaris of thalamus,Estría medular del tálamo derecho,Rótulo en español
+1905,Left corona ciliaris,Corona ciliar izquierda,Rótulo en español
+1906,Left common tendinous ring,Anillo tendinoso común izquierdo,Rótulo en español
+1909,Left nasolacrimal duct,Conducto nasolagrimal izquierdo,Rótulo en español
+1914,Right corona ciliaris,Corona ciliar derecha,Rótulo en español
+1915,Right common tendinous ring,Anillo tendinoso común derecho,Rótulo en español
+1918,Right nasolacrimal duct,Conducto nasolagrimal derecho,Rótulo en español
+1928,Septum of telencephalon,Tabique del telencéfalo,Rótulo en español
+1963,Left main bronchus,Bronquio principal izquierdo,Rótulo en español
+2052,Right main bronchus proper,"Bronquio principal derecho, porción propia",Rótulo en español
+2061,Taenia libera,Tenia libre del colon,Rótulo en español
+2062,Taenia mesocolica,Tenia mesocólica del colon,Rótulo en español
+2063,Taenia omentalis,Tenia omental del colon,Rótulo en español
+2092,Ileocecal junction,Unión ileocecal,Rótulo en español
+2122,Parenchyma of pancreas,Parénquima pancreático,Rótulo en español
+2125,Left pterygomandibular raphe,Rafe pterigomandibular izquierdo,Rótulo en español
+2127,Right pterygomandibular raphe,Rafe pterigomandibular derecho,Rótulo en español
+2129,Left sublingual gland,Glándula sublingual izquierda,Rótulo en español
+2130,Left submandibular gland,Glándula submandibular izquierda,Rótulo en español
+2131,Right sublingual gland,Glándula sublingual derecha,Rótulo en español
+2132,Right submandibular gland,Glándula submandibular derecha,Rótulo en español
+2134,Left conus elasticus,Cono elástico de la laringe izquierdo,Rótulo en español
+2135,Right conus elasticus,Cono elástico de la laringe derecho,Rótulo en español
+2157,Left adrenal gland,Glándula suprarrenal izquierda,Rótulo en español
+2158,Right adrenal gland,Glándula suprarrenal derecha,Rótulo en español
+2162,Left deferent duct,Conducto deferente izquierdo,Rótulo en español
+2163,Left epididymis,Epidídimo izquierdo,Rótulo en español
+2164,Left seminal vesicle,Vesícula seminal izquierda,Rótulo en español
+2167,Right deferent duct,Conducto deferente derecho,Rótulo en español
+2168,Right epididymis,Epidídimo derecho,Rótulo en español
+2170,Right seminal vesicle,Vesícula seminal derecha,Rótulo en español
+2179,Mesentery of small intestine,Mesenterio del intestino delgado,Rótulo en español
+2180,Mesoappendix,Mesoapéndice,Rótulo en español
+2181,Transverse mesocolon,Mesocolon transverso,Rótulo en español
+2182,Check ligament of left lateral rectus,Ligamento de contención del recto lateral izquierdo,Rótulo en español
+2183,Check ligament of left medial rectus,Ligamento de contención del recto medial izquierdo,Rótulo en español
+2185,Check ligament of right lateral rectus,Ligamento de contención del recto lateral derecho,Rótulo en español
+2186,Check ligament of right medial rectus,Ligamento de contención del recto medial derecho,Rótulo en español
+2187,Tendon of right levator palpebrae superioris,Tendón del elevador del párpado superior derecho,Rótulo en español
+2199,Right major alar cartilage,Cartílago alar mayor derecho,Rótulo en español
+2200,Left major alar cartilage,Cartílago alar mayor izquierdo,Rótulo en español
+2204,Left stylohyoid ligament,Ligamento estilohioideo izquierdo,Rótulo en español
+2205,Right stylohyoid ligament,Ligamento estilohioideo derecho,Rótulo en español
+2207,Hyo-epiglottic ligament,Ligamento hioepiglótico,Rótulo en español
+2210,Left corniculate cartilage,Cartílago corniculado izquierdo,Rótulo en español
+2211,Left lateral thyrohyoid ligament,Ligamento tirohioideo lateral izquierdo,Rótulo en español
+2212,Left thyrohyoid membrane,Membrana tirohioidea izquierda,Rótulo en español
+2213,Left vocal ligament,Ligamento vocal izquierdo,Rótulo en español
+2215,Median thyrohyoid ligament,Ligamento tirohioideo mediano,Rótulo en español
+2217,Right corniculate cartilage,Cartílago corniculado derecho,Rótulo en español
+2219,Right lateral thyrohyoid ligament,Ligamento tirohioideo lateral derecho,Rótulo en español
+2220,Right thyrohyoid membrane,Membrana tirohioidea derecha,Rótulo en español
+2221,Right vocal ligament,Ligamento vocal derecho,Rótulo en español
+2222,Thyro-epiglottic ligament,Ligamento tiroepiglótico,Rótulo en español
+2226,Right tensor fasciae latae,Tensor derecho de la fascia lata,Rótulo en español
+2227,Left tensor fasciae latae,Tensor izquierdo de la fascia lata,Rótulo en español
+2228,Flexor retinaculum of right wrist,Retináculo flexor de la muñeca derecha,Rótulo en español
+2229,Flexor retinaculum of left wrist,Retináculo flexor de la muñeca izquierda,Rótulo en español

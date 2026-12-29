@@ -1,0 +1,97 @@
+{
+ "titulo": "Presión y flujo respiratorios durante un ciclo real sin carga y con obstrucción experimental",
+ "autores": "J. A. Clifton, E. F. S. Guy, T. Caljé-van der Klei, J. Knopp y J. G. Chase (2023). Simulated Obstructive Disease Respiratory Pressure and Flow v1.0.0. PhysioNet.",
+ "doi": "https://doi.org/10.13026/xczc-3662",
+ "articulo": "https://pubmed.ncbi.nlm.nih.gov/38161653/",
+ "licencia": "https://creativecommons.org/licenses/by/4.0/",
+ "version": 1,
+ "semantica": "Primer intervalo entre dos inicios de inspiración anotados por la fuente. Índices de muestra comenzando en uno, ambos incluidos. Las cuatro mediciones corresponden al caso 01, en ensayos distintos con la misma presión positiva programada de cero. El tamaño del dispositivo externo no es el volumen corriente. Los valores se reproducen a partir de los CSV procesados, sin suavizado y sin incluir la tabla demográfica. Una obstrucción experimental no equivale a un diagnóstico.",
+ "columnas": [
+  "P manométrica en cmH2O",
+  "Q en L/s, inspiración positiva"
+ ],
+ "formato": "ASTPRQ10, cuatro grupos consecutivos, cada uno uint32 n seguido de n pares float32 P,Q en little endian. Muestras vecinas separadas por 0,01 s.",
+ "series": [
+  {
+   "tamano_dispositivo_ml": 0,
+   "origen": "https://physionet.org/files/simulated-obstructive-disease/1.0.0/PQ_ProcessedData/ProcessedCOPD_Subject01_0cmH2O_0mL.csv",
+   "sha256": "336db1b6f2c55346a3ab400ef481e799f73aa62368349caca3f2e88549daa516",
+   "indices_inclusivos": [
+    88,
+    477
+   ],
+   "muestras": 390,
+   "inicio_s": 0.87,
+   "duracion_s": 3.89,
+   "extremos_presion": [
+    -5.55709902278922,
+    3.79770859858569
+   ],
+   "extremos_flujo": [
+    -0.779174738682983,
+    1.06983323975841
+   ]
+  },
+  {
+   "tamano_dispositivo_ml": 200,
+   "origen": "https://physionet.org/files/simulated-obstructive-disease/1.0.0/PQ_ProcessedData/ProcessedCOPD_Subject01_0cmH2O_200mL.csv",
+   "sha256": "1d34f1a88f6ff368eea3fedac699050dac297436c534220a400ed2bbd9242785",
+   "indices_inclusivos": [
+    136,
+    351
+   ],
+   "muestras": 216,
+   "inicio_s": 1.35,
+   "duracion_s": 2.15,
+   "extremos_presion": [
+    -8.26055260144344,
+    19.642950406809
+   ],
+   "extremos_flujo": [
+    -0.794320674370383,
+    1.43183848720866
+   ]
+  },
+  {
+   "tamano_dispositivo_ml": 250,
+   "origen": "https://physionet.org/files/simulated-obstructive-disease/1.0.0/PQ_ProcessedData/ProcessedCOPD_Subject01_0cmH2O_250mL.csv",
+   "sha256": "420d66a56a4baa00f4d1e84c4a3283bdf754a63cd094ab3fd5b36d495a339ea3",
+   "indices_inclusivos": [
+    256,
+    826
+   ],
+   "muestras": 571,
+   "inicio_s": 2.55,
+   "duracion_s": 5.7,
+   "extremos_presion": [
+    -7.39158537973316,
+    18.5486953868775
+   ],
+   "extremos_flujo": [
+    -0.597391529845518,
+    1.39388564163801
+   ]
+  },
+  {
+   "tamano_dispositivo_ml": 300,
+   "origen": "https://physionet.org/files/simulated-obstructive-disease/1.0.0/PQ_ProcessedData/ProcessedCOPD_Subject01_0cmH2O_300mL.csv",
+   "sha256": "fce148a23b022e04c7795b43d29b5b70424352ff048a3b213e0074df6bd745f8",
+   "indices_inclusivos": [
+    189,
+    631
+   ],
+   "muestras": 443,
+   "inicio_s": 1.88,
+   "duracion_s": 4.42,
+   "extremos_presion": [
+    -5.82529878257635,
+    22.3893159470292
+   ],
+   "extremos_flujo": [
+    -0.739954811171181,
+    1.12414565895377
+   ]
+  }
+ ],
+ "sha256_contenedor": "c3de398d0f142c270f522105a65a02912d77d5f0fbac597b2a8761ab716a9c16"
+}

@@ -1,0 +1,9 @@
+Ecografía pulmonar · Licencia y procedencia
+Gillman, L. M. y Kirkpatrick, A. W. (2012). Portable bedside ultrasound: the visual stethoscope of the 21st century. Scand J Trauma Resusc Emerg Med 20, 18. Suplemento 1, Normal lung sliding.
+https://doi.org/10.1186/1757-7241-20-18
+https://commons.wikimedia.org/wiki/File:Portable-bedside-ultrasound-the-visual-stethoscope-of-the-21st-century-1757-7241-20-18-S1.ogv
+https://creativecommons.org/licenses/by/2.0/
+Licencia de la ecografía original y del recorte CC BY 2.0. Los autores no patrocinan ni certifican esta aplicación.
+Cambios de Anatomy Astra. Se recortó exclusivamente el campo de ultrasonido (372 × 350 píxeles a partir de x 154, y 56). Se retiraron bordes de consola y sonido. Conversión a escala de grises con FFmpeg y compresión sin pérdidas de cada plano. 166 cuadros a 30000/1001 por segundo. Repetición y opción de reproducción lenta. El panel de la izquierda añade indicaciones aproximadas desactivables, separadas del registro. El esquema de la derecha se calcula en Unreal y representa un mecanismo general, sin intentar ajustar el movimiento ni la anatomía del caso.
+Contenido ecográfico sin rótulos, SHA-256 de planos extraídos y concatenados 39403bc18ae1434058dcdc6c87184ca5d6381032fdb29b510c0d3da022d04720.
+Contenedor local, SHA-256 42ebf346d29a9673142d10e168cbe7de3c9ad6d8e83b97299885049d528f4d14.

@@ -1,0 +1,1757 @@
+{
+ "3": {
+  "base": "Left levator palpebrae superioris",
+  "astra": "Elevador del párpado superior izquierdo",
+  "motivo": "Rótulo en español"
+ },
+ "10": {
+  "base": "Right levator palpebrae superioris",
+  "astra": "Elevador del párpado superior derecho",
+  "motivo": "Rótulo en español"
+ },
+ "16": {
+  "base": "First plantar interosseous of right foot",
+  "astra": "Primer interóseo plantar del pie derecho",
+  "motivo": "Rótulo en español"
+ },
+ "17": {
+  "base": "First plantar interosseous of left foot",
+  "astra": "Primer interóseo plantar del pie izquierdo",
+  "motivo": "Rótulo en español"
+ },
+ "20": {
+  "base": "Second plantar interosseous of right foot",
+  "astra": "Segundo interóseo plantar del pie derecho",
+  "motivo": "Rótulo en español"
+ },
+ "21": {
+  "base": "Second plantar interosseous of left foot",
+  "astra": "Segundo interóseo plantar del pie izquierdo",
+  "motivo": "Rótulo en español"
+ },
+ "24": {
+  "base": "Third plantar interosseous of right foot",
+  "astra": "Tercer interóseo plantar del pie derecho",
+  "motivo": "Rótulo en español"
+ },
+ "25": {
+  "base": "Third plantar interosseous of left foot",
+  "astra": "Tercer interóseo plantar del pie izquierdo",
+  "motivo": "Rótulo en español"
+ },
+ "28": {
+  "base": "Abductor digiti minimi of right foot",
+  "astra": "Abductor del quinto dedo del pie derecho",
+  "motivo": "Rótulo en español"
+ },
+ "29": {
+  "base": "Abductor digiti minimi of left foot",
+  "astra": "Abductor del quinto dedo del pie izquierdo",
+  "motivo": "Rótulo en español"
+ },
+ "30": {
+  "base": "Flexor digiti minimi brevis of right foot",
+  "astra": "Flexor corto del quinto dedo del pie derecho",
+  "motivo": "Rótulo en español"
+ },
+ "31": {
+  "base": "Flexor digiti minimi brevis of left foot",
+  "astra": "Flexor corto del quinto dedo del pie izquierdo",
+  "motivo": "Rótulo en español"
+ },
+ "44": {
+  "base": "Opponens digiti minimi of right foot",
+  "astra": "Oponente del quinto dedo del pie derecho",
+  "motivo": "Rótulo en español"
+ },
+ "45": {
+  "base": "Opponens digiti minimi of left foot",
+  "astra": "Oponente del quinto dedo del pie izquierdo",
+  "motivo": "Rótulo en español"
+ },
+ "54": {
+  "base": "Right adductor minimus",
+  "astra": "Aductor mínimo derecho",
+  "motivo": "Rótulo en español"
+ },
+ "55": {
+  "base": "Left adductor minimus",
+  "astra": "Aductor mínimo izquierdo",
+  "motivo": "Rótulo en español"
+ },
+ "68": {
+  "base": "Right flexor accessorius",
+  "astra": "Flexor accesorio del pie derecho (cuadrado plantar)",
+  "motivo": "Rótulo en español"
+ },
+ "69": {
+  "base": "Left flexor accessorius",
+  "astra": "Flexor accesorio del pie izquierdo (cuadrado plantar)",
+  "motivo": "Rótulo en español"
+ },
+ "134": {
+  "base": "Left coccygeus",
+  "astra": "Coccígeo izquierdo",
+  "motivo": "Rótulo en español"
+ },
+ "135": {
+  "base": "anal part of perineum",
+  "astra": "Porción anal del periné",
+  "motivo": "Rótulo en español"
+ },
+ "141": {
+  "base": "Left iliococcygeus",
+  "astra": "Iliococcígeo izquierdo",
+  "motivo": "Rótulo en español"
+ },
+ "142": {
+  "base": "innermost intercostal muscle",
+  "astra": "Intercostal íntimo",
+  "motivo": "Rótulo en español"
+ },
+ "143": {
+  "base": "Innermost intercostal muscle",
+  "astra": "Intercostal íntimo",
+  "motivo": "Rótulo en español"
+ },
+ "148": {
+  "base": "Left pubococcygeus",
+  "astra": "Pubococcígeo izquierdo",
+  "motivo": "Rótulo en español"
+ },
+ "149": {
+  "base": "Left puborectalis",
+  "astra": "Puborrectal izquierdo",
+  "motivo": "Rótulo en español"
+ },
+ "154": {
+  "base": "Right transversus thoracis",
+  "astra": "Transverso del tórax derecho",
+  "motivo": "Rótulo en español"
+ },
+ "155": {
+  "base": "Left transversus thoracis",
+  "astra": "Transverso del tórax izquierdo",
+  "motivo": "Rótulo en español"
+ },
+ "156": {
+  "base": "Set of right levatores costarum breves",
+  "astra": "Conjunto de elevadores cortos de las costillas derechas",
+  "motivo": "Rótulo en español"
+ },
+ "157": {
+  "base": "Set of left levatores costarum breves",
+  "astra": "Conjunto de elevadores cortos de las costillas izquierdas",
+  "motivo": "Rótulo en español"
+ },
+ "158": {
+  "base": "Set of right levatores costarum longi",
+  "astra": "Conjunto de elevadores largos de las costillas derechas",
+  "motivo": "Rótulo en español"
+ },
+ "159": {
+  "base": "Set of left levatores costarum longi",
+  "astra": "Conjunto de elevadores largos de las costillas izquierdas",
+  "motivo": "Rótulo en español"
+ },
+ "160": {
+  "base": "Sternocostal part of right pectoralis major",
+  "astra": "Porción esternocostal del pectoral mayor derecho",
+  "motivo": "Rótulo en español"
+ },
+ "161": {
+  "base": "Sternocostal part of left pectoralis major",
+  "astra": "Porción esternocostal del pectoral mayor izquierdo",
+  "motivo": "Rótulo en español"
+ },
+ "162": {
+  "base": "tendinous arch of levator ani",
+  "astra": "Arco tendinoso del elevador del ano",
+  "motivo": "Rótulo en español"
+ },
+ "163": {
+  "base": "Tendinous arch of levator ani",
+  "astra": "Arco tendinoso del elevador del ano",
+  "motivo": "Rótulo en español"
+ },
+ "164": {
+  "base": "Abductor digiti minimi of right hand",
+  "astra": "Abductor del meñique de la mano derecha",
+  "motivo": "Rótulo en español"
+ },
+ "165": {
+  "base": "Abductor digiti minimi of left hand",
+  "astra": "Abductor del meñique de la mano izquierda",
+  "motivo": "Rótulo en español"
+ },
+ "170": {
+  "base": "Flexor corto del pulgar izquierdo",
+  "astra": "Flexor corto del pulgar derecho",
+  "motivo": "Lateralidad según posición en el modelo"
+ },
+ "171": {
+  "base": "Flexor corto del pulgar derecho",
+  "astra": "Flexor corto del pulgar izquierdo",
+  "motivo": "Lateralidad según posición en el modelo"
+ },
+ "172": {
+  "base": "Flexor digiti minimi brevis of right hand",
+  "astra": "Flexor corto del meñique de la mano derecha",
+  "motivo": "Rótulo en español"
+ },
+ "173": {
+  "base": "Flexor digiti minimi brevis of left hand",
+  "astra": "Flexor corto del meñique de la mano izquierda",
+  "motivo": "Rótulo en español"
+ },
+ "192": {
+  "base": "Opponens digiti minimi of right hand",
+  "astra": "Oponente del meñique de la mano derecha",
+  "motivo": "Rótulo en español"
+ },
+ "193": {
+  "base": "Opponens digiti minimi of left hand",
+  "astra": "Oponente del meñique de la mano izquierda",
+  "motivo": "Rótulo en español"
+ },
+ "210": {
+  "base": "Right extensor digiti minimi",
+  "astra": "Extensor del meñique derecho",
+  "motivo": "Rótulo en español"
+ },
+ "211": {
+  "base": "Left extensor digiti minimi",
+  "astra": "Extensor del meñique izquierdo",
+  "motivo": "Rótulo en español"
+ },
+ "214": {
+  "base": "Right extensor indicis",
+  "astra": "Extensor del índice derecho",
+  "motivo": "Rótulo en español"
+ },
+ "215": {
+  "base": "Left extensor indicis",
+  "astra": "Extensor del índice izquierdo",
+  "motivo": "Rótulo en español"
+ },
+ "228": {
+  "base": "Right infraspinatus muscle",
+  "astra": "Infraespinoso derecho",
+  "motivo": "Rótulo en español"
+ },
+ "229": {
+  "base": "Left infraspinatus muscle",
+  "astra": "Infraespinoso izquierdo",
+  "motivo": "Rótulo en español"
+ },
+ "246": {
+  "base": "Set of dorsal interossei of right hand",
+  "astra": "Interóseos dorsales de la mano derecha",
+  "motivo": "Rótulo en español"
+ },
+ "247": {
+  "base": "Set of dorsal interossei of left hand",
+  "astra": "Interóseos dorsales de la mano izquierda",
+  "motivo": "Rótulo en español"
+ },
+ "248": {
+  "base": "Set of lumbricals of right hand",
+  "astra": "Lumbricales de la mano derecha",
+  "motivo": "Rótulo en español"
+ },
+ "249": {
+  "base": "Set of lumbricals of left hand",
+  "astra": "Lumbricales de la mano izquierda",
+  "motivo": "Rótulo en español"
+ },
+ "250": {
+  "base": "Set of palmar interossei of right hand",
+  "astra": "Interóseos palmares de la mano derecha",
+  "motivo": "Rótulo en español"
+ },
+ "251": {
+  "base": "Set of palmar interossei of left hand",
+  "astra": "Interóseos palmares de la mano izquierda",
+  "motivo": "Rótulo en español"
+ },
+ "270": {
+  "base": "Right lumbar rotator",
+  "astra": "Rotador lumbar derecho",
+  "motivo": "Rótulo en español"
+ },
+ "271": {
+  "base": "Left lumbar rotator",
+  "astra": "Rotador lumbar izquierdo",
+  "motivo": "Rótulo en español"
+ },
+ "272": {
+  "base": "Right cervical rotator",
+  "astra": "Rotador cervical derecho",
+  "motivo": "Rótulo en español"
+ },
+ "273": {
+  "base": "Left cervical rotator",
+  "astra": "Rotador cervical izquierdo",
+  "motivo": "Rótulo en español"
+ },
+ "274": {
+  "base": "thoracic rotator",
+  "astra": "Rotador torácico",
+  "motivo": "Rótulo en español"
+ },
+ "275": {
+  "base": "Thoracic rotator",
+  "astra": "Rotador torácico",
+  "motivo": "Rótulo en español"
+ },
+ "304": {
+  "base": "spinalis",
+  "astra": "Músculo espinoso",
+  "motivo": "Rótulo en español"
+ },
+ "306": {
+  "base": "Right spinalis thoracis",
+  "astra": "Espinoso torácico derecho",
+  "motivo": "Rótulo en español"
+ },
+ "307": {
+  "base": "Left spinalis thoracis",
+  "astra": "Espinoso torácico izquierdo",
+  "motivo": "Rótulo en español"
+ },
+ "312": {
+  "base": "lateral lumbar intertransversarius",
+  "astra": "Intertransverso lumbar lateral",
+  "motivo": "Rótulo en español"
+ },
+ "313": {
+  "base": "Lateral lumbar intertransversarius",
+  "astra": "Intertransverso lumbar lateral",
+  "motivo": "Rótulo en español"
+ },
+ "314": {
+  "base": "medial lumbar intertransversarius",
+  "astra": "Intertransverso lumbar medial",
+  "motivo": "Rótulo en español"
+ },
+ "315": {
+  "base": "Medial lumbar intertransversarius",
+  "astra": "Intertransverso lumbar medial",
+  "motivo": "Rótulo en español"
+ },
+ "316": {
+  "base": "set of anterior cervical intertransversarii",
+  "astra": "Intertransversos cervicales anteriores",
+  "motivo": "Rótulo en español"
+ },
+ "317": {
+  "base": "Set of anterior cervical intertransversarii",
+  "astra": "Intertransversos cervicales anteriores",
+  "motivo": "Rótulo en español"
+ },
+ "318": {
+  "base": "set of interspinales lumborum",
+  "astra": "Interespinosos lumbares",
+  "motivo": "Rótulo en español"
+ },
+ "319": {
+  "base": "Set of interspinales lumborum",
+  "astra": "Interespinosos lumbares",
+  "motivo": "Rótulo en español"
+ },
+ "320": {
+  "base": "Right interspinalis thoracis",
+  "astra": "Interespinoso torácico derecho",
+  "motivo": "Rótulo en español"
+ },
+ "321": {
+  "base": "Left interspinalis thoracis",
+  "astra": "Interespinoso torácico izquierdo",
+  "motivo": "Rótulo en español"
+ },
+ "322": {
+  "base": "set of interspinales cervicis",
+  "astra": "Interespinosos cervicales",
+  "motivo": "Rótulo en español"
+ },
+ "323": {
+  "base": "Set of interspinales cervicis",
+  "astra": "Interespinosos cervicales",
+  "motivo": "Rótulo en español"
+ },
+ "324": {
+  "base": "set of posterior cervical intertransversarii",
+  "astra": "Intertransversos cervicales posteriores",
+  "motivo": "Rótulo en español"
+ },
+ "325": {
+  "base": "Set of posterior cervical intertransversarii",
+  "astra": "Intertransversos cervicales posteriores",
+  "motivo": "Rótulo en español"
+ },
+ "336": {
+  "base": "Left obliquus capitis inferior",
+  "astra": "Oblicuo inferior izquierdo de la cabeza",
+  "motivo": "Rótulo en español"
+ },
+ "337": {
+  "base": "Left obliquus capitis superior",
+  "astra": "Oblicuo superior izquierdo de la cabeza",
+  "motivo": "Rótulo en español"
+ },
+ "339": {
+  "base": "Left rectus capitis anterior",
+  "astra": "Recto anterior izquierdo de la cabeza",
+  "motivo": "Rótulo en español"
+ },
+ "340": {
+  "base": "Left rectus capitis posterior major",
+  "astra": "Recto posterior mayor izquierdo de la cabeza",
+  "motivo": "Rótulo en español"
+ },
+ "341": {
+  "base": "Left rectus capitis posterior minor",
+  "astra": "Recto posterior menor izquierdo de la cabeza",
+  "motivo": "Rótulo en español"
+ },
+ "342": {
+  "base": "Left rectus capitis lateralis",
+  "astra": "Recto lateral izquierdo de la cabeza",
+  "motivo": "Rótulo en español"
+ },
+ "356": {
+  "base": "Right obliquus capitis inferior",
+  "astra": "Oblicuo inferior derecho de la cabeza",
+  "motivo": "Rótulo en español"
+ },
+ "357": {
+  "base": "Right obliquus capitis superior",
+  "astra": "Oblicuo superior derecho de la cabeza",
+  "motivo": "Rótulo en español"
+ },
+ "360": {
+  "base": "Right rectus capitis anterior",
+  "astra": "Recto anterior derecho de la cabeza",
+  "motivo": "Rótulo en español"
+ },
+ "361": {
+  "base": "Right rectus capitis posterior major",
+  "astra": "Recto posterior mayor derecho de la cabeza",
+  "motivo": "Rótulo en español"
+ },
+ "362": {
+  "base": "Right rectus capitis posterior minor",
+  "astra": "Recto posterior menor derecho de la cabeza",
+  "motivo": "Rótulo en español"
+ },
+ "363": {
+  "base": "Right rectus capitis lateralis",
+  "astra": "Recto lateral derecho de la cabeza",
+  "motivo": "Rótulo en español"
+ },
+ "373": {
+  "base": "Vertical intermediate part of left longus colli",
+  "astra": "Porción vertical intermedia del músculo largo del cuello izquierdo",
+  "motivo": "Rótulo en español"
+ },
+ "374": {
+  "base": "Anterolateral head of lateral papillary muscle of left ventricle",
+  "astra": "Cabeza anterolateral del músculo papilar lateral del ventrículo izquierdo",
+  "motivo": "Rótulo en español"
+ },
+ "379": {
+  "base": "Left coccygeus",
+  "astra": "Coccígeo izquierdo",
+  "motivo": "Rótulo en español"
+ },
+ "381": {
+  "base": "Left iliococcygeus",
+  "astra": "Iliococcígeo izquierdo",
+  "motivo": "Rótulo en español"
+ },
+ "382": {
+  "base": "Left pubococcygeus",
+  "astra": "Pubococcígeo izquierdo",
+  "motivo": "Rótulo en español"
+ },
+ "383": {
+  "base": "Left puborectalis",
+  "astra": "Puborrectal izquierdo",
+  "motivo": "Rótulo en español"
+ },
+ "384": {
+  "base": "Right coccygeus",
+  "astra": "Coccígeo derecho",
+  "motivo": "Rótulo en español"
+ },
+ "386": {
+  "base": "Right iliococcygeus",
+  "astra": "Iliococcígeo derecho",
+  "motivo": "Rótulo en español"
+ },
+ "387": {
+  "base": "Right pubococcygeus",
+  "astra": "Pubococcígeo derecho",
+  "motivo": "Rótulo en español"
+ },
+ "388": {
+  "base": "Right puborectalis",
+  "astra": "Puborrectal derecho",
+  "motivo": "Rótulo en español"
+ },
+ "389": {
+  "base": "Tendinous arch of levator ani",
+  "astra": "Arco tendinoso del elevador del ano",
+  "motivo": "Rótulo en español"
+ },
+ "390": {
+  "base": "Tendinous arch of levator ani",
+  "astra": "Arco tendinoso del elevador del ano",
+  "motivo": "Rótulo en español"
+ },
+ "391": {
+  "base": "Left genioglossus",
+  "astra": "Geniogloso izquierdo",
+  "motivo": "Rótulo en español"
+ },
+ "392": {
+  "base": "Left hyoglossus",
+  "astra": "Hiogloso izquierdo",
+  "motivo": "Rótulo en español"
+ },
+ "393": {
+  "base": "Left inferior pharyngeal constrictor",
+  "astra": "Constrictor inferior izquierdo de la faringe",
+  "motivo": "Rótulo en español"
+ },
+ "394": {
+  "base": "Left levator veli palatini",
+  "astra": "Elevador del velo del paladar izquierdo",
+  "motivo": "Rótulo en español"
+ },
+ "395": {
+  "base": "Right middle pharyngeal constrictor",
+  "astra": "Constrictor medio izquierdo de la faringe",
+  "motivo": "Lateralidad según posición en el modelo"
+ },
+ "396": {
+  "base": "Left palatopharyngeus",
+  "astra": "Palatofaríngeo izquierdo",
+  "motivo": "Rótulo en español"
+ },
+ "397": {
+  "base": "Left salpingopharyngeus",
+  "astra": "Salpingofaríngeo izquierdo",
+  "motivo": "Rótulo en español"
+ },
+ "398": {
+  "base": "Left stylopharyngeus",
+  "astra": "Estilofaríngeo izquierdo",
+  "motivo": "Rótulo en español"
+ },
+ "399": {
+  "base": "Left superior pharyngeal constrictor",
+  "astra": "Constrictor superior izquierdo de la faringe",
+  "motivo": "Rótulo en español"
+ },
+ "400": {
+  "base": "Left tensor veli palatini",
+  "astra": "Tensor del velo del paladar izquierdo",
+  "motivo": "Rótulo en español"
+ },
+ "401": {
+  "base": "Right genioglossus",
+  "astra": "Geniogloso derecho",
+  "motivo": "Rótulo en español"
+ },
+ "402": {
+  "base": "Right hyoglossus",
+  "astra": "Hiogloso derecho",
+  "motivo": "Rótulo en español"
+ },
+ "403": {
+  "base": "Right inferior pharyngeal constrictor",
+  "astra": "Constrictor inferior derecho de la faringe",
+  "motivo": "Rótulo en español"
+ },
+ "404": {
+  "base": "Right levator veli palatini",
+  "astra": "Elevador del velo del paladar derecho",
+  "motivo": "Rótulo en español"
+ },
+ "405": {
+  "base": "Left middle pharyngeal constrictor",
+  "astra": "Constrictor medio derecho de la faringe",
+  "motivo": "Lateralidad según posición en el modelo"
+ },
+ "406": {
+  "base": "Right palatopharyngeus",
+  "astra": "Palatofaríngeo derecho",
+  "motivo": "Rótulo en español"
+ },
+ "407": {
+  "base": "Right salpingopharyngeus",
+  "astra": "Salpingofaríngeo derecho",
+  "motivo": "Rótulo en español"
+ },
+ "408": {
+  "base": "Right stylopharyngeus",
+  "astra": "Estilofaríngeo derecho",
+  "motivo": "Rótulo en español"
+ },
+ "409": {
+  "base": "Right superior pharyngeal constrictor",
+  "astra": "Constrictor superior derecho de la faringe",
+  "motivo": "Rótulo en español"
+ },
+ "410": {
+  "base": "Right tensor veli palatini",
+  "astra": "Tensor del velo del paladar derecho",
+  "motivo": "Rótulo en español"
+ },
+ "411": {
+  "base": "Uvular muscle",
+  "astra": "Músculo de la úvula",
+  "motivo": "Rótulo en español"
+ },
+ "412": {
+  "base": "Left aryepiglotticus",
+  "astra": "Ariepiglótico izquierdo",
+  "motivo": "Rótulo en español"
+ },
+ "413": {
+  "base": "Left lateral crico-arytenoid",
+  "astra": "Cricoaritenoideo lateral izquierdo",
+  "motivo": "Rótulo en español"
+ },
+ "414": {
+  "base": "Left oblique arytenoid",
+  "astra": "Aritenoideo oblicuo izquierdo",
+  "motivo": "Rótulo en español"
+ },
+ "416": {
+  "base": "Left posterior crico-arytenoid",
+  "astra": "Cricoaritenoideo posterior izquierdo",
+  "motivo": "Rótulo en español"
+ },
+ "418": {
+  "base": "Left thyro-arytenoid",
+  "astra": "Tiroaritenoideo izquierdo",
+  "motivo": "Rótulo en español"
+ },
+ "419": {
+  "base": "Left thyro-arytenoid",
+  "astra": "Tiroaritenoideo izquierdo",
+  "motivo": "Rótulo en español"
+ },
+ "420": {
+  "base": "Vocal izquierdo",
+  "astra": "Músculo vocal izquierdo",
+  "motivo": "Rótulo en español"
+ },
+ "421": {
+  "base": "Right aryepiglotticus",
+  "astra": "Ariepiglótico derecho",
+  "motivo": "Rótulo en español"
+ },
+ "422": {
+  "base": "Right lateral crico-arytenoid",
+  "astra": "Cricoaritenoideo lateral derecho",
+  "motivo": "Rótulo en español"
+ },
+ "423": {
+  "base": "Right oblique arytenoid",
+  "astra": "Aritenoideo oblicuo derecho",
+  "motivo": "Rótulo en español"
+ },
+ "425": {
+  "base": "Right posterior crico-arytenoid",
+  "astra": "Cricoaritenoideo posterior derecho",
+  "motivo": "Rótulo en español"
+ },
+ "427": {
+  "base": "Right thyro-arytenoid",
+  "astra": "Tiroaritenoideo derecho",
+  "motivo": "Rótulo en español"
+ },
+ "428": {
+  "base": "Right thyro-arytenoid",
+  "astra": "Tiroaritenoideo derecho",
+  "motivo": "Rótulo en español"
+ },
+ "429": {
+  "base": "Vocal derecho",
+  "astra": "Músculo vocal derecho",
+  "motivo": "Rótulo en español"
+ },
+ "461": {
+  "base": "Left choroid",
+  "astra": "Coroides izquierda",
+  "motivo": "Rótulo en español"
+ },
+ "462": {
+  "base": "Left choroid",
+  "astra": "Coroides izquierda",
+  "motivo": "Rótulo en español"
+ },
+ "468": {
+  "base": "Suspensory ligament of left lens",
+  "astra": "Ligamento suspensorio del cristalino izquierdo",
+  "motivo": "Rótulo en español"
+ },
+ "469": {
+  "base": "Left vitreous body",
+  "astra": "Cuerpo vítreo izquierdo",
+  "motivo": "Rótulo en español"
+ },
+ "470": {
+  "base": "Right choroid",
+  "astra": "Coroides derecha",
+  "motivo": "Rótulo en español"
+ },
+ "471": {
+  "base": "Right choroid",
+  "astra": "Coroides derecha",
+  "motivo": "Rótulo en español"
+ },
+ "477": {
+  "base": "Suspensory ligament of right lens",
+  "astra": "Ligamento suspensorio del cristalino derecho",
+  "motivo": "Rótulo en español"
+ },
+ "478": {
+  "base": "Right vitreous body",
+  "astra": "Cuerpo vítreo derecho",
+  "motivo": "Rótulo en español"
+ },
+ "504": {
+  "base": "Atlas",
+  "astra": "Atlas (primera vértebra cervical, C1)",
+  "motivo": "Rótulo en español"
+ },
+ "505": {
+  "base": "Axis",
+  "astra": "Axis (segunda vértebra cervical, C2)",
+  "motivo": "Rótulo en español"
+ },
+ "590": {
+  "base": "Left inferior nasal concha",
+  "astra": "Cornete nasal inferior izquierdo",
+  "motivo": "Rótulo en español"
+ },
+ "695": {
+  "base": "Right inferior nasal concha",
+  "astra": "Cornete nasal inferior derecho",
+  "motivo": "Rótulo en español"
+ },
+ "737": {
+  "base": "Anterolateral central branch of right middle cerebral artery",
+  "astra": "Rama central anterolateral de la arteria cerebral media derecha",
+  "motivo": "Rótulo en español"
+ },
+ "738": {
+  "base": "Anterolateral central branch of left middle cerebral artery",
+  "astra": "Rama central anterolateral de la arteria cerebral media izquierda",
+  "motivo": "Rótulo en español"
+ },
+ "739": {
+  "base": "Anterolateral central branch of right middle cerebral artery",
+  "astra": "Rama central anterolateral de la arteria cerebral media derecha",
+  "motivo": "Rótulo en español"
+ },
+ "740": {
+  "base": "Anterolateral central branch of left middle cerebral artery",
+  "astra": "Rama central anterolateral de la arteria cerebral media izquierda",
+  "motivo": "Rótulo en español"
+ },
+ "755": {
+  "base": "Precuneal branch of right pericallosal artery",
+  "astra": "Rama del precúneo de la arteria pericallosa derecha",
+  "motivo": "Rótulo en español"
+ },
+ "756": {
+  "base": "Precuneal branch of left pericallosal artery",
+  "astra": "Rama del precúneo de la arteria pericallosa izquierda",
+  "motivo": "Rótulo en español"
+ },
+ "758": {
+  "base": "Branch of right middle cerebral artery to right angular gyrus",
+  "astra": "Rama para el giro angular de la arteria cerebral media derecha",
+  "motivo": "Rótulo en español"
+ },
+ "759": {
+  "base": "Branch of left middle cerebral artery to left angular gyrus",
+  "astra": "Rama para el giro angular de la arteria cerebral media izquierda",
+  "motivo": "Rótulo en español"
+ },
+ "760": {
+  "base": "Branch of right anterior choroidal artery to posterior limb of right internal capsule",
+  "astra": "Rama de la arteria coroidea anterior derecha para el brazo posterior de la cápsula interna",
+  "motivo": "Rótulo en español"
+ },
+ "761": {
+  "base": "Branch of left anterior choroidal artery to posterior limb of left internal capsule",
+  "astra": "Rama de la arteria coroidea anterior izquierda para el brazo posterior de la cápsula interna",
+  "motivo": "Rótulo en español"
+ },
+ "762": {
+  "base": "Right thalamogeniculate artery",
+  "astra": "Arteria talamogeniculada derecha",
+  "motivo": "Rótulo en español"
+ },
+ "763": {
+  "base": "Left thalamogeniculate artery",
+  "astra": "Arteria talamogeniculada izquierda",
+  "motivo": "Rótulo en español"
+ },
+ "764": {
+  "base": "Right callosomarginal artery",
+  "astra": "Arteria callosomarginal derecha",
+  "motivo": "Rótulo en español"
+ },
+ "765": {
+  "base": "Left callosomarginal artery",
+  "astra": "Arteria callosomarginal izquierda",
+  "motivo": "Rótulo en español"
+ },
+ "766": {
+  "base": "Right splenial artery",
+  "astra": "Arteria del esplenio derecha",
+  "motivo": "Rótulo en español"
+ },
+ "767": {
+  "base": "Left splenial artery",
+  "astra": "Arteria del esplenio izquierda",
+  "motivo": "Rótulo en español"
+ },
+ "768": {
+  "base": "Right splenial artery",
+  "astra": "Arteria del esplenio derecha",
+  "motivo": "Rótulo en español"
+ },
+ "769": {
+  "base": "Left splenial artery",
+  "astra": "Arteria del esplenio izquierda",
+  "motivo": "Rótulo en español"
+ },
+ "770": {
+  "base": "Hypothalamic branch of right posterior communicating artery",
+  "astra": "Rama hipotalámica de la arteria comunicante posterior derecha",
+  "motivo": "Rótulo en español"
+ },
+ "771": {
+  "base": "Hypothalamic branch of left posterior communicating artery",
+  "astra": "Rama hipotalámica de la arteria comunicante posterior izquierda",
+  "motivo": "Rótulo en español"
+ },
+ "774": {
+  "base": "Intermediomedial branch of right callosomarginal artery",
+  "astra": "Rama intermediomedial de la arteria callosomarginal derecha",
+  "motivo": "Rótulo en español"
+ },
+ "775": {
+  "base": "Intermediomedial branch of left callosomarginal artery",
+  "astra": "Rama intermediomedial de la arteria callosomarginal izquierda",
+  "motivo": "Rótulo en español"
+ },
+ "782": {
+  "base": "Right lateral frontobasal artery",
+  "astra": "Arteria frontobasal lateral derecha",
+  "motivo": "Rótulo en español"
+ },
+ "783": {
+  "base": "Left lateral frontobasal artery",
+  "astra": "Arteria frontobasal lateral izquierda",
+  "motivo": "Rótulo en español"
+ },
+ "784": {
+  "base": "Right lateral frontobasal artery",
+  "astra": "Arteria frontobasal lateral derecha",
+  "motivo": "Rótulo en español"
+ },
+ "785": {
+  "base": "Left lateral frontobasal artery",
+  "astra": "Arteria frontobasal lateral izquierda",
+  "motivo": "Rótulo en español"
+ },
+ "792": {
+  "base": "Right medial frontobasal artery",
+  "astra": "Arteria frontobasal medial derecha",
+  "motivo": "Rótulo en español"
+ },
+ "793": {
+  "base": "Left medial frontobasal artery",
+  "astra": "Arteria frontobasal medial izquierda",
+  "motivo": "Rótulo en español"
+ },
+ "804": {
+  "base": "Paracentral branch of right callosomarginal artery",
+  "astra": "Rama paracentral de la arteria callosomarginal derecha",
+  "motivo": "Rótulo en español"
+ },
+ "805": {
+  "base": "Paracentral branch of left callosomarginal artery",
+  "astra": "Rama paracentral de la arteria callosomarginal izquierda",
+  "motivo": "Rótulo en español"
+ },
+ "806": {
+  "base": "Paracentral branch of right callosomarginal artery",
+  "astra": "Rama paracentral de la arteria callosomarginal derecha",
+  "motivo": "Rótulo en español"
+ },
+ "807": {
+  "base": "Paracentral branch of left callosomarginal artery",
+  "astra": "Rama paracentral de la arteria callosomarginal izquierda",
+  "motivo": "Rótulo en español"
+ },
+ "808": {
+  "base": "Paracentral branch of right callosomarginal artery",
+  "astra": "Rama paracentral de la arteria callosomarginal derecha",
+  "motivo": "Rótulo en español"
+ },
+ "809": {
+  "base": "Paracentral branch of left callosomarginal artery",
+  "astra": "Rama paracentral de la arteria callosomarginal izquierda",
+  "motivo": "Rótulo en español"
+ },
+ "810": {
+  "base": "Right pericallosal artery",
+  "astra": "Arteria pericallosa derecha",
+  "motivo": "Rótulo en español"
+ },
+ "811": {
+  "base": "Left pericallosal artery",
+  "astra": "Arteria pericallosa izquierda",
+  "motivo": "Rótulo en español"
+ },
+ "836": {
+  "base": "Right polar temporal artery",
+  "astra": "Arteria temporal polar derecha",
+  "motivo": "Rótulo en español"
+ },
+ "837": {
+  "base": "Left polar temporal artery",
+  "astra": "Arteria temporal polar izquierda",
+  "motivo": "Rótulo en español"
+ },
+ "840": {
+  "base": "Postcommunicating part of right posterior cerebral artery",
+  "astra": "Porción poscomunicante de la arteria cerebral posterior derecha",
+  "motivo": "Rótulo en español"
+ },
+ "841": {
+  "base": "Postcommunicating part of left posterior cerebral artery",
+  "astra": "Porción poscomunicante de la arteria cerebral posterior izquierda",
+  "motivo": "Rótulo en español"
+ },
+ "852": {
+  "base": "Right thalamoperforating artery",
+  "astra": "Arteria talamoperforante derecha",
+  "motivo": "Rótulo en español"
+ },
+ "853": {
+  "base": "Left thalamoperforating artery",
+  "astra": "Arteria talamoperforante izquierda",
+  "motivo": "Rótulo en español"
+ },
+ "854": {
+  "base": "Posteromedial central branch of right posterior cerebral artery",
+  "astra": "Rama central posteromedial de la arteria cerebral posterior derecha",
+  "motivo": "Rótulo en español"
+ },
+ "855": {
+  "base": "Posteromedial central branch of left posterior cerebral artery",
+  "astra": "Rama central posteromedial de la arteria cerebral posterior izquierda",
+  "motivo": "Rótulo en español"
+ },
+ "856": {
+  "base": "Posteromedial branch of right callosomarginal artery",
+  "astra": "Rama posteromedial de la arteria callosomarginal derecha",
+  "motivo": "Rótulo en español"
+ },
+ "857": {
+  "base": "Posteromedial branch of left callosomarginal artery",
+  "astra": "Rama posteromedial de la arteria callosomarginal izquierda",
+  "motivo": "Rótulo en español"
+ },
+ "858": {
+  "base": "Precommunicating part of right posterior cerebral artery",
+  "astra": "Porción precomunicante de la arteria cerebral posterior derecha",
+  "motivo": "Rótulo en español"
+ },
+ "859": {
+  "base": "Precommunicating part of left posterior cerebral artery",
+  "astra": "Porción precomunicante de la arteria cerebral posterior izquierda",
+  "motivo": "Rótulo en español"
+ },
+ "860": {
+  "base": "Right prefrontal artery",
+  "astra": "Arteria prefrontal derecha",
+  "motivo": "Rótulo en español"
+ },
+ "861": {
+  "base": "Left prefrontal artery",
+  "astra": "Arteria prefrontal izquierda",
+  "motivo": "Rótulo en español"
+ },
+ "868": {
+  "base": "Superior vermian branch of medial branch of right superior cerebellar artery",
+  "astra": "Rama vermiana superior de la rama medial de la arteria cerebelosa superior derecha",
+  "motivo": "Rótulo en español"
+ },
+ "869": {
+  "base": "Superior vermian branch of medial branch of left superior cerebellar artery",
+  "astra": "Rama vermiana superior de la rama medial de la arteria cerebelosa superior izquierda",
+  "motivo": "Rótulo en español"
+ },
+ "870": {
+  "base": "Temporo-occipital branch of right middle cerebral artery",
+  "astra": "Rama temporooccipital de la arteria cerebral media derecha",
+  "motivo": "Rótulo en español"
+ },
+ "871": {
+  "base": "Temporo-occipital branch of left middle cerebral artery",
+  "astra": "Rama temporooccipital de la arteria cerebral media izquierda",
+  "motivo": "Rótulo en español"
+ },
+ "881": {
+  "base": "Esophageal artery",
+  "astra": "Arteria esofágica",
+  "motivo": "Rótulo en español"
+ },
+ "915": {
+  "base": "Right dorsalis pedis artery",
+  "astra": "Arteria dorsal del pie derecho",
+  "motivo": "Rótulo en español"
+ },
+ "922": {
+  "base": "Left arcuate artery",
+  "astra": "Arteria arqueada izquierda",
+  "motivo": "Rótulo en español"
+ },
+ "926": {
+  "base": "Left dorsalis pedis artery",
+  "astra": "Arteria dorsal del pie izquierdo",
+  "motivo": "Rótulo en español"
+ },
+ "950": {
+  "base": "Right arcuate artery",
+  "astra": "Arteria arqueada derecha",
+  "motivo": "Rótulo en español"
+ },
+ "984": {
+  "base": "Left costocervical trunk",
+  "astra": "Tronco costocervical izquierdo",
+  "motivo": "Rótulo en español"
+ },
+ "987": {
+  "base": "Deltoid branch of left thoraco-acromial artery",
+  "astra": "Rama deltoidea de la arteria toracoacromial izquierda",
+  "motivo": "Rótulo en español"
+ },
+ "999": {
+  "base": "Left superficial palmar arterial arch",
+  "astra": "Arco arterial palmar superficial izquierdo",
+  "motivo": "Rótulo en español"
+ },
+ "1003": {
+  "base": "Left thyrocervical trunk",
+  "astra": "Tronco tirocervical izquierdo",
+  "motivo": "Rótulo en español"
+ },
+ "1018": {
+  "base": "Right costocervical trunk",
+  "astra": "Tronco costocervical derecho",
+  "motivo": "Rótulo en español"
+ },
+ "1021": {
+  "base": "Deltoid branch of right thoraco-acromial artery",
+  "astra": "Rama deltoidea de la arteria toracoacromial derecha",
+  "motivo": "Rótulo en español"
+ },
+ "1033": {
+  "base": "Right superficial palmar arterial arch",
+  "astra": "Arco arterial palmar superficial derecho",
+  "motivo": "Rótulo en español"
+ },
+ "1037": {
+  "base": "Right thyrocervical trunk",
+  "astra": "Tronco tirocervical derecho",
+  "motivo": "Rótulo en español"
+ },
+ "1042": {
+  "base": "Left arteria radialis indicis",
+  "astra": "Arteria radial del dedo índice izquierdo",
+  "motivo": "Rótulo en español"
+ },
+ "1047": {
+  "base": "Pectoral branch of left thoraco-acromial artery",
+  "astra": "Rama pectoral de la arteria toracoacromial izquierda",
+  "motivo": "Rótulo en español"
+ },
+ "1049": {
+  "base": "Left arteria radialis indicis",
+  "astra": "Arteria radial del dedo índice izquierdo",
+  "motivo": "Rótulo en español"
+ },
+ "1055": {
+  "base": "Left arteria princeps pollicis",
+  "astra": "Arteria principal del pulgar izquierdo",
+  "motivo": "Rótulo en español"
+ },
+ "1056": {
+  "base": "Left arteria princeps pollicis",
+  "astra": "Arteria principal del pulgar izquierdo",
+  "motivo": "Rótulo en español"
+ },
+ "1057": {
+  "base": "Right arteria radialis indicis",
+  "astra": "Arteria radial del dedo índice derecho",
+  "motivo": "Rótulo en español"
+ },
+ "1064": {
+  "base": "Pectoral branch of right thoraco-acromial artery",
+  "astra": "Rama pectoral de la arteria toracoacromial derecha",
+  "motivo": "Rótulo en español"
+ },
+ "1066": {
+  "base": "Right arteria radialis indicis",
+  "astra": "Arteria radial del dedo índice derecho",
+  "motivo": "Rótulo en español"
+ },
+ "1074": {
+  "base": "Right arteria princeps pollicis",
+  "astra": "Arteria principal del pulgar derecho",
+  "motivo": "Rótulo en español"
+ },
+ "1075": {
+  "base": "Right arteria princeps pollicis",
+  "astra": "Arteria principal del pulgar derecho",
+  "motivo": "Rótulo en español"
+ },
+ "1082": {
+  "base": "Rama anterior primera de la rama interventricular anterior de la arteria coronaria derecha",
+  "astra": "Primera rama anterior derecha de la rama interventricular anterior de la coronaria izquierda",
+  "motivo": "Rama anterior derecha de la coronaria izquierda según inventario de origen"
+ },
+ "1091": {
+  "base": "Rama anterior tercera de la rama interventricular anterior de la arteria coronaria derecha",
+  "astra": "Tercera rama anterior derecha de la rama interventricular anterior de la coronaria izquierda",
+  "motivo": "Rama anterior derecha de la coronaria izquierda según inventario de origen"
+ },
+ "1093": {
+  "base": "Conus branch of anterior interventricular branch of left coronary artery",
+  "astra": "Rama del cono de la rama interventricular anterior de la arteria coronaria izquierda",
+  "motivo": "Rótulo en español"
+ },
+ "1094": {
+  "base": "Conus branch of anterior interventricular branch of left coronary artery",
+  "astra": "Rama del cono de la rama interventricular anterior de la arteria coronaria izquierda",
+  "motivo": "Rótulo en español"
+ },
+ "1095": {
+  "base": "Rama anterior primera de la rama interventricular anterior de la arteria coronaria derecha",
+  "astra": "Primera rama anterior derecha de la rama interventricular anterior de la coronaria izquierda",
+  "motivo": "Rama anterior derecha de la coronaria izquierda según inventario de origen"
+ },
+ "1096": {
+  "base": "Rama anterior segunda de la rama interventricular anterior de la arteria coronaria derecha",
+  "astra": "Segunda rama anterior derecha de la rama interventricular anterior de la coronaria izquierda",
+  "motivo": "Rama anterior derecha de la coronaria izquierda según inventario de origen"
+ },
+ "1097": {
+  "base": "Rama anterior tercera de la rama interventricular anterior de la arteria coronaria derecha",
+  "astra": "Tercera rama anterior derecha de la rama interventricular anterior de la coronaria izquierda",
+  "motivo": "Rama anterior derecha de la coronaria izquierda según inventario de origen"
+ },
+ "1107": {
+  "base": "Right conus artery",
+  "astra": "Arteria del cono derecha",
+  "motivo": "Rótulo en español"
+ },
+ "1113": {
+  "base": "Right conus artery",
+  "astra": "Arteria del cono derecha",
+  "motivo": "Rótulo en español"
+ },
+ "1190": {
+  "base": "Right upper lobar artery",
+  "astra": "Arteria lobar superior derecha",
+  "motivo": "Rótulo en español"
+ },
+ "1225": {
+  "base": "Mediobasal branch of right posterior basal segmental artery",
+  "astra": "Rama mediobasal de la arteria segmentaria basal posterior derecha",
+  "motivo": "Rótulo en español"
+ },
+ "1226": {
+  "base": "Accessory subsuperior branch of right posterior basal segmental artery",
+  "astra": "Rama subsuperior accesoria de la arteria segmentaria basal posterior derecha",
+  "motivo": "Rótulo en español"
+ },
+ "1227": {
+  "base": "Accessory subsuperior branch of right posterior basal segmental artery",
+  "astra": "Rama subsuperior accesoria de la arteria segmentaria basal posterior derecha",
+  "motivo": "Rótulo en español"
+ },
+ "1229": {
+  "base": "Mediobasal branch of right posterior basal segmental artery",
+  "astra": "Rama mediobasal de la arteria segmentaria basal posterior derecha",
+  "motivo": "Rótulo en español"
+ },
+ "1230": {
+  "base": "Laterobasal branch of right posterior basal segmental artery",
+  "astra": "Rama laterobasal de la arteria segmentaria basal posterior derecha",
+  "motivo": "Rótulo en español"
+ },
+ "1231": {
+  "base": "Laterobasal branch of right posterior basal segmental artery",
+  "astra": "Rama laterobasal de la arteria segmentaria basal posterior derecha",
+  "motivo": "Rótulo en español"
+ },
+ "1262": {
+  "base": "Caudal pancreatic artery",
+  "astra": "Arteria pancreática caudal",
+  "motivo": "Rótulo en español"
+ },
+ "1269": {
+  "base": "Trunk of gastroduodenal artery",
+  "astra": "Tronco de la arteria gastroduodenal",
+  "motivo": "Rótulo en español"
+ },
+ "1292": {
+  "base": "Ureteric segment of left renal artery",
+  "astra": "Segmento ureteral de la arteria renal izquierda",
+  "motivo": "Rótulo en español"
+ },
+ "1298": {
+  "base": "Left gastro-epiploic artery",
+  "astra": "Arteria gastroepiploica izquierda",
+  "motivo": "Rótulo en español"
+ },
+ "1330": {
+  "base": "Ureteric segment of right renal artery",
+  "astra": "Segmento ureteral de la arteria renal derecha",
+  "motivo": "Rótulo en español"
+ },
+ "1331": {
+  "base": "Ureteric segment of right renal artery",
+  "astra": "Segmento ureteral de la arteria renal derecha",
+  "motivo": "Rótulo en español"
+ },
+ "1338": {
+  "base": "Right gastro-epiploic artery",
+  "astra": "Arteria gastroepiploica derecha",
+  "motivo": "Rótulo en español"
+ },
+ "1357": {
+  "base": "Hepatovenous segment IX",
+  "astra": "Segmento venoso hepático IX",
+  "motivo": "Rótulo en español"
+ },
+ "1416": {
+  "base": "Vena metacarpiana dorsal",
+  "astra": "Venas del dorso del pie izquierdo (identificación pendiente)",
+  "motivo": "Región de la pieza, identificación pendiente"
+ },
+ "1420": {
+  "base": "Vena peronea derecha",
+  "astra": "Vena del muslo izquierdo (identificación pendiente)",
+  "motivo": "Región de la pieza, identificación pendiente"
+ },
+ "1426": {
+  "base": "Vena metacarpiana dorsal",
+  "astra": "Venas del dorso del pie derecho (identificación pendiente)",
+  "motivo": "Región de la pieza, identificación pendiente"
+ },
+ "1440": {
+  "base": "Left median antebrachial vein",
+  "astra": "Vena mediana del antebrazo izquierdo",
+  "motivo": "Rótulo en español"
+ },
+ "1441": {
+  "base": "Left median cubital vein",
+  "astra": "Vena mediana cubital izquierda",
+  "motivo": "Rótulo en español"
+ },
+ "1457": {
+  "base": "Right median antebrachial vein",
+  "astra": "Vena mediana del antebrazo derecho",
+  "motivo": "Rótulo en español"
+ },
+ "1458": {
+  "base": "Right median cubital vein",
+  "astra": "Vena mediana cubital derecha",
+  "motivo": "Rótulo en español"
+ },
+ "1494": {
+  "base": "Hepatovenous segment VII",
+  "astra": "Segmento venoso hepático VII",
+  "motivo": "Rótulo en español"
+ },
+ "1536": {
+  "base": "Anterior cardiac vein",
+  "astra": "Vena cardíaca anterior",
+  "motivo": "Rótulo en español"
+ },
+ "1540": {
+  "base": "Anterior cardiac vein",
+  "astra": "Vena cardíaca anterior",
+  "motivo": "Rótulo en español"
+ },
+ "1542": {
+  "base": "Hepatovenous segment II",
+  "astra": "Segmento venoso hepático II",
+  "motivo": "Rótulo en español"
+ },
+ "1543": {
+  "base": "Hepatovenous segment III",
+  "astra": "Segmento venoso hepático III",
+  "motivo": "Rótulo en español"
+ },
+ "1544": {
+  "base": "Hepatovenous segment IV",
+  "astra": "Segmento venoso hepático IV",
+  "motivo": "Rótulo en español"
+ },
+ "1545": {
+  "base": "Hepatovenous segment V",
+  "astra": "Segmento venoso hepático V",
+  "motivo": "Rótulo en español"
+ },
+ "1546": {
+  "base": "Hepatovenous segment VI",
+  "astra": "Segmento venoso hepático VI",
+  "motivo": "Rótulo en español"
+ },
+ "1547": {
+  "base": "Hepatovenous segment VIII",
+  "astra": "Segmento venoso hepático VIII",
+  "motivo": "Rótulo en español"
+ },
+ "1548": {
+  "base": "Hepatovenous segment VIII",
+  "astra": "Segmento venoso hepático VIII",
+  "motivo": "Rótulo en español"
+ },
+ "1643": {
+  "base": "Pre-hepatic portal vein",
+  "astra": "Tramo prehepático de la vena porta",
+  "motivo": "Rótulo en español"
+ },
+ "1694": {
+  "base": "Vena lumbar ascendente izquierda",
+  "astra": "Vena lumbar ascendente derecha",
+  "motivo": "Lateralidad según posición en el modelo"
+ },
+ "1697": {
+  "base": "Left gastroepiploic vein",
+  "astra": "Vena gastroepiploica izquierda",
+  "motivo": "Rótulo en español"
+ },
+ "1698": {
+  "base": "Left iliolumbar vein",
+  "astra": "Vena iliolumbar izquierda",
+  "motivo": "Rótulo en español"
+ },
+ "1704": {
+  "base": "Left internal pudendal vein",
+  "astra": "Vena pudenda interna izquierda",
+  "motivo": "Rótulo en español"
+ },
+ "1724": {
+  "base": "Vena lumbar ascendente derecha",
+  "astra": "Vena lumbar ascendente izquierda",
+  "motivo": "Lateralidad según posición en el modelo"
+ },
+ "1727": {
+  "base": "Right gastroepiploic vein",
+  "astra": "Vena gastroepiploica derecha",
+  "motivo": "Rótulo en español"
+ },
+ "1728": {
+  "base": "Right iliolumbar vein",
+  "astra": "Vena iliolumbar derecha",
+  "motivo": "Rótulo en español"
+ },
+ "1734": {
+  "base": "Right internal pudendal vein",
+  "astra": "Vena pudenda interna derecha",
+  "motivo": "Rótulo en español"
+ },
+ "1766": {
+  "base": "Communicating branch of left nasociliary nerve with left ciliary ganglion",
+  "astra": "Rama comunicante del nervio nasociliar izquierdo con el ganglio ciliar",
+  "motivo": "Rótulo en español"
+ },
+ "1774": {
+  "base": "Left supra-orbital nerve",
+  "astra": "Nervio supraorbitario izquierdo",
+  "motivo": "Rótulo en español"
+ },
+ "1784": {
+  "base": "Communicating branch of right nasociliary nerve with right ciliary ganglion",
+  "astra": "Rama comunicante del nervio nasociliar derecho con el ganglio ciliar",
+  "motivo": "Rótulo en español"
+ },
+ "1792": {
+  "base": "Right supra-orbital nerve",
+  "astra": "Nervio supraorbitario derecho",
+  "motivo": "Rótulo en español"
+ },
+ "1800": {
+  "base": "Brachium of left superior colliculus",
+  "astra": "Brazo del colículo superior derecho",
+  "motivo": "Lateralidad según posición en el modelo"
+ },
+ "1801": {
+  "base": "Brachium of right superior colliculus",
+  "astra": "Brazo del colículo superior izquierdo",
+  "motivo": "Lateralidad según posición en el modelo"
+ },
+ "1806": {
+  "base": "Commissure of fornix of forebrain",
+  "astra": "Comisura del fórnix",
+  "motivo": "Rótulo en español"
+ },
+ "1820": {
+  "base": "Left fornix of forebrain",
+  "astra": "Fórnix cerebral izquierdo",
+  "motivo": "Rótulo en español"
+ },
+ "1821": {
+  "base": "Left globus pallidus",
+  "astra": "Globo pálido izquierdo",
+  "motivo": "Rótulo en español"
+ },
+ "1825": {
+  "base": "Brachium of left inferior colliculus",
+  "astra": "Brazo del colículo inferior izquierdo",
+  "motivo": "Rótulo en español"
+ },
+ "1827": {
+  "base": "Interpeduncular fossa",
+  "astra": "Fosa interpeduncular",
+  "motivo": "Rótulo en español"
+ },
+ "1838": {
+  "base": "Left stria medullaris of thalamus",
+  "astra": "Estría medular del tálamo izquierdo",
+  "motivo": "Rótulo en español"
+ },
+ "1839": {
+  "base": "Left stria terminalis",
+  "astra": "Estría terminal izquierda",
+  "motivo": "Rótulo en español"
+ },
+ "1865": {
+  "base": "Right fornix of forebrain",
+  "astra": "Fórnix cerebral derecho",
+  "motivo": "Rótulo en español"
+ },
+ "1866": {
+  "base": "Right globus pallidus",
+  "astra": "Globo pálido derecho",
+  "motivo": "Rótulo en español"
+ },
+ "1870": {
+  "base": "Brachium of right inferior colliculus",
+  "astra": "Brazo del colículo inferior derecho",
+  "motivo": "Rótulo en español"
+ },
+ "1872": {
+  "base": "Interpeduncular fossa",
+  "astra": "Fosa interpeduncular",
+  "motivo": "Rótulo en español"
+ },
+ "1884": {
+  "base": "Right stria medullaris of thalamus",
+  "astra": "Estría medular del tálamo derecho",
+  "motivo": "Rótulo en español"
+ },
+ "1905": {
+  "base": "Left corona ciliaris",
+  "astra": "Corona ciliar izquierda",
+  "motivo": "Rótulo en español"
+ },
+ "1906": {
+  "base": "Left common tendinous ring",
+  "astra": "Anillo tendinoso común izquierdo",
+  "motivo": "Rótulo en español"
+ },
+ "1909": {
+  "base": "Left nasolacrimal duct",
+  "astra": "Conducto nasolagrimal izquierdo",
+  "motivo": "Rótulo en español"
+ },
+ "1914": {
+  "base": "Right corona ciliaris",
+  "astra": "Corona ciliar derecha",
+  "motivo": "Rótulo en español"
+ },
+ "1915": {
+  "base": "Right common tendinous ring",
+  "astra": "Anillo tendinoso común derecho",
+  "motivo": "Rótulo en español"
+ },
+ "1918": {
+  "base": "Right nasolacrimal duct",
+  "astra": "Conducto nasolagrimal derecho",
+  "motivo": "Rótulo en español"
+ },
+ "1928": {
+  "base": "Septum of telencephalon",
+  "astra": "Tabique del telencéfalo",
+  "motivo": "Rótulo en español"
+ },
+ "1963": {
+  "base": "Left main bronchus",
+  "astra": "Bronquio principal izquierdo",
+  "motivo": "Rótulo en español"
+ },
+ "2052": {
+  "base": "Right main bronchus proper",
+  "astra": "Bronquio principal derecho, porción propia",
+  "motivo": "Rótulo en español"
+ },
+ "2061": {
+  "base": "Taenia libera",
+  "astra": "Tenia libre del colon",
+  "motivo": "Rótulo en español"
+ },
+ "2062": {
+  "base": "Taenia mesocolica",
+  "astra": "Tenia mesocólica del colon",
+  "motivo": "Rótulo en español"
+ },
+ "2063": {
+  "base": "Taenia omentalis",
+  "astra": "Tenia omental del colon",
+  "motivo": "Rótulo en español"
+ },
+ "2092": {
+  "base": "Ileocecal junction",
+  "astra": "Unión ileocecal",
+  "motivo": "Rótulo en español"
+ },
+ "2122": {
+  "base": "Parenchyma of pancreas",
+  "astra": "Parénquima pancreático",
+  "motivo": "Rótulo en español"
+ },
+ "2125": {
+  "base": "Left pterygomandibular raphe",
+  "astra": "Rafe pterigomandibular izquierdo",
+  "motivo": "Rótulo en español"
+ },
+ "2127": {
+  "base": "Right pterygomandibular raphe",
+  "astra": "Rafe pterigomandibular derecho",
+  "motivo": "Rótulo en español"
+ },
+ "2129": {
+  "base": "Left sublingual gland",
+  "astra": "Glándula sublingual izquierda",
+  "motivo": "Rótulo en español"
+ },
+ "2130": {
+  "base": "Left submandibular gland",
+  "astra": "Glándula submandibular izquierda",
+  "motivo": "Rótulo en español"
+ },
+ "2131": {
+  "base": "Right sublingual gland",
+  "astra": "Glándula sublingual derecha",
+  "motivo": "Rótulo en español"
+ },
+ "2132": {
+  "base": "Right submandibular gland",
+  "astra": "Glándula submandibular derecha",
+  "motivo": "Rótulo en español"
+ },
+ "2134": {
+  "base": "Left conus elasticus",
+  "astra": "Cono elástico de la laringe izquierdo",
+  "motivo": "Rótulo en español"
+ },
+ "2135": {
+  "base": "Right conus elasticus",
+  "astra": "Cono elástico de la laringe derecho",
+  "motivo": "Rótulo en español"
+ },
+ "2157": {
+  "base": "Left adrenal gland",
+  "astra": "Glándula suprarrenal izquierda",
+  "motivo": "Rótulo en español"
+ },
+ "2158": {
+  "base": "Right adrenal gland",
+  "astra": "Glándula suprarrenal derecha",
+  "motivo": "Rótulo en español"
+ },
+ "2162": {
+  "base": "Left deferent duct",
+  "astra": "Conducto deferente izquierdo",
+  "motivo": "Rótulo en español"
+ },
+ "2163": {
+  "base": "Left epididymis",
+  "astra": "Epidídimo izquierdo",
+  "motivo": "Rótulo en español"
+ },
+ "2164": {
+  "base": "Left seminal vesicle",
+  "astra": "Vesícula seminal izquierda",
+  "motivo": "Rótulo en español"
+ },
+ "2167": {
+  "base": "Right deferent duct",
+  "astra": "Conducto deferente derecho",
+  "motivo": "Rótulo en español"
+ },
+ "2168": {
+  "base": "Right epididymis",
+  "astra": "Epidídimo derecho",
+  "motivo": "Rótulo en español"
+ },
+ "2170": {
+  "base": "Right seminal vesicle",
+  "astra": "Vesícula seminal derecha",
+  "motivo": "Rótulo en español"
+ },
+ "2179": {
+  "base": "Mesentery of small intestine",
+  "astra": "Mesenterio del intestino delgado",
+  "motivo": "Rótulo en español"
+ },
+ "2180": {
+  "base": "Mesoappendix",
+  "astra": "Mesoapéndice",
+  "motivo": "Rótulo en español"
+ },
+ "2181": {
+  "base": "Transverse mesocolon",
+  "astra": "Mesocolon transverso",
+  "motivo": "Rótulo en español"
+ },
+ "2182": {
+  "base": "Check ligament of left lateral rectus",
+  "astra": "Ligamento de contención del recto lateral izquierdo",
+  "motivo": "Rótulo en español"
+ },
+ "2183": {
+  "base": "Check ligament of left medial rectus",
+  "astra": "Ligamento de contención del recto medial izquierdo",
+  "motivo": "Rótulo en español"
+ },
+ "2185": {
+  "base": "Check ligament of right lateral rectus",
+  "astra": "Ligamento de contención del recto lateral derecho",
+  "motivo": "Rótulo en español"
+ },
+ "2186": {
+  "base": "Check ligament of right medial rectus",
+  "astra": "Ligamento de contención del recto medial derecho",
+  "motivo": "Rótulo en español"
+ },
+ "2187": {
+  "base": "Tendon of right levator palpebrae superioris",
+  "astra": "Tendón del elevador del párpado superior derecho",
+  "motivo": "Rótulo en español"
+ },
+ "2199": {
+  "base": "Right major alar cartilage",
+  "astra": "Cartílago alar mayor derecho",
+  "motivo": "Rótulo en español"
+ },
+ "2200": {
+  "base": "Left major alar cartilage",
+  "astra": "Cartílago alar mayor izquierdo",
+  "motivo": "Rótulo en español"
+ },
+ "2204": {
+  "base": "Left stylohyoid ligament",
+  "astra": "Ligamento estilohioideo izquierdo",
+  "motivo": "Rótulo en español"
+ },
+ "2205": {
+  "base": "Right stylohyoid ligament",
+  "astra": "Ligamento estilohioideo derecho",
+  "motivo": "Rótulo en español"
+ },
+ "2207": {
+  "base": "Hyo-epiglottic ligament",
+  "astra": "Ligamento hioepiglótico",
+  "motivo": "Rótulo en español"
+ },
+ "2210": {
+  "base": "Left corniculate cartilage",
+  "astra": "Cartílago corniculado izquierdo",
+  "motivo": "Rótulo en español"
+ },
+ "2211": {
+  "base": "Left lateral thyrohyoid ligament",
+  "astra": "Ligamento tirohioideo lateral izquierdo",
+  "motivo": "Rótulo en español"
+ },
+ "2212": {
+  "base": "Left thyrohyoid membrane",
+  "astra": "Membrana tirohioidea izquierda",
+  "motivo": "Rótulo en español"
+ },
+ "2213": {
+  "base": "Left vocal ligament",
+  "astra": "Ligamento vocal izquierdo",
+  "motivo": "Rótulo en español"
+ },
+ "2215": {
+  "base": "Median thyrohyoid ligament",
+  "astra": "Ligamento tirohioideo mediano",
+  "motivo": "Rótulo en español"
+ },
+ "2217": {
+  "base": "Right corniculate cartilage",
+  "astra": "Cartílago corniculado derecho",
+  "motivo": "Rótulo en español"
+ },
+ "2219": {
+  "base": "Right lateral thyrohyoid ligament",
+  "astra": "Ligamento tirohioideo lateral derecho",
+  "motivo": "Rótulo en español"
+ },
+ "2220": {
+  "base": "Right thyrohyoid membrane",
+  "astra": "Membrana tirohioidea derecha",
+  "motivo": "Rótulo en español"
+ },
+ "2221": {
+  "base": "Right vocal ligament",
+  "astra": "Ligamento vocal derecho",
+  "motivo": "Rótulo en español"
+ },
+ "2222": {
+  "base": "Thyro-epiglottic ligament",
+  "astra": "Ligamento tiroepiglótico",
+  "motivo": "Rótulo en español"
+ },
+ "2226": {
+  "base": "Right tensor fasciae latae",
+  "astra": "Tensor derecho de la fascia lata",
+  "motivo": "Rótulo en español"
+ },
+ "2227": {
+  "base": "Left tensor fasciae latae",
+  "astra": "Tensor izquierdo de la fascia lata",
+  "motivo": "Rótulo en español"
+ },
+ "2228": {
+  "base": "Flexor retinaculum of right wrist",
+  "astra": "Retináculo flexor de la muñeca derecha",
+  "motivo": "Rótulo en español"
+ },
+ "2229": {
+  "base": "Flexor retinaculum of left wrist",
+  "astra": "Retináculo flexor de la muñeca izquierda",
+  "motivo": "Rótulo en español"
+ }
+}

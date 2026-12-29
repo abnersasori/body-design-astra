@@ -1,0 +1,1221 @@
+[
+  {
+    "tema": "El riñón se ve demasiado lejos al explicar la filtración. Zoom desde el órgano hasta la nefrona.",
+    "nodos": [
+      [
+        "Corrección",
+        "ficha",
+        "veo dos riñones"
+      ],
+      [
+        "Encuadre",
+        "documental",
+        "miniatura de la nefrona"
+      ],
+      [
+        "Recorrido",
+        "recorridos",
+        "Desde la circulación renal"
+      ],
+      [
+        "Aislamiento",
+        "escala",
+        "perfusión renal"
+      ],
+      [
+        "Implementación",
+        "modulos",
+        "AstraViaRenal.cpp"
+      ]
+    ],
+    "caso": "En el corte renal, ¿cómo muestro el filtro de la nefrona y el regreso a la corteza cuando explico qué pasa a la orina?"
+  },
+  {
+    "tema": "Cómo acercarse sin perder la ubicación y regresar al mismo punto de la escena.",
+    "nodos": [
+      [
+        "Corrección",
+        "ficha",
+        "Al acercarme pierdo la ubicación"
+      ],
+      [
+        "Prueba sin voz",
+        "escala",
+        "se pierde en el viaje"
+      ],
+      [
+        "Criterio",
+        "SKILL",
+        "continuidad de escala de Google Earth"
+      ],
+      [
+        "Prueba",
+        "escala",
+        "proyectá el ancla"
+      ],
+      [
+        "Montaje",
+        "documental",
+        "Conservá los acercamientos que explican"
+      ],
+      [
+        "Ejemplo",
+        "escala",
+        "Una ciudad de células"
+      ]
+    ],
+    "caso": "¿Qué hay junto a la célula y qué la sostiene? El acercamiento al detalle y la vuelta al órgano deben mantener la orientación."
+  },
+  {
+    "tema": "Cómo enseñar a interpretar imágenes instrumentales y distinguir una adquisición real, la segmentación y la recreación.",
+    "nodos": [
+      [
+        "Criterio",
+        "SKILL",
+        "Distinguí adquisición real"
+      ],
+      [
+        "Corrección",
+        "ficha",
+        "La imagen plana me resulta incomprensible"
+      ],
+      [
+        "Método",
+        "lectura",
+        "geometría de la adquisición"
+      ],
+      [
+        "Procedencia",
+        "lectura",
+        "No atribuyas una técnica"
+      ],
+      [
+        "Prueba",
+        "ficha",
+        "área pintada por la máscara"
+      ],
+      [
+        "Comparación",
+        "lectura",
+        "Reservá «mismo corte»"
+      ]
+    ],
+    "caso": "El estudiante que ve una radiografía por primera vez necesita relacionar la placa con el modelo 3D. ¿Cómo le enseño a leer el estudio?"
+  },
+  {
+    "tema": "Cómo diferenciar una imagen real de una reconstrucción, una simulación o una recreación gráfica.",
+    "nodos": [
+      [
+        "Procedencia",
+        "lectura",
+        "No atribuyas una técnica"
+      ],
+      [
+        "Capas",
+        "lectura",
+        "Qué registró el instrumento"
+      ],
+      [
+        "Criterio",
+        "SKILL",
+        "Distinguí adquisición real"
+      ],
+      [
+        "Ejemplo",
+        "ficha",
+        "área pintada por la máscara"
+      ],
+      [
+        "Prueba",
+        "lectura",
+        "Probá cortes ortogonales"
+      ],
+      [
+        "Límite",
+        "escala",
+        "No atribuyas a una tomografía"
+      ],
+      [
+        "Del dato al corte",
+        "lectura",
+        "Hacé coincidir las referencias"
+      ]
+    ],
+    "caso": "Solo tengo una captura sin procedencia. ¿Cómo sé si es una imagen real, una simulación o un dibujo coloreado? ¿Qué se puede afirmar?"
+  },
+  {
+    "tema": "Dónde se coloca el detector, el haz o la sonda y qué clase de imagen produce cada instrumento.",
+    "nodos": [
+      [
+        "Orientación",
+        "lectura",
+        "Hacé coincidir las referencias"
+      ],
+      [
+        "Geometría",
+        "lectura",
+        "viajan los rayos hasta la placa"
+      ],
+      [
+        "Proyección y corte",
+        "lectura",
+        "Rayos X, TC y resonancia"
+      ],
+      [
+        "Ultrasonido",
+        "lectura",
+        "Ecografía y Doppler"
+      ],
+      [
+        "Endoscopia",
+        "lectura",
+        "Broncoscopia, colonoscopia"
+      ],
+      [
+        "Microscopía",
+        "lectura",
+        "Microscopía e histología"
+      ],
+      [
+        "Medición",
+        "lectura",
+        "qué significan los tonos"
+      ],
+      [
+        "Cámara",
+        "documental",
+        "superponé el plano o el haz"
+      ],
+      [
+        "Origen de la imagen",
+        "lectura",
+        "No atribuyas una técnica"
+      ]
+    ],
+    "caso": "¿Cómo explico la orientación de una ecografía y qué se está midiendo al mover una sonda por la piel?"
+  },
+  {
+    "tema": "Qué voz prefiere el autor para la narración y cómo evaluar una locución cálida y natural.",
+    "nodos": [
+      [
+        "Preferencia",
+        "documental",
+        "calidez, cadencia y dicción"
+      ],
+      [
+        "Pronunciación",
+        "documental",
+        "lectura natural de siglas"
+      ],
+      [
+        "Escucha",
+        "documental",
+        "Conservá la pista de voz"
+      ],
+      [
+        "Prueba",
+        "documental",
+        "primeros siete minutos"
+      ]
+    ],
+    "caso": "¿Cómo evalúo que la narración del documental se escuche natural, con pronunciación clara para los alumnos?"
+  },
+  {
+    "tema": "Flow descartado. Decisión vigente sobre generación externa de videos y créditos.",
+    "nodos": [
+      [
+        "Decisión vigente",
+        "documental",
+        "Flow quedó descartado"
+      ],
+      [
+        "Regla general",
+        "SKILL",
+        "No usar Flow"
+      ],
+      [
+        "Alternativa local",
+        "documental",
+        "mismas piezas, cortes y cámaras"
+      ]
+    ],
+    "caso": "Ya no hay créditos de video. ¿Qué criterio rige si alguien propone usar Flow para animar el documental?"
+  },
+  {
+    "tema": "Sincronizar lo que se ve con lo que dice la voz y revisar los planos de la película.",
+    "nodos": [
+      [
+        "Criterio",
+        "SKILL",
+        "El alumno ve lo que escucha"
+      ],
+      [
+        "Guion",
+        "documental",
+        "Escribí por frase el instante"
+      ],
+      [
+        "Prueba",
+        "documental",
+        "primeros siete minutos"
+      ],
+      [
+        "Ejemplo",
+        "corazon",
+        "La curva, el cursor"
+      ],
+      [
+        "Montaje",
+        "documental",
+        "duración la determina"
+      ],
+      [
+        "Implementación",
+        "modulos",
+        "AstraCaptura.cpp"
+      ]
+    ],
+    "caso": "La explicación va más rápido que la cámara. Al oír que cambia una estructura, ¿qué movimiento debería verse en pantalla?"
+  },
+  {
+    "tema": "El relieve de la espalda se distinguía mejor en la versión anterior. Cómo comparar ambos acabados.",
+    "nodos": [
+      [
+        "Corrección",
+        "ficha",
+        "No distingo los músculos como antes"
+      ],
+      [
+        "Prueba",
+        "escala",
+        "En la espalda, probá"
+      ],
+      [
+        "Comparación",
+        "documental",
+        "antes se distinguía mejor"
+      ],
+      [
+        "Implementación",
+        "modulos",
+        "Dorso, Interfaz"
+      ]
+    ],
+    "caso": "Al comparar las dos versiones de Body Design, el relieve muscular se veía más marcado en la espalda. ¿Qué compruebo?"
+  },
+  {
+    "tema": "El tejido parece de plástico. Cómo conseguir materiales realistas y comprobar su geometría.",
+    "nodos": [
+      [
+        "Materiales",
+        "escala",
+        "color base, normales finas"
+      ],
+      [
+        "Referencia",
+        "escala",
+        "Derivá materiales propios"
+      ],
+      [
+        "Geometría",
+        "escala",
+        "Compará silueta, espesor"
+      ],
+      [
+        "Inspección",
+        "escala",
+        "Inspeccioná la imagen real"
+      ]
+    ],
+    "caso": "La superficie del órgano se ve como plástico. ¿Cómo compruebo las fibras, los reflejos y el acabado PBR?"
+  },
+  {
+    "tema": "Cómo evitar repetir trabajo ya realizado mediante búsqueda semántica y relaciones del grafo.",
+    "nodos": [
+      [
+        "Corrección",
+        "ficha",
+        "Un apartado repite lo que ya existe"
+      ],
+      [
+        "Recuperación",
+        "arquitectura",
+        "Recuperá candidatos por semejanza"
+      ],
+      [
+        "Comprobación",
+        "arquitectura",
+        "coincidencia parcial"
+      ],
+      [
+        "Prueba",
+        "arquitectura",
+        "Probá una paráfrasis"
+      ],
+      [
+        "Implementación",
+        "modulos",
+        "ConsultaCardio y carpeta"
+      ],
+      [
+        "Abrir en el visor",
+        "modulos",
+        "Esta visualización ya existe"
+      ]
+    ],
+    "caso": "¿Cómo hace un agente para evitar duplicar en el atlas una función ya implementada? Coordinación entre programadores mediante embeddings y GraphRAG."
+  },
+  {
+    "tema": "Cómo conservar la retroalimentación del autor y actualizar los índices sin mezclar criterios con bibliografía.",
+    "nodos": [
+      [
+        "Alcance",
+        "arquitectura",
+        "contexto de autoría"
+      ],
+      [
+        "Relevo",
+        "arquitectura",
+        "Continuar sin el chat"
+      ],
+      [
+        "Registro",
+        "ficha",
+        "Para un cambio nuevo"
+      ],
+      [
+        "Privacidad",
+        "SKILL",
+        "Cuando aparezca una corrección"
+      ],
+      [
+        "Actualización",
+        "arquitectura",
+        "Actualizá textos, enlaces, huellas"
+      ],
+      [
+        "Control de versión",
+        "documental",
+        "Vinculá compilación, índice"
+      ]
+    ],
+    "caso": "¿En qué archivo del proyecto anoto nuevas preferencias del autor para que cualquier LLM las lea sin el historial de la conversación?"
+  },
+  {
+    "tema": "Cómo pasar del sitio de acción de un fármaco al resultado medido en un ensayo.",
+    "nodos": [
+      [
+        "Corrección",
+        "ficha",
+        "Puedo ver el fármaco"
+      ],
+      [
+        "Ejemplo",
+        "corazon",
+        "inhibición del factor Xa"
+      ],
+      [
+        "Lectura",
+        "corazon",
+        "Para un ensayo nombrá"
+      ],
+      [
+        "Límite",
+        "corazon",
+        "estudios ELIXA y EXSCEL"
+      ],
+      [
+        "Implementación",
+        "modulos",
+        "AstraEstudioClinico.cpp"
+      ]
+    ],
+    "caso": "¿Cómo relaciono el efecto de un fármaco con los resultados de un estudio clínico? ¿En qué cambió el riesgo de los pacientes?"
+  },
+  {
+    "tema": "Navegar por distintos módulos en la misma ventana y conservar el contexto al cambiar de modo.",
+    "nodos": [
+      [
+        "Criterio",
+        "SKILL",
+        "El «tesseracto»"
+      ],
+      [
+        "Interacción",
+        "SKILL",
+        "misma ventana de Unreal"
+      ],
+      [
+        "Estado",
+        "arquitectura",
+        "Al cerrar una referencia"
+      ],
+      [
+        "Implementación",
+        "modulos",
+        "AstraInventario.cpp"
+      ],
+      [
+        "Prueba",
+        "modulos",
+        "historia de navegación"
+      ]
+    ],
+    "caso": "Desde la misma visualización del corazón, ¿cómo alterno entre anatomía, patología y farmacología sin cambiar de ventana?"
+  },
+  {
+    "tema": "Cómo dividir el desarrollo en paralelo y conectar subsistemas sin perder la continuidad de la clase.",
+    "nodos": [
+      [
+        "Organización",
+        "arquitectura",
+        "Dividí el desarrollo"
+      ],
+      [
+        "Ejemplo",
+        "arquitectura",
+        "Coordinación entre especialistas"
+      ],
+      [
+        "Simulación",
+        "arquitectura",
+        "instantánea compartida"
+      ],
+      [
+        "Prueba",
+        "arquitectura",
+        "conservación de balances"
+      ],
+      [
+        "Narración",
+        "documental",
+        "distintos equipos"
+      ]
+    ],
+    "caso": "¿Cómo reparto la programación en paralelo? Los distintos órganos necesitan intercambiar datos y los módulos deben integrarse."
+  },
+  {
+    "tema": "Cómo vincular la exploración del corazón con el trayecto de la sangre y la explicación del latido.",
+    "nodos": [
+      [
+        "Ejemplo",
+        "documental",
+        "acompañá la sangre desde una vena"
+      ],
+      [
+        "Orientación",
+        "corazon",
+        "vena seleccionada"
+      ],
+      [
+        "Ciclo",
+        "corazon",
+        "Recorré un ciclo completo"
+      ],
+      [
+        "Detalle",
+        "corazon",
+        "Abrí la pared ventricular"
+      ],
+      [
+        "Implementación",
+        "modulos",
+        "EstudioCorazon, MandoCorazon"
+      ]
+    ],
+    "caso": "¿Cómo sitúo cada vena pulmonar, qué tiene al lado y por dónde entra la sangre para seguir el ciclo del corazón?"
+  },
+  {
+    "tema": "Cómo guardar una versión recuperable y comprobar qué edición está instalada.",
+    "nodos": [
+      [
+        "Preparación",
+        "SKILL",
+        "Localizá la carpeta que contiene"
+      ],
+      [
+        "Recuperación",
+        "documental",
+        "Identificá qué atajo"
+      ],
+      [
+        "Entrega",
+        "documental",
+        "Guardá los videos"
+      ],
+      [
+        "Prueba",
+        "modulos",
+        "editor y en el juego empaquetado"
+      ]
+    ],
+    "caso": "¿Qué versión se abre desde el escritorio? ¿Cómo guardo y recupero el proyecto anterior antes de cambiar la aplicación?"
+  },
+  {
+    "tema": "Microscopía de células. Qué parte de una micrografía corresponde a la señal medida y cómo se forma la reconstrucción tridimensional al segmentar la pila de cortes.",
+    "nodos": [
+      [
+        "Adquisición",
+        "lectura",
+        "Una micrografía es una imagen adquirida"
+      ],
+      [
+        "Comparación",
+        "lectura",
+        "tres opciones visibles"
+      ],
+      [
+        "Ubicación",
+        "lectura",
+        "Para miocardio, relacioná pared"
+      ],
+      [
+        "Control",
+        "lectura",
+        "misma muestra, escalas, región"
+      ]
+    ],
+    "caso": "¿Cómo saber qué rasgos de una célula se vieron al microscopio y cuáles son estimaciones de la segmentación tridimensional?"
+  },
+  {
+    "tema": "Antes de programar otra escena, encontrar una función existente y mostrar en la aplicación el procedimiento y la frase que ya lo explican.",
+    "nodos": [
+      [
+        "Cobertura",
+        "modulos",
+        "Esta visualización ya existe"
+      ],
+      [
+        "Ubicación",
+        "modulos",
+        "Dónde está la escena que explica"
+      ],
+      [
+        "Verificación",
+        "modulos",
+        "Las fuentes abren el punto preciso"
+      ]
+    ],
+    "caso": "Antes de implementar una vista quiero abrir el recorrido si ya está disponible. ¿Cómo llego a la escena y a la frase desde la búsqueda?"
+  },
+  {
+    "tema": "Al acercarme desde el órgano a una tomografía o al microscopio se pierde el lado, la imagen queda vacía o las fuentes vuelven al inicio.",
+    "nodos": [
+      [
+        "Lado y pieza",
+        "modulos",
+        "El corte conserva el lado"
+      ],
+      [
+        "Contraste",
+        "modulos",
+        "Se perdió el detalle"
+      ],
+      [
+        "Regreso",
+        "modulos",
+        "Las fuentes abren el punto preciso"
+      ]
+    ],
+    "caso": "Al pasar del órgano al corte de tomografía, ¿qué referencia permite verificar el lado del cuerpo y el regreso a la vista de origen?"
+  },
+  {
+    "tema": "Cómo revisar el montaje con una hoja de contactos de los planos de Unreal y saber a qué frase corresponde cada imagen.",
+    "caso": "Quiero una cuadrícula de fotogramas del documental con tiempos. ¿Cómo se comprueba de un vistazo si la cámara acompaña lo que se oye?",
+    "nodos": [
+      [
+        "Vista general",
+        "documental",
+        "seis imágenes por fila"
+      ],
+      [
+        "Frases",
+        "documental",
+        "cuatro columnas con un fotograma"
+      ],
+      [
+        "Comprobación",
+        "documental",
+        "el centro de la frase"
+      ],
+      [
+        "Ejemplo",
+        "documental",
+        "Ejemplo de continuidad que funcionó"
+      ],
+      [
+        "Criterio",
+        "SKILL",
+        "El alumno ve lo que escucha"
+      ]
+    ]
+  },
+  {
+    "tema": "Cada paso de una operación tiene un proceso estándar, una medición y un retorno al mismo estado.",
+    "nodos": [
+      [
+        "Recorrido",
+        "paso-procedural",
+        "La ruta principal recorre"
+      ],
+      [
+        "Estado",
+        "paso-procedural",
+        "Conservá un punto de retorno"
+      ],
+      [
+        "Sensor",
+        "paso-procedural",
+        "Ubicá de dónde viene la señal"
+      ],
+      [
+        "Desvío",
+        "paso-procedural",
+        "Explorar un desvío opcional"
+      ],
+      [
+        "Comparación",
+        "paso-procedural",
+        "Rebobinar y comparar"
+      ],
+      [
+        "Control",
+        "pruebas-del-recorrido",
+        "Conservar el trabajo"
+      ]
+    ]
+  },
+  {
+    "tema": "Propagación de entradas y salidas a pulmón y riñón, realimentación y sensores en un grafo acíclico.",
+    "nodos": [
+      [
+        "Grafo",
+        "contratos-y-reloj",
+        "orden topológico"
+      ],
+      [
+        "Reloj",
+        "contratos-y-reloj",
+        "Guardá el punto de referencia"
+      ],
+      [
+        "Interdependencia",
+        "contratos-y-reloj",
+        "El flujo de un conducto"
+      ],
+      [
+        "Control",
+        "contratos-y-reloj",
+        "lazo de regulación completo"
+      ],
+      [
+        "Otro órgano",
+        "paso-procedural",
+        "qué sistema lo recibe"
+      ]
+    ]
+  },
+  {
+    "tema": "Relacionar ecografía y flujo con el modelo 3D, el mecanismo farmacológico y el desenlace.",
+    "nodos": [
+      [
+        "Origen",
+        "direccion-de-la-escena",
+        "¿Desde dónde estoy mirando?"
+      ],
+      [
+        "Tipo de señal",
+        "direccion-de-la-escena",
+        "desde detrás del corazón"
+      ],
+      [
+        "Farmacología",
+        "contratos-y-reloj",
+        "Para un espasmo"
+      ],
+      [
+        "Seguimiento",
+        "paso-procedural",
+        "recuperación duradera"
+      ],
+      [
+        "Control",
+        "pruebas-del-recorrido",
+        "Leer una señal"
+      ]
+    ]
+  },
+  {
+    "tema": "Cómo representar los efectos fisiológicos de cada paso de una cirugía sobre el resto del organismo.",
+    "caso": "Al operar el estómago, cómo explico qué le sucede al pulmón durante la intervención y horas después.",
+    "nodos": [
+      [
+        "Pregunta",
+        "accion-y-respuesta",
+        "El punto de partida es la pregunta"
+      ],
+      [
+        "Camino entre órganos",
+        "accion-y-respuesta",
+        "Seguí una salida"
+      ],
+      [
+        "Anatomía",
+        "accion-y-respuesta",
+        "gas para disponer de espacio"
+      ],
+      [
+        "Señal",
+        "accion-y-respuesta",
+        "Mostrá la presión pico"
+      ],
+      [
+        "Seguimiento",
+        "accion-y-respuesta",
+        "cambio de reloj"
+      ]
+    ]
+  },
+  {
+    "tema": "Qué puede estar ocurriendo si la lectura del sensor apenas cambia pero el corazón bombea menos.",
+    "caso": "Dos estados del paciente dan el mismo valor local y necesitamos una medición adicional para compararlos.",
+    "nodos": [
+      [
+        "Referencia",
+        "accion-y-respuesta",
+        "Abrí `latido vinculado`"
+      ],
+      [
+        "Injerto",
+        "accion-y-respuesta",
+        "Abrí `conexiones`"
+      ],
+      [
+        "Hipótesis",
+        "accion-y-respuesta",
+        "misma señal final"
+      ],
+      [
+        "Riñón y pulmón",
+        "accion-y-respuesta",
+        "circulación de entrada"
+      ],
+      [
+        "Límite",
+        "accion-y-respuesta",
+        "falta una relación física"
+      ]
+    ]
+  },
+  {
+    "tema": "Rebobinar y volver a probar una hipótesis sin perder la fase ni la voz.",
+    "caso": "Coordinar entre el estudiante y el agente qué instante corresponde a la pregunta.",
+    "nodos": [
+      [
+        "Estado",
+        "accion-y-respuesta",
+        "Rebobiná al mismo punto"
+      ],
+      [
+        "Evidencia",
+        "accion-y-respuesta",
+        "Colocá el instrumento"
+      ],
+      [
+        "Continuidad",
+        "accion-y-respuesta",
+        "Conservá una vía directa"
+      ],
+      [
+        "Búsqueda",
+        "accion-y-respuesta",
+        "Al indexar una transición"
+      ]
+    ]
+  },
+  {
+    "tema": "Enseñar a leer una señal real desde la anatomía, con una medición repetida.",
+    "caso": "La curva del monitor tiene una media impresa, el trazo está incompleto y quiero saber por qué difiere el cálculo al digitalizarlo.",
+    "nodos": [
+      [
+        "Registro",
+        "accion-y-respuesta",
+        "Localizá primero el conducto"
+      ],
+      [
+        "Escala",
+        "accion-y-respuesta",
+        "Identificá el cero"
+      ],
+      [
+        "Comparación",
+        "accion-y-respuesta",
+        "Mantené dos columnas"
+      ],
+      [
+        "Tiempo",
+        "accion-y-respuesta",
+        "Si la abscisa carece de escala"
+      ],
+      [
+        "Control",
+        "accion-y-respuesta",
+        "Probá con una pregunta vecina"
+      ]
+    ]
+  },
+  {
+    "tema": "Responder una pregunta antes de mover un control y comprobar la causa del cambio.",
+    "caso": "Cómo evitar que el ejercicio revele la solución y cómo volver al mismo ciclo tras una predicción que falla.",
+    "nodos": [
+      [
+        "Pregunta",
+        "accion-y-respuesta",
+        "Preguntá antes de mostrar el resultado"
+      ],
+      [
+        "Condiciones",
+        "accion-y-respuesta",
+        "Antes de la elección"
+      ],
+      [
+        "Acción",
+        "accion-y-respuesta",
+        "Dejá que la persona elija"
+      ],
+      [
+        "Vuelta",
+        "accion-y-respuesta",
+        "Después de intentar otra respuesta"
+      ]
+    ]
+  },
+  {
+    "tema": "Relacionar el fármaco con una respuesta visible, sus límites y el seguimiento.",
+    "caso": "Cuando un medicamento mejora el aspecto de una angiografía, ¿la evolución del caso se deduce solo de esa imagen?",
+    "nodos": [
+      [
+        "Intervención",
+        "accion-y-respuesta",
+        "Alineá los momentos del caso"
+      ],
+      [
+        "Prueba",
+        "accion-y-respuesta",
+        "En dos imágenes del mismo estudio"
+      ],
+      [
+        "Seguimiento",
+        "accion-y-respuesta",
+        "Separá la primera respuesta"
+      ],
+      [
+        "Molécula",
+        "accion-y-respuesta",
+        "En una estructura experimental"
+      ]
+    ]
+  },
+  {
+    "tema": "Comparar una simulación con otro grupo de pacientes y detectar dónde falla el modelo.",
+    "caso": "Si el caudal coincide con los datos usados para el cálculo, ¿cómo saber si predice el pulso o su distribución en una población nueva?",
+    "nodos": [
+      [
+        "Ajuste",
+        "accion-y-respuesta",
+        "Anotá qué parte del dato"
+      ],
+      [
+        "Pronóstico",
+        "accion-y-respuesta",
+        "Elegí una magnitud"
+      ],
+      [
+        "Prueba",
+        "accion-y-respuesta",
+        "Probá con otra población"
+      ],
+      [
+        "Lectura",
+        "accion-y-respuesta",
+        "Identificá cada denominador"
+      ],
+      [
+        "Ejemplo",
+        "accion-y-respuesta",
+        "En Anatomy Astra, abrí"
+      ]
+    ]
+  },
+  {
+    "tema": "Seguir el mismo instante del pulso al cambiar de explicación en una gráfica.",
+    "caso": "Cuando pruebo una hipótesis sobre la contracción del corazón, ¿cómo mantengo alineados la sonda, el gráfico y el vaso?",
+    "nodos": [
+      [
+        "Hipótesis",
+        "accion-y-respuesta",
+        "Al cambiar una hipótesis"
+      ],
+      [
+        "Reloj",
+        "accion-y-respuesta",
+        "Vinculá el cursor"
+      ],
+      [
+        "Límite",
+        "accion-y-respuesta",
+        "Guardá un ejemplo de interrupción"
+      ],
+      [
+        "Verificación",
+        "accion-y-respuesta",
+        "Probá el mismo estado"
+      ]
+    ]
+  },
+  {
+    "tema": "Hacer que la búsqueda de una figura lleve a su lectura exacta en la clase y en el modelo.",
+    "caso": "¿Cómo distinguir el epígrafe de una ilustración, la frase que se escucha y el texto adicional de una ficha antes de sumar otro módulo?",
+    "nodos": [
+      [
+        "Evidencia",
+        "accion-y-respuesta",
+        "Conservá el vínculo de la unidad"
+      ],
+      [
+        "Recorrido",
+        "accion-y-respuesta",
+        "Probá el mismo estado"
+      ],
+      [
+        "Revisión",
+        "accion-y-respuesta",
+        "Para los textos, mirá"
+      ]
+    ]
+  },
+  {
+    "tema": "Relacionar el plano de un instrumento con el órgano que se ve en 3D.",
+    "caso": "Cuando miro una ecografía por primera vez, ¿desde dónde se observa la válvula y dónde encuentro el corazón en el mismo corte?",
+    "nodos": [
+      [
+        "Situar",
+        "accion-y-respuesta",
+        "Antes de interpretar un estudio"
+      ],
+      [
+        "Adquirir",
+        "accion-y-respuesta",
+        "Conservá tres referencias"
+      ],
+      [
+        "Relacionar",
+        "accion-y-respuesta",
+        "Al ampliar una región"
+      ],
+      [
+        "Ver",
+        "accion-y-respuesta",
+        "En la vista de ecografía"
+      ]
+    ]
+  },
+  {
+    "tema": "Sincronizar el movimiento de un órgano y un registro de otro paciente con ritmos diferentes.",
+    "caso": "¿Cómo comparo lo que hace una válvula en un estudio real con la animación cuando los corazones laten a distinta velocidad?",
+    "nodos": [
+      [
+        "Separar",
+        "accion-y-respuesta",
+        "Cuando los ritmos difieran"
+      ],
+      [
+        "Ejemplo",
+        "accion-y-respuesta",
+        "En la vista de ecografía"
+      ],
+      [
+        "Comprobar",
+        "accion-y-respuesta",
+        "Para seguir un borde"
+      ],
+      [
+        "Decidir",
+        "accion-y-respuesta",
+        "Si el seguimiento pierde"
+      ]
+    ]
+  },
+  {
+    "tema": "Validar que una anotación siga al mismo tejido durante el movimiento.",
+    "caso": "¿Cómo sé si estoy señalando otra estructura cuando cambia la imagen y qué hago en los cuadros dudosos?",
+    "nodos": [
+      [
+        "Coordenadas",
+        "accion-y-respuesta",
+        "Al ampliar una región"
+      ],
+      [
+        "Muestra",
+        "accion-y-respuesta",
+        "Para seguir un borde"
+      ],
+      [
+        "Confianza",
+        "accion-y-respuesta",
+        "Si el seguimiento pierde"
+      ]
+    ]
+  },
+  {
+    "tema": "Comprobar el acceso a un gráfico desde una pregunta libre sin confundir una coincidencia de texto con evidencia.",
+    "caso": "¿Cómo pruebo que alguien puede encontrar una figura clínica con sus propias palabras aunque la voz diga algo distinto?",
+    "nodos": [
+      [
+        "Fichas",
+        "accion-y-respuesta",
+        "Indexá por separado el enunciado"
+      ],
+      [
+        "Prueba",
+        "accion-y-respuesta",
+        "Ensayá la búsqueda con preguntas"
+      ],
+      [
+        "Alternativa",
+        "accion-y-respuesta",
+        "Una búsqueda incompleta"
+      ]
+    ]
+  },
+  {
+    "tema": "Reconstruir en realidad aumentada el equipo completo en el lugar de la intervención.",
+    "caso": "Quiero estar en el quirófano, ver el aparato y seguir la manguera hasta la persona. ¿Dónde se ubica y qué sostiene la mano?",
+    "nodos": [
+      [
+        "Espacio",
+        "accion-y-respuesta",
+        "El espectador ocupa un lugar"
+      ],
+      [
+        "Objeto",
+        "accion-y-respuesta",
+        "Cada aparato es un objeto"
+      ],
+      [
+        "Conexión",
+        "accion-y-respuesta",
+        "Antes de nombrar una lectura"
+      ],
+      [
+        "Control",
+        "accion-y-respuesta",
+        "Revisá primero la secuencia sin voz"
+      ]
+    ]
+  },
+  {
+    "tema": "Mostrar la incisión y la entrada del gas antes de leer las presiones de la cirugía gástrica.",
+    "caso": "Al operar el estómago, ¿cómo se mete el gas, qué gas es y con qué aparato?",
+    "nodos": [
+      [
+        "Campo",
+        "accion-y-respuesta",
+        "El acceso empieza en la anatomía"
+      ],
+      [
+        "Equipo",
+        "accion-y-respuesta",
+        "Antes de nombrar una lectura"
+      ],
+      [
+        "Ejemplo",
+        "accion-y-respuesta",
+        "En el ejemplo del abdomen"
+      ],
+      [
+        "Prueba",
+        "accion-y-respuesta",
+        "Prepará una hoja con el inicio"
+      ]
+    ]
+  },
+  {
+    "tema": "Animar una pantalla de un monitor siguiendo el instrumento y la magnitud que mide.",
+    "caso": "¿Cómo voy de la máquina que actúa al sensor, a su lectura y al cambio que le ocurre al paciente?",
+    "nodos": [
+      [
+        "Acción",
+        "accion-y-respuesta",
+        "Animá el mecanismo en el momento"
+      ],
+      [
+        "Objeto",
+        "accion-y-respuesta",
+        "Cada aparato es un objeto"
+      ],
+      [
+        "Medida",
+        "accion-y-respuesta",
+        "Acercá la cámara al display"
+      ],
+      [
+        "Repetición",
+        "accion-y-respuesta",
+        "Dale al estudiante la posibilidad"
+      ]
+    ]
+  },
+  {
+    "tema": "Cruzar una radiografía posoperatoria con la proyección del atlas 3D y explicar sus límites.",
+    "caso": "En la placa se ve gas bajo el diafragma. ¿Cómo relaciono esa sombra con lo que se hizo en quirófano?",
+    "nodos": [
+      [
+        "Ubicar",
+        "accion-y-respuesta",
+        "Vinculá la radiografía con el volumen"
+      ],
+      [
+        "Vista",
+        "accion-y-respuesta",
+        "El acceso empieza en la anatomía"
+      ],
+      [
+        "Contraste",
+        "accion-y-respuesta",
+        "En el ejemplo del abdomen"
+      ],
+      [
+        "Revisión",
+        "accion-y-respuesta",
+        "Revisá primero la secuencia sin voz"
+      ]
+    ]
+  },
+  {
+    "tema": "Guardar todo el material de Medicina en carpetas por órgano y procedimiento.",
+    "caso": "¿En qué carpetas van los vídeos de una intervención, las fuentes, los subtítulos y las versiones anteriores?",
+    "nodos": [
+      [
+        "Biblioteca",
+        "accion-y-respuesta",
+        "Guardá los videos en la biblioteca"
+      ],
+      [
+        "Estructura",
+        "accion-y-respuesta",
+        "Aplicá la misma estructura al material"
+      ],
+      [
+        "Ejemplos",
+        "accion-y-respuesta",
+        "Cuando un órgano afecta a otro"
+      ],
+      [
+        "Trasladar",
+        "accion-y-respuesta",
+        "Antes de reorganizar una biblioteca"
+      ]
+    ]
+  }
+]

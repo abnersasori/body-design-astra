@@ -1,0 +1,4951 @@
+{
+  "ajuste": [
+    {
+      "pregunta": "¿Cómo transforma una señal eléctrica en fuerza una célula del músculo del corazón?",
+      "aceptables": [
+        "corazon relevo",
+        "corazon diada",
+        "corazon tubulo",
+        "corazon canal",
+        "corazon celula",
+        "red c_calcio",
+        "red fx_c_calcio"
+      ],
+      "antes": {
+        "lugar": 1,
+        "firme": true,
+        "fila": [
+          {
+            "comando": "red c_calcio@9",
+            "tipo_pasaje": null,
+            "frase_global": null,
+            "campo": "contenido",
+            "nivel": "relacionado",
+            "puntaje": 0.62076,
+            "comparador": 0.15812,
+            "puntaje_relato": null
+          },
+          {
+            "comando": "red p_rana@5",
+            "tipo_pasaje": null,
+            "frase_global": null,
+            "campo": "contenido",
+            "nivel": "revisar",
+            "puntaje": 0.47897,
+            "comparador": -1.41364,
+            "puntaje_relato": null
+          },
+          {
+            "comando": "corazon relevo",
+            "tipo_pasaje": "frase",
+            "frase_global": 345,
+            "campo": "relato.8",
+            "nivel": "revisar",
+            "puntaje": 0.46811,
+            "comparador": -1.52949,
+            "puntaje_relato": 0.46811
+          },
+          {
+            "comando": "red c_pulso@3",
+            "tipo_pasaje": null,
+            "frase_global": null,
+            "campo": "contenido",
+            "nivel": "revisar",
+            "puntaje": 0.46375,
+            "comparador": -1.7013,
+            "puntaje_relato": null
+          },
+          {
+            "comando": "red m_placa@2",
+            "tipo_pasaje": null,
+            "frase_global": null,
+            "campo": "contenido",
+            "nivel": "revisar",
+            "puntaje": 0.43317,
+            "comparador": -1.93128,
+            "puntaje_relato": null
+          },
+          {
+            "comando": "corazon ecg_3",
+            "tipo_pasaje": "frase",
+            "frase_global": 844,
+            "campo": "relato.10",
+            "nivel": "revisar",
+            "puntaje": 0.43052,
+            "comparador": -2.03432,
+            "puntaje_relato": 0.43052
+          }
+        ]
+      },
+      "nuevo": {
+        "lugar": 1,
+        "firme": true,
+        "fila": [
+          {
+            "comando": "red c_calcio@9",
+            "tipo_pasaje": null,
+            "frase_global": null,
+            "campo": "contenido",
+            "nivel": "relacionado",
+            "puntaje": 0.62076,
+            "comparador": 0.15812,
+            "puntaje_relato": null
+          },
+          {
+            "comando": "red p_rana@5",
+            "tipo_pasaje": null,
+            "frase_global": null,
+            "campo": "contenido",
+            "nivel": "revisar",
+            "puntaje": 0.47897,
+            "comparador": -1.41364,
+            "puntaje_relato": null
+          },
+          {
+            "comando": "corazon relevo",
+            "tipo_pasaje": "frase",
+            "frase_global": 345,
+            "campo": "relato.8",
+            "nivel": "revisar",
+            "puntaje": 0.46811,
+            "comparador": -1.52949,
+            "puntaje_relato": 0.46811
+          },
+          {
+            "comando": "red c_pulso@3",
+            "tipo_pasaje": null,
+            "frase_global": null,
+            "campo": "contenido",
+            "nivel": "revisar",
+            "puntaje": 0.46375,
+            "comparador": -1.7013,
+            "puntaje_relato": null
+          },
+          {
+            "comando": "red m_placa@2",
+            "tipo_pasaje": null,
+            "frase_global": null,
+            "campo": "contenido",
+            "nivel": "revisar",
+            "puntaje": 0.43317,
+            "comparador": -1.93128,
+            "puntaje_relato": null
+          },
+          {
+            "comando": "corazon ecg_3",
+            "tipo_pasaje": "frase",
+            "frase_global": 844,
+            "campo": "relato.10",
+            "nivel": "revisar",
+            "puntaje": 0.43052,
+            "comparador": -2.03432,
+            "puntaje_relato": 0.43052
+          }
+        ]
+      }
+    },
+    {
+      "pregunta": "Quiero comparar muertes vasculares con un antiagregante y con placebo a las cinco semanas.",
+      "aceptables": [
+        "corazon clinica_8",
+        "corazon clinica_9",
+        "corazon aspirina"
+      ],
+      "antes": {
+        "lugar": 1,
+        "firme": true,
+        "fila": [
+          {
+            "comando": "corazon clinica_8",
+            "tipo_pasaje": "frase",
+            "frase_global": 1382,
+            "campo": "relato.8",
+            "nivel": "relacionado",
+            "puntaje": 0.42974,
+            "comparador": -1.97803,
+            "puntaje_relato": 0.42974
+          }
+        ]
+      },
+      "nuevo": {
+        "lugar": 1,
+        "firme": true,
+        "fila": [
+          {
+            "comando": "corazon clinica_8",
+            "tipo_pasaje": "pie",
+            "frase_global": 1382,
+            "campo": "relato.8",
+            "nivel": "relacionado",
+            "puntaje": 0.99,
+            "comparador": 8.07059,
+            "puntaje_relato": 0.99
+          }
+        ]
+      }
+    },
+    {
+      "pregunta": "¿Cómo saber si se sumaron a las recaídas los participantes a los que se les perdió el seguimiento?",
+      "aceptables": [
+        "corazon clinica_13",
+        "corazon clinica_14"
+      ],
+      "antes": {
+        "lugar": 1,
+        "firme": true,
+        "fila": [
+          {
+            "comando": "corazon clinica_13",
+            "tipo_pasaje": null,
+            "frase_global": null,
+            "campo": "pregunta",
+            "nivel": "relacionado",
+            "puntaje": 0.35669,
+            "comparador": -2.6587,
+            "puntaje_relato": null
+          }
+        ]
+      },
+      "nuevo": {
+        "lugar": 1,
+        "firme": true,
+        "fila": [
+          {
+            "comando": "corazon clinica_13",
+            "tipo_pasaje": "entorno",
+            "frase_global": 1437,
+            "campo": "pregunta",
+            "nivel": "relacionado",
+            "puntaje": 0.35669,
+            "comparador": -2.6587,
+            "puntaje_relato": 0.20223
+          },
+          {
+            "comando": "corazon clinica_14",
+            "tipo_pasaje": "entorno",
+            "frase_global": 1449,
+            "campo": "relato.10",
+            "nivel": "revisar",
+            "puntaje": 0.21031,
+            "comparador": -4.75561,
+            "puntaje_relato": 0.21031
+          }
+        ]
+      }
+    },
+    {
+      "pregunta": "¿Dónde se ve por dentro una arteria coronaria con un corte óptico de la pared?",
+      "aceptables": [
+        "corazon oct_real",
+        "corazon oct_normal",
+        "corazon oct_placa",
+        "corazon oct_rotura",
+        "corazon clinica_5"
+      ],
+      "antes": {
+        "lugar": 1,
+        "firme": true,
+        "fila": [
+          {
+            "comando": "corazon oct_normal",
+            "tipo_pasaje": null,
+            "frase_global": null,
+            "campo": "pregunta",
+            "nivel": "relacionado",
+            "puntaje": 0.70353,
+            "comparador": 1.35031,
+            "puntaje_relato": null
+          }
+        ]
+      },
+      "nuevo": {
+        "lugar": 1,
+        "firme": true,
+        "fila": [
+          {
+            "comando": "corazon oct_normal",
+            "tipo_pasaje": null,
+            "frase_global": null,
+            "campo": "pregunta",
+            "nivel": "relacionado",
+            "puntaje": 0.73981,
+            "comparador": 1.35031,
+            "puntaje_relato": null
+          },
+          {
+            "comando": "corazon oct_rotura",
+            "tipo_pasaje": "pie",
+            "frase_global": 1049,
+            "campo": "relato.7",
+            "nivel": "revisar",
+            "puntaje": 0.62863,
+            "comparador": -0.01611,
+            "puntaje_relato": 0.62863
+          }
+        ]
+      }
+    },
+    {
+      "pregunta": "¿Cómo se extrae un lóbulo del pulmón mediante una cámara en el tórax?",
+      "aceptables": [
+        "red p_cirugia",
+        "red p_incision",
+        "red p_hilio",
+        "red p_reseccion",
+        "red p_recuperacion"
+      ],
+      "antes": {
+        "lugar": 1,
+        "firme": false,
+        "fila": [
+          {
+            "comando": "red p_incision@9",
+            "tipo_pasaje": null,
+            "frase_global": null,
+            "campo": "contenido",
+            "nivel": "revisar",
+            "puntaje": 0.45827,
+            "comparador": -1.96492,
+            "puntaje_relato": null
+          },
+          {
+            "comando": "corazon entradas",
+            "tipo_pasaje": "frase",
+            "frase_global": 17,
+            "campo": "relato.2",
+            "nivel": "revisar",
+            "puntaje": 0.41586,
+            "comparador": -2.07548,
+            "puntaje_relato": 0.41586
+          },
+          {
+            "comando": "corazon ostio",
+            "tipo_pasaje": "frase",
+            "frase_global": 50,
+            "campo": "relato.6",
+            "nivel": "revisar",
+            "puntaje": 0.41525,
+            "comparador": -2.04143,
+            "puntaje_relato": 0.41525
+          },
+          {
+            "comando": "red p_hilio@6",
+            "tipo_pasaje": null,
+            "frase_global": null,
+            "campo": "contenido",
+            "nivel": "revisar",
+            "puntaje": 0.37169,
+            "comparador": -2.98954,
+            "puntaje_relato": null
+          },
+          {
+            "comando": "corazon hilio",
+            "tipo_pasaje": "frase",
+            "frase_global": 43,
+            "campo": "relato.13",
+            "nivel": "revisar",
+            "puntaje": 0.35803,
+            "comparador": -2.83443,
+            "puntaje_relato": 0.35803
+          },
+          {
+            "comando": "red taller_formas@16",
+            "tipo_pasaje": null,
+            "frase_global": null,
+            "campo": "contenido",
+            "nivel": "revisar",
+            "puntaje": 0.33404,
+            "comparador": -4.14205,
+            "puntaje_relato": null
+          }
+        ]
+      },
+      "nuevo": {
+        "lugar": 1,
+        "firme": false,
+        "fila": [
+          {
+            "comando": "red p_incision@9",
+            "tipo_pasaje": null,
+            "frase_global": null,
+            "campo": "contenido",
+            "nivel": "revisar",
+            "puntaje": 0.45827,
+            "comparador": -1.96492,
+            "puntaje_relato": null
+          },
+          {
+            "comando": "corazon entradas",
+            "tipo_pasaje": "frase",
+            "frase_global": 17,
+            "campo": "relato.2",
+            "nivel": "revisar",
+            "puntaje": 0.44534,
+            "comparador": -2.07548,
+            "puntaje_relato": 0.44534
+          },
+          {
+            "comando": "corazon ostio",
+            "tipo_pasaje": "frase",
+            "frase_global": 50,
+            "campo": "relato.6",
+            "nivel": "revisar",
+            "puntaje": 0.41525,
+            "comparador": -2.04143,
+            "puntaje_relato": 0.41525
+          },
+          {
+            "comando": "corazon auriculas",
+            "tipo_pasaje": "pie",
+            "frase_global": 79,
+            "campo": "relato.8",
+            "nivel": "revisar",
+            "puntaje": 0.37378,
+            "comparador": -3.506,
+            "puntaje_relato": 0.37378
+          },
+          {
+            "comando": "red p_hilio@6",
+            "tipo_pasaje": null,
+            "frase_global": null,
+            "campo": "contenido",
+            "nivel": "revisar",
+            "puntaje": 0.37169,
+            "comparador": -2.98954,
+            "puntaje_relato": null
+          },
+          {
+            "comando": "corazon hilio",
+            "tipo_pasaje": "frase",
+            "frase_global": 43,
+            "campo": "relato.13",
+            "nivel": "revisar",
+            "puntaje": 0.35803,
+            "comparador": -2.83443,
+            "puntaje_relato": 0.35803
+          }
+        ]
+      }
+    },
+    {
+      "pregunta": "Necesito calcular los intereses de un crédito para comprar una casa.",
+      "aceptables": [],
+      "antes": {
+        "lugar": 0,
+        "firme": false,
+        "fila": [
+          {
+            "comando": "corazon ecg_5",
+            "tipo_pasaje": "frase",
+            "frase_global": 868,
+            "campo": "relato.5",
+            "nivel": "revisar",
+            "puntaje": 0.3342,
+            "comparador": -3.19304,
+            "puntaje_relato": 0.3342
+          },
+          {
+            "comando": "corazon clasico_b",
+            "tipo_pasaje": "frase",
+            "frase_global": 675,
+            "campo": "relato.9",
+            "nivel": "revisar",
+            "puntaje": 0.31677,
+            "comparador": -3.5984,
+            "puntaje_relato": 0.31677
+          },
+          {
+            "comando": "corazon clinica_0",
+            "tipo_pasaje": "frase",
+            "frase_global": 1287,
+            "campo": "relato.2",
+            "nivel": "revisar",
+            "puntaje": 0.307,
+            "comparador": -3.87132,
+            "puntaje_relato": 0.307
+          },
+          {
+            "comando": "corazon ecg_4",
+            "tipo_pasaje": "frase",
+            "frase_global": 862,
+            "campo": "relato.14",
+            "nivel": "revisar",
+            "puntaje": 0.27882,
+            "comparador": -4.49957,
+            "puntaje_relato": 0.27882
+          }
+        ]
+      },
+      "nuevo": {
+        "lugar": 0,
+        "firme": false,
+        "fila": [
+          {
+            "comando": "corazon ecg_5",
+            "tipo_pasaje": "frase",
+            "frase_global": 868,
+            "campo": "relato.5",
+            "nivel": "revisar",
+            "puntaje": 0.3342,
+            "comparador": -3.19304,
+            "puntaje_relato": 0.3342
+          },
+          {
+            "comando": "corazon clasico_b",
+            "tipo_pasaje": "frase",
+            "frase_global": 675,
+            "campo": "relato.9",
+            "nivel": "revisar",
+            "puntaje": 0.31677,
+            "comparador": -3.5984,
+            "puntaje_relato": 0.31677
+          },
+          {
+            "comando": "corazon clinica_0",
+            "tipo_pasaje": "frase",
+            "frase_global": 1287,
+            "campo": "relato.2",
+            "nivel": "revisar",
+            "puntaje": 0.307,
+            "comparador": -3.87132,
+            "puntaje_relato": 0.307
+          },
+          {
+            "comando": "corazon ecg_4",
+            "tipo_pasaje": "frase",
+            "frase_global": 862,
+            "campo": "relato.14",
+            "nivel": "revisar",
+            "puntaje": 0.27882,
+            "comparador": -4.49957,
+            "puntaje_relato": 0.27882
+          },
+          {
+            "comando": "corazon ecg_2",
+            "tipo_pasaje": "entorno",
+            "frase_global": 833,
+            "campo": "relato.14",
+            "nivel": "revisar",
+            "puntaje": 0.19303,
+            "comparador": -4.98878,
+            "puntaje_relato": 0.19303
+          }
+        ]
+      }
+    },
+    {
+      "pregunta": "¿Qué indica el asterisco al lado de la flecha blanca en la OCT de la arteria coronaria?",
+      "limite": 5,
+      "contexto": "trombo",
+      "aceptables": [
+        "corazon oct_real"
+      ],
+      "antes": {
+        "lugar": 0,
+        "firme": false,
+        "fila": [
+          {
+            "comando": "corazon aspirina",
+            "tipo_pasaje": "frase",
+            "frase_global": 1188,
+            "campo": "relato.1",
+            "nivel": "revisar",
+            "puntaje": 0.31574,
+            "comparador": -4.21647,
+            "puntaje_relato": 0.31574
+          },
+          {
+            "comando": "corazon clinica_6",
+            "tipo_pasaje": "frase",
+            "frase_global": 1353,
+            "campo": "relato.2",
+            "nivel": "revisar",
+            "puntaje": 0.30931,
+            "comparador": -3.92961,
+            "puntaje_relato": 0.30931
+          },
+          {
+            "comando": "corazon abdomen_5",
+            "tipo_pasaje": null,
+            "frase_global": null,
+            "campo": "detalle",
+            "nivel": "revisar",
+            "puntaje": 0.29719,
+            "comparador": -4.00536,
+            "puntaje_relato": null
+          },
+          {
+            "comando": "corazon cierre_mitral",
+            "tipo_pasaje": "frase",
+            "frase_global": 255,
+            "campo": "relato.2",
+            "nivel": "revisar",
+            "puntaje": 0.28776,
+            "comparador": -4.48267,
+            "puntaje_relato": 0.28776
+          },
+          {
+            "comando": "corazon oct_normal",
+            "tipo_pasaje": null,
+            "frase_global": null,
+            "campo": "pregunta",
+            "nivel": "revisar",
+            "puntaje": 0.28104,
+            "comparador": -4.34288,
+            "puntaje_relato": null
+          }
+        ]
+      },
+      "nuevo": {
+        "lugar": 1,
+        "firme": true,
+        "fila": [
+          {
+            "comando": "corazon oct_real",
+            "tipo_pasaje": "pie",
+            "frase_global": 1060,
+            "campo": "relato.7",
+            "nivel": "relacionado",
+            "puntaje": 0.99,
+            "comparador": 10.2817,
+            "puntaje_relato": 0.99
+          }
+        ]
+      }
+    },
+    {
+      "pregunta": "Quiero incorporar una clase para interpretar una imagen de tomografía de coherencia óptica que muestra la rotura del casquete de una placa coronaria.",
+      "limite": 5,
+      "contexto": "arteria",
+      "modo": "preflight",
+      "aceptables": [
+        "corazon oct_real",
+        "corazon oct_rotura"
+      ],
+      "antes": {
+        "lugar": 1,
+        "firme": false,
+        "fila": [
+          {
+            "comando": "corazon oct_real",
+            "tipo_pasaje": "frase",
+            "frase_global": 1061,
+            "campo": "relato.8",
+            "nivel": "revisar",
+            "puntaje": 0.35501,
+            "comparador": -3.08579,
+            "puntaje_relato": 0.35501
+          },
+          {
+            "comando": "corazon oct_placa",
+            "tipo_pasaje": "frase",
+            "frase_global": 1034,
+            "campo": "detalle",
+            "nivel": "revisar",
+            "puntaje": 0.32651,
+            "comparador": -3.76283,
+            "puntaje_relato": 0.29828
+          },
+          {
+            "comando": "corazon placa",
+            "tipo_pasaje": "frase",
+            "frase_global": 992,
+            "campo": "relato.9",
+            "nivel": "revisar",
+            "puntaje": 0.32637,
+            "comparador": -4.36028,
+            "puntaje_relato": 0.32637
+          },
+          {
+            "comando": "corazon clinica_5",
+            "tipo_pasaje": "frase",
+            "frase_global": 1342,
+            "campo": "relato.1",
+            "nivel": "revisar",
+            "puntaje": 0.31555,
+            "comparador": -4.47076,
+            "puntaje_relato": 0.31555
+          },
+          {
+            "comando": "red fx_n_ojo_edema@8",
+            "tipo_pasaje": null,
+            "frase_global": null,
+            "campo": "contenido",
+            "nivel": "revisar",
+            "puntaje": 0.29763,
+            "comparador": -4.83759,
+            "puntaje_relato": null
+          }
+        ]
+      },
+      "nuevo": {
+        "lugar": 1,
+        "firme": true,
+        "fila": [
+          {
+            "comando": "corazon oct_real",
+            "tipo_pasaje": "pie",
+            "frase_global": 1060,
+            "campo": "relato.7",
+            "nivel": "relacionado",
+            "puntaje": 0.81707,
+            "comparador": 2.30395,
+            "puntaje_relato": 0.81707
+          },
+          {
+            "comando": "corazon oct_rotura",
+            "tipo_pasaje": "pie",
+            "frase_global": 1049,
+            "campo": "relato.7",
+            "nivel": "relacionado",
+            "puntaje": 0.71863,
+            "comparador": 0.84888,
+            "puntaje_relato": 0.71863
+          },
+          {
+            "comando": "corazon clinica_5",
+            "tipo_pasaje": "pie",
+            "frase_global": 1346,
+            "campo": "relato.5",
+            "nivel": "revisar",
+            "puntaje": 0.50455,
+            "comparador": -1.36497,
+            "puntaje_relato": 0.50455
+          },
+          {
+            "comando": "corazon oct_placa",
+            "tipo_pasaje": "pie",
+            "frase_global": 1037,
+            "campo": "relato.6",
+            "nivel": "revisar",
+            "puntaje": 0.5015,
+            "comparador": -1.38606,
+            "puntaje_relato": 0.5015
+          }
+        ]
+      }
+    },
+    {
+      "pregunta": "¿Qué parte del interior de la arteria queda disponible para la sangre después de formarse un trombo?",
+      "limite": 5,
+      "contexto": "coronarias",
+      "aceptables": [
+        "corazon trombo",
+        "corazon arteria"
+      ],
+      "antes": {
+        "lugar": 0,
+        "firme": false,
+        "fila": [
+          {
+            "comando": "corazon rotura",
+            "tipo_pasaje": "frase",
+            "frase_global": 1003,
+            "campo": "relato.8",
+            "nivel": "revisar",
+            "puntaje": 0.52733,
+            "comparador": -0.65106,
+            "puntaje_relato": 0.52733
+          },
+          {
+            "comando": "red c_fibrina@18",
+            "tipo_pasaje": null,
+            "frase_global": null,
+            "campo": "contenido",
+            "nivel": "revisar",
+            "puntaje": 0.50583,
+            "comparador": -0.91053,
+            "puntaje_relato": null
+          },
+          {
+            "comando": "corazon aortica",
+            "tipo_pasaje": "frase",
+            "frase_global": 197,
+            "campo": "relato.6",
+            "nivel": "revisar",
+            "puntaje": 0.46601,
+            "comparador": -1.7589,
+            "puntaje_relato": 0.46601
+          },
+          {
+            "comando": "corazon clinica_12",
+            "tipo_pasaje": "frase",
+            "frase_global": 1420,
+            "campo": "relato.1",
+            "nivel": "revisar",
+            "puntaje": 0.45631,
+            "comparador": -1.57392,
+            "puntaje_relato": 0.45631
+          },
+          {
+            "comando": "corazon tricuspide",
+            "tipo_pasaje": "frase",
+            "frase_global": 136,
+            "campo": "relato.9",
+            "nivel": "revisar",
+            "puntaje": 0.43553,
+            "comparador": -1.88146,
+            "puntaje_relato": 0.43553
+          }
+        ]
+      },
+      "nuevo": {
+        "lugar": 1,
+        "firme": true,
+        "fila": [
+          {
+            "comando": "corazon trombo",
+            "tipo_pasaje": "pie",
+            "frase_global": 1010,
+            "campo": "relato.2",
+            "nivel": "relacionado",
+            "puntaje": 0.89577,
+            "comparador": 3.15669,
+            "puntaje_relato": 0.89577
+          }
+        ]
+      }
+    },
+    {
+      "pregunta": "¿Cómo se distingue la cubierta de una placa en la imagen óptica desde dentro del vaso?",
+      "limite": 5,
+      "contexto": "arteria",
+      "aceptables": [
+        "corazon oct_placa",
+        "corazon oct_real",
+        "corazon oct_rotura"
+      ],
+      "antes": {
+        "lugar": 1,
+        "firme": true,
+        "fila": [
+          {
+            "comando": "corazon oct_real",
+            "tipo_pasaje": "frase",
+            "frase_global": 1059,
+            "campo": "relato.6",
+            "nivel": "relacionado",
+            "puntaje": 0.6352,
+            "comparador": 0.84495,
+            "puntaje_relato": 0.6352
+          },
+          {
+            "comando": "corazon placa",
+            "tipo_pasaje": "frase",
+            "frase_global": 986,
+            "campo": "relato.3",
+            "nivel": "revisar",
+            "puntaje": 0.59576,
+            "comparador": -0.10399,
+            "puntaje_relato": 0.59576
+          },
+          {
+            "comando": "corazon oct_placa",
+            "tipo_pasaje": "frase",
+            "frase_global": 1040,
+            "campo": "relato.9",
+            "nivel": "revisar",
+            "puntaje": 0.42113,
+            "comparador": -1.62179,
+            "puntaje_relato": 0.42113
+          }
+        ]
+      },
+      "nuevo": {
+        "lugar": 1,
+        "firme": true,
+        "fila": [
+          {
+            "comando": "corazon oct_real",
+            "tipo_pasaje": "frase",
+            "frase_global": 1059,
+            "campo": "relato.6",
+            "nivel": "relacionado",
+            "puntaje": 0.7352,
+            "comparador": 0.84495,
+            "puntaje_relato": 0.7352
+          },
+          {
+            "comando": "corazon clinica_5",
+            "tipo_pasaje": "entorno",
+            "frase_global": 1348,
+            "campo": "relato.7",
+            "nivel": "relacionado",
+            "puntaje": 0.67353,
+            "comparador": 1.74444,
+            "puntaje_relato": 0.67353
+          },
+          {
+            "comando": "corazon placa",
+            "tipo_pasaje": "frase",
+            "frase_global": 986,
+            "campo": "relato.3",
+            "nivel": "revisar",
+            "puntaje": 0.59576,
+            "comparador": -0.10399,
+            "puntaje_relato": 0.59576
+          },
+          {
+            "comando": "corazon oct_placa",
+            "tipo_pasaje": "entorno",
+            "frase_global": 1040,
+            "campo": "relato.9",
+            "nivel": "revisar",
+            "puntaje": 0.53512,
+            "comparador": -0.1231,
+            "puntaje_relato": 0.53512
+          }
+        ]
+      }
+    },
+    {
+      "pregunta": "¿Cuál es la relación entre el bronquio, la arteria y las venas en el hilio del pulmón?",
+      "aceptables": [
+        "corazon hilio"
+      ],
+      "modo": "preflight",
+      "antes": {
+        "lugar": 1,
+        "firme": true,
+        "fila": [
+          {
+            "comando": "corazon hilio",
+            "tipo_pasaje": "frase",
+            "frase_global": 36,
+            "campo": "detalle",
+            "nivel": "relacionado",
+            "puntaje": 0.81133,
+            "comparador": 2.55019,
+            "puntaje_relato": 0.61092
+          },
+          {
+            "comando": "red p_cirugia@5",
+            "tipo_pasaje": null,
+            "frase_global": null,
+            "campo": "contenido",
+            "nivel": "relacionado",
+            "puntaje": 0.80983,
+            "comparador": 2.74282,
+            "puntaje_relato": null
+          },
+          {
+            "comando": "red p_hilio",
+            "tipo_pasaje": null,
+            "frase_global": null,
+            "campo": "contenido",
+            "nivel": "relacionado",
+            "puntaje": 0.62426,
+            "comparador": 0.33564,
+            "puntaje_relato": null
+          }
+        ]
+      },
+      "nuevo": {
+        "lugar": 1,
+        "firme": true,
+        "fila": [
+          {
+            "comando": "corazon hilio",
+            "tipo_pasaje": "pie",
+            "frase_global": 42,
+            "campo": "relato.12",
+            "nivel": "relacionado",
+            "puntaje": 0.9522,
+            "comparador": 2.31138,
+            "puntaje_relato": 0.9522
+          },
+          {
+            "comando": "red p_cirugia@5",
+            "tipo_pasaje": null,
+            "frase_global": null,
+            "campo": "contenido",
+            "nivel": "relacionado",
+            "puntaje": 0.80983,
+            "comparador": 2.74282,
+            "puntaje_relato": null
+          },
+          {
+            "comando": "red p_hilio",
+            "tipo_pasaje": null,
+            "frase_global": null,
+            "campo": "contenido",
+            "nivel": "relacionado",
+            "puntaje": 0.62426,
+            "comparador": 0.33564,
+            "puntaje_relato": null
+          },
+          {
+            "comando": "corazon entradas",
+            "tipo_pasaje": "entorno",
+            "frase_global": 26,
+            "campo": "relato.11",
+            "nivel": "revisar",
+            "puntaje": 0.44998,
+            "comparador": -0.92891,
+            "puntaje_relato": 0.44998
+          }
+        ]
+      }
+    },
+    {
+      "pregunta": "¿Qué diferencia hay entre la sangre espesa, el hematocrito y la tendencia a formar coágulos?",
+      "aceptables": [
+        "corazon viscosidad",
+        "corazon clinica_11"
+      ],
+      "modo": "preflight",
+      "antes": {
+        "lugar": 1,
+        "firme": true,
+        "fila": [
+          {
+            "comando": "corazon clinica_11",
+            "tipo_pasaje": "frase",
+            "frase_global": 1409,
+            "campo": "relato.0",
+            "nivel": "relacionado",
+            "puntaje": 0.62079,
+            "comparador": 0.27441,
+            "puntaje_relato": 0.62079
+          },
+          {
+            "comando": "corazon viscosidad",
+            "tipo_pasaje": "frase",
+            "frase_global": 1149,
+            "campo": "relato.2",
+            "nivel": "revisar",
+            "puntaje": 0.46653,
+            "comparador": -1.49457,
+            "puntaje_relato": 0.46653
+          },
+          {
+            "comando": "red fx_v_reproductor_hipo@9",
+            "tipo_pasaje": null,
+            "frase_global": null,
+            "campo": "contenido",
+            "nivel": "revisar",
+            "puntaje": 0.3327,
+            "comparador": -3.59676,
+            "puntaje_relato": null
+          }
+        ]
+      },
+      "nuevo": {
+        "lugar": 1,
+        "firme": true,
+        "fila": [
+          {
+            "comando": "corazon clinica_11",
+            "tipo_pasaje": "frase",
+            "frase_global": 1409,
+            "campo": "relato.0",
+            "nivel": "relacionado",
+            "puntaje": 0.70364,
+            "comparador": 0.27441,
+            "puntaje_relato": 0.70364
+          },
+          {
+            "comando": "corazon viscosidad",
+            "tipo_pasaje": "frase",
+            "frase_global": 1149,
+            "campo": "relato.2",
+            "nivel": "revisar",
+            "puntaje": 0.4818,
+            "comparador": -1.49457,
+            "puntaje_relato": 0.4818
+          },
+          {
+            "comando": "red fx_v_reproductor_hipo@9",
+            "tipo_pasaje": null,
+            "frase_global": null,
+            "campo": "contenido",
+            "nivel": "revisar",
+            "puntaje": 0.3327,
+            "comparador": -3.59676,
+            "puntaje_relato": null
+          }
+        ]
+      }
+    },
+    {
+      "pregunta": "¿Qué impide que las hojas de la válvula se den vuelta hacia la aurícula al apretarse el ventrículo izquierdo?",
+      "aceptables": [
+        "corazon mitral",
+        "corazon papilar",
+        "corazon valvas"
+      ],
+      "antes": {
+        "lugar": 1,
+        "firme": true,
+        "fila": [
+          {
+            "comando": "corazon papilar",
+            "tipo_pasaje": "frase",
+            "frase_global": 1183,
+            "campo": "relato.7",
+            "nivel": "relacionado",
+            "puntaje": 0.71307,
+            "comparador": 1.72611,
+            "puntaje_relato": 0.71307
+          },
+          {
+            "comando": "corazon derecho",
+            "tipo_pasaje": null,
+            "frase_global": null,
+            "campo": "detalle",
+            "nivel": "relacionado",
+            "puntaje": 0.66954,
+            "comparador": 0.76482,
+            "puntaje_relato": null
+          }
+        ]
+      },
+      "nuevo": {
+        "lugar": 1,
+        "firme": true,
+        "fila": [
+          {
+            "comando": "corazon papilar",
+            "tipo_pasaje": "frase",
+            "frase_global": 1183,
+            "campo": "relato.7",
+            "nivel": "relacionado",
+            "puntaje": 0.81307,
+            "comparador": 1.72611,
+            "puntaje_relato": 0.81307
+          },
+          {
+            "comando": "corazon derecho",
+            "tipo_pasaje": null,
+            "frase_global": null,
+            "campo": "detalle",
+            "nivel": "relacionado",
+            "puntaje": 0.66954,
+            "comparador": 0.76482,
+            "puntaje_relato": null
+          },
+          {
+            "comando": "corazon valvas",
+            "tipo_pasaje": "entorno",
+            "frase_global": 188,
+            "campo": "relato.9",
+            "nivel": "relacionado",
+            "puntaje": 0.65065,
+            "comparador": 1.23856,
+            "puntaje_relato": 0.65065
+          }
+        ]
+      }
+    },
+    {
+      "pregunta": "Quisiera ubicar las venas del pulmón con respecto a la parte posterior de la aurícula que recibe sangre oxigenada.",
+      "aceptables": [
+        "corazon entradas",
+        "corazon ostio",
+        "corazon hilio",
+        "corazon pulmon"
+      ],
+      "antes": {
+        "lugar": 3,
+        "firme": false,
+        "fila": [
+          {
+            "comando": "corazon mitral",
+            "tipo_pasaje": "frase",
+            "frase_global": 167,
+            "campo": "relato.1",
+            "nivel": "revisar",
+            "puntaje": 0.57926,
+            "comparador": -0.24845,
+            "puntaje_relato": 0.57926
+          },
+          {
+            "comando": "red vista_destinos_06@11",
+            "tipo_pasaje": null,
+            "frase_global": null,
+            "campo": "contenido",
+            "nivel": "revisar",
+            "puntaje": 0.53029,
+            "comparador": -0.7017,
+            "puntaje_relato": null
+          },
+          {
+            "comando": "corazon ostio",
+            "tipo_pasaje": "frase",
+            "frase_global": 44,
+            "campo": "relato.0",
+            "nivel": "revisar",
+            "puntaje": 0.52394,
+            "comparador": -0.88757,
+            "puntaje_relato": 0.52394
+          },
+          {
+            "comando": "red vista_destinos_03@13",
+            "tipo_pasaje": null,
+            "frase_global": null,
+            "campo": "contenido",
+            "nivel": "revisar",
+            "puntaje": 0.4795,
+            "comparador": -1.44984,
+            "puntaje_relato": null
+          },
+          {
+            "comando": "corazon hilio",
+            "tipo_pasaje": "frase",
+            "frase_global": 33,
+            "campo": "relato.3",
+            "nivel": "revisar",
+            "puntaje": 0.45228,
+            "comparador": -1.92051,
+            "puntaje_relato": 0.45228
+          },
+          {
+            "comando": "corazon pulmon",
+            "tipo_pasaje": "frase",
+            "frase_global": 4,
+            "campo": "pregunta",
+            "nivel": "revisar",
+            "puntaje": 0.44809,
+            "comparador": -1.98627,
+            "puntaje_relato": 0.40377
+          }
+        ]
+      },
+      "nuevo": {
+        "lugar": 1,
+        "firme": true,
+        "fila": [
+          {
+            "comando": "corazon entradas",
+            "tipo_pasaje": "pie",
+            "frase_global": 21,
+            "campo": "relato.6",
+            "nivel": "relacionado",
+            "puntaje": 0.94506,
+            "comparador": 2.53123,
+            "puntaje_relato": 0.94506
+          },
+          {
+            "comando": "corazon ostio",
+            "tipo_pasaje": "pie",
+            "frase_global": 48,
+            "campo": "relato.4",
+            "nivel": "relacionado",
+            "puntaje": 0.77121,
+            "comparador": 0.6749,
+            "puntaje_relato": 0.77121
+          }
+        ]
+      }
+    },
+    {
+      "pregunta": "En la fase en que baja la presión pero no cambia la cantidad de sangre en el ventrículo, ¿qué pasa con las válvulas?",
+      "aceptables": [
+        "corazon relajacion",
+        "corazon ciclo"
+      ],
+      "antes": {
+        "lugar": 0,
+        "firme": true,
+        "fila": [
+          {
+            "comando": "corazon ostio",
+            "tipo_pasaje": "frase",
+            "frase_global": 53,
+            "campo": "relato.9",
+            "nivel": "relacionado",
+            "puntaje": 0.67461,
+            "comparador": 0.85185,
+            "puntaje_relato": 0.67461
+          },
+          {
+            "comando": "red c_mitral@7",
+            "tipo_pasaje": null,
+            "frase_global": null,
+            "campo": "contenido",
+            "nivel": "relacionado",
+            "puntaje": 0.62704,
+            "comparador": 0.2851,
+            "puntaje_relato": null
+          },
+          {
+            "comando": "red vista_diagnostico_09@12",
+            "tipo_pasaje": null,
+            "frase_global": null,
+            "campo": "contenido",
+            "nivel": "revisar",
+            "puntaje": 0.56092,
+            "comparador": -0.56922,
+            "puntaje_relato": null
+          },
+          {
+            "comando": "corazon derecho",
+            "tipo_pasaje": null,
+            "frase_global": null,
+            "campo": "detalle",
+            "nivel": "revisar",
+            "puntaje": 0.53074,
+            "comparador": -1.00999,
+            "puntaje_relato": null
+          },
+          {
+            "comando": "corazon tricuspide",
+            "tipo_pasaje": "frase",
+            "frase_global": 138,
+            "campo": "relato.11",
+            "nivel": "revisar",
+            "puntaje": 0.52028,
+            "comparador": -0.94373,
+            "puntaje_relato": 0.52028
+          },
+          {
+            "comando": "corazon aortica",
+            "tipo_pasaje": "frase",
+            "frase_global": 196,
+            "campo": "relato.5",
+            "nivel": "revisar",
+            "puntaje": 0.50138,
+            "comparador": -1.24163,
+            "puntaje_relato": 0.50138
+          }
+        ]
+      },
+      "nuevo": {
+        "lugar": 1,
+        "firme": true,
+        "fila": [
+          {
+            "comando": "corazon relajacion",
+            "tipo_pasaje": "pie",
+            "frase_global": 281,
+            "campo": "relato.6",
+            "nivel": "relacionado",
+            "puntaje": 0.92212,
+            "comparador": 4.31763,
+            "puntaje_relato": 0.92212
+          }
+        ]
+      }
+    },
+    {
+      "pregunta": "Si conozco el volumen que se expulsa en un latido y la frecuencia, ¿cómo averiguo cuánto se bombea por minuto?",
+      "aceptables": [
+        "corazon gasto"
+      ],
+      "antes": {
+        "lugar": 1,
+        "firme": true,
+        "fila": [
+          {
+            "comando": "corazon gasto",
+            "tipo_pasaje": "frase",
+            "frase_global": 287,
+            "campo": "relato.1",
+            "nivel": "relacionado",
+            "puntaje": 0.82932,
+            "comparador": 2.44758,
+            "puntaje_relato": 0.82932
+          },
+          {
+            "comando": "red vista_circuitos_04@10",
+            "tipo_pasaje": null,
+            "frase_global": null,
+            "campo": "contenido",
+            "nivel": "relacionado",
+            "puntaje": 0.7518,
+            "comparador": 1.75863,
+            "puntaje_relato": null
+          },
+          {
+            "comando": "red conexion_c051",
+            "tipo_pasaje": null,
+            "frase_global": null,
+            "campo": "contenido",
+            "nivel": "relacionado",
+            "puntaje": 0.67107,
+            "comparador": 0.8112,
+            "puntaje_relato": null
+          },
+          {
+            "comando": "red conexion_c052",
+            "tipo_pasaje": null,
+            "frase_global": null,
+            "campo": "contenido",
+            "nivel": "relacionado",
+            "puntaje": 0.64855,
+            "comparador": 0.421,
+            "puntaje_relato": null
+          }
+        ]
+      },
+      "nuevo": {
+        "lugar": 1,
+        "firme": true,
+        "fila": [
+          {
+            "comando": "corazon gasto",
+            "tipo_pasaje": "frase",
+            "frase_global": 287,
+            "campo": "relato.1",
+            "nivel": "relacionado",
+            "puntaje": 0.92932,
+            "comparador": 2.44758,
+            "puntaje_relato": 0.92932
+          },
+          {
+            "comando": "red vista_circuitos_04@10",
+            "tipo_pasaje": null,
+            "frase_global": null,
+            "campo": "contenido",
+            "nivel": "relacionado",
+            "puntaje": 0.7518,
+            "comparador": 1.75863,
+            "puntaje_relato": null
+          },
+          {
+            "comando": "red conexion_c051",
+            "tipo_pasaje": null,
+            "frase_global": null,
+            "campo": "contenido",
+            "nivel": "relacionado",
+            "puntaje": 0.67107,
+            "comparador": 0.8112,
+            "puntaje_relato": null
+          },
+          {
+            "comando": "red conexion_c052",
+            "tipo_pasaje": null,
+            "frase_global": null,
+            "campo": "contenido",
+            "nivel": "relacionado",
+            "puntaje": 0.64855,
+            "comparador": 0.421,
+            "puntaje_relato": null
+          },
+          {
+            "comando": "corazon latido_lesion",
+            "tipo_pasaje": "entorno",
+            "frase_global": 1165,
+            "campo": "relato.6",
+            "nivel": "relacionado",
+            "puntaje": 0.55354,
+            "comparador": 0.12089,
+            "puntaje_relato": 0.55354
+          }
+        ]
+      }
+    },
+    {
+      "pregunta": "Dentro del músculo cardíaco, ¿cuáles son las membranas que se enfrentan para desencadenar la liberación de calcio?",
+      "aceptables": [
+        "corazon diada",
+        "corazon tubulo",
+        "corazon relevo"
+      ],
+      "antes": {
+        "lugar": 1,
+        "firme": true,
+        "fila": [
+          {
+            "comando": "corazon diada",
+            "tipo_pasaje": "frase",
+            "frase_global": 417,
+            "campo": "relato.33",
+            "nivel": "relacionado",
+            "puntaje": 0.60505,
+            "comparador": 0.03505,
+            "puntaje_relato": 0.60505
+          },
+          {
+            "comando": "corazon tubulo",
+            "tipo_pasaje": "frase",
+            "frase_global": 380,
+            "campo": "relato.8",
+            "nivel": "revisar",
+            "puntaje": 0.54204,
+            "comparador": -0.46335,
+            "puntaje_relato": 0.54204
+          },
+          {
+            "comando": "corazon ritmo",
+            "tipo_pasaje": "frase",
+            "frase_global": 332,
+            "campo": "relato.6",
+            "nivel": "revisar",
+            "puntaje": 0.51526,
+            "comparador": -0.85334,
+            "puntaje_relato": 0.51526
+          },
+          {
+            "comando": "red m_placa@3",
+            "tipo_pasaje": null,
+            "frase_global": null,
+            "campo": "contenido",
+            "nivel": "revisar",
+            "puntaje": 0.50958,
+            "comparador": -0.94456,
+            "puntaje_relato": null
+          },
+          {
+            "comando": "red c_calcio@8",
+            "tipo_pasaje": null,
+            "frase_global": null,
+            "campo": "contenido",
+            "nivel": "revisar",
+            "puntaje": 0.50582,
+            "comparador": -0.82402,
+            "puntaje_relato": null
+          },
+          {
+            "comando": "corazon plaqueta",
+            "tipo_pasaje": "frase",
+            "frase_global": 1113,
+            "campo": "relato.5",
+            "nivel": "revisar",
+            "puntaje": 0.42418,
+            "comparador": -1.82728,
+            "puntaje_relato": 0.42418
+          }
+        ]
+      },
+      "nuevo": {
+        "lugar": 1,
+        "firme": true,
+        "fila": [
+          {
+            "comando": "corazon diada",
+            "tipo_pasaje": "frase",
+            "frase_global": 417,
+            "campo": "relato.33",
+            "nivel": "relacionado",
+            "puntaje": 0.69594,
+            "comparador": 0.03505,
+            "puntaje_relato": 0.69594
+          },
+          {
+            "comando": "corazon tubulo",
+            "tipo_pasaje": "pie",
+            "frase_global": 375,
+            "campo": "relato.3",
+            "nivel": "revisar",
+            "puntaje": 0.63272,
+            "comparador": -0.53993,
+            "puntaje_relato": 0.63272
+          },
+          {
+            "comando": "corazon ritmo",
+            "tipo_pasaje": "frase",
+            "frase_global": 332,
+            "campo": "relato.6",
+            "nivel": "revisar",
+            "puntaje": 0.5227,
+            "comparador": -0.85334,
+            "puntaje_relato": 0.5227
+          },
+          {
+            "comando": "red m_placa@3",
+            "tipo_pasaje": null,
+            "frase_global": null,
+            "campo": "contenido",
+            "nivel": "revisar",
+            "puntaje": 0.50958,
+            "comparador": -0.94456,
+            "puntaje_relato": null
+          },
+          {
+            "comando": "red c_calcio@8",
+            "tipo_pasaje": null,
+            "frase_global": null,
+            "campo": "contenido",
+            "nivel": "revisar",
+            "puntaje": 0.50582,
+            "comparador": -0.82402,
+            "puntaje_relato": null
+          },
+          {
+            "comando": "corazon filtro",
+            "tipo_pasaje": "frase",
+            "frase_global": 450,
+            "campo": "relato.6",
+            "nivel": "revisar",
+            "puntaje": 0.44596,
+            "comparador": -2.26378,
+            "puntaje_relato": 0.44596
+          }
+        ]
+      }
+    },
+    {
+      "pregunta": "Quiero crear una lección que compare la segmentación de una célula con dos modelos de aprendizaje profundo.",
+      "aceptables": [
+        "corazon red_a",
+        "corazon red_b",
+        "corazon mixto_a",
+        "corazon mixto_b"
+      ],
+      "modo": "preflight",
+      "antes": {
+        "lugar": 1,
+        "firme": false,
+        "fila": [
+          {
+            "comando": "corazon red_a",
+            "tipo_pasaje": "frase",
+            "frase_global": 582,
+            "campo": "relato.16",
+            "nivel": "revisar",
+            "puntaje": 0.49341,
+            "comparador": -1.27714,
+            "puntaje_relato": 0.49341
+          },
+          {
+            "comando": "corazon red_b",
+            "tipo_pasaje": "frase",
+            "frase_global": 687,
+            "campo": "relato.3",
+            "nivel": "revisar",
+            "puntaje": 0.38323,
+            "comparador": -3.03589,
+            "puntaje_relato": 0.38323
+          },
+          {
+            "comando": "corazon celula",
+            "tipo_pasaje": "frase",
+            "frase_global": 364,
+            "campo": "relato.5",
+            "nivel": "revisar",
+            "puntaje": 0.35468,
+            "comparador": -3.56536,
+            "puntaje_relato": 0.35468
+          },
+          {
+            "comando": "corazon tubulo",
+            "tipo_pasaje": "frase",
+            "frase_global": 372,
+            "campo": "relato.0",
+            "nivel": "revisar",
+            "puntaje": 0.3247,
+            "comparador": -3.98733,
+            "puntaje_relato": 0.3247
+          },
+          {
+            "comando": "red curso:ph",
+            "tipo_pasaje": null,
+            "frase_global": null,
+            "campo": "contenido",
+            "nivel": "revisar",
+            "puntaje": 0.30417,
+            "comparador": -4.37781,
+            "puntaje_relato": null
+          },
+          {
+            "comando": "corazon miocardio_b",
+            "tipo_pasaje": "frase",
+            "frase_global": 606,
+            "campo": "relato.2",
+            "nivel": "revisar",
+            "puntaje": 0.29751,
+            "comparador": -4.82282,
+            "puntaje_relato": 0.29751
+          }
+        ]
+      },
+      "nuevo": {
+        "lugar": 1,
+        "firme": true,
+        "fila": [
+          {
+            "comando": "corazon red_a",
+            "tipo_pasaje": "entorno",
+            "frase_global": 572,
+            "campo": "relato.6",
+            "nivel": "relacionado",
+            "puntaje": 0.68501,
+            "comparador": 1.49797,
+            "puntaje_relato": 0.68501
+          },
+          {
+            "comando": "corazon red_b",
+            "tipo_pasaje": "entorno",
+            "frase_global": 686,
+            "campo": "relato.2",
+            "nivel": "revisar",
+            "puntaje": 0.3732,
+            "comparador": -1.82793,
+            "puntaje_relato": 0.3732
+          }
+        ]
+      }
+    },
+    {
+      "pregunta": "¿Qué se puede saber de los genes que se expresan en una región observando los puntos de ARN?",
+      "aceptables": [
+        "corazon transcritos",
+        "corazon tejido_arn"
+      ],
+      "antes": {
+        "lugar": 1,
+        "firme": true,
+        "fila": [
+          {
+            "comando": "corazon transcritos",
+            "tipo_pasaje": null,
+            "frase_global": null,
+            "campo": "detalle",
+            "nivel": "relacionado",
+            "puntaje": 0.9119,
+            "comparador": 6.34978,
+            "puntaje_relato": null
+          }
+        ]
+      },
+      "nuevo": {
+        "lugar": 1,
+        "firme": true,
+        "fila": [
+          {
+            "comando": "corazon transcritos",
+            "tipo_pasaje": null,
+            "frase_global": null,
+            "campo": "detalle",
+            "nivel": "relacionado",
+            "puntaje": 0.99,
+            "comparador": 6.34978,
+            "puntaje_relato": null
+          }
+        ]
+      }
+    },
+    {
+      "pregunta": "Necesito pasar milímetros del papel del electrocardiograma a tiempo y voltaje.",
+      "aceptables": [
+        "corazon ecg_1",
+        "corazon ecg_5"
+      ],
+      "antes": {
+        "lugar": 1,
+        "firme": false,
+        "fila": [
+          {
+            "comando": "corazon ecg_1",
+            "tipo_pasaje": "frase",
+            "frase_global": 815,
+            "campo": "relato.10",
+            "nivel": "revisar",
+            "puntaje": 0.57571,
+            "comparador": -0.24829,
+            "puntaje_relato": 0.57571
+          },
+          {
+            "comando": "corazon ecg_5",
+            "tipo_pasaje": "frase",
+            "frase_global": 868,
+            "campo": "relato.5",
+            "nivel": "revisar",
+            "puntaje": 0.44518,
+            "comparador": -1.9511,
+            "puntaje_relato": 0.44518
+          }
+        ]
+      },
+      "nuevo": {
+        "lugar": 1,
+        "firme": false,
+        "fila": [
+          {
+            "comando": "corazon ecg_1",
+            "tipo_pasaje": "frase",
+            "frase_global": 815,
+            "campo": "relato.10",
+            "nivel": "revisar",
+            "puntaje": 0.59316,
+            "comparador": -0.24829,
+            "puntaje_relato": 0.59316
+          },
+          {
+            "comando": "corazon ecg_5",
+            "tipo_pasaje": "frase",
+            "frase_global": 868,
+            "campo": "relato.5",
+            "nivel": "revisar",
+            "puntaje": 0.44518,
+            "comparador": -1.9511,
+            "puntaje_relato": 0.44518
+          }
+        ]
+      }
+    },
+    {
+      "pregunta": "¿Por qué un mismo evento eléctrico puede verse hacia abajo en otra derivación?",
+      "aceptables": [
+        "corazon ecg_3",
+        "corazon ecg_0",
+        "corazon ecg_2"
+      ],
+      "antes": {
+        "lugar": 1,
+        "firme": true,
+        "fila": [
+          {
+            "comando": "corazon ecg_3",
+            "tipo_pasaje": null,
+            "frase_global": null,
+            "campo": "detalle",
+            "nivel": "relacionado",
+            "puntaje": 0.42718,
+            "comparador": -1.82063,
+            "puntaje_relato": null
+          }
+        ]
+      },
+      "nuevo": {
+        "lugar": 1,
+        "firme": true,
+        "fila": [
+          {
+            "comando": "corazon ecg_3",
+            "tipo_pasaje": "pie",
+            "frase_global": 839,
+            "campo": "detalle",
+            "nivel": "relacionado",
+            "puntaje": 0.42718,
+            "comparador": -1.82063,
+            "puntaje_relato": 0.36538
+          }
+        ]
+      }
+    },
+    {
+      "pregunta": "¿Qué vaso sigue el surco que separa ambos ventrículos en la cara anterior?",
+      "aceptables": [
+        "corazon descendente",
+        "corazon coronarias"
+      ],
+      "antes": {
+        "lugar": 3,
+        "firme": true,
+        "fila": [
+          {
+            "comando": "red vista_destinos_07",
+            "tipo_pasaje": null,
+            "frase_global": null,
+            "campo": "contenido",
+            "nivel": "relacionado",
+            "puntaje": 0.80522,
+            "comparador": 3.22021,
+            "puntaje_relato": null
+          },
+          {
+            "comando": "corazon infarto",
+            "tipo_pasaje": "frase",
+            "frase_global": 1492,
+            "campo": "relato.1",
+            "nivel": "relacionado",
+            "puntaje": 0.77661,
+            "comparador": 2.62267,
+            "puntaje_relato": 0.77661
+          },
+          {
+            "comando": "corazon descendente",
+            "tipo_pasaje": "frase",
+            "frase_global": 962,
+            "campo": "relato.0",
+            "nivel": "relacionado",
+            "puntaje": 0.74284,
+            "comparador": 1.68302,
+            "puntaje_relato": 0.74284
+          }
+        ]
+      },
+      "nuevo": {
+        "lugar": 1,
+        "firme": true,
+        "fila": [
+          {
+            "comando": "corazon descendente",
+            "tipo_pasaje": "pie",
+            "frase_global": 965,
+            "campo": "relato.3",
+            "nivel": "relacionado",
+            "puntaje": 0.99,
+            "comparador": 5.80645,
+            "puntaje_relato": 0.99
+          }
+        ]
+      }
+    },
+    {
+      "pregunta": "Si se daña el revestimiento del vaso, ¿qué hace que se pegue la primera plaqueta?",
+      "aceptables": [
+        "corazon adhesion",
+        "corazon pared_sana",
+        "corazon rotura"
+      ],
+      "antes": {
+        "lugar": 2,
+        "firme": false,
+        "fila": [
+          {
+            "comando": "red vista_paralelos_13@4",
+            "tipo_pasaje": null,
+            "frase_global": null,
+            "campo": "contenido",
+            "nivel": "revisar",
+            "puntaje": 0.38657,
+            "comparador": -2.29426,
+            "puntaje_relato": null
+          },
+          {
+            "comando": "corazon rotura",
+            "tipo_pasaje": "frase",
+            "frase_global": 1001,
+            "campo": "relato.6",
+            "nivel": "revisar",
+            "puntaje": 0.36271,
+            "comparador": -2.80602,
+            "puntaje_relato": 0.36271
+          },
+          {
+            "comando": "corazon infarto",
+            "tipo_pasaje": "frase",
+            "frase_global": 1495,
+            "campo": "relato.4",
+            "nivel": "revisar",
+            "puntaje": 0.34657,
+            "comparador": -3.07505,
+            "puntaje_relato": 0.34657
+          },
+          {
+            "comando": "red c_isquemia@2",
+            "tipo_pasaje": null,
+            "frase_global": null,
+            "campo": "contenido",
+            "nivel": "revisar",
+            "puntaje": 0.31683,
+            "comparador": -3.42475,
+            "puntaje_relato": null
+          },
+          {
+            "comando": "red c_fibrina@2",
+            "tipo_pasaje": null,
+            "frase_global": null,
+            "campo": "contenido",
+            "nivel": "revisar",
+            "puntaje": 0.30446,
+            "comparador": -3.87032,
+            "puntaje_relato": null
+          },
+          {
+            "comando": "corazon placa",
+            "tipo_pasaje": "frase",
+            "frase_global": 990,
+            "campo": "relato.7",
+            "nivel": "revisar",
+            "puntaje": 0.28837,
+            "comparador": -4.38168,
+            "puntaje_relato": 0.28837
+          }
+        ]
+      },
+      "nuevo": {
+        "lugar": 2,
+        "firme": false,
+        "fila": [
+          {
+            "comando": "red vista_paralelos_13@4",
+            "tipo_pasaje": null,
+            "frase_global": null,
+            "campo": "contenido",
+            "nivel": "revisar",
+            "puntaje": 0.38657,
+            "comparador": -2.29426,
+            "puntaje_relato": null
+          },
+          {
+            "comando": "corazon rotura",
+            "tipo_pasaje": "frase",
+            "frase_global": 1001,
+            "campo": "relato.6",
+            "nivel": "revisar",
+            "puntaje": 0.36271,
+            "comparador": -2.80602,
+            "puntaje_relato": 0.36271
+          },
+          {
+            "comando": "corazon infarto",
+            "tipo_pasaje": "frase",
+            "frase_global": 1495,
+            "campo": "relato.4",
+            "nivel": "revisar",
+            "puntaje": 0.34657,
+            "comparador": -3.07505,
+            "puntaje_relato": 0.34657
+          },
+          {
+            "comando": "red c_isquemia@2",
+            "tipo_pasaje": null,
+            "frase_global": null,
+            "campo": "contenido",
+            "nivel": "revisar",
+            "puntaje": 0.31683,
+            "comparador": -3.42475,
+            "puntaje_relato": null
+          },
+          {
+            "comando": "red c_fibrina@2",
+            "tipo_pasaje": null,
+            "frase_global": null,
+            "campo": "contenido",
+            "nivel": "revisar",
+            "puntaje": 0.30446,
+            "comparador": -3.87032,
+            "puntaje_relato": null
+          },
+          {
+            "comando": "corazon placa",
+            "tipo_pasaje": "frase",
+            "frase_global": 990,
+            "campo": "relato.7",
+            "nivel": "revisar",
+            "puntaje": 0.28837,
+            "comparador": -4.38168,
+            "puntaje_relato": 0.28837
+          }
+        ]
+      }
+    },
+    {
+      "pregunta": "Quiero ver qué proteína se une a los receptores de dos plaquetas y sirve de puente.",
+      "aceptables": [
+        "corazon puente",
+        "corazon contacto",
+        "corazon agregacion"
+      ],
+      "antes": {
+        "lugar": 1,
+        "firme": true,
+        "fila": [
+          {
+            "comando": "corazon agregacion",
+            "tipo_pasaje": "frase",
+            "frase_global": 1095,
+            "campo": "detalle",
+            "nivel": "relacionado",
+            "puntaje": 0.80377,
+            "comparador": 2.63572,
+            "puntaje_relato": 0.76912
+          },
+          {
+            "comando": "corazon puente",
+            "tipo_pasaje": "frase",
+            "frase_global": 1130,
+            "campo": "relato.11",
+            "nivel": "relacionado",
+            "puntaje": 0.77203,
+            "comparador": 2.1496,
+            "puntaje_relato": 0.77203
+          },
+          {
+            "comando": "red c_fibrina@4",
+            "tipo_pasaje": null,
+            "frase_global": null,
+            "campo": "contenido",
+            "nivel": "relacionado",
+            "puntaje": 0.72058,
+            "comparador": 1.67531,
+            "puntaje_relato": null
+          }
+        ]
+      },
+      "nuevo": {
+        "lugar": 1,
+        "firme": true,
+        "fila": [
+          {
+            "comando": "corazon puente",
+            "tipo_pasaje": "pie",
+            "frase_global": 1123,
+            "campo": "relato.4",
+            "nivel": "relacionado",
+            "puntaje": 0.98645,
+            "comparador": 3.98672,
+            "puntaje_relato": 0.98645
+          },
+          {
+            "comando": "corazon agregacion",
+            "tipo_pasaje": "entorno",
+            "frase_global": 1094,
+            "campo": "relato.9",
+            "nivel": "relacionado",
+            "puntaje": 0.95101,
+            "comparador": 5.42078,
+            "puntaje_relato": 0.95101
+          }
+        ]
+      }
+    },
+    {
+      "pregunta": "¿Cómo se ve la conversión del fibrinógeno en los hilos que sostienen un coágulo?",
+      "aceptables": [
+        "corazon fibrina",
+        "corazon inhibicion_xa"
+      ],
+      "antes": {
+        "lugar": 1,
+        "firme": false,
+        "fila": [
+          {
+            "comando": "corazon inhibicion_xa",
+            "tipo_pasaje": "frase",
+            "frase_global": 1469,
+            "campo": "relato.8",
+            "nivel": "revisar",
+            "puntaje": 0.52219,
+            "comparador": -0.61703,
+            "puntaje_relato": 0.52219
+          },
+          {
+            "comando": "red c_fibrina@9",
+            "tipo_pasaje": null,
+            "frase_global": null,
+            "campo": "contenido",
+            "nivel": "revisar",
+            "puntaje": 0.38954,
+            "comparador": -2.74981,
+            "puntaje_relato": null
+          },
+          {
+            "comando": "corazon agregacion",
+            "tipo_pasaje": "frase",
+            "frase_global": 1095,
+            "campo": "relato.10",
+            "nivel": "revisar",
+            "puntaje": 0.38451,
+            "comparador": -2.59136,
+            "puntaje_relato": 0.38451
+          },
+          {
+            "comando": "corazon puente",
+            "tipo_pasaje": "frase",
+            "frase_global": 1121,
+            "campo": "relato.2",
+            "nivel": "revisar",
+            "puntaje": 0.36788,
+            "comparador": -2.80609,
+            "puntaje_relato": 0.36788
+          }
+        ]
+      },
+      "nuevo": {
+        "lugar": 1,
+        "firme": true,
+        "fila": [
+          {
+            "comando": "corazon inhibicion_xa",
+            "tipo_pasaje": "entorno",
+            "frase_global": 1468,
+            "campo": "relato.7",
+            "nivel": "relacionado",
+            "puntaje": 0.69697,
+            "comparador": 1.11851,
+            "puntaje_relato": 0.69697
+          }
+        ]
+      }
+    },
+    {
+      "pregunta": "¿Qué diferencia se observa entre un corte axial y una proyección de rayos X del abdomen?",
+      "aceptables": [
+        "corazon abdomen_2",
+        "corazon abdomen_3",
+        "corazon abdomen_0"
+      ],
+      "antes": {
+        "lugar": 1,
+        "firme": false,
+        "fila": [
+          {
+            "comando": "corazon abdomen_2",
+            "tipo_pasaje": null,
+            "frase_global": null,
+            "campo": "pregunta",
+            "nivel": "revisar",
+            "puntaje": 0.36508,
+            "comparador": -2.74497,
+            "puntaje_relato": null
+          },
+          {
+            "comando": "corazon abdomen_3",
+            "tipo_pasaje": "frase",
+            "frase_global": 1238,
+            "campo": "pregunta",
+            "nivel": "revisar",
+            "puntaje": 0.32623,
+            "comparador": -4.30965,
+            "puntaje_relato": 0.29984
+          },
+          {
+            "comando": "red n_hueso_dxa@5",
+            "tipo_pasaje": null,
+            "frase_global": null,
+            "campo": "contenido",
+            "nivel": "revisar",
+            "puntaje": 0.31022,
+            "comparador": -3.5994,
+            "puntaje_relato": null
+          },
+          {
+            "comando": "red p_lateral@1",
+            "tipo_pasaje": null,
+            "frase_global": null,
+            "campo": "contenido",
+            "nivel": "revisar",
+            "puntaje": 0.30564,
+            "comparador": -3.93748,
+            "puntaje_relato": null
+          },
+          {
+            "comando": "red p_microtc@3",
+            "tipo_pasaje": null,
+            "frase_global": null,
+            "campo": "contenido",
+            "nivel": "revisar",
+            "puntaje": 0.29182,
+            "comparador": -4.14962,
+            "puntaje_relato": null
+          },
+          {
+            "comando": "corazon clinica_4",
+            "tipo_pasaje": "frase",
+            "frase_global": 1332,
+            "campo": "relato.1",
+            "nivel": "revisar",
+            "puntaje": 0.28739,
+            "comparador": -4.66381,
+            "puntaje_relato": 0.28739
+          }
+        ]
+      },
+      "nuevo": {
+        "lugar": 1,
+        "firme": false,
+        "fila": [
+          {
+            "comando": "corazon abdomen_3",
+            "tipo_pasaje": "pie",
+            "frase_global": 1238,
+            "campo": "relato.3",
+            "nivel": "revisar",
+            "puntaje": 0.5587,
+            "comparador": -2.08462,
+            "puntaje_relato": 0.5587
+          },
+          {
+            "comando": "corazon abdomen_6",
+            "tipo_pasaje": "entorno",
+            "frase_global": 1262,
+            "campo": "relato.3",
+            "nivel": "revisar",
+            "puntaje": 0.37556,
+            "comparador": -1.70698,
+            "puntaje_relato": 0.37556
+          },
+          {
+            "comando": "corazon abdomen_2",
+            "tipo_pasaje": null,
+            "frase_global": null,
+            "campo": "pregunta",
+            "nivel": "revisar",
+            "puntaje": 0.36508,
+            "comparador": -2.74497,
+            "puntaje_relato": null
+          }
+        ]
+      }
+    },
+    {
+      "pregunta": "¿Dónde se localiza la vena obstruida en la imagen abdominal en relación con el páncreas?",
+      "aceptables": [
+        "corazon abdomen_1",
+        "corazon abdomen_3",
+        "corazon abdomen_4",
+        "corazon abdomen_5",
+        "corazon abdomen_6"
+      ],
+      "antes": {
+        "lugar": 1,
+        "firme": false,
+        "fila": [
+          {
+            "comando": "corazon abdomen_1",
+            "tipo_pasaje": "frase",
+            "frase_global": 1222,
+            "campo": "relato.4",
+            "nivel": "revisar",
+            "puntaje": 0.48758,
+            "comparador": -1.12363,
+            "puntaje_relato": 0.48758
+          },
+          {
+            "comando": "red zona_pancreas@1",
+            "tipo_pasaje": null,
+            "frase_global": null,
+            "campo": "contenido",
+            "nivel": "revisar",
+            "puntaje": 0.37082,
+            "comparador": -2.55893,
+            "puntaje_relato": null
+          },
+          {
+            "comando": "corazon abdomen_5",
+            "tipo_pasaje": "frase",
+            "frase_global": 1256,
+            "campo": "relato.5",
+            "nivel": "revisar",
+            "puntaje": 0.32457,
+            "comparador": -2.99315,
+            "puntaje_relato": 0.32457
+          },
+          {
+            "comando": "corazon abdomen_3",
+            "tipo_pasaje": null,
+            "frase_global": null,
+            "campo": "pregunta",
+            "nivel": "revisar",
+            "puntaje": 0.32322,
+            "comparador": -3.39953,
+            "puntaje_relato": null
+          }
+        ]
+      },
+      "nuevo": {
+        "lugar": 1,
+        "firme": false,
+        "fila": [
+          {
+            "comando": "corazon abdomen_1",
+            "tipo_pasaje": "frase",
+            "frase_global": 1222,
+            "campo": "relato.4",
+            "nivel": "revisar",
+            "puntaje": 0.57207,
+            "comparador": -1.12363,
+            "puntaje_relato": 0.57207
+          },
+          {
+            "comando": "corazon retorno",
+            "tipo_pasaje": "pie",
+            "frase_global": 104,
+            "campo": "relato.6",
+            "nivel": "revisar",
+            "puntaje": 0.40699,
+            "comparador": -2.8101,
+            "puntaje_relato": 0.40699
+          },
+          {
+            "comando": "red zona_pancreas@1",
+            "tipo_pasaje": null,
+            "frase_global": null,
+            "campo": "contenido",
+            "nivel": "revisar",
+            "puntaje": 0.37082,
+            "comparador": -2.55893,
+            "puntaje_relato": null
+          },
+          {
+            "comando": "corazon abdomen_3",
+            "tipo_pasaje": "entorno",
+            "frase_global": 1239,
+            "campo": "relato.4",
+            "nivel": "revisar",
+            "puntaje": 0.36777,
+            "comparador": -2.16822,
+            "puntaje_relato": 0.36777
+          },
+          {
+            "comando": "corazon abdomen_4",
+            "tipo_pasaje": "entorno",
+            "frase_global": 1250,
+            "campo": "relato.6",
+            "nivel": "revisar",
+            "puntaje": 0.32813,
+            "comparador": -2.70173,
+            "puntaje_relato": 0.32813
+          }
+        ]
+      }
+    },
+    {
+      "pregunta": "Quisiera ver por qué se repite la medición de troponina si se sospecha una lesión del miocardio.",
+      "aceptables": [
+        "corazon clinica_2",
+        "corazon clinica_3"
+      ],
+      "antes": {
+        "lugar": 3,
+        "firme": false,
+        "fila": [
+          {
+            "comando": "corazon infarto",
+            "tipo_pasaje": "frase",
+            "frase_global": 1500,
+            "campo": "relato.9",
+            "nivel": "revisar",
+            "puntaje": 0.48503,
+            "comparador": -1.46615,
+            "puntaje_relato": 0.48503
+          },
+          {
+            "comando": "red fx_c_isquemia@8",
+            "tipo_pasaje": null,
+            "frase_global": null,
+            "campo": "contenido",
+            "nivel": "revisar",
+            "puntaje": 0.40978,
+            "comparador": -2.6066,
+            "puntaje_relato": null
+          },
+          {
+            "comando": "corazon clinica_2",
+            "tipo_pasaje": "frase",
+            "frase_global": 1317,
+            "campo": "relato.10",
+            "nivel": "revisar",
+            "puntaje": 0.39743,
+            "comparador": -2.86554,
+            "puntaje_relato": 0.39743
+          }
+        ]
+      },
+      "nuevo": {
+        "lugar": 2,
+        "firme": false,
+        "fila": [
+          {
+            "comando": "corazon infarto",
+            "tipo_pasaje": "frase",
+            "frase_global": 1500,
+            "campo": "relato.9",
+            "nivel": "revisar",
+            "puntaje": 0.53429,
+            "comparador": -1.46615,
+            "puntaje_relato": 0.53429
+          },
+          {
+            "comando": "corazon clinica_3",
+            "tipo_pasaje": "pie",
+            "frase_global": 1324,
+            "campo": "relato.6",
+            "nivel": "revisar",
+            "puntaje": 0.44443,
+            "comparador": -2.50491,
+            "puntaje_relato": 0.44443
+          },
+          {
+            "comando": "red fx_c_isquemia@8",
+            "tipo_pasaje": null,
+            "frase_global": null,
+            "campo": "contenido",
+            "nivel": "revisar",
+            "puntaje": 0.40978,
+            "comparador": -2.6066,
+            "puntaje_relato": null
+          },
+          {
+            "comando": "corazon clinica_2",
+            "tipo_pasaje": "frase",
+            "frase_global": 1317,
+            "campo": "relato.10",
+            "nivel": "revisar",
+            "puntaje": 0.39743,
+            "comparador": -2.86554,
+            "puntaje_relato": 0.39743
+          }
+        ]
+      }
+    },
+    {
+      "pregunta": "¿En qué parte de la ruta del tromboxano actúa la aspirina?",
+      "aceptables": [
+        "corazon clinica_7",
+        "corazon aspirina"
+      ],
+      "antes": {
+        "lugar": 1,
+        "firme": true,
+        "fila": [
+          {
+            "comando": "corazon aspirina",
+            "tipo_pasaje": null,
+            "frase_global": null,
+            "campo": "detalle",
+            "nivel": "relacionado",
+            "puntaje": 0.86712,
+            "comparador": 5.87338,
+            "puntaje_relato": null
+          }
+        ]
+      },
+      "nuevo": {
+        "lugar": 1,
+        "firme": true,
+        "fila": [
+          {
+            "comando": "corazon aspirina",
+            "tipo_pasaje": null,
+            "frase_global": null,
+            "campo": "detalle",
+            "nivel": "relacionado",
+            "puntaje": 0.94627,
+            "comparador": 5.87338,
+            "puntaje_relato": null
+          }
+        ]
+      }
+    },
+    {
+      "pregunta": "¿Dónde se discute la herencia de una variante que aumenta los niveles de protrombina?",
+      "aceptables": [
+        "corazon clinica_10",
+        "corazon dos_trombos",
+        "corazon viscosidad"
+      ],
+      "antes": {
+        "lugar": 1,
+        "firme": false,
+        "fila": [
+          {
+            "comando": "corazon clinica_10",
+            "tipo_pasaje": "frase",
+            "frase_global": 1402,
+            "campo": "pregunta",
+            "nivel": "revisar",
+            "puntaje": 0.54072,
+            "comparador": -0.3432,
+            "puntaje_relato": 0.41196
+          },
+          {
+            "comando": "corazon abdomen_8",
+            "tipo_pasaje": "frase",
+            "frase_global": 1282,
+            "campo": "detalle",
+            "nivel": "revisar",
+            "puntaje": 0.53237,
+            "comparador": -0.62657,
+            "puntaje_relato": 0.46413
+          }
+        ]
+      },
+      "nuevo": {
+        "lugar": 1,
+        "firme": true,
+        "fila": [
+          {
+            "comando": "corazon clinica_10",
+            "tipo_pasaje": "pie",
+            "frase_global": 1406,
+            "campo": "relato.10",
+            "nivel": "relacionado",
+            "puntaje": 0.86937,
+            "comparador": 2.13361,
+            "puntaje_relato": 0.86937
+          },
+          {
+            "comando": "corazon abdomen_8",
+            "tipo_pasaje": "entorno",
+            "frase_global": 1283,
+            "campo": "relato.5",
+            "nivel": "revisar",
+            "puntaje": 0.58249,
+            "comparador": -0.06355,
+            "puntaje_relato": 0.58249
+          }
+        ]
+      }
+    },
+    {
+      "pregunta": "¿Qué se contó como sangrado al comparar apixabán con placebo?",
+      "aceptables": [
+        "corazon clinica_15",
+        "corazon clinica_14",
+        "corazon clinica_13"
+      ],
+      "antes": {
+        "lugar": 1,
+        "firme": true,
+        "fila": [
+          {
+            "comando": "corazon clinica_14",
+            "tipo_pasaje": "frase",
+            "frase_global": 1441,
+            "campo": "relato.2",
+            "nivel": "relacionado",
+            "puntaje": 0.73526,
+            "comparador": 2.05307,
+            "puntaje_relato": 0.73526
+          }
+        ]
+      },
+      "nuevo": {
+        "lugar": 1,
+        "firme": true,
+        "fila": [
+          {
+            "comando": "corazon clinica_13",
+            "tipo_pasaje": "pie",
+            "frase_global": 1436,
+            "campo": "relato.7",
+            "nivel": "relacionado",
+            "puntaje": 0.87444,
+            "comparador": 2.14193,
+            "puntaje_relato": 0.87444
+          },
+          {
+            "comando": "corazon clinica_14",
+            "tipo_pasaje": "frase",
+            "frase_global": 1441,
+            "campo": "relato.2",
+            "nivel": "relacionado",
+            "puntaje": 0.83526,
+            "comparador": 2.05307,
+            "puntaje_relato": 0.83526
+          },
+          {
+            "comando": "corazon clinica_15",
+            "tipo_pasaje": "pie",
+            "frase_global": 1458,
+            "campo": "relato.8",
+            "nivel": "relacionado",
+            "puntaje": 0.75316,
+            "comparador": 1.59696,
+            "puntaje_relato": 0.75316
+          }
+        ]
+      }
+    },
+    {
+      "pregunta": "Ayudame a elegir la presión de los neumáticos antes de un viaje en autobús.",
+      "aceptables": [],
+      "antes": {
+        "lugar": 0,
+        "firme": false,
+        "fila": [
+          {
+            "comando": "corazon pared_sana",
+            "tipo_pasaje": "frase",
+            "frase_global": 1067,
+            "campo": "relato.4",
+            "nivel": "revisar",
+            "puntaje": 0.2984,
+            "comparador": -4.30729,
+            "puntaje_relato": 0.2984
+          },
+          {
+            "comando": "corazon cierre_mitral",
+            "tipo_pasaje": "frase",
+            "frase_global": 254,
+            "campo": "relato.1",
+            "nivel": "revisar",
+            "puntaje": 0.29493,
+            "comparador": -4.26505,
+            "puntaje_relato": 0.29493
+          },
+          {
+            "comando": "corazon eyeccion",
+            "tipo_pasaje": "frase",
+            "frase_global": 267,
+            "campo": "relato.3",
+            "nivel": "revisar",
+            "puntaje": 0.28805,
+            "comparador": -4.47003,
+            "puntaje_relato": 0.28805
+          }
+        ]
+      },
+      "nuevo": {
+        "lugar": 0,
+        "firme": false,
+        "fila": [
+          {
+            "comando": "corazon pared_sana",
+            "tipo_pasaje": "frase",
+            "frase_global": 1067,
+            "campo": "relato.4",
+            "nivel": "revisar",
+            "puntaje": 0.2984,
+            "comparador": -4.30729,
+            "puntaje_relato": 0.2984
+          },
+          {
+            "comando": "corazon cierre_mitral",
+            "tipo_pasaje": "frase",
+            "frase_global": 254,
+            "campo": "relato.1",
+            "nivel": "revisar",
+            "puntaje": 0.29493,
+            "comparador": -4.26505,
+            "puntaje_relato": 0.29493
+          },
+          {
+            "comando": "corazon eyeccion",
+            "tipo_pasaje": "frase",
+            "frase_global": 267,
+            "campo": "relato.3",
+            "nivel": "revisar",
+            "puntaje": 0.28805,
+            "comparador": -4.47003,
+            "puntaje_relato": 0.28805
+          },
+          {
+            "comando": "corazon ecg_6",
+            "tipo_pasaje": "entorno",
+            "frase_global": 878,
+            "campo": "relato.0",
+            "nivel": "revisar",
+            "puntaje": 0.21319,
+            "comparador": -4.48202,
+            "puntaje_relato": 0.21319
+          },
+          {
+            "comando": "corazon pulmonar",
+            "tipo_pasaje": "entorno",
+            "frase_global": 157,
+            "campo": "relato.5",
+            "nivel": "revisar",
+            "puntaje": 0.20712,
+            "comparador": -4.69262,
+            "puntaje_relato": 0.20712
+          }
+        ]
+      }
+    },
+    {
+      "pregunta": "¿Qué lentes me convienen para fotografiar estrellas con una cámara réflex digital?",
+      "aceptables": [],
+      "antes": {
+        "lugar": 0,
+        "firme": false,
+        "fila": [
+          {
+            "comando": "corazon derecho",
+            "tipo_pasaje": "frase",
+            "frase_global": 112,
+            "campo": "relato.1",
+            "nivel": "revisar",
+            "puntaje": 0.40321,
+            "comparador": -1.75895,
+            "puntaje_relato": 0.40321
+          },
+          {
+            "comando": "corazon exterior",
+            "tipo_pasaje": "frase",
+            "frase_global": 61,
+            "campo": "relato.5",
+            "nivel": "revisar",
+            "puntaje": 0.32092,
+            "comparador": -3.01324,
+            "puntaje_relato": 0.32092
+          },
+          {
+            "comando": "corazon valvas",
+            "tipo_pasaje": "frase",
+            "frase_global": 189,
+            "campo": "relato.10",
+            "nivel": "revisar",
+            "puntaje": 0.30894,
+            "comparador": -3.32583,
+            "puntaje_relato": 0.30894
+          },
+          {
+            "comando": "corazon cicatriz",
+            "tipo_pasaje": "frase",
+            "frase_global": 778,
+            "campo": "relato.1",
+            "nivel": "revisar",
+            "puntaje": 0.30481,
+            "comparador": -3.50324,
+            "puntaje_relato": 0.30481
+          },
+          {
+            "comando": "corazon ecg_8",
+            "tipo_pasaje": "frase",
+            "frase_global": 912,
+            "campo": "relato.3",
+            "nivel": "revisar",
+            "puntaje": 0.2951,
+            "comparador": -3.74257,
+            "puntaje_relato": 0.2951
+          },
+          {
+            "comando": "corazon eyeccion",
+            "tipo_pasaje": "frase",
+            "frase_global": 270,
+            "campo": "relato.6",
+            "nivel": "revisar",
+            "puntaje": 0.29286,
+            "comparador": -3.56772,
+            "puntaje_relato": 0.29286
+          }
+        ]
+      },
+      "nuevo": {
+        "lugar": 0,
+        "firme": false,
+        "fila": [
+          {
+            "comando": "corazon derecho",
+            "tipo_pasaje": "frase",
+            "frase_global": 112,
+            "campo": "relato.1",
+            "nivel": "revisar",
+            "puntaje": 0.40321,
+            "comparador": -1.75895,
+            "puntaje_relato": 0.40321
+          },
+          {
+            "comando": "corazon exterior",
+            "tipo_pasaje": "frase",
+            "frase_global": 61,
+            "campo": "relato.5",
+            "nivel": "revisar",
+            "puntaje": 0.32092,
+            "comparador": -3.01324,
+            "puntaje_relato": 0.32092
+          },
+          {
+            "comando": "corazon valvas",
+            "tipo_pasaje": "frase",
+            "frase_global": 189,
+            "campo": "relato.10",
+            "nivel": "revisar",
+            "puntaje": 0.30894,
+            "comparador": -3.32583,
+            "puntaje_relato": 0.30894
+          },
+          {
+            "comando": "corazon cicatriz",
+            "tipo_pasaje": "frase",
+            "frase_global": 778,
+            "campo": "relato.1",
+            "nivel": "revisar",
+            "puntaje": 0.30481,
+            "comparador": -3.50324,
+            "puntaje_relato": 0.30481
+          },
+          {
+            "comando": "corazon ecg_8",
+            "tipo_pasaje": "frase",
+            "frase_global": 912,
+            "campo": "relato.3",
+            "nivel": "revisar",
+            "puntaje": 0.2951,
+            "comparador": -3.74257,
+            "puntaje_relato": 0.2951
+          },
+          {
+            "comando": "corazon eyeccion",
+            "tipo_pasaje": "frase",
+            "frase_global": 270,
+            "campo": "relato.6",
+            "nivel": "revisar",
+            "puntaje": 0.29286,
+            "comparador": -3.56772,
+            "puntaje_relato": 0.29286
+          }
+        ]
+      }
+    },
+    {
+      "pregunta": "¿Cómo funcionan los permisos en una carpeta de archivos compartidos de la oficina?",
+      "aceptables": [],
+      "antes": {
+        "lugar": 0,
+        "firme": false,
+        "fila": []
+      },
+      "nuevo": {
+        "lugar": 0,
+        "firme": false,
+        "fila": []
+      }
+    }
+  ],
+  "reserva": [
+    {
+      "pregunta": "Estoy viendo puntitos azules pasar del aire a la sangre. ¿Qué barrera atraviesan antes de tocar la hemoglobina?",
+      "aceptables": [
+        "corazon pulmon",
+        "red p_barrera",
+        "red p_hematie"
+      ],
+      "antes": {
+        "lugar": 2,
+        "firme": false,
+        "fila": [
+          {
+            "comando": "corazon agregacion",
+            "tipo_pasaje": "frase",
+            "frase_global": 1088,
+            "campo": "relato.3",
+            "nivel": "revisar",
+            "puntaje": 0.43483,
+            "comparador": -2.23182,
+            "puntaje_relato": 0.43483
+          },
+          {
+            "comando": "red p_barrera@3",
+            "tipo_pasaje": null,
+            "frase_global": null,
+            "campo": "contenido",
+            "nivel": "revisar",
+            "puntaje": 0.40998,
+            "comparador": -2.74438,
+            "puntaje_relato": null
+          },
+          {
+            "comando": "corazon arteria",
+            "tipo_pasaje": "frase",
+            "frase_global": 975,
+            "campo": "relato.3",
+            "nivel": "revisar",
+            "puntaje": 0.40636,
+            "comparador": -2.78233,
+            "puntaje_relato": 0.40636
+          },
+          {
+            "comando": "corazon gasto",
+            "tipo_pasaje": "frase",
+            "frase_global": 292,
+            "campo": "relato.6",
+            "nivel": "revisar",
+            "puntaje": 0.36306,
+            "comparador": -3.83746,
+            "puntaje_relato": 0.36306
+          },
+          {
+            "comando": "corazon clinica_4",
+            "tipo_pasaje": "frase",
+            "frase_global": 1336,
+            "campo": "relato.5",
+            "nivel": "revisar",
+            "puntaje": 0.35608,
+            "comparador": -3.74662,
+            "puntaje_relato": 0.35608
+          },
+          {
+            "comando": "corazon salida_derecha",
+            "tipo_pasaje": "frase",
+            "frase_global": 150,
+            "campo": "relato.11",
+            "nivel": "revisar",
+            "puntaje": 0.35333,
+            "comparador": -3.88318,
+            "puntaje_relato": 0.35333
+          }
+        ]
+      },
+      "nuevo": {
+        "lugar": 3,
+        "firme": false,
+        "fila": [
+          {
+            "comando": "corazon agregacion",
+            "tipo_pasaje": "frase",
+            "frase_global": 1088,
+            "campo": "relato.3",
+            "nivel": "revisar",
+            "puntaje": 0.44949,
+            "comparador": -2.23182,
+            "puntaje_relato": 0.44949
+          },
+          {
+            "comando": "corazon arteria",
+            "tipo_pasaje": "pie",
+            "frase_global": 976,
+            "campo": "relato.4",
+            "nivel": "revisar",
+            "puntaje": 0.4166,
+            "comparador": -3.29368,
+            "puntaje_relato": 0.4166
+          },
+          {
+            "comando": "red p_barrera@3",
+            "tipo_pasaje": null,
+            "frase_global": null,
+            "campo": "contenido",
+            "nivel": "revisar",
+            "puntaje": 0.40998,
+            "comparador": -2.74438,
+            "puntaje_relato": null
+          },
+          {
+            "comando": "corazon gasto",
+            "tipo_pasaje": "frase",
+            "frase_global": 292,
+            "campo": "relato.6",
+            "nivel": "revisar",
+            "puntaje": 0.36306,
+            "comparador": -3.83746,
+            "puntaje_relato": 0.36306
+          },
+          {
+            "comando": "corazon clinica_4",
+            "tipo_pasaje": "frase",
+            "frase_global": 1336,
+            "campo": "relato.5",
+            "nivel": "revisar",
+            "puntaje": 0.35608,
+            "comparador": -3.74662,
+            "puntaje_relato": 0.35608
+          },
+          {
+            "comando": "corazon salida_derecha",
+            "tipo_pasaje": "frase",
+            "frase_global": 150,
+            "campo": "relato.11",
+            "nivel": "revisar",
+            "puntaje": 0.35333,
+            "comparador": -3.88318,
+            "puntaje_relato": 0.35333
+          }
+        ]
+      }
+    },
+    {
+      "pregunta": "Me cuesta encontrar por detrás del corazón el sitio en el que desembocan los vasos que vienen de los dos pulmones.",
+      "aceptables": [
+        "corazon ostio",
+        "corazon entradas",
+        "corazon hilio",
+        "corazon pulmon"
+      ],
+      "antes": {
+        "lugar": 1,
+        "firme": false,
+        "fila": [
+          {
+            "comando": "corazon ostio",
+            "tipo_pasaje": "frase",
+            "frase_global": 50,
+            "campo": "relato.6",
+            "nivel": "revisar",
+            "puntaje": 0.48613,
+            "comparador": -1.33559,
+            "puntaje_relato": 0.48613
+          },
+          {
+            "comando": "corazon pulmon",
+            "tipo_pasaje": "frase",
+            "frase_global": 4,
+            "campo": "relato.4",
+            "nivel": "revisar",
+            "puntaje": 0.45427,
+            "comparador": -2.28064,
+            "puntaje_relato": 0.45427
+          },
+          {
+            "comando": "red zona_pulmonar@4",
+            "tipo_pasaje": null,
+            "frase_global": null,
+            "campo": "contenido",
+            "nivel": "revisar",
+            "puntaje": 0.40188,
+            "comparador": -2.76986,
+            "puntaje_relato": null
+          },
+          {
+            "comando": "red c_retorno@3",
+            "tipo_pasaje": null,
+            "frase_global": null,
+            "campo": "contenido",
+            "nivel": "revisar",
+            "puntaje": 0.39926,
+            "comparador": -2.7005,
+            "puntaje_relato": null
+          },
+          {
+            "comando": "corazon descendente",
+            "tipo_pasaje": "frase",
+            "frase_global": 962,
+            "campo": "relato.0",
+            "nivel": "revisar",
+            "puntaje": 0.38757,
+            "comparador": -2.85548,
+            "puntaje_relato": 0.38757
+          },
+          {
+            "comando": "corazon dos_trombos",
+            "tipo_pasaje": "frase",
+            "frase_global": 1200,
+            "campo": "relato.1",
+            "nivel": "revisar",
+            "puntaje": 0.38746,
+            "comparador": -3.11246,
+            "puntaje_relato": 0.38746
+          }
+        ]
+      },
+      "nuevo": {
+        "lugar": 1,
+        "firme": false,
+        "fila": [
+          {
+            "comando": "corazon entradas",
+            "tipo_pasaje": "pie",
+            "frase_global": 21,
+            "campo": "relato.6",
+            "nivel": "revisar",
+            "puntaje": 0.54115,
+            "comparador": -1.80651,
+            "puntaje_relato": 0.54115
+          },
+          {
+            "comando": "corazon ostio",
+            "tipo_pasaje": "frase",
+            "frase_global": 50,
+            "campo": "relato.6",
+            "nivel": "revisar",
+            "puntaje": 0.48613,
+            "comparador": -1.33559,
+            "puntaje_relato": 0.48613
+          },
+          {
+            "comando": "corazon pulmon",
+            "tipo_pasaje": "frase",
+            "frase_global": 4,
+            "campo": "relato.4",
+            "nivel": "revisar",
+            "puntaje": 0.46183,
+            "comparador": -2.28064,
+            "puntaje_relato": 0.46183
+          },
+          {
+            "comando": "corazon hilio",
+            "tipo_pasaje": "pie",
+            "frase_global": 42,
+            "campo": "relato.12",
+            "nivel": "revisar",
+            "puntaje": 0.4223,
+            "comparador": -2.67479,
+            "puntaje_relato": 0.4223
+          },
+          {
+            "comando": "red zona_pulmonar@4",
+            "tipo_pasaje": null,
+            "frase_global": null,
+            "campo": "contenido",
+            "nivel": "revisar",
+            "puntaje": 0.40188,
+            "comparador": -2.76986,
+            "puntaje_relato": null
+          },
+          {
+            "comando": "corazon salida_derecha",
+            "tipo_pasaje": "pie",
+            "frase_global": 143,
+            "campo": "relato.4",
+            "nivel": "revisar",
+            "puntaje": 0.39959,
+            "comparador": -3.18806,
+            "puntaje_relato": 0.39959
+          }
+        ]
+      }
+    },
+    {
+      "pregunta": "Quiero recorrer las cavidades por donde pasa la sangre al volver de las piernas y antes de ir al pulmón.",
+      "aceptables": [
+        "corazon retorno",
+        "corazon derecho",
+        "corazon salida_derecha",
+        "corazon tricuspide"
+      ],
+      "antes": {
+        "lugar": 4,
+        "firme": true,
+        "fila": [
+          {
+            "comando": "red c_retorno@2",
+            "tipo_pasaje": null,
+            "frase_global": null,
+            "campo": "contenido",
+            "nivel": "relacionado",
+            "puntaje": 0.64071,
+            "comparador": 0.45515,
+            "puntaje_relato": null
+          },
+          {
+            "comando": "corazon auriculas",
+            "tipo_pasaje": "frase",
+            "frase_global": 81,
+            "campo": "relato.10",
+            "nivel": "revisar",
+            "puntaje": 0.56194,
+            "comparador": -0.40255,
+            "puntaje_relato": 0.56194
+          },
+          {
+            "comando": "red m_paso@33",
+            "tipo_pasaje": null,
+            "frase_global": null,
+            "campo": "contenido",
+            "nivel": "revisar",
+            "puntaje": 0.55876,
+            "comparador": -0.41868,
+            "puntaje_relato": null
+          },
+          {
+            "comando": "corazon retorno",
+            "tipo_pasaje": "frase",
+            "frase_global": 104,
+            "campo": "relato.6",
+            "nivel": "revisar",
+            "puntaje": 0.52218,
+            "comparador": -0.9458,
+            "puntaje_relato": 0.52218
+          },
+          {
+            "comando": "corazon salida_derecha",
+            "tipo_pasaje": "frase",
+            "frase_global": 140,
+            "campo": "relato.1",
+            "nivel": "revisar",
+            "puntaje": 0.52047,
+            "comparador": -1.09112,
+            "puntaje_relato": 0.52047
+          },
+          {
+            "comando": "red proteina_falciforme@14",
+            "tipo_pasaje": null,
+            "frase_global": null,
+            "campo": "contenido",
+            "nivel": "revisar",
+            "puntaje": 0.44277,
+            "comparador": -2.03707,
+            "puntaje_relato": null
+          }
+        ]
+      },
+      "nuevo": {
+        "lugar": 3,
+        "firme": true,
+        "fila": [
+          {
+            "comando": "corazon auriculas",
+            "tipo_pasaje": "frase",
+            "frase_global": 81,
+            "campo": "relato.10",
+            "nivel": "revisar",
+            "puntaje": 0.66194,
+            "comparador": -0.40255,
+            "puntaje_relato": 0.66194
+          },
+          {
+            "comando": "red c_retorno@2",
+            "tipo_pasaje": null,
+            "frase_global": null,
+            "campo": "contenido",
+            "nivel": "relacionado",
+            "puntaje": 0.64071,
+            "comparador": 0.45515,
+            "puntaje_relato": null
+          },
+          {
+            "comando": "corazon retorno",
+            "tipo_pasaje": "pie",
+            "frase_global": 104,
+            "campo": "relato.6",
+            "nivel": "revisar",
+            "puntaje": 0.58644,
+            "comparador": -1.15375,
+            "puntaje_relato": 0.58644
+          },
+          {
+            "comando": "red m_paso@33",
+            "tipo_pasaje": null,
+            "frase_global": null,
+            "campo": "contenido",
+            "nivel": "revisar",
+            "puntaje": 0.55876,
+            "comparador": -0.41868,
+            "puntaje_relato": null
+          },
+          {
+            "comando": "corazon salida_derecha",
+            "tipo_pasaje": "frase",
+            "frase_global": 140,
+            "campo": "relato.1",
+            "nivel": "revisar",
+            "puntaje": 0.53574,
+            "comparador": -1.09112,
+            "puntaje_relato": 0.53574
+          },
+          {
+            "comando": "red proteina_falciforme@14",
+            "tipo_pasaje": null,
+            "frase_global": null,
+            "campo": "contenido",
+            "nivel": "revisar",
+            "puntaje": 0.44277,
+            "comparador": -2.03707,
+            "puntaje_relato": null
+          }
+        ]
+      }
+    },
+    {
+      "pregunta": "¿Qué sostiene las fibras que tiran de la válvula entre las dos cavidades izquierdas del corazón?",
+      "aceptables": [
+        "corazon papilar",
+        "corazon mitral",
+        "corazon valvas"
+      ],
+      "antes": {
+        "lugar": 0,
+        "firme": false,
+        "fila": [
+          {
+            "comando": "red vista_diagnostico_09@5",
+            "tipo_pasaje": null,
+            "frase_global": null,
+            "campo": "contenido",
+            "nivel": "revisar",
+            "puntaje": 0.45382,
+            "comparador": -2.02193,
+            "puntaje_relato": null
+          },
+          {
+            "comando": "red pieza:1943",
+            "tipo_pasaje": null,
+            "frase_global": null,
+            "campo": "contenido",
+            "nivel": "revisar",
+            "puntaje": 0.40513,
+            "comparador": -2.48893,
+            "puntaje_relato": null
+          },
+          {
+            "comando": "corazon auriculas",
+            "tipo_pasaje": "frase",
+            "frase_global": 79,
+            "campo": "detalle",
+            "nivel": "revisar",
+            "puntaje": 0.38685,
+            "comparador": -2.89624,
+            "puntaje_relato": 0.3594
+          },
+          {
+            "comando": "red pieza:1936",
+            "tipo_pasaje": null,
+            "frase_global": null,
+            "campo": "contenido",
+            "nivel": "revisar",
+            "puntaje": 0.36437,
+            "comparador": -3.23648,
+            "puntaje_relato": null
+          },
+          {
+            "comando": "red pieza:1942",
+            "tipo_pasaje": null,
+            "frase_global": null,
+            "campo": "contenido",
+            "nivel": "revisar",
+            "puntaje": 0.35919,
+            "comparador": -3.31212,
+            "puntaje_relato": null
+          },
+          {
+            "comando": "red pieza:1952",
+            "tipo_pasaje": null,
+            "frase_global": null,
+            "campo": "contenido",
+            "nivel": "revisar",
+            "puntaje": 0.33682,
+            "comparador": -3.75506,
+            "puntaje_relato": null
+          }
+        ]
+      },
+      "nuevo": {
+        "lugar": 1,
+        "firme": false,
+        "fila": [
+          {
+            "comando": "corazon papilar",
+            "tipo_pasaje": "pie",
+            "frase_global": 1182,
+            "campo": "relato.6",
+            "nivel": "revisar",
+            "puntaje": 0.45833,
+            "comparador": -2.31448,
+            "puntaje_relato": 0.45833
+          },
+          {
+            "comando": "red vista_diagnostico_09@5",
+            "tipo_pasaje": null,
+            "frase_global": null,
+            "campo": "contenido",
+            "nivel": "revisar",
+            "puntaje": 0.45382,
+            "comparador": -2.02193,
+            "puntaje_relato": null
+          },
+          {
+            "comando": "red pieza:1943",
+            "tipo_pasaje": null,
+            "frase_global": null,
+            "campo": "contenido",
+            "nivel": "revisar",
+            "puntaje": 0.40513,
+            "comparador": -2.48893,
+            "puntaje_relato": null
+          },
+          {
+            "comando": "corazon pared_sana",
+            "tipo_pasaje": "pie",
+            "frase_global": 1072,
+            "campo": "relato.9",
+            "nivel": "revisar",
+            "puntaje": 0.40175,
+            "comparador": -3.3048,
+            "puntaje_relato": 0.40175
+          },
+          {
+            "comando": "corazon auriculas",
+            "tipo_pasaje": "frase",
+            "frase_global": 79,
+            "campo": "detalle",
+            "nivel": "revisar",
+            "puntaje": 0.39024,
+            "comparador": -2.89624,
+            "puntaje_relato": 0.36279
+          },
+          {
+            "comando": "corazon valvas",
+            "tipo_pasaje": "pie",
+            "frase_global": 182,
+            "campo": "relato.3",
+            "nivel": "revisar",
+            "puntaje": 0.3824,
+            "comparador": -3.8227,
+            "puntaje_relato": 0.3824
+          }
+        ]
+      }
+    },
+    {
+      "pregunta": "Busco el momento del latido en que ya no entra sangre y aún no sale a la aorta, pero el músculo empieza a apretar.",
+      "aceptables": [
+        "corazon cierre_mitral",
+        "corazon ciclo"
+      ],
+      "antes": {
+        "lugar": 0,
+        "firme": false,
+        "fila": [
+          {
+            "comando": "corazon eyeccion",
+            "tipo_pasaje": "frase",
+            "frase_global": 273,
+            "campo": "relato.9",
+            "nivel": "revisar",
+            "puntaje": 0.4503,
+            "comparador": -1.8497,
+            "puntaje_relato": 0.4503
+          },
+          {
+            "comando": "corazon llenado",
+            "tipo_pasaje": "frase",
+            "frase_global": 237,
+            "campo": "relato.7",
+            "nivel": "revisar",
+            "puntaje": 0.43398,
+            "comparador": -2.07893,
+            "puntaje_relato": 0.43398
+          },
+          {
+            "comando": "red c_retorno@8",
+            "tipo_pasaje": null,
+            "frase_global": null,
+            "campo": "contenido",
+            "nivel": "revisar",
+            "puntaje": 0.41472,
+            "comparador": -2.19077,
+            "puntaje_relato": null
+          },
+          {
+            "comando": "corazon aortica",
+            "tipo_pasaje": "frase",
+            "frase_global": 197,
+            "campo": "relato.6",
+            "nivel": "revisar",
+            "puntaje": 0.40995,
+            "comparador": -2.39807,
+            "puntaje_relato": 0.40995
+          },
+          {
+            "comando": "corazon auricular",
+            "tipo_pasaje": "frase",
+            "frase_global": 249,
+            "campo": "relato.7",
+            "nivel": "revisar",
+            "puntaje": 0.37245,
+            "comparador": -3.06711,
+            "puntaje_relato": 0.37245
+          },
+          {
+            "comando": "corazon dos_trombos",
+            "tipo_pasaje": "frase",
+            "frase_global": 1200,
+            "campo": "relato.1",
+            "nivel": "revisar",
+            "puntaje": 0.36621,
+            "comparador": -3.16985,
+            "puntaje_relato": 0.36621
+          }
+        ]
+      },
+      "nuevo": {
+        "lugar": 0,
+        "firme": false,
+        "fila": [
+          {
+            "comando": "corazon eyeccion",
+            "tipo_pasaje": "frase",
+            "frase_global": 273,
+            "campo": "relato.9",
+            "nivel": "revisar",
+            "puntaje": 0.46865,
+            "comparador": -1.8497,
+            "puntaje_relato": 0.46865
+          },
+          {
+            "comando": "corazon relajacion",
+            "tipo_pasaje": "pie",
+            "frase_global": 281,
+            "campo": "relato.6",
+            "nivel": "revisar",
+            "puntaje": 0.43753,
+            "comparador": -2.3394,
+            "puntaje_relato": 0.43753
+          },
+          {
+            "comando": "corazon llenado",
+            "tipo_pasaje": "frase",
+            "frase_global": 237,
+            "campo": "relato.7",
+            "nivel": "revisar",
+            "puntaje": 0.43398,
+            "comparador": -2.07893,
+            "puntaje_relato": 0.43398
+          },
+          {
+            "comando": "red c_retorno@8",
+            "tipo_pasaje": null,
+            "frase_global": null,
+            "campo": "contenido",
+            "nivel": "revisar",
+            "puntaje": 0.41472,
+            "comparador": -2.19077,
+            "puntaje_relato": null
+          },
+          {
+            "comando": "corazon aortica",
+            "tipo_pasaje": "frase",
+            "frase_global": 197,
+            "campo": "relato.6",
+            "nivel": "revisar",
+            "puntaje": 0.40995,
+            "comparador": -2.39807,
+            "puntaje_relato": 0.40995
+          },
+          {
+            "comando": "corazon auricular",
+            "tipo_pasaje": "frase",
+            "frase_global": 249,
+            "campo": "relato.7",
+            "nivel": "revisar",
+            "puntaje": 0.37245,
+            "comparador": -3.06711,
+            "puntaje_relato": 0.37245
+          }
+        ]
+      }
+    },
+    {
+      "pregunta": "¿Dónde nace la electricidad que marca la frecuencia de un corazón sano?",
+      "aceptables": [
+        "corazon ritmo",
+        "corazon relevo"
+      ],
+      "antes": {
+        "lugar": 0,
+        "firme": false,
+        "fila": [
+          {
+            "comando": "red c_pulso@1",
+            "tipo_pasaje": null,
+            "frase_global": null,
+            "campo": "contenido",
+            "nivel": "revisar",
+            "puntaje": 0.51912,
+            "comparador": -0.48776,
+            "puntaje_relato": null
+          },
+          {
+            "comando": "corazon coronarias",
+            "tipo_pasaje": "frase",
+            "frase_global": 951,
+            "campo": "relato.0",
+            "nivel": "revisar",
+            "puntaje": 0.3888,
+            "comparador": -2.29754,
+            "puntaje_relato": 0.3888
+          }
+        ]
+      },
+      "nuevo": {
+        "lugar": 0,
+        "firme": false,
+        "fila": [
+          {
+            "comando": "red c_pulso@1",
+            "tipo_pasaje": null,
+            "frase_global": null,
+            "campo": "contenido",
+            "nivel": "revisar",
+            "puntaje": 0.51912,
+            "comparador": -0.48776,
+            "puntaje_relato": null
+          },
+          {
+            "comando": "corazon ecg_9",
+            "tipo_pasaje": "pie",
+            "frase_global": 931,
+            "campo": "relato.5",
+            "nivel": "revisar",
+            "puntaje": 0.39516,
+            "comparador": -2.48703,
+            "puntaje_relato": 0.39516
+          },
+          {
+            "comando": "corazon coronarias",
+            "tipo_pasaje": "frase",
+            "frase_global": 951,
+            "campo": "relato.0",
+            "nivel": "revisar",
+            "puntaje": 0.3888,
+            "comparador": -2.29754,
+            "puntaje_relato": 0.3888
+          }
+        ]
+      }
+    },
+    {
+      "pregunta": "¿Qué hace que los iones de calcio tiendan a moverse hacia el interior de la célula cuando se abre un canal?",
+      "aceptables": [
+        "corazon filtro",
+        "corazon canal",
+        "corazon tubulo",
+        "corazon diada"
+      ],
+      "antes": {
+        "lugar": 1,
+        "firme": true,
+        "fila": [
+          {
+            "comando": "corazon filtro",
+            "tipo_pasaje": "frase",
+            "frase_global": 448,
+            "campo": "relato.4",
+            "nivel": "relacionado",
+            "puntaje": 0.6491,
+            "comparador": 0.5832,
+            "puntaje_relato": 0.6491
+          },
+          {
+            "comando": "red c_calcio@10",
+            "tipo_pasaje": null,
+            "frase_global": null,
+            "campo": "contenido",
+            "nivel": "revisar",
+            "puntaje": 0.51648,
+            "comparador": -1.05027,
+            "puntaje_relato": null
+          },
+          {
+            "comando": "red vista_destinos_13@4",
+            "tipo_pasaje": null,
+            "frase_global": null,
+            "campo": "contenido",
+            "nivel": "revisar",
+            "puntaje": 0.51406,
+            "comparador": -0.94174,
+            "puntaje_relato": null
+          },
+          {
+            "comando": "red vista_senales_04@2",
+            "tipo_pasaje": null,
+            "frase_global": null,
+            "campo": "contenido",
+            "nivel": "revisar",
+            "puntaje": 0.45124,
+            "comparador": -1.76598,
+            "puntaje_relato": null
+          }
+        ]
+      },
+      "nuevo": {
+        "lugar": 1,
+        "firme": true,
+        "fila": [
+          {
+            "comando": "corazon filtro",
+            "tipo_pasaje": "pie",
+            "frase_global": 446,
+            "campo": "relato.2",
+            "nivel": "relacionado",
+            "puntaje": 0.81595,
+            "comparador": 0.9025,
+            "puntaje_relato": 0.81595
+          },
+          {
+            "comando": "corazon diada",
+            "tipo_pasaje": "entorno",
+            "frase_global": 388,
+            "campo": "relato.4",
+            "nivel": "relacionado",
+            "puntaje": 0.64636,
+            "comparador": 0.80706,
+            "puntaje_relato": 0.64636
+          },
+          {
+            "comando": "red c_calcio@10",
+            "tipo_pasaje": null,
+            "frase_global": null,
+            "campo": "contenido",
+            "nivel": "revisar",
+            "puntaje": 0.51648,
+            "comparador": -1.05027,
+            "puntaje_relato": null
+          },
+          {
+            "comando": "red vista_destinos_13@4",
+            "tipo_pasaje": null,
+            "frase_global": null,
+            "campo": "contenido",
+            "nivel": "revisar",
+            "puntaje": 0.51406,
+            "comparador": -0.94174,
+            "puntaje_relato": null
+          }
+        ]
+      }
+    },
+    {
+      "pregunta": "¿Cómo se suman los cortes para calcular lo que ocupa una sola célula en el tejido cardíaco?",
+      "aceptables": [
+        "corazon medicion_a",
+        "corazon medicion_b",
+        "corazon campo_a",
+        "corazon campo_b"
+      ],
+      "antes": {
+        "lugar": 3,
+        "firme": false,
+        "fila": [
+          {
+            "comando": "red conexion_c101",
+            "tipo_pasaje": null,
+            "frase_global": null,
+            "campo": "contenido",
+            "nivel": "revisar",
+            "puntaje": 0.33986,
+            "comparador": -3.38145,
+            "puntaje_relato": null
+          },
+          {
+            "comando": "corazon volumen_a",
+            "tipo_pasaje": null,
+            "frase_global": null,
+            "campo": "pregunta",
+            "nivel": "revisar",
+            "puntaje": 0.31812,
+            "comparador": -3.88307,
+            "puntaje_relato": null
+          },
+          {
+            "comando": "corazon campo_b",
+            "tipo_pasaje": null,
+            "frase_global": null,
+            "campo": "pregunta",
+            "nivel": "revisar",
+            "puntaje": 0.31515,
+            "comparador": -3.96138,
+            "puntaje_relato": null
+          },
+          {
+            "comando": "corazon celula",
+            "tipo_pasaje": "frase",
+            "frase_global": 360,
+            "campo": "relato.1",
+            "nivel": "revisar",
+            "puntaje": 0.31221,
+            "comparador": -4.07971,
+            "puntaje_relato": 0.31221
+          },
+          {
+            "comando": "corazon tejido_arn",
+            "tipo_pasaje": "frase",
+            "frase_global": 725,
+            "campo": "relato.1",
+            "nivel": "revisar",
+            "puntaje": 0.30953,
+            "comparador": -4.76945,
+            "puntaje_relato": 0.30953
+          },
+          {
+            "comando": "red p_microtc@10",
+            "tipo_pasaje": null,
+            "frase_global": null,
+            "campo": "contenido",
+            "nivel": "revisar",
+            "puntaje": 0.30775,
+            "comparador": -4.43435,
+            "puntaje_relato": null
+          }
+        ]
+      },
+      "nuevo": {
+        "lugar": 3,
+        "firme": false,
+        "fila": [
+          {
+            "comando": "corazon clasico_a",
+            "tipo_pasaje": "pie",
+            "frase_global": 558,
+            "campo": "relato.13",
+            "nivel": "revisar",
+            "puntaje": 0.45833,
+            "comparador": -1.92197,
+            "puntaje_relato": 0.45833
+          },
+          {
+            "comando": "corazon clasico_b",
+            "tipo_pasaje": "pie",
+            "frase_global": 675,
+            "campo": "relato.9",
+            "nivel": "revisar",
+            "puntaje": 0.40782,
+            "comparador": -2.79755,
+            "puntaje_relato": 0.40782
+          },
+          {
+            "comando": "corazon campo_a",
+            "tipo_pasaje": "pie",
+            "frase_global": 515,
+            "campo": "relato.12",
+            "nivel": "revisar",
+            "puntaje": 0.40259,
+            "comparador": -2.86808,
+            "puntaje_relato": 0.40259
+          },
+          {
+            "comando": "corazon miocardio_a",
+            "tipo_pasaje": "pie",
+            "frase_global": 483,
+            "campo": "relato.10",
+            "nivel": "revisar",
+            "puntaje": 0.36044,
+            "comparador": -4.15858,
+            "puntaje_relato": 0.36044
+          },
+          {
+            "comando": "red conexion_c101",
+            "tipo_pasaje": null,
+            "frase_global": null,
+            "campo": "contenido",
+            "nivel": "revisar",
+            "puntaje": 0.33986,
+            "comparador": -3.38145,
+            "puntaje_relato": null
+          },
+          {
+            "comando": "corazon volumen_a",
+            "tipo_pasaje": null,
+            "frase_global": null,
+            "campo": "pregunta",
+            "nivel": "revisar",
+            "puntaje": 0.31812,
+            "comparador": -3.88307,
+            "puntaje_relato": null
+          }
+        ]
+      }
+    },
+    {
+      "pregunta": "Quiero comprobar si el límite en verde del mapa de transcritos coincide con la membrana de la célula.",
+      "aceptables": [
+        "corazon tejido_arn",
+        "corazon transcritos"
+      ],
+      "antes": {
+        "lugar": 1,
+        "firme": false,
+        "fila": [
+          {
+            "comando": "corazon tejido_arn",
+            "tipo_pasaje": "frase",
+            "frase_global": 736,
+            "campo": "relato.12",
+            "nivel": "revisar",
+            "puntaje": 0.31363,
+            "comparador": -4.67322,
+            "puntaje_relato": 0.31363
+          }
+        ]
+      },
+      "nuevo": {
+        "lugar": 1,
+        "firme": false,
+        "fila": [
+          {
+            "comando": "corazon tejido_arn",
+            "tipo_pasaje": "frase",
+            "frase_global": 736,
+            "campo": "relato.12",
+            "nivel": "revisar",
+            "puntaje": 0.31363,
+            "comparador": -4.67322,
+            "puntaje_relato": 0.31363
+          }
+        ]
+      }
+    },
+    {
+      "pregunta": "¿En qué posición del pecho se colocan los sensores para recoger las seis señales precordiales?",
+      "aceptables": [
+        "corazon electrodos",
+        "corazon ecg_9",
+        "corazon ecg_0"
+      ],
+      "antes": {
+        "lugar": 1,
+        "firme": false,
+        "fila": [
+          {
+            "comando": "corazon ecg_9",
+            "tipo_pasaje": "frase",
+            "frase_global": 937,
+            "campo": "relato.11",
+            "nivel": "revisar",
+            "puntaje": 0.5077,
+            "comparador": -0.73761,
+            "puntaje_relato": 0.5077
+          },
+          {
+            "comando": "corazon ecg_0",
+            "tipo_pasaje": "frase",
+            "frase_global": 799,
+            "campo": "relato.8",
+            "nivel": "revisar",
+            "puntaje": 0.47558,
+            "comparador": -0.84695,
+            "puntaje_relato": 0.47558
+          },
+          {
+            "comando": "corazon ecg_2",
+            "tipo_pasaje": "frase",
+            "frase_global": 825,
+            "campo": "relato.6",
+            "nivel": "revisar",
+            "puntaje": 0.34737,
+            "comparador": -2.75126,
+            "puntaje_relato": 0.34737
+          },
+          {
+            "comando": "red c_bloqueo@1",
+            "tipo_pasaje": null,
+            "frase_global": null,
+            "campo": "contenido",
+            "nivel": "revisar",
+            "puntaje": 0.34,
+            "comparador": -2.82339,
+            "puntaje_relato": null
+          },
+          {
+            "comando": "corazon electrodos",
+            "tipo_pasaje": null,
+            "frase_global": null,
+            "campo": "detalle",
+            "nivel": "revisar",
+            "puntaje": 0.32577,
+            "comparador": -3.17626,
+            "puntaje_relato": null
+          }
+        ]
+      },
+      "nuevo": {
+        "lugar": 1,
+        "firme": false,
+        "fila": [
+          {
+            "comando": "corazon ecg_9",
+            "tipo_pasaje": "frase",
+            "frase_global": 937,
+            "campo": "relato.11",
+            "nivel": "revisar",
+            "puntaje": 0.5077,
+            "comparador": -0.73761,
+            "puntaje_relato": 0.5077
+          },
+          {
+            "comando": "corazon ecg_0",
+            "tipo_pasaje": "frase",
+            "frase_global": 799,
+            "campo": "relato.8",
+            "nivel": "revisar",
+            "puntaje": 0.47558,
+            "comparador": -0.84695,
+            "puntaje_relato": 0.47558
+          },
+          {
+            "comando": "corazon ecg_2",
+            "tipo_pasaje": "frase",
+            "frase_global": 825,
+            "campo": "relato.6",
+            "nivel": "revisar",
+            "puntaje": 0.34737,
+            "comparador": -2.75126,
+            "puntaje_relato": 0.34737
+          },
+          {
+            "comando": "red c_bloqueo@1",
+            "tipo_pasaje": null,
+            "frase_global": null,
+            "campo": "contenido",
+            "nivel": "revisar",
+            "puntaje": 0.34,
+            "comparador": -2.82339,
+            "puntaje_relato": null
+          },
+          {
+            "comando": "corazon electrodos",
+            "tipo_pasaje": null,
+            "frase_global": null,
+            "campo": "detalle",
+            "nivel": "revisar",
+            "puntaje": 0.32577,
+            "comparador": -3.17626,
+            "puntaje_relato": null
+          }
+        ]
+      }
+    },
+    {
+      "pregunta": "¿Por dónde recibe sangre el propio músculo del corazón?",
+      "aceptables": [
+        "corazon coronarias",
+        "corazon descendente",
+        "corazon infarto"
+      ],
+      "antes": {
+        "lugar": 5,
+        "firme": true,
+        "fila": [
+          {
+            "comando": "red vista_paralelos_05@3",
+            "tipo_pasaje": null,
+            "frase_global": null,
+            "campo": "contenido",
+            "nivel": "relacionado",
+            "puntaje": 0.67606,
+            "comparador": 1.07566,
+            "puntaje_relato": null
+          },
+          {
+            "comando": "red c_coronarias@1",
+            "tipo_pasaje": null,
+            "frase_global": null,
+            "campo": "contenido",
+            "nivel": "relacionado",
+            "puntaje": 0.62095,
+            "comparador": 0.26044,
+            "puntaje_relato": null
+          },
+          {
+            "comando": "corazon retorno",
+            "tipo_pasaje": "frase",
+            "frase_global": 106,
+            "campo": "detalle",
+            "nivel": "revisar",
+            "puntaje": 0.59711,
+            "comparador": -0.09472,
+            "puntaje_relato": 0.59437
+          },
+          {
+            "comando": "red ensayo_isquemia@5",
+            "tipo_pasaje": null,
+            "frase_global": null,
+            "campo": "contenido",
+            "nivel": "revisar",
+            "puntaje": 0.56028,
+            "comparador": -0.41395,
+            "puntaje_relato": null
+          },
+          {
+            "comando": "corazon coronarias",
+            "tipo_pasaje": "frase",
+            "frase_global": 952,
+            "campo": "pregunta",
+            "nivel": "revisar",
+            "puntaje": 0.53656,
+            "comparador": -0.61477,
+            "puntaje_relato": 0.5116
+          },
+          {
+            "comando": "red variable_069",
+            "tipo_pasaje": null,
+            "frase_global": null,
+            "campo": "contenido",
+            "nivel": "revisar",
+            "puntaje": 0.52436,
+            "comparador": -0.78745,
+            "puntaje_relato": null
+          }
+        ]
+      },
+      "nuevo": {
+        "lugar": 1,
+        "firme": true,
+        "fila": [
+          {
+            "comando": "corazon coronarias",
+            "tipo_pasaje": "pie",
+            "frase_global": 956,
+            "campo": "relato.5",
+            "nivel": "revisar",
+            "puntaje": 0.7019,
+            "comparador": -0.27996,
+            "puntaje_relato": 0.7019
+          },
+          {
+            "comando": "red vista_paralelos_05@3",
+            "tipo_pasaje": null,
+            "frase_global": null,
+            "campo": "contenido",
+            "nivel": "relacionado",
+            "puntaje": 0.67606,
+            "comparador": 1.07566,
+            "puntaje_relato": null
+          },
+          {
+            "comando": "corazon retorno",
+            "tipo_pasaje": "frase",
+            "frase_global": 106,
+            "campo": "detalle",
+            "nivel": "revisar",
+            "puntaje": 0.62384,
+            "comparador": -0.09472,
+            "puntaje_relato": 0.62111
+          },
+          {
+            "comando": "red c_coronarias@1",
+            "tipo_pasaje": null,
+            "frase_global": null,
+            "campo": "contenido",
+            "nivel": "relacionado",
+            "puntaje": 0.62095,
+            "comparador": 0.26044,
+            "puntaje_relato": null
+          },
+          {
+            "comando": "red ensayo_isquemia@5",
+            "tipo_pasaje": null,
+            "frase_global": null,
+            "campo": "contenido",
+            "nivel": "revisar",
+            "puntaje": 0.56028,
+            "comparador": -0.41395,
+            "puntaje_relato": null
+          },
+          {
+            "comando": "red variable_069",
+            "tipo_pasaje": null,
+            "frase_global": null,
+            "campo": "contenido",
+            "nivel": "revisar",
+            "puntaje": 0.52436,
+            "comparador": -0.78745,
+            "puntaje_relato": null
+          }
+        ]
+      }
+    },
+    {
+      "pregunta": "¿Qué significan los círculos de la parte central en la imagen del interior de la coronaria obtenida con luz?",
+      "aceptables": [
+        "corazon oct_normal",
+        "corazon oct_placa",
+        "corazon oct_real"
+      ],
+      "antes": {
+        "lugar": 1,
+        "firme": false,
+        "fila": [
+          {
+            "comando": "corazon oct_normal",
+            "tipo_pasaje": "frase",
+            "frase_global": 1021,
+            "campo": "relato.2",
+            "nivel": "revisar",
+            "puntaje": 0.30874,
+            "comparador": -4.52909,
+            "puntaje_relato": 0.30874
+          }
+        ]
+      },
+      "nuevo": {
+        "lugar": 1,
+        "firme": true,
+        "fila": [
+          {
+            "comando": "corazon oct_normal",
+            "tipo_pasaje": "pie",
+            "frase_global": 1029,
+            "campo": "relato.10",
+            "nivel": "relacionado",
+            "puntaje": 0.63585,
+            "comparador": 0.14857,
+            "puntaje_relato": 0.63585
+          }
+        ]
+      }
+    },
+    {
+      "pregunta": "¿En qué se diferencia el material que se acumula en la pared del coágulo que después crece por encima?",
+      "aceptables": [
+        "corazon placa",
+        "corazon rotura",
+        "corazon trombo"
+      ],
+      "antes": {
+        "lugar": 1,
+        "firme": true,
+        "fila": [
+          {
+            "comando": "corazon placa",
+            "tipo_pasaje": null,
+            "frase_global": null,
+            "campo": "pregunta",
+            "nivel": "relacionado",
+            "puntaje": 0.44835,
+            "comparador": -1.2771,
+            "puntaje_relato": null
+          }
+        ]
+      },
+      "nuevo": {
+        "lugar": 1,
+        "firme": true,
+        "fila": [
+          {
+            "comando": "corazon placa",
+            "tipo_pasaje": null,
+            "frase_global": null,
+            "campo": "pregunta",
+            "nivel": "relacionado",
+            "puntaje": 0.44835,
+            "comparador": -1.2771,
+            "puntaje_relato": null
+          }
+        ]
+      }
+    },
+    {
+      "pregunta": "Quisiera relacionar la forma de una proteína de una plaqueta con el sitio donde se une el fibrinógeno.",
+      "aceptables": [
+        "corazon contacto",
+        "corazon puente",
+        "corazon plaqueta",
+        "corazon agregacion"
+      ],
+      "antes": {
+        "lugar": 1,
+        "firme": true,
+        "fila": [
+          {
+            "comando": "corazon agregacion",
+            "tipo_pasaje": "frase",
+            "frase_global": 1093,
+            "campo": "relato.8",
+            "nivel": "relacionado",
+            "puntaje": 0.8342,
+            "comparador": 2.98462,
+            "puntaje_relato": 0.8342
+          },
+          {
+            "comando": "corazon puente",
+            "tipo_pasaje": null,
+            "frase_global": null,
+            "campo": "pregunta",
+            "nivel": "relacionado",
+            "puntaje": 0.65313,
+            "comparador": 0.7348,
+            "puntaje_relato": null
+          }
+        ]
+      },
+      "nuevo": {
+        "lugar": 1,
+        "firme": true,
+        "fila": [
+          {
+            "comando": "corazon agregacion",
+            "tipo_pasaje": "frase",
+            "frase_global": 1093,
+            "campo": "relato.8",
+            "nivel": "relacionado",
+            "puntaje": 0.9342,
+            "comparador": 2.98462,
+            "puntaje_relato": 0.9342
+          },
+          {
+            "comando": "corazon puente",
+            "tipo_pasaje": "entorno",
+            "frase_global": 1124,
+            "campo": "relato.5",
+            "nivel": "relacionado",
+            "puntaje": 0.80222,
+            "comparador": 1.79558,
+            "puntaje_relato": 0.80222
+          },
+          {
+            "comando": "corazon fibrina",
+            "tipo_pasaje": "entorno",
+            "frase_global": 1100,
+            "campo": "relato.3",
+            "nivel": "relacionado",
+            "puntaje": 0.67711,
+            "comparador": 1.40069,
+            "puntaje_relato": 0.67711
+          }
+        ]
+      }
+    },
+    {
+      "pregunta": "¿Qué significa el brillo en la pared del corazón cuando se espera un rato después de inyectar gadolinio?",
+      "aceptables": [
+        "corazon clinica_6"
+      ],
+      "antes": {
+        "lugar": 2,
+        "firme": false,
+        "fila": [
+          {
+            "comando": "corazon oct_normal",
+            "tipo_pasaje": "frase",
+            "frase_global": 1030,
+            "campo": "relato.11",
+            "nivel": "revisar",
+            "puntaje": 0.34016,
+            "comparador": -3.39864,
+            "puntaje_relato": 0.34016
+          },
+          {
+            "comando": "corazon clinica_6",
+            "tipo_pasaje": "frase",
+            "frase_global": 1354,
+            "campo": "relato.3",
+            "nivel": "revisar",
+            "puntaje": 0.28598,
+            "comparador": -4.66761,
+            "puntaje_relato": 0.28598
+          },
+          {
+            "comando": "corazon relevo",
+            "tipo_pasaje": "frase",
+            "frase_global": 340,
+            "campo": "relato.3",
+            "nivel": "revisar",
+            "puntaje": 0.26986,
+            "comparador": -4.97173,
+            "puntaje_relato": 0.26986
+          }
+        ]
+      },
+      "nuevo": {
+        "lugar": 1,
+        "firme": true,
+        "fila": [
+          {
+            "comando": "corazon clinica_6",
+            "tipo_pasaje": "pie",
+            "frase_global": 1357,
+            "campo": "relato.6",
+            "nivel": "relacionado",
+            "puntaje": 0.65629,
+            "comparador": 0.22384,
+            "puntaje_relato": 0.65629
+          }
+        ]
+      }
+    },
+    {
+      "pregunta": "¿Dónde se compara el TAC de control con el del comienzo del caso de trombosis de las venas del intestino?",
+      "aceptables": [
+        "corazon abdomen_7",
+        "corazon abdomen_8",
+        "corazon clinica_12"
+      ],
+      "antes": {
+        "lugar": 1,
+        "firme": false,
+        "fila": [
+          {
+            "comando": "corazon clinica_12",
+            "tipo_pasaje": null,
+            "frase_global": null,
+            "campo": "pregunta",
+            "nivel": "revisar",
+            "puntaje": 0.54102,
+            "comparador": -0.41364,
+            "puntaje_relato": null
+          },
+          {
+            "comando": "corazon clinica_10",
+            "tipo_pasaje": "frase",
+            "frase_global": 1402,
+            "campo": "relato.6",
+            "nivel": "revisar",
+            "puntaje": 0.40804,
+            "comparador": -2.10799,
+            "puntaje_relato": 0.40804
+          },
+          {
+            "comando": "corazon abdomen_7",
+            "tipo_pasaje": "frase",
+            "frase_global": 1276,
+            "campo": "relato.6",
+            "nivel": "revisar",
+            "puntaje": 0.38142,
+            "comparador": -2.43209,
+            "puntaje_relato": 0.38142
+          }
+        ]
+      },
+      "nuevo": {
+        "lugar": 1,
+        "firme": false,
+        "fila": [
+          {
+            "comando": "corazon clinica_12",
+            "tipo_pasaje": null,
+            "frase_global": null,
+            "campo": "pregunta",
+            "nivel": "revisar",
+            "puntaje": 0.54102,
+            "comparador": -0.41364,
+            "puntaje_relato": null
+          },
+          {
+            "comando": "corazon clinica_10",
+            "tipo_pasaje": "frase",
+            "frase_global": 1402,
+            "campo": "relato.6",
+            "nivel": "revisar",
+            "puntaje": 0.43865,
+            "comparador": -2.10799,
+            "puntaje_relato": 0.43865
+          },
+          {
+            "comando": "corazon abdomen_7",
+            "tipo_pasaje": "frase",
+            "frase_global": 1276,
+            "campo": "relato.6",
+            "nivel": "revisar",
+            "puntaje": 0.38142,
+            "comparador": -2.43209,
+            "puntaje_relato": 0.38142
+          }
+        ]
+      }
+    },
+    {
+      "pregunta": "En el caso del coágulo en el abdomen, ¿qué prueba demostró que tenía un cambio en el ADN?",
+      "aceptables": [
+        "corazon abdomen_8",
+        "corazon clinica_10",
+        "corazon clinica_11"
+      ],
+      "antes": {
+        "lugar": 0,
+        "firme": false,
+        "fila": [
+          {
+            "comando": "red c_fibrina@9",
+            "tipo_pasaje": null,
+            "frase_global": null,
+            "campo": "contenido",
+            "nivel": "revisar",
+            "puntaje": 0.32264,
+            "comparador": -3.50011,
+            "puntaje_relato": null
+          },
+          {
+            "comando": "corazon clinica_12",
+            "tipo_pasaje": "frase",
+            "frase_global": 1422,
+            "campo": "relato.3",
+            "nivel": "revisar",
+            "puntaje": 0.30727,
+            "comparador": -3.8112,
+            "puntaje_relato": 0.30727
+          },
+          {
+            "comando": "corazon infarto",
+            "tipo_pasaje": "frase",
+            "frase_global": 1498,
+            "campo": "relato.7",
+            "nivel": "revisar",
+            "puntaje": 0.30052,
+            "comparador": -4.54354,
+            "puntaje_relato": 0.30052
+          },
+          {
+            "comando": "red c_embolia@1",
+            "tipo_pasaje": null,
+            "frase_global": null,
+            "campo": "contenido",
+            "nivel": "revisar",
+            "puntaje": 0.28327,
+            "comparador": -4.63957,
+            "puntaje_relato": null
+          },
+          {
+            "comando": "corazon viscosidad",
+            "tipo_pasaje": "frase",
+            "frase_global": 1157,
+            "campo": "relato.10",
+            "nivel": "revisar",
+            "puntaje": 0.27816,
+            "comparador": -4.73699,
+            "puntaje_relato": 0.27816
+          }
+        ]
+      },
+      "nuevo": {
+        "lugar": 1,
+        "firme": false,
+        "fila": [
+          {
+            "comando": "corazon abdomen_8",
+            "tipo_pasaje": "pie",
+            "frase_global": 1282,
+            "campo": "relato.4",
+            "nivel": "revisar",
+            "puntaje": 0.36081,
+            "comparador": -4.31291,
+            "puntaje_relato": 0.36081
+          },
+          {
+            "comando": "red c_fibrina@9",
+            "tipo_pasaje": null,
+            "frase_global": null,
+            "campo": "contenido",
+            "nivel": "revisar",
+            "puntaje": 0.32264,
+            "comparador": -3.50011,
+            "puntaje_relato": null
+          },
+          {
+            "comando": "corazon clinica_12",
+            "tipo_pasaje": "frase",
+            "frase_global": 1422,
+            "campo": "relato.3",
+            "nivel": "revisar",
+            "puntaje": 0.30727,
+            "comparador": -3.8112,
+            "puntaje_relato": 0.30727
+          },
+          {
+            "comando": "corazon infarto",
+            "tipo_pasaje": "frase",
+            "frase_global": 1498,
+            "campo": "relato.7",
+            "nivel": "revisar",
+            "puntaje": 0.30052,
+            "comparador": -4.54354,
+            "puntaje_relato": 0.30052
+          },
+          {
+            "comando": "corazon abdomen_5",
+            "tipo_pasaje": "entorno",
+            "frase_global": 1258,
+            "campo": "relato.7",
+            "nivel": "revisar",
+            "puntaje": 0.29582,
+            "comparador": -3.18553,
+            "puntaje_relato": 0.29582
+          },
+          {
+            "comando": "red c_embolia@1",
+            "tipo_pasaje": null,
+            "frase_global": null,
+            "campo": "contenido",
+            "nivel": "revisar",
+            "puntaje": 0.28327,
+            "comparador": -4.63957,
+            "puntaje_relato": null
+          }
+        ]
+      }
+    },
+    {
+      "pregunta": "¿Dónde puedo ver en tres dimensiones en qué hueco de la enzima se acomoda el apixabán?",
+      "aceptables": [
+        "corazon inhibicion_xa"
+      ],
+      "antes": {
+        "lugar": 0,
+        "firme": true,
+        "fila": [
+          {
+            "comando": "red taller_molecula_c_embolia@4",
+            "tipo_pasaje": null,
+            "frase_global": null,
+            "campo": "contenido",
+            "nivel": "relacionado",
+            "puntaje": 0.60441,
+            "comparador": 0.24941,
+            "puntaje_relato": null
+          }
+        ]
+      },
+      "nuevo": {
+        "lugar": 2,
+        "firme": true,
+        "fila": [
+          {
+            "comando": "red taller_molecula_c_embolia@4",
+            "tipo_pasaje": null,
+            "frase_global": null,
+            "campo": "contenido",
+            "nivel": "relacionado",
+            "puntaje": 0.60441,
+            "comparador": 0.24941,
+            "puntaje_relato": null
+          },
+          {
+            "comando": "corazon inhibicion_xa",
+            "tipo_pasaje": "pie",
+            "frase_global": 1478,
+            "campo": "relato.17",
+            "nivel": "revisar",
+            "puntaje": 0.51153,
+            "comparador": -1.8234,
+            "puntaje_relato": 0.51153
+          }
+        ]
+      }
+    },
+    {
+      "pregunta": "¿Cómo se colocan las columnas de un puente de hormigón para que aguante un terremoto?",
+      "aceptables": [],
+      "antes": {
+        "lugar": 0,
+        "firme": false,
+        "fila": [
+          {
+            "comando": "corazon exterior",
+            "tipo_pasaje": "frase",
+            "frase_global": 66,
+            "campo": "relato.10",
+            "nivel": "revisar",
+            "puntaje": 0.2806,
+            "comparador": -3.69231,
+            "puntaje_relato": 0.2806
+          },
+          {
+            "comando": "corazon cierre_mitral",
+            "tipo_pasaje": "frase",
+            "frase_global": 254,
+            "campo": "relato.1",
+            "nivel": "revisar",
+            "puntaje": 0.27053,
+            "comparador": -4.18642,
+            "puntaje_relato": 0.27053
+          },
+          {
+            "comando": "corazon agregacion",
+            "tipo_pasaje": "frase",
+            "frase_global": 1094,
+            "campo": "relato.9",
+            "nivel": "revisar",
+            "puntaje": 0.27048,
+            "comparador": -4.01839,
+            "puntaje_relato": 0.27048
+          },
+          {
+            "comando": "corazon rotura",
+            "tipo_pasaje": "frase",
+            "frase_global": 1001,
+            "campo": "relato.6",
+            "nivel": "revisar",
+            "puntaje": 0.24694,
+            "comparador": -4.95789,
+            "puntaje_relato": 0.24694
+          },
+          {
+            "comando": "corazon papilar",
+            "tipo_pasaje": "frase",
+            "frase_global": 1183,
+            "campo": "relato.7",
+            "nivel": "revisar",
+            "puntaje": 0.24535,
+            "comparador": -4.88712,
+            "puntaje_relato": 0.24535
+          }
+        ]
+      },
+      "nuevo": {
+        "lugar": 0,
+        "firme": false,
+        "fila": [
+          {
+            "comando": "corazon exterior",
+            "tipo_pasaje": "frase",
+            "frase_global": 66,
+            "campo": "relato.10",
+            "nivel": "revisar",
+            "puntaje": 0.2806,
+            "comparador": -3.69231,
+            "puntaje_relato": 0.2806
+          },
+          {
+            "comando": "corazon puente",
+            "tipo_pasaje": "pie",
+            "frase_global": 1123,
+            "campo": "relato.4",
+            "nivel": "revisar",
+            "puntaje": 0.27839,
+            "comparador": -4.60565,
+            "puntaje_relato": 0.27839
+          },
+          {
+            "comando": "corazon cierre_mitral",
+            "tipo_pasaje": "frase",
+            "frase_global": 254,
+            "campo": "relato.1",
+            "nivel": "revisar",
+            "puntaje": 0.27053,
+            "comparador": -4.18642,
+            "puntaje_relato": 0.27053
+          },
+          {
+            "comando": "corazon agregacion",
+            "tipo_pasaje": "frase",
+            "frase_global": 1094,
+            "campo": "relato.9",
+            "nivel": "revisar",
+            "puntaje": 0.27048,
+            "comparador": -4.01839,
+            "puntaje_relato": 0.27048
+          },
+          {
+            "comando": "corazon rotura",
+            "tipo_pasaje": "frase",
+            "frase_global": 1001,
+            "campo": "relato.6",
+            "nivel": "revisar",
+            "puntaje": 0.24694,
+            "comparador": -4.95789,
+            "puntaje_relato": 0.24694
+          },
+          {
+            "comando": "corazon papilar",
+            "tipo_pasaje": "frase",
+            "frase_global": 1183,
+            "campo": "relato.7",
+            "nivel": "revisar",
+            "puntaje": 0.24535,
+            "comparador": -4.88712,
+            "puntaje_relato": 0.24535
+          }
+        ]
+      }
+    },
+    {
+      "pregunta": "Busco una receta de pan de masa madre para horno eléctrico.",
+      "aceptables": [],
+      "antes": {
+        "lugar": 0,
+        "firme": false,
+        "fila": [
+          {
+            "comando": "corazon abdomen_0",
+            "tipo_pasaje": "frase",
+            "frase_global": 1215,
+            "campo": "relato.5",
+            "nivel": "revisar",
+            "puntaje": 0.34204,
+            "comparador": -2.92193,
+            "puntaje_relato": 0.34204
+          },
+          {
+            "comando": "corazon ecg_5",
+            "tipo_pasaje": "frase",
+            "frase_global": 866,
+            "campo": "relato.3",
+            "nivel": "revisar",
+            "puntaje": 0.34025,
+            "comparador": -3.22866,
+            "puntaje_relato": 0.34025
+          },
+          {
+            "comando": "corazon gasto",
+            "tipo_pasaje": "frase",
+            "frase_global": 288,
+            "campo": "relato.2",
+            "nivel": "revisar",
+            "puntaje": 0.33296,
+            "comparador": -3.30709,
+            "puntaje_relato": 0.33296
+          },
+          {
+            "comando": "corazon ecg_9",
+            "tipo_pasaje": "frase",
+            "frase_global": 926,
+            "campo": "relato.0",
+            "nivel": "revisar",
+            "puntaje": 0.33047,
+            "comparador": -3.22917,
+            "puntaje_relato": 0.33047
+          },
+          {
+            "comando": "corazon ciclo",
+            "tipo_pasaje": "frase",
+            "frase_global": 229,
+            "campo": "relato.11",
+            "nivel": "revisar",
+            "puntaje": 0.28633,
+            "comparador": -4.27518,
+            "puntaje_relato": 0.28633
+          },
+          {
+            "comando": "red zona_pancreas@1",
+            "tipo_pasaje": null,
+            "frase_global": null,
+            "campo": "contenido",
+            "nivel": "revisar",
+            "puntaje": 0.27027,
+            "comparador": -4.96294,
+            "puntaje_relato": null
+          }
+        ]
+      },
+      "nuevo": {
+        "lugar": 0,
+        "firme": false,
+        "fila": [
+          {
+            "comando": "corazon abdomen_0",
+            "tipo_pasaje": "frase",
+            "frase_global": 1215,
+            "campo": "relato.5",
+            "nivel": "revisar",
+            "puntaje": 0.34204,
+            "comparador": -2.92193,
+            "puntaje_relato": 0.34204
+          },
+          {
+            "comando": "corazon ecg_5",
+            "tipo_pasaje": "frase",
+            "frase_global": 866,
+            "campo": "relato.3",
+            "nivel": "revisar",
+            "puntaje": 0.34025,
+            "comparador": -3.22866,
+            "puntaje_relato": 0.34025
+          },
+          {
+            "comando": "corazon gasto",
+            "tipo_pasaje": "frase",
+            "frase_global": 288,
+            "campo": "relato.2",
+            "nivel": "revisar",
+            "puntaje": 0.33296,
+            "comparador": -3.30709,
+            "puntaje_relato": 0.33296
+          },
+          {
+            "comando": "corazon ecg_9",
+            "tipo_pasaje": "frase",
+            "frase_global": 926,
+            "campo": "relato.0",
+            "nivel": "revisar",
+            "puntaje": 0.33047,
+            "comparador": -3.22917,
+            "puntaje_relato": 0.33047
+          },
+          {
+            "comando": "corazon ciclo",
+            "tipo_pasaje": "frase",
+            "frase_global": 229,
+            "campo": "relato.11",
+            "nivel": "revisar",
+            "puntaje": 0.28633,
+            "comparador": -4.27518,
+            "puntaje_relato": 0.28633
+          },
+          {
+            "comando": "corazon placa",
+            "tipo_pasaje": "entorno",
+            "frase_global": 983,
+            "campo": "relato.0",
+            "nivel": "revisar",
+            "puntaje": 0.28057,
+            "comparador": -2.6513,
+            "puntaje_relato": 0.28057
+          }
+        ]
+      }
+    },
+    {
+      "pregunta": "Necesito llenar el depósito del auto y estimar el consumo por kilómetro en carretera.",
+      "aceptables": [],
+      "antes": {
+        "lugar": 0,
+        "firme": false,
+        "fila": [
+          {
+            "comando": "corazon ecg_5",
+            "tipo_pasaje": "frase",
+            "frase_global": 868,
+            "campo": "relato.5",
+            "nivel": "revisar",
+            "puntaje": 0.28729,
+            "comparador": -4.42755,
+            "puntaje_relato": 0.28729
+          }
+        ]
+      },
+      "nuevo": {
+        "lugar": 0,
+        "firme": false,
+        "fila": [
+          {
+            "comando": "corazon ecg_5",
+            "tipo_pasaje": "frase",
+            "frase_global": 868,
+            "campo": "relato.5",
+            "nivel": "revisar",
+            "puntaje": 0.28729,
+            "comparador": -4.42755,
+            "puntaje_relato": 0.28729
+          }
+        ]
+      }
+    }
+  ]
+}

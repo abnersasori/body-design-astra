@@ -1,0 +1,504 @@
+[
+ {
+  "id": "n_nervio_corteza",
+  "titulo": "Tocar y corregir",
+  "subtitulo": "De la sensibilidad de la mano a la respuesta motora",
+  "tipo": "anatomía",
+  "frases": [
+   "Imaginá que levantás una taza y empieza a resbalar. Antes de que se caiga, podés ajustar la fuerza de los dedos.",
+   "Los receptores de la piel y de los músculos envían señales hacia la médula y el cerebro.",
+   "Mirá el tálamo. Parte de la información del tacto llega allí antes de alcanzar la corteza somatosensorial, en el giro poscentral.",
+   "Al otro lado del surco central está el giro precentral. Su corteza motora contribuye a controlar los movimientos voluntarios.",
+   "El cerebelo recibe información sobre el movimiento previsto y sobre el que realmente ocurre. Ayuda a corregir errores de coordinación.",
+   "El ajuste final combina circuitos de la médula, del tronco cerebral y de la corteza. Acerquémonos ahora a una fibra que conduce esas señales."
+  ],
+  "fuentes": [
+   [
+    "NCBI · Áreas motoras y sensitivas de la corteza",
+    "https://www.ncbi.nlm.nih.gov/books/NBK575742/"
+   ],
+   [
+    "NCBI · Corteza somatosensorial",
+    "https://www.ncbi.nlm.nih.gov/books/NBK555915/"
+   ],
+   [
+    "Neurociencia · Modulación del movimiento por el cerebelo",
+    "https://www.ncbi.nlm.nih.gov/books/NBK11043/"
+   ]
+  ]
+ },
+ {
+  "id": "n_nervio_mielina",
+  "titulo": "Un impulso en el axón",
+  "subtitulo": "Corriente local, mielina y nodos de Ranvier",
+  "tipo": "modelo",
+  "frases": [
+   "En un axón mielinizado, las células de apoyo enrollan varias capas de membrana alrededor de segmentos del axón.",
+   "Entre dos segmentos quedan espacios muy cortos, los nodos de Ranvier, donde se concentran canales de sodio sensibles al voltaje.",
+   "Cuando entra sodio en un nodo, aparecen corrientes locales que cambian el voltaje de la membrana vecina.",
+   "La mielina reduce las fugas de corriente y la carga necesaria para cambiar el voltaje de la zona cubierta.",
+   "Si el siguiente nodo llega al umbral, se abren sus propios canales y allí se regenera el impulso.",
+   "Este mecanismo recibe el nombre de conducción saltatoria. El color marca cambios de voltaje sucesivos, no el recorrido de un mismo ion por todo el axón."
+  ],
+  "fuentes": [
+   [
+    "Neurociencia · Mielina y velocidad de conducción",
+    "https://www.ncbi.nlm.nih.gov/books/NBK10921/"
+   ],
+   [
+    "NCBI · Potencial de acción neuronal",
+    "https://www.ncbi.nlm.nih.gov/books/NBK546639/"
+   ]
+  ]
+ },
+ {
+  "id": "n_nervio_esclerosis",
+  "titulo": "Cuando falla la mielina",
+  "subtitulo": "Esclerosis múltiple, visión y control del músculo",
+  "tipo": "modelo",
+  "seccion": "patologias",
+  "frases": [
+   "En la esclerosis múltiple, una respuesta inmunitaria daña áreas del sistema nervioso central. Puede lesionar la mielina y también los axones.",
+   "En este tramo se ha perdido parte de la cubierta aislante. Más corriente se dispersa a través de la membrana expuesta.",
+   "La señal puede tardar más en alcanzar el nodo siguiente. En ocasiones queda por debajo del umbral y se interrumpe la conducción.",
+   "Si ocurre en vías motoras, puede aparecer debilidad aunque el músculo reciba sangre. Si afecta al nervio óptico, puede alterarse la visión.",
+   "La resonancia magnética permite estudiar la distribución de las lesiones. Los potenciales evocados miden el tiempo de respuesta de determinadas vías.",
+   "La ubicación, la evolución y otros estudios ayudan a distinguir esta enfermedad de otras causas. Una mancha aislada en la imagen no basta."
+  ],
+  "fuentes": [
+   [
+    "NINDS · Esclerosis múltiple y diagnóstico",
+    "https://www.ninds.nih.gov/health-information/disorders/multiple-sclerosis-ms"
+   ],
+   [
+    "NCBI · Consecuencias de la desmielinización",
+    "https://www.ncbi.nlm.nih.gov/books/NBK222386/"
+   ],
+   [
+    "Resonancia y diagnóstico diferencial",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC6336166/"
+   ]
+  ]
+ },
+ {
+  "id": "n_nervio_voltaje",
+  "titulo": "1952 · Fijar el voltaje",
+  "subtitulo": "Cómo separar corrientes de sodio y potasio",
+  "tipo": "experimento",
+  "seccion": "historia",
+  "frases": [
+   "En mil novecientos cincuenta y dos se publicaron estudios del axón gigante de calamar que explicaron la forma del impulso nervioso.",
+   "El problema era circular. El voltaje modifica la apertura de canales, y la corriente de esos canales cambia el voltaje.",
+   "Un circuito de fijación de voltaje comparaba el valor medido con uno elegido y aplicaba la corriente necesaria para mantenerlo.",
+   "Al cambiar el voltaje en un escalón, los investigadores pudieron estudiar cómo variaba la corriente con el tiempo.",
+   "Al modificar el sodio exterior, identificaron una corriente inicial hacia dentro. Una corriente de potasio hacia fuera aparecía más tarde.",
+   "Mirá las curvas calculadas con ese modelo. Para facilitar la lectura, la corriente que entra se dibuja hacia abajo y la que sale, hacia arriba.",
+   "El modelo reconstruyó buena parte de la respuesta eléctrica a partir de mediciones. Los experimentos no mostraban una película de cada canal."
+  ],
+  "fuentes": [
+   [
+    "Hodgkin y Huxley · Corrientes de sodio y potasio",
+    "https://pubmed.ncbi.nlm.nih.gov/14946713/"
+   ],
+   [
+    "Hodgkin y Huxley · Modelo cuantitativo de 1952",
+    "https://pubmed.ncbi.nlm.nih.gov/12991237/"
+   ],
+   [
+    "Historia de la fijación de voltaje y signos",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC3424716/"
+   ],
+   [
+    "UCSB · Formulación con reposo de −65 mV",
+    "https://sites.engineering.ucsb.edu/~moehlis/per_danzl_dissertation.pdf#page=24"
+   ]
+  ]
+ },
+ {
+  "id": "n_nervio_difusion",
+  "titulo": "Reconstruir un trayecto",
+  "subtitulo": "Resonancia de difusión y tractografía cerebral",
+  "tipo": "experimento",
+  "seccion": "analisis",
+  "frases": [
+   "¿Cómo se reconstruyen posibles trayectos de la sustancia blanca sin abrir el cerebro?",
+   "La resonancia de difusión explora el desplazamiento microscópico del agua en distintas direcciones.",
+   "Dentro de cada pequeño volumen, o vóxel, un modelo matemático puede representar esa difusión mediante un elipsoide.",
+   "En haces de fibras con orientación parecida, el eje largo suele aproximar la dirección del haz. El programa enlaza orientaciones vecinas y dibuja trayectorias.",
+   "Fijate en el cruce de dos haces. Un solo elipsoide puede ocultar una dirección y hacer que el programa prolongue un camino equivocado.",
+   "La tractografía propone recorridos compatibles con los datos. No demuestra una conexión entre dos neuronas ni el sentido de una señal."
+  ],
+  "fuentes": [
+   [
+    "Basser et al. · Tensor de difusión, 1994",
+    "https://pubmed.ncbi.nlm.nih.gov/8130344/"
+   ],
+   [
+    "Tractografía y cruces de fibras en la vía visual",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC7965487/"
+   ],
+   [
+    "Validación de tractografía frente a trazadores",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC5034837/"
+   ]
+  ]
+ },
+ {
+  "id": "n_ojo_capas",
+  "titulo": "El camino de la luz",
+  "subtitulo": "Córnea, pupila, cristalino y retina",
+  "tipo": "anatomía",
+  "frases": [
+   "En la parte anterior del ojo, la luz cambia de dirección al atravesar la córnea transparente.",
+   "Detrás se encuentra el iris, que regula el diámetro de la pupila y con ello la cantidad de luz que entra.",
+   "Retiremos la capa anterior del modelo. El cristalino contribuye al enfoque y cambia de forma para ver objetos a distintas distancias.",
+   "La luz atraviesa el cuerpo vítreo hasta alcanzar la retina, que tapiza el fondo del ojo.",
+   "El nervio óptico sale por la parte posterior. Lleva señales eléctricas generadas por los circuitos de la retina.",
+   "Al ocultar varias capas a la vez se ve la continuidad entre el ojo, el nervio óptico y el quiasma."
+  ],
+  "fuentes": [
+   [
+    "Instituto Nacional del Ojo · Cómo funciona el ojo",
+    "https://www.nei.nih.gov/eye-health-information/healthy-vision/how-eyes-work"
+   ],
+   [
+    "NCBI · Anatomía de la vía visual",
+    "https://www.ncbi.nlm.nih.gov/books/NBK553189/"
+   ]
+  ]
+ },
+ {
+  "id": "n_ojo_foton",
+  "titulo": "De la luz a la señal",
+  "subtitulo": "Cómo responde un bastón de la retina",
+  "tipo": "modelo",
+  "frases": [
+   "En la oscuridad, varios canales del segmento externo del bastón permanecen abiertos. Entran iones y la célula libera glutamato de forma continua.",
+   "Cuando la rodopsina absorbe luz, cambia de forma y activa una cadena de proteínas.",
+   "Esa cadena reduce la concentración de una molécula que mantenía abiertos los canales. Al cerrarse, disminuye la corriente de entrada.",
+   "El interior del bastón se vuelve más negativo y la terminal libera menos glutamato.",
+   "Las células bipolares responden de forma distinta según sus receptores. Los circuitos de la retina comparan señales de zonas cercanas.",
+   "Las células ganglionares producen impulsos que viajan por el nervio óptico. Parte de esas fibras cruza en el quiasma camino de la corteza visual."
+  ],
+  "fuentes": [
+   [
+    "Neurociencia · Transducción de la luz",
+    "https://www.ncbi.nlm.nih.gov/books/NBK10806/"
+   ],
+   [
+    "Bioquímica de la fototransducción",
+    "https://www.ncbi.nlm.nih.gov/books/NBK28244/"
+   ],
+   [
+    "NCBI · Vía visual hasta la corteza",
+    "https://www.ncbi.nlm.nih.gov/books/NBK553189/"
+   ],
+   [
+    "Baylor, Lamb y Yau · Respuesta de bastones a fotones individuales",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC1281447/"
+   ]
+  ]
+ },
+ {
+  "id": "n_ojo_edema",
+  "titulo": "Edema macular diabético",
+  "subtitulo": "Cómo una lesión de pequeños vasos altera la visión",
+  "tipo": "modelo",
+  "seccion": "patologias",
+  "frases": [
+   "La diabetes puede dañar los vasos pequeños de la retina. Al principio puede no haber síntomas.",
+   "Observá la pared de este capilar. Al deteriorarse la barrera que regula los intercambios, parte del líquido pasa al tejido de alrededor.",
+   "Si se acumula en la mácula, la región que permite ver detalles en el centro del campo visual, la retina puede engrosarse.",
+   "Ese edema puede dificultar tareas como leer o reconocer una cara.",
+   "Un examen del fondo de ojo permite buscar lesiones vasculares. La tomografía de coherencia óptica muestra un corte donde se aprecian el grosor y los espacios con líquido.",
+   "Se comparan los hallazgos con la visión medida y la historia clínica. Esta recreación representa una posible complicación de la diabetes."
+  ],
+  "fuentes": [
+   [
+    "Instituto Nacional del Ojo · Retinopatía diabética",
+    "https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/diabetic-retinopathy"
+   ],
+   [
+    "Imagen de la retina en la diabetes",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC4773981/"
+   ],
+   [
+    "Aplicaciones y límites de la tomografía óptica",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC6590481/"
+   ]
+  ]
+ },
+ {
+  "id": "n_ojo_oct",
+  "titulo": "1991 · Cortes con luz",
+  "subtitulo": "Tomografía de coherencia óptica de la retina",
+  "tipo": "experimento",
+  "seccion": "historia",
+  "frases": [
+   "En mil novecientos noventa y uno se publicaron cortes ópticos de dos tejidos estudiados fuera del cuerpo, una retina y una arteria coronaria.",
+   "La técnica divide un haz de luz. Una parte viaja hacia el tejido y otra sigue un recorrido de referencia.",
+   "Al volver a juntarse, las ondas generan una interferencia detectable cuando las distancias ópticas coinciden dentro de un margen muy pequeño.",
+   "Eso permite localizar en profundidad las superficies que devuelven luz. Al explorar posiciones vecinas, se forma un corte.",
+   "En mil novecientos noventa y cinco, un estudio de retina humana distinguió las capas y el perfil de la fóvea con una resolución en profundidad de diez micrómetros.",
+   "Una serie de cortes permite reconstruir un volumen. Para medir una capa hay que delimitar sus dos bordes y comprobar que el programa los siguió correctamente.",
+   "La imagen que se va formando aquí recrea el principio físico. Una capa brillante indica una señal óptica intensa en esa zona."
+  ],
+  "fuentes": [
+   [
+    "Huang et al. · Tomografía óptica, 1991",
+    "https://pubmed.ncbi.nlm.nih.gov/1957169/"
+   ],
+   [
+    "Retina humana · Estudio clínico de 1995",
+    "https://pubmed.ncbi.nlm.nih.gov/7887846/"
+   ],
+   [
+    "Interferometría y medición de la retina",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC3075740/"
+   ]
+  ]
+ },
+ {
+  "id": "n_hueso_cadera",
+  "titulo": "La carga de una pisada",
+  "subtitulo": "Cadera, fémur y fuerzas de los músculos",
+  "tipo": "anatomía",
+  "frases": [
+   "Al apoyar un pie, la cabeza del fémur transmite carga entre la pelvis y la pierna.",
+   "Además del peso del cuerpo, actúan los músculos que estabilizan la cadera. La fuerza de contacto puede ser mayor que el peso corporal.",
+   "¿Cómo se midió esa fuerza dentro del cuerpo? En cuatro personas se usaron prótesis de cadera con sensores y se sincronizó la medición con el análisis de la marcha.",
+   "Al caminar a unos cuatro kilómetros por hora, la carga de referencia publicada para el grupo alcanzó unas dos coma cuatro veces el peso corporal.",
+   "La cifra corresponde a ese grupo y esa actividad. La dirección y el valor de la fuerza varían a lo largo del paso.",
+   "Por dentro, una capa compacta y una red de láminas y barras óseas comparten la carga. Acerquémonos a esa red."
+  ],
+  "fuentes": [
+   [
+    "Bergmann et al. · Fuerzas de contacto en cadera",
+    "https://pubmed.ncbi.nlm.nih.gov/11410170/"
+   ],
+   [
+    "Reparto de cargas en el cuello del fémur",
+    "https://pubmed.ncbi.nlm.nih.gov/25582355/"
+   ],
+   [
+    "Mecánica del hueso sano y enfermo",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC6053074/"
+   ]
+  ]
+ },
+ {
+  "id": "n_hueso_remodelado",
+  "titulo": "Hueso en renovación",
+  "subtitulo": "Osteocitos, resorción y formación de nueva matriz",
+  "tipo": "modelo",
+  "frases": [
+   "Cada barra de esta red, llamada trabécula, contiene una matriz mineralizada y células vivas.",
+   "Los osteocitos están alojados dentro de la matriz. Sus prolongaciones recorren canales diminutos y participan en la detección de cargas mecánicas.",
+   "Esas señales, junto con hormonas y otras moléculas, ayudan a coordinar la renovación del hueso.",
+   "En un sitio de remodelación, los osteoclastos disuelven mineral y degradan parte de la matriz antigua.",
+   "Después, los osteoblastos depositan nueva matriz rica en colágeno. Con el tiempo se incorporan minerales y parte de esas células queda incluida como osteocitos.",
+   "Aquí aceleramos un proceso largo. El equilibrio entre lo retirado y lo repuesto influye en la resistencia del hueso y en el intercambio de minerales con la sangre."
+  ],
+  "fuentes": [
+   [
+    "NCBI · Fisiología del remodelado óseo",
+    "https://www.ncbi.nlm.nih.gov/books/NBK499863/"
+   ],
+   [
+    "NCBI · Mecanobiología del hueso",
+    "https://www.ncbi.nlm.nih.gov/books/NBK7494/"
+   ]
+  ]
+ },
+ {
+  "id": "n_hueso_osteoporosis",
+  "titulo": "Osteoporosis y fractura",
+  "subtitulo": "Qué ocurre cuando la red pierde conexiones",
+  "tipo": "modelo",
+  "seccion": "patologias",
+  "frases": [
+   "Si durante mucho tiempo se retira más hueso del que se repone, pueden adelgazar las trabéculas y perderse algunas conexiones.",
+   "La capa compacta también puede volverse más porosa. Para una misma carga quedan menos trayectos capaces de repartirla.",
+   "La osteoporosis aumenta la probabilidad de una fractura con un golpe o una caída de poca energía. A menudo pasa inadvertida antes de esa fractura.",
+   "Una fractura de cadera puede limitar la marcha. La menor actividad y otros efectos de la lesión pueden reducir la fuerza del muslo.",
+   "Al perder fuerza y estabilidad también puede aumentar el riesgo de otra caída.",
+   "La densitometría ayuda a evaluar el riesgo junto con los antecedentes de fracturas y otros factores. El tamaño de un hueco en este dibujo no predice una fractura."
+  ],
+  "fuentes": [
+   [
+    "NIAMS · Osteoporosis y riesgo de fractura",
+    "https://www.niams.nih.gov/health-topics/osteoporosis"
+   ],
+   [
+    "Estructura ósea y límites de las pruebas",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC5975657/"
+   ],
+   [
+    "Fuerza muscular tras una fractura",
+    "https://pubmed.ncbi.nlm.nih.gov/33030682/"
+   ]
+  ]
+ },
+ {
+  "id": "n_hueso_dxa",
+  "titulo": "Dos energías de rayos X",
+  "subtitulo": "Densitometría y superposición en una proyección",
+  "tipo": "experimento",
+  "seccion": "analisis",
+  "frases": [
+   "Una densitometría de doble energía compara la atenuación de rayos equis con dos energías distintas.",
+   "La contribución del mineral óseo y la de los tejidos blandos cambian de manera diferente con la energía del haz.",
+   "Al comparar las señales y aplicar una calibración, el equipo estima cuánto mineral se proyecta sobre cada zona.",
+   "El resultado habitual se expresa en gramos por centímetro cuadrado. La medida usa el área proyectada, no el volumen del hueso.",
+   "Mirá estas dos configuraciones. Con la misma cantidad de material a lo largo de cada rayo, la proyección puede ser igual aunque el material esté a distintas profundidades.",
+   "Para estudiar la distribución en tres dimensiones se pueden combinar muchas proyecciones mediante tomografía."
+  ],
+  "fuentes": [
+   [
+    "RadiologyInfo · Densitometría por doble energía",
+    "https://www.radiologyinfo.org/en/info/dexa"
+   ],
+   [
+    "Densidad por área y por volumen en osteoporosis",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC4962923/"
+   ],
+   [
+    "Técnicas para medir la calidad ósea",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC5604329/"
+   ]
+  ]
+ },
+ {
+  "id": "n_hueso_tomografia",
+  "titulo": "De vóxeles a cargas",
+  "subtitulo": "Microtomografía y modelo mecánico del fémur",
+  "tipo": "experimento",
+  "seccion": "analisis",
+  "frases": [
+   "En un estudio de dieciocho extremos superiores del fémur, los investigadores usaron microtomografía para reconstruir la red ósea.",
+   "Cada vóxel representa una pequeña región con una atenuación estimada. Separar el hueso de los espacios vecinos se llama segmentar.",
+   "Observá cómo aparece la estructura al reunir los cortes. Si el umbral elimina una trabécula fina, cambia la conexión entre los lados.",
+   "A partir de la geometría, el equipo construyó modelos de elementos finitos, asignó propiedades mecánicas y simuló distintas condiciones de carga.",
+   "Cerca de la cabeza femoral, la red trabecular asumía gran parte de la carga estudiada. Más lejos predominaba la capa compacta.",
+   "La imagen aportó la geometría. El reparto de carga fue una predicción del modelo, dependiente de sus materiales y apoyos.",
+   "Esta demostración usa una red pequeña generada para poder inspeccionar cada corte. Los datos del estudio sirven para interpretar el resultado."
+  ],
+  "fuentes": [
+   [
+    "Microtomografía de 18 fémures y carga simulada",
+    "https://pubmed.ncbi.nlm.nih.gov/25582355/"
+   ],
+   [
+    "Reconstrucción y análisis por elementos finitos",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC2766693/"
+   ],
+   [
+    "Modelos de conectividad de las trabéculas",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC11103010/"
+   ]
+  ]
+ },
+ {
+  "id": "n_piel_barrera",
+  "titulo": "Una barrera que cambia",
+  "subtitulo": "De la dermis al estrato córneo de la epidermis",
+  "tipo": "modelo",
+  "frases": [
+   "Entremos por un corte de la piel. En la dermis hay fibras de colágeno, vasos sanguíneos, glándulas y terminaciones nerviosas.",
+   "Por encima está la epidermis. Carece de vasos propios y recibe nutrientes por difusión desde la dermis.",
+   "En la base de la epidermis se forman queratinocitos. Al desplazarse hacia la superficie cambian su forma y su composición.",
+   "En la capa más externa quedan células aplanadas, llamadas corneocitos, rodeadas de lípidos.",
+   "Esa combinación ayuda a retener agua y a limitar el paso de sustancias desde el exterior.",
+   "Las células superficiales se desprenden poco a poco mientras otras ocupan su lugar. El ascenso que vemos está acelerado."
+  ],
+  "fuentes": [
+   [
+    "NCBI · Anatomía de la epidermis y la dermis",
+    "https://www.ncbi.nlm.nih.gov/books/NBK470464/"
+   ],
+   [
+    "NCBI · Organización del estrato córneo",
+    "https://www.ncbi.nlm.nih.gov/books/NBK513299/"
+   ]
+  ]
+ },
+ {
+  "id": "n_piel_calor",
+  "titulo": "Del esfuerzo al sudor",
+  "subtitulo": "Flujo cutáneo, evaporación y pérdida de calor",
+  "tipo": "modelo",
+  "frases": [
+   "Cuando los músculos trabajan, parte de la energía liberada se transforma en calor. La sangre distribuye ese calor por el cuerpo.",
+   "El sistema nervioso integra señales de temperatura de la piel y del interior del organismo. El hipotálamo participa en la respuesta.",
+   "En condiciones de calor, puede aumentar el flujo de sangre cerca de la superficie y estimularse la producción de sudor.",
+   "Seguí el conducto de esta glándula. El sudor asciende hasta el poro y se extiende sobre la piel.",
+   "Para pasar de líquido a vapor, el agua necesita energía. Cuando se evapora sobre la piel, extrae calor.",
+   "Con mucha humedad se evapora menos agua. Una gota que cae sin evaporarse apenas contribuye al enfriamiento por ese mecanismo."
+  ],
+  "fuentes": [
+   [
+    "Regulación de la temperatura bajo estrés térmico",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC9394784/"
+   ],
+   [
+    "Flujo cutáneo y enfriamiento tras el esfuerzo",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC8165173/"
+   ]
+  ]
+ },
+ {
+  "id": "n_piel_quemadura",
+  "titulo": "Una quemadura extensa",
+  "subtitulo": "Del daño local a la pérdida de volumen circulante",
+  "tipo": "modelo",
+  "seccion": "patologias",
+  "frases": [
+   "Una lesión térmica puede destruir la barrera de la epidermis y afectar a distinta profundidad los vasos de la dermis.",
+   "En una quemadura extensa, la respuesta inflamatoria aumenta la permeabilidad de numerosos capilares.",
+   "Los puntos azules muestran líquido que abandona los vasos y se acumula entre las células del tejido. Eso produce edema.",
+   "Aunque la zona se hinche, dentro de la circulación puede quedar menos volumen disponible.",
+   "Si disminuye mucho el retorno de sangre al corazón, puede caer el flujo que reciben órganos como los riñones.",
+   "La profundidad y la extensión importan. Este ejemplo representa una lesión grave y no describe el efecto de toda quemadura."
+  ],
+  "fuentes": [
+   [
+    "NCBI · Pérdida de volumen en quemaduras extensas",
+    "https://www.ncbi.nlm.nih.gov/books/NBK537190/"
+   ],
+   [
+    "Evaluación y repercusión de quemaduras graves",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC6904939/"
+   ]
+  ]
+ },
+ {
+  "id": "n_piel_doppler",
+  "titulo": "La sangre bajo la piel",
+  "subtitulo": "Barrido láser y mapa de perfusión cutánea",
+  "tipo": "experimento",
+  "seccion": "analisis",
+  "frases": [
+   "Dos zonas quemadas pueden parecerse a simple vista y conservar cantidades diferentes de circulación en la dermis.",
+   "En la imagen por láser Doppler, una parte de la luz se dispersa al encontrarse con glóbulos rojos en movimiento.",
+   "El movimiento cambia ligeramente la frecuencia de la luz dispersada. El detector recoge una combinación de señales que permite estimar la perfusión.",
+   "Al barrer la superficie se forma un mapa. Aquí los tonos cálidos representan más señal de flujo y los fríos, menos.",
+   "En un estudio publicado en dos mil uno se comparó la perfusión medida con la evolución de las heridas hasta su cicatrización.",
+   "Se encontraron diferencias entre quemaduras de espesor completo que requirieron cirugía y otras con capacidad de regeneración.",
+   "El mapa complementa la exploración clínica. Su color representa perfusión estimada, no una medida directa de la profundidad de la quemadura."
+  ],
+  "fuentes": [
+   [
+    "Kloppenberg et al. · Perfusión y cicatrización, 2001",
+    "https://pubmed.ncbi.nlm.nih.gov/11348744/"
+   ],
+   [
+    "Imagen Doppler en quemaduras · Ensayo clínico",
+    "https://pubmed.ncbi.nlm.nih.gov/26710049/"
+   ],
+   [
+    "Principios del Doppler y evaluación de quemaduras",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC6904939/"
+   ]
+  ]
+ }
+]

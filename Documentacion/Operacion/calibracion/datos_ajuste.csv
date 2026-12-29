@@ -1,0 +1,3 @@
+serie,doi,tabla,tecnica,injerto,situacion,orden,n,estadistico,Q_mL_min,Q_p25,Q_p75,Q_DE,PI_adim,PI_p25,PI_p75,PI_DE,DF_pct,DF_estadistico,DF_p25,DF_p75,DF_DE,DF_n
+halfwerk_ocluida,10.1111/jocs.16103,2,OPCAB,LIMA-LAD,ocluida,1,50,mediana,30,22,41,,2.1,1.7,2.5,,73,media,,,6.0,50
+halfwerk_abierta,10.1111/jocs.16103,2,OPCAB,LIMA-LAD,abierta,2,50,mediana,20,14,30,,3,2.2,4.0,,73,media,,,6.5,50

@@ -1,0 +1,88 @@
+[
+  {
+    "id": "rm_volumen",
+    "titulo": "Resonancia cerebral",
+    "subtitulo": "De una señal de radio a un corte del encéfalo",
+    "tipo": "anatomía",
+    "grupo": "Sistema nervioso",
+    "seccion": "analisis",
+    "frases": [
+      "¿Cómo vemos el interior del cerebro sin abrir el cráneo? Mirá la imagen en gris. Es una resonancia real y anonimizada de una persona con glioblastoma.",
+      "En el campo magnético del equipo, los protones del hidrógeno del cuerpo generan una pequeña magnetización neta.",
+      "Un pulso de radiofrecuencia la desvía. Mientras el tejido recupera su estado inicial, una bobina capta la señal que emite.",
+      "El equipo modifica el campo magnético según la posición. Así codifica el origen de la señal y permite reconstruir un volumen.",
+      "Esta secuencia se llama te uno con contraste. El brillo depende del tejido, del contraste administrado y de la forma en que se adquirió la imagen.",
+      "Los investigadores alinearon el estudio con una plantilla y retiraron el cráneo y la cara de la imagen. Cada cubito de la nueva cuadrícula se llama vóxel.",
+      "Acá cada vóxel mide un milímetro de lado. Ese espaciado pertenece a la cuadrícula procesada. La resolución original del equipo puede ser distinta.",
+      "En la vista de la derecha miramos desde los pies hacia la cabeza. La izquierda de la persona queda a tu derecha.",
+      "Seguí la línea que atraviesa el modelo. Cada vez que se mueve, vemos otro corte del mismo volumen. La barra de escala representa dos centímetros.",
+      "El color coral señala una región delimitada en el estudio. Podés apagar la segmentación para comparar el contorno con la señal de la resonancia.",
+      "El borde exterior del modelo une muchos triángulos. Sigue el volumen que se conservó al retirar el cráneo y puede incluir líquido junto al tejido cerebral."
+    ],
+    "fuentes": [
+      [
+        "Filimonova y cols. · Resonancia y segmentación de glioblastoma, 2026",
+        "https://doi.org/10.1038/s41597-026-07953-2"
+      ],
+      [
+        "OpenNeuro · Volúmenes y máscaras, versión 3.0.0 · CC0",
+        "https://doi.org/10.18112/openneuro.ds007045.v3.0.0"
+      ],
+      [
+        "NIBIB · Cómo funciona la resonancia magnética",
+        "https://www.nibib.nih.gov/sites/default/files/2022-05/Fact-Sheet-Magnetic-Resonance-Imaging-MRI.pdf"
+      ],
+      [
+        "NiBabel · Coordenadas y orientación de los vóxeles",
+        "https://nipy.org/nibabel/coordinate_systems.html"
+      ],
+      [
+        "Lewiner y cols. · Extracción de superficies por celdas, 2003",
+        "https://thomas.lewiner.org/pub/marching_cubes_jgt.html"
+      ]
+    ]
+  },
+  {
+    "id": "rm_mascara",
+    "titulo": "Medir una lesión",
+    "subtitulo": "Cómo cambia el volumen al mover un borde",
+    "tipo": "experimento",
+    "grupo": "Sistema nervioso",
+    "seccion": "analisis",
+    "frases": [
+      "Volvemos al mismo cerebro. Vamos a mantener la posición del corte y cambiar la forma de obtener el contraste.",
+      "Esta segunda secuencia se llama flér. Atenúa la señal del líquido cefalorraquídeo y permite apreciar mejor algunas zonas con exceso de agua.",
+      "Fijate en la diferencia. Una zona brillante puede incluir edema. La imagen por sí sola no permite contar las células tumorales.",
+      "Un programa propuso los contornos y especialistas en neurorradiología los revisaron. El modelo en coral reúne las tres regiones marcadas en el estudio.",
+      "Una incluye tejido que realza con el contraste. Otra agrupa la zona sin realce y el edema. La tercera delimita lo que se interpretó como un núcleo de necrosis.",
+      "Un corte nos da un área. Al reunir todos los cortes contamos setenta y seis mil quinientos cuarenta y nueve vóxeles marcados.",
+      "Cada uno ocupa un milímetro cúbico. En esta cuadrícula, mil de esos cubitos forman un mililitro. La máscara suma unos setenta y seis coma cinco mililitros.",
+      "Probemos a mover el borde. En dorado agregamos una capa de vóxeles que comparten una cara con la región original.",
+      "Con ese único cambio, el volumen sube a unos ochenta y seis coma cinco mililitros. Es una diferencia del trece por ciento sobre la misma resonancia.",
+      "El tejido no creció. Cambiamos la regla de medición. El ensayo muestra cuánto influye el borde elegido y no estima el error real del especialista.",
+      "Para comparar estudios habría que revisar también su alineación y su escala. Estos valores corresponden al espacio de la plantilla y sirven para aprender a medir."
+    ],
+    "fuentes": [
+      [
+        "Filimonova y cols. · Resonancia y segmentación de glioblastoma, 2026",
+        "https://doi.org/10.1038/s41597-026-07953-2"
+      ],
+      [
+        "OpenNeuro · Volúmenes y máscaras, versión 3.0.0 · CC0",
+        "https://doi.org/10.18112/openneuro.ds007045.v3.0.0"
+      ],
+      [
+        "Selecting Neuroimaging Techniques · Señal y supresión del líquido en FLAIR",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3869600/"
+      ],
+      [
+        "Taha y Hanbury · Cómo evaluar una segmentación 3D, 2015",
+        "https://pubmed.ncbi.nlm.nih.gov/26263899/"
+      ],
+      [
+        "SciPy · Dilatación binaria de una máscara",
+        "https://docs.scipy.org/doc/scipy/reference/generated/scipy.ndimage.binary_dilation.html"
+      ]
+    ]
+  }
+]

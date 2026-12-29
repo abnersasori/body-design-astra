@@ -1,0 +1,707 @@
+{
+  "paginas": 55,
+  "marcadores": 61,
+  "internos": 925,
+  "externos": 218,
+  "ampliaciones": 45,
+  "modo": "final",
+  "provisional": false,
+  "faltan": [],
+  "fotogramas": 57098,
+  "fps": 24,
+  "ruta": {
+    "portada": 1,
+    "manejo": 2,
+    "indice": 3,
+    "desvios": 4,
+    "metodo": 5,
+    "curva": 6,
+    "lectura_datos": 7,
+    "cuerpo": 8,
+    "territorio": 9,
+    "preparacion": 10,
+    "via": 11,
+    "sonda": 12,
+    "ventana": 13,
+    "plano": 14,
+    "latido": 15,
+    "segmento": 16,
+    "linea": 17,
+    "incision": 18,
+    "esternon": 19,
+    "separador": 20,
+    "mamaria": 21,
+    "pericardio": 22,
+    "conducto": 23,
+    "heparina": 24,
+    "estabilizador": 25,
+    "encuentro": 26,
+    "union": 27,
+    "dos_vias": 28,
+    "sensor": 29,
+    "registro": 30,
+    "lectura": 31,
+    "origen": 32,
+    "competencia": 33,
+    "resistencia": 34,
+    "mediciones": 35,
+    "externa": 36,
+    "inversion": 37,
+    "relectura": 38,
+    "control": 39,
+    "balance": 40,
+    "cierre": 41,
+    "vigilancia": 42,
+    "espasmo": 43,
+    "capa_media": 44,
+    "moleculas": 45,
+    "distension": 46,
+    "nitrato": 47,
+    "reevaluacion": 48,
+    "aporte": 49,
+    "pulmon": 50,
+    "rinon": 51,
+    "recuperacion": 52,
+    "fuentes": 53,
+    "fuentes2": 54,
+    "creditos": 55
+  },
+  "efectos": {
+    "cuerpo": {
+      "pagina": 9,
+      "destino": "territorio",
+      "frase": 2,
+      "muestra_a_24kHz": 1368554,
+      "texto": "A su lado hay músculo cardíaco. Las ramas pequeñas llevan sangre desde la arteria hacia ese tejido.",
+      "fuente": "https://www.hopkinsmedicine.org/health/conditions-and-diseases/anatomy-and-function-of-the-coronary-arteries"
+    },
+    "territorio": {
+      "pagina": 28,
+      "destino": "dos_vias",
+      "frase": 1,
+      "muestra_a_24kHz": 23098000,
+      "texto": "El nuevo trayecto ya comunica con la coronaria. Volvé a localizar la placa. Sigue ahí.",
+      "fuente": "https://www.hopkinsmedicine.org/health/conditions-and-diseases/anatomy-and-function-of-the-coronary-arteries"
+    },
+    "preparacion": {
+      "pagina": 49,
+      "destino": "aporte",
+      "frase": 4,
+      "muestra_a_24kHz": 52148695,
+      "texto": "En este ejemplo, el ritmo y la cantidad de oxígeno por volumen de sangre se mantienen constantes.",
+      "fuente": "https://www.ncbi.nlm.nih.gov/books/NBK538336/"
+    },
+    "via": {
+      "pagina": 12,
+      "destino": "sonda",
+      "frase": 6,
+      "muestra_a_24kHz": 5464946,
+      "texto": "En este punto, la tráquea queda por delante del trayecto que marcamos.",
+      "fuente": "https://www.hopkinsmedicine.org/health/treatment-tests-and-therapies/transesophageal-echocardiogram"
+    },
+    "sonda": {
+      "pagina": 14,
+      "destino": "plano",
+      "frase": 2,
+      "muestra_a_24kHz": 7719006,
+      "texto": "En el modelo vemos un plano que atraviesa el corazón. En la imagen plana, el vértice del abanico representa el origen del haz.",
+      "fuente": "https://www.hopkinsmedicine.org/health/treatment-tests-and-therapies/transesophageal-echocardiogram"
+    },
+    "plano": {
+      "pagina": 13,
+      "destino": "ventana",
+      "frase": 3,
+      "muestra_a_24kHz": 6365244,
+      "texto": "Si alguien dijera que esa pared no se mueve, ¿qué dato le falta?",
+      "fuente": "https://assets.cambridge.org/97818411/00425/excerpt/9781841100425_excerpt.pdf"
+    },
+    "latido": {
+      "pagina": 49,
+      "destino": "aporte",
+      "frase": 3,
+      "muestra_a_24kHz": 51998734,
+      "texto": "Vamos a suponer que cambia la cantidad de sangre que expulsa el ventrículo en cada latido.",
+      "fuente": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2390899/"
+    },
+    "linea": {
+      "pagina": 20,
+      "destino": "separador",
+      "frase": 3,
+      "muestra_a_24kHz": 14724576,
+      "texto": "Seguí una costilla hacia el centro. La pared se mueve con el esternón porque esas estructuras están conectadas.",
+      "fuente": "https://my.clevelandclinic.org/health/treatments/24016-sternotomy"
+    },
+    "incision": {
+      "pagina": 24,
+      "destino": "heparina",
+      "frase": 4,
+      "muestra_a_24kHz": 19104645,
+      "texto": "La heparina facilita que una proteína llamada antitrombina inhiba factores de coagulación, entre ellos la trombina y el factor diez activado.",
+      "fuente": "https://www.ncbi.nlm.nih.gov/sites/books/NBK545263/"
+    },
+    "esternon": {
+      "pagina": 41,
+      "destino": "cierre",
+      "frase": 4,
+      "muestra_a_24kHz": 42269686,
+      "texto": "Las dos mitades óseas vuelven a aproximarse.",
+      "fuente": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7655908/"
+    },
+    "separador": {
+      "pagina": 22,
+      "destino": "pericardio",
+      "frase": 1,
+      "muestra_a_24kHz": 16615000,
+      "texto": "Retomamos la vista anterior. El saco que ocupa el centro es el pericardio.",
+      "fuente": "https://pubmed.ncbi.nlm.nih.gov/24075560/"
+    },
+    "mamaria": {
+      "pagina": 37,
+      "destino": "inversion",
+      "frase": 7,
+      "muestra_a_24kHz": 37263877,
+      "texto": "Mirá el origen de la torácica interna. Una estrechez de la subclavia, antes de esa salida, puede bajar la presión que alimenta el puente.",
+      "fuente": "https://www.frontiersin.org/journals/cardiovascular-medicine/articles/10.3389/fcvm.2026.1766112/full"
+    },
+    "pericardio": {
+      "pagina": 42,
+      "destino": "vigilancia",
+      "frase": 2,
+      "muestra_a_24kHz": 43011050,
+      "texto": "En cuidados intensivos se vigilan el ritmo cardíaco, la presión, la respiración y los drenajes.",
+      "fuente": "https://www.ncbi.nlm.nih.gov/books/NBK513325/"
+    },
+    "conducto": {
+      "pagina": 32,
+      "destino": "origen",
+      "frase": 3,
+      "muestra_a_24kHz": 28881254,
+      "texto": "Ahora disminuimos la presión de alimentación del puente en el modelo.",
+      "fuente": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9983828/"
+    },
+    "heparina": {
+      "pagina": 40,
+      "destino": "balance",
+      "frase": 4,
+      "muestra_a_24kHz": 41180816,
+      "texto": "La protamina puede unirse a la heparina y neutralizar su efecto. El equipo decide la reversión que corresponde al caso y vuelve a controlar la respuesta.",
+      "fuente": "https://www.ncbi.nlm.nih.gov/books/NBK538247/"
+    },
+    "estabilizador": {
+      "pagina": 49,
+      "destino": "aporte",
+      "frase": 5,
+      "muestra_a_24kHz": 52312086,
+      "texto": "Mirá qué ocurre al reducir el volumen de cada latido. Baja el gasto por minuto, aunque la saturación siga igual.",
+      "fuente": "https://pubmed.ncbi.nlm.nih.gov/12374714/"
+    },
+    "encuentro": {
+      "pagina": 27,
+      "destino": "union",
+      "frase": 4,
+      "muestra_a_24kHz": 22551087,
+      "texto": "Ahora abrimos una ventana didáctica. Seguí el espacio que queda libre en el centro.",
+      "fuente": "https://www.ncbi.nlm.nih.gov/sites/books/NBK507836/"
+    },
+    "union": {
+      "pagina": 28,
+      "destino": "dos_vias",
+      "frase": 1,
+      "muestra_a_24kHz": 23098000,
+      "texto": "El nuevo trayecto ya comunica con la coronaria. Volvé a localizar la placa. Sigue ahí.",
+      "fuente": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9298124/"
+    },
+    "dos_vias": {
+      "pagina": 33,
+      "destino": "competencia",
+      "frase": 3,
+      "muestra_a_24kHz": 30627375,
+      "texto": "Ahora ofrecemos un paso más fácil por la arteria original. Aumenta su conductancia.",
+      "fuente": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9298124/"
+    },
+    "sensor": {
+      "pagina": 30,
+      "destino": "registro",
+      "frase": 3,
+      "muestra_a_24kHz": 25780524,
+      "texto": "Durante unos instantes faltan muestras. Mirá el hueco entre los dos extremos de la curva.",
+      "fuente": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5422662/"
+    },
+    "lectura": {
+      "pagina": 32,
+      "destino": "origen",
+      "frase": 4,
+      "muestra_a_24kHz": 29001268,
+      "texto": "La presión en el punto donde se encuentran ambas rutas puede superar a la del origen. Seguí la línea por debajo de cero.",
+      "fuente": "https://doi.org/10.1161/CIRCULATIONAHA.121.054311"
+    },
+    "control": {
+      "pagina": 16,
+      "destino": "segmento",
+      "frase": 2,
+      "muestra_a_24kHz": 10466460,
+      "texto": "Buscá la pared lateral del ventrículo izquierdo. Mirá hasta dónde se desplaza durante la contracción de referencia.",
+      "fuente": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5024836/"
+    },
+    "balance": {
+      "pagina": 24,
+      "destino": "heparina",
+      "frase": 4,
+      "muestra_a_24kHz": 19104645,
+      "texto": "La heparina facilita que una proteína llamada antitrombina inhiba factores de coagulación, entre ellos la trombina y el factor diez activado.",
+      "fuente": "https://pubmed.ncbi.nlm.nih.gov/26495270/"
+    },
+    "cierre": {
+      "pagina": 42,
+      "destino": "vigilancia",
+      "frase": 2,
+      "muestra_a_24kHz": 43011050,
+      "texto": "En cuidados intensivos se vigilan el ritmo cardíaco, la presión, la respiración y los drenajes.",
+      "fuente": "https://www.nhlbi.nih.gov/health/coronary-artery-bypass-grafting/recovery"
+    },
+    "vigilancia": {
+      "pagina": 51,
+      "destino": "rinon",
+      "frase": 4,
+      "muestra_a_24kHz": 54901599,
+      "texto": "Para entender la circulación necesitamos comparar dos presiones. Una empuja la sangre hacia el órgano y la otra se opone a su salida.",
+      "fuente": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6015369/"
+    },
+    "recuperacion": {
+      "pagina": 9,
+      "destino": "territorio",
+      "frase": 5,
+      "muestra_a_24kHz": 1900756,
+      "texto": "Fijate en el tramo que sigue abierto después de la lesión. Ahí queremos que llegue una segunda vía de sangre.",
+      "fuente": "https://www.nhs.uk/tests-and-treatments/coronary-artery-bypass-graft-cabg/recovery/"
+    },
+    "ventana": {
+      "pagina": 14,
+      "destino": "plano",
+      "frase": 5,
+      "muestra_a_24kHz": 8207961,
+      "texto": "Cerca de la punta, arriba en la imagen, buscá la aurícula izquierda.",
+      "fuente": "https://www.asecho.org/wp-content/uploads/2025/04/2013_Performing-Comprehensive-TEE.pdf"
+    },
+    "segmento": {
+      "pagina": 49,
+      "destino": "aporte",
+      "frase": 3,
+      "muestra_a_24kHz": 51998734,
+      "texto": "Vamos a suponer que cambia la cantidad de sangre que expulsa el ventrículo en cada latido.",
+      "fuente": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5024836/"
+    },
+    "registro": {
+      "pagina": 29,
+      "destino": "sensor",
+      "frase": 7,
+      "muestra_a_24kHz": 25149978,
+      "texto": "El contacto acústico, la orientación y la deformación del vaso pueden afectar la lectura.",
+      "fuente": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5422662/"
+    },
+    "origen": {
+      "pagina": 37,
+      "destino": "inversion",
+      "frase": 6,
+      "muestra_a_24kHz": 37013691,
+      "texto": "El equipo comparó dos presiones. La lectura central superaba a la de la arteria radial izquierda en unos treinta a cuarenta milímetros de mercurio.",
+      "fuente": "https://www.frontiersin.org/journals/cardiovascular-medicine/articles/10.3389/fcvm.2026.1766112/full"
+    },
+    "competencia": {
+      "pagina": 34,
+      "destino": "resistencia",
+      "frase": 3,
+      "muestra_a_24kHz": 31937191,
+      "texto": "Al reducir la conductancia, sube la resistencia. Hacemos el cambio sin alterar la presión de entrada.",
+      "fuente": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9298124/"
+    },
+    "resistencia": {
+      "pagina": 33,
+      "destino": "competencia",
+      "frase": 4,
+      "muestra_a_24kHz": 30786168,
+      "texto": "Mirá la curva del injerto. Su media baja, aunque no lo hemos estrechado.",
+      "fuente": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9983828/"
+    },
+    "mediciones": {
+      "pagina": 36,
+      "destino": "externa",
+      "frase": 2,
+      "muestra_a_24kHz": 34864677,
+      "texto": "En otro registro se describieron doscientos doce injertos simples del mismo tipo, también en operaciones sin bomba.",
+      "fuente": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9298124/"
+    },
+    "externa": {
+      "pagina": 35,
+      "destino": "mediciones",
+      "frase": 6,
+      "muestra_a_24kHz": 34201644,
+      "texto": "Mirá ahora la pulsatilidad. Esta medida no participó en el ajuste.",
+      "fuente": "https://doi.org/10.1016/j.xjtc.2022.05.002"
+    },
+    "inversion": {
+      "pagina": 38,
+      "destino": "relectura",
+      "frase": 2,
+      "muestra_a_24kHz": 38080476,
+      "texto": "En esta persona el equipo cambió de dónde venía la sangre.",
+      "fuente": "https://www.frontiersin.org/journals/cardiovascular-medicine/articles/10.3389/fcvm.2026.1766112/full"
+    },
+    "relectura": {
+      "pagina": 37,
+      "destino": "inversion",
+      "frase": 7,
+      "muestra_a_24kHz": 37263877,
+      "texto": "Mirá el origen de la torácica interna. Una estrechez de la subclavia, antes de esa salida, puede bajar la presión que alimenta el puente.",
+      "fuente": "https://www.frontiersin.org/journals/cardiovascular-medicine/articles/10.3389/fcvm.2026.1766112/full"
+    },
+    "espasmo": {
+      "pagina": 44,
+      "destino": "capa_media",
+      "frase": 3,
+      "muestra_a_24kHz": 45770145,
+      "texto": "En esa capa hay células de músculo liso orientadas alrededor de la luz.",
+      "fuente": "https://doi.org/10.7759/cureus.7045"
+    },
+    "capa_media": {
+      "pagina": 45,
+      "destino": "moleculas",
+      "frase": 2,
+      "muestra_a_24kHz": 46626704,
+      "texto": "Una de las enzimas que participan en esa transformación se llama ALDH2. Mirá el pequeño sitio donde se une la molécula.",
+      "fuente": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3543991/"
+    },
+    "moleculas": {
+      "pagina": 46,
+      "destino": "distension",
+      "frase": 2,
+      "muestra_a_24kHz": 48349255,
+      "texto": "El mismo cambio ocurre en muchas células alrededor de la pared.",
+      "fuente": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2440601/"
+    },
+    "distension": {
+      "pagina": 47,
+      "destino": "nitrato",
+      "frase": 2,
+      "muestra_a_24kHz": 49168279,
+      "texto": "Ahora mirá la segunda angiografía. En el caso publicado, el espasmo cedió después de administrar nitroglicerina.",
+      "fuente": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3543991/"
+    },
+    "nitrato": {
+      "pagina": 48,
+      "destino": "reevaluacion",
+      "frase": 3,
+      "muestra_a_24kHz": 50664595,
+      "texto": "Al día siguiente volvió el dolor de angina y persistían cambios en varias derivaciones del electrocardiograma.",
+      "fuente": "https://doi.org/10.7759/cureus.7045"
+    },
+    "reevaluacion": {
+      "pagina": 47,
+      "destino": "nitrato",
+      "frase": 3,
+      "muestra_a_24kHz": 49368314,
+      "texto": "Seguí la flecha roja. La columna de contraste se reconoce más ancha.",
+      "fuente": "https://doi.org/10.7759/cureus.7045"
+    },
+    "aporte": {
+      "pagina": 51,
+      "destino": "rinon",
+      "frase": 4,
+      "muestra_a_24kHz": 54901599,
+      "texto": "Para entender la circulación necesitamos comparar dos presiones. Una empuja la sangre hacia el órgano y la otra se opone a su salida.",
+      "fuente": "https://www.ncbi.nlm.nih.gov/books/NBK538336/"
+    },
+    "pulmon": {
+      "pagina": 14,
+      "destino": "plano",
+      "frase": 5,
+      "muestra_a_24kHz": 8207961,
+      "texto": "Cerca de la punta, arriba en la imagen, buscá la aurícula izquierda.",
+      "fuente": "https://www.msdmanuals.com/es/professional/trastornos-cardiovasculares/insuficiencia-card%C3%ADaca/generalidades-sobre-la-insuficiencia-card%C3%ADaca"
+    },
+    "rinon": {
+      "pagina": 42,
+      "destino": "vigilancia",
+      "frase": 5,
+      "muestra_a_24kHz": 43594613,
+      "texto": "La cantidad de orina y los cambios de la creatinina en sangre ayudan a evaluar la función renal.",
+      "fuente": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6015369/"
+    }
+  },
+  "video": {
+    "cuerpo": {
+      "cuadro_inicial": 0,
+      "captura": "op_000.png",
+      "comando": "bypass cuerpo"
+    },
+    "territorio": {
+      "cuadro_inicial": 1192,
+      "captura": "op_001.png",
+      "comando": "bypass territorio"
+    },
+    "preparacion": {
+      "cuadro_inicial": 2411,
+      "captura": "op_002.png",
+      "comando": "bypass preparacion"
+    },
+    "via": {
+      "cuadro_inicial": 3573,
+      "captura": "op_003.png",
+      "comando": "bypass via"
+    },
+    "sonda": {
+      "cuadro_inicial": 4709,
+      "captura": "op_004.png",
+      "comando": "bypass sonda"
+    },
+    "ventana": {
+      "cuadro_inicial": 6025,
+      "captura": "op_026.png",
+      "comando": "bypass ventana"
+    },
+    "plano": {
+      "cuadro_inicial": 7548,
+      "captura": "op_005.png",
+      "comando": "bypass plano"
+    },
+    "latido": {
+      "cuadro_inicial": 8787,
+      "captura": "op_006.png",
+      "comando": "bypass latido"
+    },
+    "segmento": {
+      "cuadro_inicial": 10346,
+      "captura": "op_027.png",
+      "comando": "bypass segmento"
+    },
+    "linea": {
+      "cuadro_inicial": 11720,
+      "captura": "op_007.png",
+      "comando": "bypass linea"
+    },
+    "incision": {
+      "cuadro_inicial": 12728,
+      "captura": "op_008.png",
+      "comando": "bypass incision"
+    },
+    "esternon": {
+      "cuadro_inicial": 13580,
+      "captura": "op_009.png",
+      "comando": "bypass esternon"
+    },
+    "separador": {
+      "cuadro_inicial": 14468,
+      "captura": "op_010.png",
+      "comando": "bypass separador"
+    },
+    "mamaria": {
+      "cuadro_inicial": 15380,
+      "captura": "op_011.png",
+      "comando": "bypass mamaria"
+    },
+    "pericardio": {
+      "cuadro_inicial": 16615,
+      "captura": "op_012.png",
+      "comando": "bypass pericardio"
+    },
+    "conducto": {
+      "cuadro_inicial": 17611,
+      "captura": "op_013.png",
+      "comando": "bypass conducto"
+    },
+    "heparina": {
+      "cuadro_inicial": 18614,
+      "captura": "op_014.png",
+      "comando": "bypass heparina"
+    },
+    "estabilizador": {
+      "cuadro_inicial": 20142,
+      "captura": "op_015.png",
+      "comando": "bypass estabilizador"
+    },
+    "encuentro": {
+      "cuadro_inicial": 21007,
+      "captura": "op_016.png",
+      "comando": "bypass encuentro"
+    },
+    "union": {
+      "cuadro_inicial": 22048,
+      "captura": "op_017.png",
+      "comando": "bypass union"
+    },
+    "dos_vias": {
+      "cuadro_inicial": 23098,
+      "captura": "op_018.png",
+      "comando": "bypass dos_vias"
+    },
+    "sensor": {
+      "cuadro_inicial": 24156,
+      "captura": "op_019.png",
+      "comando": "bypass sensor"
+    },
+    "registro": {
+      "cuadro_inicial": 25465,
+      "captura": "op_028.png",
+      "comando": "bypass registro"
+    },
+    "lectura": {
+      "cuadro_inicial": 26698,
+      "captura": "op_020.png",
+      "comando": "bypass lectura"
+    },
+    "origen": {
+      "cuadro_inicial": 28549,
+      "captura": "op_029.png",
+      "comando": "bypass origen"
+    },
+    "competencia": {
+      "cuadro_inicial": 30247,
+      "captura": "op_030.png",
+      "comando": "bypass competencia"
+    },
+    "resistencia": {
+      "cuadro_inicial": 31666,
+      "captura": "op_031.png",
+      "comando": "bypass resistencia"
+    },
+    "mediciones": {
+      "cuadro_inicial": 33034,
+      "captura": "op_032.png",
+      "comando": "bypass mediciones"
+    },
+    "externa": {
+      "cuadro_inicial": 34734,
+      "captura": "op_033.png",
+      "comando": "bypass externa"
+    },
+    "inversion": {
+      "cuadro_inicial": 36139,
+      "captura": "op_034.png",
+      "comando": "bypass inversion"
+    },
+    "relectura": {
+      "cuadro_inicial": 37941,
+      "captura": "op_035.png",
+      "comando": "bypass relectura"
+    },
+    "control": {
+      "cuadro_inicial": 39416,
+      "captura": "op_021.png",
+      "comando": "bypass control"
+    },
+    "balance": {
+      "cuadro_inicial": 40701,
+      "captura": "op_022.png",
+      "comando": "bypass balance"
+    },
+    "cierre": {
+      "cuadro_inicial": 41751,
+      "captura": "op_023.png",
+      "comando": "bypass cierre"
+    },
+    "vigilancia": {
+      "cuadro_inicial": 42887,
+      "captura": "op_024.png",
+      "comando": "bypass vigilancia"
+    },
+    "espasmo": {
+      "cuadro_inicial": 44041,
+      "captura": "op_036.png",
+      "comando": "bypass espasmo"
+    },
+    "capa_media": {
+      "cuadro_inicial": 45387,
+      "captura": "op_037.png",
+      "comando": "bypass capa_media"
+    },
+    "moleculas": {
+      "cuadro_inicial": 46425,
+      "captura": "op_038.png",
+      "comando": "bypass moleculas"
+    },
+    "distension": {
+      "cuadro_inicial": 48170,
+      "captura": "op_039.png",
+      "comando": "bypass distension"
+    },
+    "nitrato": {
+      "cuadro_inicial": 49048,
+      "captura": "op_040.png",
+      "comando": "bypass nitrato"
+    },
+    "reevaluacion": {
+      "cuadro_inicial": 50189,
+      "captura": "op_041.png",
+      "comando": "bypass reevaluacion"
+    },
+    "aporte": {
+      "cuadro_inicial": 51651,
+      "captura": "op_042.png",
+      "comando": "bypass aporte"
+    },
+    "pulmon": {
+      "cuadro_inicial": 52980,
+      "captura": "op_043.png",
+      "comando": "bypass pulmon"
+    },
+    "rinon": {
+      "cuadro_inicial": 54397,
+      "captura": "op_044.png",
+      "comando": "bypass rinon"
+    },
+    "recuperacion": {
+      "cuadro_inicial": 55914,
+      "captura": "op_025.png",
+      "comando": "bypass recuperacion"
+    }
+  },
+  "sha256_pdf": "fe653883a076094f5ca7a7752c95e4e616a2b33e80819ef7372ba3c0423ca9df",
+  "sha256_recorrido": "066524ceec2a4f89b55691dc4f2a070272a7b37a484273d2a45c5e6c04d6c3b2",
+  "sha256_capturas": {
+    "cuerpo": "e0e372f0fabbc9757308f2576973d7fe40cd2ea0b1a6193aac396e579def1058",
+    "territorio": "8232f8a92416ec403cb6ef562a22c48c7e4a2ed93670c6a0ef1311969c224d5f",
+    "preparacion": "a1f71583f71e3e8f89191784d7bda33b01299850f9621298190f24c2dca722e5",
+    "via": "d4a3d18eda0cc62b0c7bedc83056b19cac9016a6f805979553c621c5eca93640",
+    "sonda": "261d61ae1d3b5505bb33b86a3283d9bd77bb9387bb8e3467e6b54077564aa73e",
+    "plano": "df98aa6603413814816245a13804a4bd9d28ce55731517d771eae25f820ff778",
+    "latido": "7f6dd444659335adeee70a226229cbbf88d9081d7f81f5d374f98c2210700f75",
+    "linea": "670b42e1e6f3527c6253029e746cf7f7ea7f131f397a3ba366d511b0ad8d4e97",
+    "incision": "7e1ea6ed1d26a9a2d70889a9941b66fa83bb35fbe7a05fafec0cef8eab04a0b7",
+    "esternon": "e93fa513cbac7072e06f446be26ff4f7af1378b1cb8319c0bff1df5a1e908fbd",
+    "separador": "8fa117af4d3eb6bd72d70d72c89e97a9f55c8b7d70e292b7d6845ca41dedb310",
+    "mamaria": "243caf234a5fd46bcebb95bedefce3f54a622767445b1d700d18f1dac84d091b",
+    "pericardio": "e4a631d23a21a480e6e90940c519228bf64f4823289db470e67a56cb78ddf21e",
+    "conducto": "abc579702b2140bcbfc9cbc5947374eaa19316981235559ef63a01136a182e1f",
+    "heparina": "cf68ea3b4007f982f031f3d73542a2df85421e964073e869f2d67ced962b0b01",
+    "estabilizador": "74f380f9f956df0855e832218d5fe3e7c615ab601b9a7b091847959912ecd1ac",
+    "encuentro": "6619abdf3beb45216e12c7c938178ae43e6efde6986dec2102ad3400f9bdf040",
+    "union": "e4e6d1be5ec37502fc1866958a06f4b29b5a92a451c1925c4100cfb83163b9cb",
+    "dos_vias": "0ff55197b73f25a649216147f383cc300f4db9b0830052de8a6f38160c990062",
+    "sensor": "087488607dba4e6a646332a142f337a5c454451a03ff6b258cc91105887048be",
+    "lectura": "808f3b1de5a3a32e810702af916dbb46e2d4268bac119b5e62c97116399a6064",
+    "control": "1d77608a18310bbab18d50c0e2529d1f3a771da2b6227d0da97cb92cf7293a31",
+    "balance": "6ab23a066e874b68c3d8222d581e108ed25fa93b813d15cf1cd67872e21cefbc",
+    "cierre": "4ecb72604424396792c05f04cdb9a267e3f43d741f5e7667eb374d5c366eddbc",
+    "vigilancia": "ff561ec0f5413255ea0422deabcaef210e1ac2291910f785b3e4f20d95a77e80",
+    "recuperacion": "71393770d7c26a24f7fa9b33c52438a26f52b8556b7ee14dd5711a4794089775",
+    "ventana": "92409178b19b62b8c8c4ffd0eb1fd910e727277e339090eaea3851096787db55",
+    "segmento": "35c3ea0e766f90cd9262e67b2571af4625833ce0724d7e462caf1c3492e57a4a",
+    "registro": "493738c4ca374a0661dd4da3e0e7b23fc39426dd7bfdc882f2b7a9d9547bd740",
+    "origen": "675006c541c0ca2a07c1d5e7923f1cb4871c55261e0d94fff0e0fb7842c34520",
+    "competencia": "a180eeea353b12bb659261665ec68fd46fb6ef92638e33afb5aafe1f7aeb520c",
+    "resistencia": "4e75054d42b07a223bc0aee6e36c34fdf5fd270faeef19a6d36a1a9893dbe702",
+    "mediciones": "86ee7b80fec040d04d120bf69949b83fa19401c7b2b219c63b00fd5cf100e01b",
+    "externa": "66c3e0448604dc9a77017180c89e8a64a758bf2611d81d4ddfb9f352608ad702",
+    "inversion": "eec075ba85b3f92441baaeffd224fea4abd16a491121c808a1151c22db793faf",
+    "relectura": "b541734275134b47ccda39d85596e730bdab71e2ec19f25e38a6973e6da1c7e5",
+    "espasmo": "22da728be3c74643e1b75d05c90c0d73e05dcd45e239c553ea3326510daf183f",
+    "capa_media": "e15835eb7eb006b733071ae7d450c2b1aa5a3fec94df7bc0a9929af8e6a85fe4",
+    "moleculas": "f6fef29ebe656a5770966544926c650b2715f890ff508a4e1cb8735353d32c42",
+    "distension": "54fa23e04dbffb4eebb84f214ace79c2494ce7f10d130badf5498f7898bea8fa",
+    "nitrato": "cb14efab92a2a9903f6c0c306ba8d404c640e91b4ec1672680c4a78fdb54bc5d",
+    "reevaluacion": "eb865c06e866ab04a0e60f16e75fca5d5ee25cde74378440096aa3d947bf6d51",
+    "aporte": "a273df3640045085fcca0323f6e7b17283ede540de2cd50d59a63f0454dd27b2",
+    "pulmon": "0204c9ad825c997e8f70f7dafd7cbb1f561b9c0ffb4ccc02afca9fe6533de562",
+    "rinon": "5314f92e6d7140896295ef94629c82b28889bc3e5a3d0849f9bcd2e33fdb7ec5"
+  }
+}

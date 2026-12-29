@@ -1,0 +1,796 @@
+{
+  "archivo": "canal_enac.bin",
+  "bytes": 1835610,
+  "sha256": "3c6775079ccf873628bf4ea5b18ea8a61ba626b66bd9c1ae716fb1fd396560d4",
+  "procedencia": {
+    "6BQN.cif": {
+      "url": "https://files.rcsb.org/download/6BQN.cif",
+      "sha256": "22403cabc1083b19f888a077191760c32219f169e274119c2dc2bfdd238769de"
+    },
+    "6WTH.cif": {
+      "url": "https://files.rcsb.org/download/6WTH.cif",
+      "sha256": "229fd049307f0654864e65f3c5aa5fa23d2982f5e3e860861a61635ebb1726a9"
+    },
+    "EMD-7130.json": {
+      "url": "https://www.ebi.ac.uk/emdb/api/entry/EMD-7130",
+      "sha256": "06dd2d2a54150fed5186481326fd2a6a4656d68a510aed3de2c9cd37feb077b3"
+    },
+    "emd_7130.map.gz": {
+      "url": "https://files.wwpdb.org/pub/emdb/structures/EMD-7130/map/emd_7130.map.gz",
+      "sha256": "70ae00bf1979c74e5ea30edac61614c313246a4c1b871b9721de8e5ce671022b"
+    }
+  },
+  "dependencias": {
+    "numpy": "2.2.3",
+    "scipy": "1.18.1",
+    "scikit-image": "0.26.0",
+    "gemmi": "0.7.5",
+    "pyfqmr": "0.5.0"
+  },
+  "modelo": {
+    "PDB": "6BQN",
+    "especie": "Homo sapiens, constructo experimental",
+    "cadenas": {
+      "A": "α",
+      "B": "β",
+      "C": "γ"
+    },
+    "resolucion_nominal_A": 3.9,
+    "omitido": "Fragmentos de anticuerpos D–G, heteroátomos ajenos a las trazas y regiones ausentes. En UNK sólo se usan N, Cα, C y O.",
+    "marco": "xyz_local = (xyz_PDB − origen) @ rotacion_fila. Eje +Z hacia el exterior. Centro aproximado de TM2. Unidades en Å.",
+    "unreal": "El lector invierte X, las componentes X de las normales, el orden de las caras y el orden de cada fila del mapa para el marco zurdo del motor.",
+    "origen": [
+      217.491074074074,
+      304.66749382716,
+      270.274172839506
+    ],
+    "rotacion_fila": [
+      [
+        0.843274819407,
+        0.00517100919,
+        0.537457756124
+      ],
+      [
+        0.515273214612,
+        -0.292255202017,
+        -0.805655268211
+      ],
+      [
+        0.152908774296,
+        0.956326386522,
+        -0.24911593523
+      ]
+    ],
+    "determinante": 1.0,
+    "envolvente": "Campo gaussiano ilustrativo. Parámetros en orden de paso en Å, sigma en Å y nivel del campo.",
+    "parametros_asignada": [
+      2.5,
+      1.85,
+      0.02
+    ],
+    "parametros_UNK": [
+      2.0,
+      1.5,
+      0.022
+    ]
+  },
+  "comparacion_6WTH_exterior": {
+    "pares": 1168,
+    "por_cadena": {
+      "A": 375,
+      "B": 411,
+      "C": 382
+    },
+    "rmsd_A": 1.037631,
+    "mediana_A": 0.701728,
+    "p95_A": 1.815461,
+    "maximo_A": 6.330938,
+    "transformacion_6WTH_a_6BQN": {
+      "rotacion_fila": [
+        [
+          -0.759016357333,
+          -0.608263548301,
+          -0.232184463542
+        ],
+        [
+          -0.604996294968,
+          0.790698240646,
+          -0.093679108208
+        ],
+        [
+          0.240569433589,
+          0.069366764721,
+          -0.96815009145
+        ]
+      ],
+      "traslacion_A": [
+        430.853237880876,
+        221.739721936921,
+        463.458603316149
+      ]
+    }
+  },
+  "medicion": {
+    "entrada": "EMD-7130",
+    "archivo": "https://files.wwpdb.org/pub/emdb/structures/EMD-7130/map/emd_7130.map.gz",
+    "sha256": "70ae00bf1979c74e5ea30edac61614c313246a4c1b871b9721de8e5ce671022b",
+    "datos": "Mapa sin realce. Intensidades arbitrarias con signo. Interpolación trilineal.",
+    "nivel_recomendado": 2.8,
+    "espaciado_original_A": [
+      1.33,
+      1.33,
+      1.33
+    ],
+    "control": "Por cada Cα, se agrupan las seis muestras desplazadas ±12 Å en cada eje original. Es una comparación descriptiva. Ciertos desplazamientos aún caen en proteína.",
+    "Cα_exterior": {
+      "cantidad": 1197,
+      "p10": 6.473,
+      "mediana": 9.221,
+      "p90": 11.542,
+      "en_umbral_o_mas": 1196,
+      "mediana_desplazada_12_A": 2.679
+    },
+    "Cα_sin_identidad": {
+      "cantidad": 164,
+      "p10": 3.412,
+      "mediana": 6.165,
+      "p90": 9.234,
+      "en_umbral_o_mas": 153,
+      "mediana_desplazada_12_A": 2.653
+    },
+    "por_tramo": {
+      "A78–106": {
+        "cantidad": 29,
+        "p10": 1.532,
+        "mediana": 4.714,
+        "p90": 7.502,
+        "en_umbral_o_mas": 24,
+        "mediana_desplazada_12_A": 2.65
+      },
+      "A111–164": {
+        "cantidad": 54,
+        "p10": 7.204,
+        "mediana": 9.743,
+        "p90": 11.678,
+        "en_umbral_o_mas": 54,
+        "mediana_desplazada_12_A": 2.738
+      },
+      "A183–190": {
+        "cantidad": 8,
+        "p10": 7.926,
+        "mediana": 9.007,
+        "p90": 10.368,
+        "en_umbral_o_mas": 8,
+        "mediana_desplazada_12_A": 2.817
+      },
+      "A223–543": {
+        "cantidad": 321,
+        "p10": 6.379,
+        "mediana": 9.047,
+        "p90": 11.432,
+        "en_umbral_o_mas": 321,
+        "mediana_desplazada_12_A": 2.436
+      },
+      "A546–572": {
+        "cantidad": 27,
+        "p10": 5.758,
+        "mediana": 8.071,
+        "p90": 10.035,
+        "en_umbral_o_mas": 27,
+        "mediana_desplazada_12_A": 2.687
+      },
+      "B48–72": {
+        "cantidad": 25,
+        "p10": 3.861,
+        "mediana": 6.264,
+        "p90": 8.028,
+        "en_umbral_o_mas": 25,
+        "mediana_desplazada_12_A": 2.746
+      },
+      "B73–129": {
+        "cantidad": 57,
+        "p10": 6.178,
+        "mediana": 9.365,
+        "p90": 11.897,
+        "en_umbral_o_mas": 57,
+        "mediana_desplazada_12_A": 2.707
+      },
+      "B136–168": {
+        "cantidad": 33,
+        "p10": 6.8,
+        "mediana": 8.756,
+        "p90": 11.329,
+        "en_umbral_o_mas": 33,
+        "mediana_desplazada_12_A": 3.523
+      },
+      "B179–515": {
+        "cantidad": 337,
+        "p10": 6.496,
+        "mediana": 9.477,
+        "p90": 11.752,
+        "en_umbral_o_mas": 336,
+        "mediana_desplazada_12_A": 2.598
+      },
+      "B516–542": {
+        "cantidad": 27,
+        "p10": 5.447,
+        "mediana": 8.726,
+        "p90": 11.228,
+        "en_umbral_o_mas": 27,
+        "mediana_desplazada_12_A": 2.863
+      },
+      "C49–77": {
+        "cantidad": 29,
+        "p10": 4.7,
+        "mediana": 6.753,
+        "p90": 9.181,
+        "en_umbral_o_mas": 28,
+        "mediana_desplazada_12_A": 2.485
+      },
+      "C78–129": {
+        "cantidad": 52,
+        "p10": 7.549,
+        "mediana": 10.106,
+        "p90": 11.992,
+        "en_umbral_o_mas": 52,
+        "mediana_desplazada_12_A": 2.881
+      },
+      "C154–163": {
+        "cantidad": 10,
+        "p10": 7.752,
+        "mediana": 10.078,
+        "p90": 10.652,
+        "en_umbral_o_mas": 10,
+        "mediana_desplazada_12_A": 3.814
+      },
+      "C200–524": {
+        "cantidad": 325,
+        "p10": 6.488,
+        "mediana": 8.92,
+        "p90": 11.328,
+        "en_umbral_o_mas": 325,
+        "mediana_desplazada_12_A": 2.728
+      },
+      "C525–551": {
+        "cantidad": 27,
+        "p10": 2.355,
+        "mediana": 4.245,
+        "p90": 5.948,
+        "en_umbral_o_mas": 22,
+        "mediana_desplazada_12_A": 2.607
+      }
+    },
+    "cortes": {
+      "origen_xyz_A": [
+        -50,
+        -16,
+        -32
+      ],
+      "final_xyz_A": [
+        58,
+        16,
+        112
+      ],
+      "dimensiones_xyz": [
+        109,
+        33,
+        145
+      ],
+      "orden_memoria": "Y,Z,X",
+      "paso_visual_A": 1,
+      "divisor_int16": 1024,
+      "error_max": 0.000488281,
+      "minimo": -6.407227,
+      "maximo": 18.072266
+    }
+  },
+  "pruebas": {
+    "distancias": {
+      "pares_sin_repetir": 925480,
+      "maximo_error_A": 7.2866e-06
+    },
+    "totales": {
+      "detalle": {
+        "vertices": 15513,
+        "caras": 30998,
+        "min_xyz_A": [
+          -38.003674,
+          -50.068272,
+          -23.694754
+        ],
+        "max_xyz_A": [
+          52.7943,
+          48.178474,
+          103.081833
+        ]
+      },
+      "compacta": {
+        "vertices": 3885,
+        "caras": 7742,
+        "min_xyz_A": [
+          -37.562229,
+          -50.048943,
+          -23.492695
+        ],
+        "max_xyz_A": [
+          52.957706,
+          48.214493,
+          103.28653
+        ]
+      }
+    },
+    "anclas_de_rotulos_A": [
+      [
+        0.618495,
+        44.63887,
+        71.704994
+      ],
+      [
+        -31.822575,
+        10.164439,
+        56.356552
+      ],
+      [
+        46.071758,
+        15.956434,
+        59.698616
+      ]
+    ],
+    "coordenadas_unreal": {
+      "anclas_A": [
+        [
+          -0.618495,
+          44.63887,
+          71.704994
+        ],
+        [
+          31.822575,
+          10.164439,
+          56.356552
+        ],
+        [
+          -46.071758,
+          15.956434,
+          59.698616
+        ]
+      ],
+      "corte_x_min_max_A": [
+        -58,
+        50
+      ],
+      "desde_mas_z": "α → β → γ antihorario",
+      "area_firmada_pantalla_A2": 501.509787
+    },
+    "pruebas": "Cα dentro de cada envolvente. Tramos conexos y cerrados. Normales exteriores. Un anillo por vértice. Sin cruces transversales detectados dentro del mismo tramo entre caras sin vértices compartidos. No se exige separación entre tramos.",
+    "tramos": [
+      {
+        "cadena": "A",
+        "identidad": "UNK",
+        "inicio": 78,
+        "final": 106,
+        "cantidad_CA": 29,
+        "atomos_usados": 116,
+        "salto_CA_min_y_max_A": [
+          3.798664,
+          3.80854
+        ],
+        "detalle": {
+          "vertices": 422,
+          "caras": 840,
+          "area_minima_A2": 0.10338,
+          "coseno_normal_minimo": 0.79922,
+          "genero": 0,
+          "maximo_vertice_al_atomo_mas_cercano_A": 3.1641
+        },
+        "compacta": {
+          "vertices": 107,
+          "caras": 210,
+          "area_minima_A2": 1.06617,
+          "coseno_normal_minimo": 0.2365,
+          "genero": 0,
+          "maximo_vertice_al_atomo_mas_cercano_A": 2.9751
+        }
+      },
+      {
+        "cadena": "A",
+        "identidad": "asignada",
+        "inicio": 111,
+        "final": 164,
+        "cantidad_CA": 54,
+        "atomos_usados": 452,
+        "salto_CA_min_y_max_A": [
+          3.740364,
+          3.86421
+        ],
+        "detalle": {
+          "vertices": 948,
+          "caras": 1892,
+          "area_minima_A2": 0.23835,
+          "coseno_normal_minimo": 0.62562,
+          "genero": 0,
+          "maximo_vertice_al_atomo_mas_cercano_A": 3.6471
+        },
+        "compacta": {
+          "vertices": 238,
+          "caras": 472,
+          "area_minima_A2": 1.03377,
+          "coseno_normal_minimo": 0.56123,
+          "genero": 0,
+          "maximo_vertice_al_atomo_mas_cercano_A": 3.5805
+        }
+      },
+      {
+        "cadena": "A",
+        "identidad": "asignada",
+        "inicio": 183,
+        "final": 190,
+        "cantidad_CA": 8,
+        "atomos_usados": 61,
+        "salto_CA_min_y_max_A": [
+          3.790707,
+          3.821277
+        ],
+        "detalle": {
+          "vertices": 150,
+          "caras": 296,
+          "area_minima_A2": 0.22654,
+          "coseno_normal_minimo": 0.50485,
+          "genero": 0,
+          "maximo_vertice_al_atomo_mas_cercano_A": 3.3887
+        },
+        "compacta": {
+          "vertices": 39,
+          "caras": 74,
+          "area_minima_A2": 2.73822,
+          "coseno_normal_minimo": 0.4358,
+          "genero": 0,
+          "maximo_vertice_al_atomo_mas_cercano_A": 3.1037
+        }
+      },
+      {
+        "cadena": "A",
+        "identidad": "asignada",
+        "inicio": 223,
+        "final": 543,
+        "cantidad_CA": 321,
+        "atomos_usados": 2581,
+        "salto_CA_min_y_max_A": [
+          3.769653,
+          3.856925
+        ],
+        "detalle": {
+          "vertices": 3132,
+          "caras": 6272,
+          "area_minima_A2": 0.14323,
+          "coseno_normal_minimo": 0.1913,
+          "genero": 3,
+          "maximo_vertice_al_atomo_mas_cercano_A": 3.8325
+        },
+        "compacta": {
+          "vertices": 780,
+          "caras": 1568,
+          "area_minima_A2": 0.97467,
+          "coseno_normal_minimo": 0.02966,
+          "genero": 3,
+          "maximo_vertice_al_atomo_mas_cercano_A": 3.8521
+        }
+      },
+      {
+        "cadena": "A",
+        "identidad": "UNK",
+        "inicio": 546,
+        "final": 572,
+        "cantidad_CA": 27,
+        "atomos_usados": 108,
+        "salto_CA_min_y_max_A": [
+          3.79403,
+          3.836087
+        ],
+        "detalle": {
+          "vertices": 386,
+          "caras": 768,
+          "area_minima_A2": 0.12184,
+          "coseno_normal_minimo": 0.86609,
+          "genero": 0,
+          "maximo_vertice_al_atomo_mas_cercano_A": 2.9872
+        },
+        "compacta": {
+          "vertices": 98,
+          "caras": 192,
+          "area_minima_A2": 1.17017,
+          "coseno_normal_minimo": 0.53626,
+          "genero": 0,
+          "maximo_vertice_al_atomo_mas_cercano_A": 2.9961
+        }
+      },
+      {
+        "cadena": "B",
+        "identidad": "UNK",
+        "inicio": 48,
+        "final": 72,
+        "cantidad_CA": 25,
+        "atomos_usados": 100,
+        "salto_CA_min_y_max_A": [
+          3.797907,
+          3.806914
+        ],
+        "detalle": {
+          "vertices": 340,
+          "caras": 676,
+          "area_minima_A2": 0.07499,
+          "coseno_normal_minimo": 0.83198,
+          "genero": 0,
+          "maximo_vertice_al_atomo_mas_cercano_A": 2.8448
+        },
+        "compacta": {
+          "vertices": 86,
+          "caras": 168,
+          "area_minima_A2": 1.29688,
+          "coseno_normal_minimo": 0.75039,
+          "genero": 0,
+          "maximo_vertice_al_atomo_mas_cercano_A": 2.9522
+        }
+      },
+      {
+        "cadena": "B",
+        "identidad": "asignada",
+        "inicio": 73,
+        "final": 129,
+        "cantidad_CA": 57,
+        "atomos_usados": 452,
+        "salto_CA_min_y_max_A": [
+          3.780797,
+          3.851131
+        ],
+        "detalle": {
+          "vertices": 978,
+          "caras": 1952,
+          "area_minima_A2": 0.25739,
+          "coseno_normal_minimo": 0.41436,
+          "genero": 0,
+          "maximo_vertice_al_atomo_mas_cercano_A": 3.9047
+        },
+        "compacta": {
+          "vertices": 246,
+          "caras": 488,
+          "area_minima_A2": 2.40266,
+          "coseno_normal_minimo": 0.00057,
+          "genero": 0,
+          "maximo_vertice_al_atomo_mas_cercano_A": 3.4848
+        }
+      },
+      {
+        "cadena": "B",
+        "identidad": "asignada",
+        "inicio": 136,
+        "final": 168,
+        "cantidad_CA": 33,
+        "atomos_usados": 273,
+        "salto_CA_min_y_max_A": [
+          3.784464,
+          3.85894
+        ],
+        "detalle": {
+          "vertices": 484,
+          "caras": 964,
+          "area_minima_A2": 0.11073,
+          "coseno_normal_minimo": 0.76151,
+          "genero": 0,
+          "maximo_vertice_al_atomo_mas_cercano_A": 3.7729
+        },
+        "compacta": {
+          "vertices": 122,
+          "caras": 240,
+          "area_minima_A2": 1.15382,
+          "coseno_normal_minimo": 0.44842,
+          "genero": 0,
+          "maximo_vertice_al_atomo_mas_cercano_A": 3.6155
+        }
+      },
+      {
+        "cadena": "B",
+        "identidad": "asignada",
+        "inicio": 179,
+        "final": 515,
+        "cantidad_CA": 337,
+        "atomos_usados": 2701,
+        "salto_CA_min_y_max_A": [
+          3.757971,
+          3.879084
+        ],
+        "detalle": {
+          "vertices": 3321,
+          "caras": 6646,
+          "area_minima_A2": 0.07166,
+          "coseno_normal_minimo": 0.51382,
+          "genero": 2,
+          "maximo_vertice_al_atomo_mas_cercano_A": 3.8757
+        },
+        "compacta": {
+          "vertices": 828,
+          "caras": 1660,
+          "area_minima_A2": 1.11539,
+          "coseno_normal_minimo": 0.28271,
+          "genero": 2,
+          "maximo_vertice_al_atomo_mas_cercano_A": 3.8545
+        }
+      },
+      {
+        "cadena": "B",
+        "identidad": "UNK",
+        "inicio": 516,
+        "final": 542,
+        "cantidad_CA": 27,
+        "atomos_usados": 108,
+        "salto_CA_min_y_max_A": [
+          3.790586,
+          3.80771
+        ],
+        "detalle": {
+          "vertices": 358,
+          "caras": 712,
+          "area_minima_A2": 0.16646,
+          "coseno_normal_minimo": 0.58198,
+          "genero": 0,
+          "maximo_vertice_al_atomo_mas_cercano_A": 3.0397
+        },
+        "compacta": {
+          "vertices": 91,
+          "caras": 178,
+          "area_minima_A2": 1.53303,
+          "coseno_normal_minimo": 0.7803,
+          "genero": 0,
+          "maximo_vertice_al_atomo_mas_cercano_A": 2.9099
+        }
+      },
+      {
+        "cadena": "C",
+        "identidad": "UNK",
+        "inicio": 49,
+        "final": 77,
+        "cantidad_CA": 29,
+        "atomos_usados": 116,
+        "salto_CA_min_y_max_A": [
+          3.794329,
+          3.808561
+        ],
+        "detalle": {
+          "vertices": 400,
+          "caras": 796,
+          "area_minima_A2": 0.13695,
+          "coseno_normal_minimo": 0.90557,
+          "genero": 0,
+          "maximo_vertice_al_atomo_mas_cercano_A": 3.0781
+        },
+        "compacta": {
+          "vertices": 101,
+          "caras": 198,
+          "area_minima_A2": 1.20852,
+          "coseno_normal_minimo": 0.86465,
+          "genero": 0,
+          "maximo_vertice_al_atomo_mas_cercano_A": 3.0439
+        }
+      },
+      {
+        "cadena": "C",
+        "identidad": "asignada",
+        "inicio": 78,
+        "final": 129,
+        "cantidad_CA": 52,
+        "atomos_usados": 432,
+        "salto_CA_min_y_max_A": [
+          3.790112,
+          3.841873
+        ],
+        "detalle": {
+          "vertices": 906,
+          "caras": 1808,
+          "area_minima_A2": 0.24214,
+          "coseno_normal_minimo": 0.535,
+          "genero": 0,
+          "maximo_vertice_al_atomo_mas_cercano_A": 3.7122
+        },
+        "compacta": {
+          "vertices": 228,
+          "caras": 452,
+          "area_minima_A2": 2.36989,
+          "coseno_normal_minimo": 0.50345,
+          "genero": 0,
+          "maximo_vertice_al_atomo_mas_cercano_A": 3.7458
+        }
+      },
+      {
+        "cadena": "C",
+        "identidad": "asignada",
+        "inicio": 154,
+        "final": 163,
+        "cantidad_CA": 10,
+        "atomos_usados": 88,
+        "salto_CA_min_y_max_A": [
+          3.786487,
+          3.824773
+        ],
+        "detalle": {
+          "vertices": 212,
+          "caras": 420,
+          "area_minima_A2": 0.22171,
+          "coseno_normal_minimo": 0.79949,
+          "genero": 0,
+          "maximo_vertice_al_atomo_mas_cercano_A": 3.8826
+        },
+        "compacta": {
+          "vertices": 54,
+          "caras": 104,
+          "area_minima_A2": 2.1925,
+          "coseno_normal_minimo": 0.75364,
+          "genero": 0,
+          "maximo_vertice_al_atomo_mas_cercano_A": 3.2333
+        }
+      },
+      {
+        "cadena": "C",
+        "identidad": "asignada",
+        "inicio": 200,
+        "final": 524,
+        "cantidad_CA": 325,
+        "atomos_usados": 2607,
+        "salto_CA_min_y_max_A": [
+          3.768062,
+          3.870667
+        ],
+        "detalle": {
+          "vertices": 3092,
+          "caras": 6192,
+          "area_minima_A2": 0.12047,
+          "coseno_normal_minimo": 0.10474,
+          "genero": 3,
+          "maximo_vertice_al_atomo_mas_cercano_A": 4.1826
+        },
+        "compacta": {
+          "vertices": 770,
+          "caras": 1548,
+          "area_minima_A2": 0.73832,
+          "coseno_normal_minimo": 0.17844,
+          "genero": 3,
+          "maximo_vertice_al_atomo_mas_cercano_A": 4.0024
+        }
+      },
+      {
+        "cadena": "C",
+        "identidad": "UNK",
+        "inicio": 525,
+        "final": 551,
+        "cantidad_CA": 27,
+        "atomos_usados": 108,
+        "salto_CA_min_y_max_A": [
+          3.794339,
+          3.825743
+        ],
+        "detalle": {
+          "vertices": 384,
+          "caras": 764,
+          "area_minima_A2": 0.16712,
+          "coseno_normal_minimo": 0.86502,
+          "genero": 0,
+          "maximo_vertice_al_atomo_mas_cercano_A": 2.9113
+        },
+        "compacta": {
+          "vertices": 97,
+          "caras": 190,
+          "area_minima_A2": 1.74289,
+          "coseno_normal_minimo": 0.77958,
+          "genero": 0,
+          "maximo_vertice_al_atomo_mas_cercano_A": 2.839
+        }
+      }
+    ],
+    "lecturas_invalidas_rechazadas": [
+      "corto",
+      "cola",
+      "cabecera",
+      "integridad",
+      "coordenada_no_finita",
+      "caras_fuera_de_rango"
+    ]
+  }
+}

@@ -1,0 +1,124 @@
+[
+ {
+  "id": "v_digestivo_mucosa",
+  "titulo": "Medir la absorción",
+  "subtitulo": "De la biopsia duodenal a los isótopos del hierro",
+  "seccion": "analisis",
+  "tipo": "microtomografía",
+  "credito": "Virta y col. · Scientific Reports, 2020, fig. 4 · Frontiers in Immunology, 2022, fig. 1 · CC BY 4.0",
+  "frases": [
+   "¿Cómo podemos saber cuánto espacio tiene el intestino para absorber nutrientes, y cuánto hierro logra pasar a la sangre?",
+   "Durante una endoscopia, el médico puede tomar una pequeña muestra del revestimiento del duodeno.",
+   "En este corte teñido, los círculos de la parte inferior son criptas cortadas de través.",
+   "Al orientar el corte a lo largo de las criptas, se distingue mejor dónde empieza cada vellosidad y cuánto mide.",
+   "En la misma investigación se utilizó microtomografía de rayos equis para reconstruir el volumen de la biopsia.",
+   "En la computadora se puede elegir otro plano de corte sin volver a cortar el tejido.",
+   "Ahora compará estas dos muestras de otro estudio del mismo equipo, una con vellosidades conservadas y otra con lesión celíaca avanzada.",
+   "En las dos, los investigadores delimitaron una base de un milímetro cuadrado y midieron la superficie azul siguiendo todos sus pliegues visibles.",
+   "La primera superficie medía casi seis milímetros cuadrados y la segunda, alrededor de uno y medio.",
+   "En esta recreación ajustamos el relieve para igualar esas dos áreas, sin intentar reproducir la forma exacta de cada vellosidad.",
+   "Esas cifras describen dos muestras y no bastan para saber qué cantidad de hierro absorbe una persona.",
+   "Para medir la absorción, otro equipo siguió dos formas estables del hierro que se distinguen por su masa.",
+   "En ese estudio, cinco mujeres sanas recibieron hierro cincuenta y siete por la boca y hierro cincuenta y ocho por una vena.",
+   "El hierro que entró por la vena sirvió de referencia porque llegó a la sangre sin atravesar el intestino.",
+   "Catorce días después, el equipo midió en los glóbulos rojos cuánto había cambiado la proporción de cada marcador frente al hierro cincuenta y seis.",
+   "El instrumento, un espectrómetro de masas, permite distinguir los iones según la relación entre su masa y su carga.",
+   "El cálculo supone que, una vez en la sangre, los dos marcadores se incorporan de forma parecida a los glóbulos rojos.",
+   "Al comparar la fracción de cada dosis incorporada a los glóbulos rojos, se pudo estimar qué parte del hierro oral había cruzado la mucosa.",
+   "En esas cinco participantes, la absorción calculada de la dosis oral varió entre el diez y el treinta y cuatro por ciento.",
+   "La biopsia nos enseñó la forma de la superficie y el trazador nos permitió seguir al hierro que logró atravesarla."
+  ],
+  "fuentes": [
+   [
+    "Virta y col. · Dos biopsias y su superficie, figura 4 · CC BY 4.0",
+    "https://www.nature.com/articles/s41598-020-69487-w#Fig4"
+   ],
+   [
+    "Virta y col. · Histología y microtomografía, figura 1 · CC BY 4.0",
+    "https://www.frontiersin.org/journals/immunology/articles/10.3389/fimmu.2022.945197/full"
+   ],
+   [
+    "Barrett y col. · Absorción intestinal de hierro con dos isótopos estables",
+    "https://pubmed.ncbi.nlm.nih.gov/1327638/"
+   ],
+   [
+    "Cómo se distingue la absorción del uso del hierro en la sangre",
+    "https://doi.org/10.1007/s40262-024-01421-z"
+   ],
+   [
+    "IUPAC · Relación entre masa y carga en un espectro de masas",
+    "https://goldbook.iupac.org/terms/view/M03749"
+   ],
+   [
+    "NIDDK · Endoscopia y biopsia del intestino delgado",
+    "https://www.niddk.nih.gov/health-information/informacion-de-la-salud/enfermedades-digestivas/enfermedad-celiaca/diagnostico"
+   ],
+   [
+    "Wasserthal y col. · Duodeno y estómago de la TC s0667, CC BY 4.0",
+    "https://zenodo.org/records/10047292"
+   ],
+   [
+    "Licencia de las imágenes de Virta y col. · CC BY 4.0",
+    "https://creativecommons.org/licenses/by/4.0/"
+   ]
+  ]
+ },
+ {
+  "id": "v_linfa_filtrado",
+  "titulo": "Medir el filtro del bazo",
+  "subtitulo": "Del tejido humano a un modelo de microcanales",
+  "seccion": "analisis",
+  "tipo": "microscopía",
+  "credito": "Qiang y col. · PNAS, 2023, figura 2 · CC BY 4.0 · Paneles ampliados con indicaciones en español",
+  "frases": [
+   "¿Cómo distingue el bazo un glóbulo rojo que aún puede circular de otro que ya se deforma con dificultad?",
+   "Parte de la sangre se abre paso por una red de tejido llamada pulpa roja, donde también hay macrófagos capaces de retirar células alteradas.",
+   "En este corte de bazo humano, seguí las flechas blancas desde los cordones de tejido hasta el interior de un conducto venoso llamado sinusoide.",
+   "Para entrar en el sinusoide, el glóbulo rojo tiene que deformarse y pasar por una rendija entre las células que forman la pared.",
+   "Una fotografía muestra dónde se acumulan los glóbulos, pero para ver cuándo dejan de pasar necesitamos seguirlos en movimiento.",
+   "En un experimento de laboratorio, un equipo construyó un canal con treinta y dos ranuras que imitaban esa barrera.",
+   "Cada ranura del dispositivo medía tres micrómetros de ancho, cinco de profundidad y quince de largo.",
+   "La mayoría de los glóbulos rojos de los donantes sanos atravesaba las ranuras alargándose y cambiando de forma.",
+   "Ahora compará estas micrografías con las de glóbulos rojos de personas con anemia falciforme.",
+   "Cuando escasea el oxígeno, la hemoglobina alterada puede formar fibras dentro del glóbulo rojo, que se vuelve más rígido.",
+   "En estas imágenes del experimento se ven células alargadas que logran entrar en una ranura y otras que quedan atrapadas en la entrada.",
+   "Para medir el efecto, los investigadores registraron qué porcentaje de las ranuras seguía abierto a medida que pasaba el tiempo.",
+   "Con poco oxígeno, las muestras de personas con anemia falciforme bloquearon las ranuras mucho más rápido que las muestras de control.",
+   "Después de que se cerraran todas las vías, el equipo volvió a aumentar el oxígeno.",
+   "En unos veinte segundos se abrió de nuevo cerca del cuarenta por ciento de las ranuras, aunque después volvieron a obstruirse algunas.",
+   "¿Se observaba también acumulación en tejido real?",
+   "En el corte de la derecha se ve mayor congestión tras hacer circular por el bazo, fuera del cuerpo, una mezcla que incluía glóbulos falciformes.",
+   "El dispositivo permite aislar el efecto mecánico, mientras que en el órgano también intervienen el tejido, el flujo y las células inmunitarias."
+  ],
+  "fuentes": [
+   [
+    "Qiang y col. · Microcanales y cortes de bazo humano, figura 2 · CC BY 4.0",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC9963977/#fig02"
+   ],
+   [
+    "Deplaine y col. · Microscopía y paso de hematíes entre células endoteliales",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC3062417/"
+   ],
+   [
+    "Filtración de hematíes a través de las rendijas del bazo humano",
+    "https://doi.org/10.1073/pnas.2300095120"
+   ],
+   [
+    "NHLBI · Causa y mecanismo de la enfermedad de células falciformes",
+    "https://www.nhlbi.nih.gov/health/sickle-cell-disease/causes"
+   ],
+   [
+    "Evans y Fung · Geometría de referencia de los glóbulos rojos",
+    "https://pubmed.ncbi.nlm.nih.gov/4635577/"
+   ],
+   [
+    "Wasserthal y col. · Bazo de la TC s0667, CC BY 4.0",
+    "https://zenodo.org/records/10047292"
+   ],
+   [
+    "Licencia de las imágenes de Qiang y col. · CC BY 4.0",
+    "https://creativecommons.org/licenses/by/4.0/"
+   ]
+  ]
+ }
+]

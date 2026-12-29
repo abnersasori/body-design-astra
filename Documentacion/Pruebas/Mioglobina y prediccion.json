@@ -1,0 +1,230 @@
+{
+  "titulo": "Mioglobina de cachalote. Comparación geométrica visual de 1MBO con AlphaFold DB AF-P02185-F1, versión 6",
+  "especie": "Physeter macrocephalus, también Physeter catodon",
+  "taxon": 9755,
+  "uniprot": "P02185",
+  "modelo_experimental": {
+    "identificador": "1MBO, revisión 2.3",
+    "autor": "S. E. V. Phillips",
+    "metodo": "Difracción de rayos X",
+    "resolucion_angstrom": 1.6,
+    "fecha_primera_publicacion_PDB": "1982-02-03",
+    "entrada": "https://www.rcsb.org/structure/1MBO",
+    "licencia": "CC0 1.0 para los datos del archivo wwPDB y el mapa de PDBe",
+    "politica": "https://www.ebi.ac.uk/pdbe/about/public-data-access-statement",
+    "representacion": "Traza de C alfa, hemo, hierro, molécula de oxígeno, dos histidinas y recorte de isodensidad. No se representan el ion sulfato, las moléculas de agua ni todos los átomos de la cadena."
+  },
+  "modelo_computacional": {
+    "titulo": "AlphaFold DB, Myoglobin, AF-P02185-F1-model_v6",
+    "credito": "Google DeepMind y EMBL-EBI. AlphaFold Protein Structure Database.",
+    "ficha": "https://alphafold.ebi.ac.uk/entry/P02185",
+    "modelo": "https://alphafold.ebi.ac.uk/files/AF-P02185-F1-model_v6.cif",
+    "metodo": "AlphaFold Monomer v2.0 pipeline",
+    "version_del_archivo": 6,
+    "fecha_archivo": "2025-08-01T00:00:00Z",
+    "licencia": "Creative Commons Atribución 4.0 Internacional",
+    "url_licencia": "https://creativecommons.org/licenses/by/4.0/",
+    "terminos": "https://alphafold.ebi.ac.uk/download",
+    "adaptacion": "Alineación rígida, conversión de ejes y unidades, recorte de trazas, colores, etiquetas, selección de dos histidinas y comparación gráfica para Anatomy Astra. Se indica la exclusión de la metionina inicial del ajuste.",
+    "advertencia": "Predicción para uso teórico. Sus autores no avalan la adaptación. No es una validación independiente, una observación directa de la proteína en vivo ni una recomendación clínica.",
+    "plddt_medio_154": 97.47727272727273,
+    "plddt_medio_153": 97.55555555555556,
+    "plddt_ultimo_residuo": 70.81,
+    "plddt_escala": "0 a 100. Confianza local comunicada por AlphaFold, no porcentaje de exactitud general."
+  },
+  "comparacion": {
+    "seleccion": "Cadena A. Carbonos alfa de 1MBO 1–153 frente a AF-P02185-F1 2–154, excluida Met1 por la anotación de maduración de UniProt.",
+    "coincidencias_de_identidad": 153,
+    "sustituciones": 0,
+    "huecos_interiores": 0,
+    "metodo": "Kabsch sobre todos los pares con igual peso, rotación propia y traslación. Sin cambio de escala ni eliminación de discrepancias.",
+    "rmsd_angstrom": 0.5000571539480353,
+    "mediana_angstrom": 0.2886449782754165,
+    "maximo_angstrom": 2.3961320952622165,
+    "residuo_de_maximo_PDB": 153,
+    "menores_de_un_angstrom": 147,
+    "Fe_O1_angstrom": 1.8265095127044912,
+    "Fe_N_His93_angstrom": 2.0658661621702405,
+    "rotacion_AF_a_cristal": [
+      [
+        0.4892836843459387,
+        0.8706572601489316,
+        -0.05057085705047588
+      ],
+      [
+        -0.8523421964265647,
+        0.46510026094620105,
+        -0.23915377366563864
+      ],
+      [
+        -0.18470045052355338,
+        0.16011771487793452,
+        0.96966389071609
+      ]
+    ],
+    "traslacion_angstrom": [
+      15.930954726984407,
+      18.621179817163583,
+      9.067378070355279
+    ],
+    "centro_cristal_angstrom": [
+      13.68524836601307,
+      20.657209150326796,
+      8.308477124183005
+    ],
+    "base_Unreal_para_vectores_fila": [
+      [
+        0.41751280360540316,
+        0.8655595353981481,
+        -0.27656780272999665
+      ],
+      [
+        0.9078430061334544,
+        -0.38435100486879065,
+        0.16761676906241738
+      ],
+      [
+        -0.03878317986097684,
+        0.3210622926126536,
+        0.9462636362146535
+      ]
+    ],
+    "convencion": "x AF por R más d. Se resta el centro del cristal y se multiplica por la base de mano izquierda en ambos modelos."
+  },
+  "mapa_2Fo_Fc": {
+    "origen": "Coeficientes FWT y PHWT de validación wwPDB para 1MBO. Las fases dependen del modelo cristalográfico.",
+    "reflexiones_originales": 18494,
+    "reflexiones_en_vista": 1510,
+    "seleccion_de_amplitudes": "Valores F positivos, |h| hasta 23, k cero o uno, l hasta 16. Se centra y magnifica en un sistema recíproco separado de la proteína.",
+    "filas_coeficientes": 17873,
+    "pares_FWT_PHWT_numericos": 17393,
+    "simetria": "P 1 21 1",
+    "grilla_calculada": [
+      180,
+      80,
+      96
+    ],
+    "grilla_contraste_PDBe": [
+      90,
+      40,
+      48
+    ],
+    "puntos_comparados": 172800,
+    "correlacion_Pearson": 0.9999999999999346,
+    "diferencia_maxima_en_valor_de_mapa": 8.109764946251374e-07,
+    "nivel_sigma": 1.5,
+    "paso_entre_cortes_angstrom": 0.6,
+    "radio_de_recorte_angstrom": 5.4,
+    "limite": "Reproducción numérica del mapa de referencia. La correlación no mide la certeza del modelo atómico ni la calidad de AlphaFold."
+  },
+  "fichas_fuente": {
+    "1MBO.cif.gz": {
+      "url": "https://files.rcsb.org/download/1MBO.cif.gz",
+      "sha256": "5826372cc95743747ae6659e8131c8291b9e1868ebd79041103a6bde3b2c6bb2",
+      "bytes": 57082
+    },
+    "1MBO-sf.cif.gz": {
+      "url": "https://files.rcsb.org/download/1mbo-sf.cif.gz",
+      "sha256": "94cc0871cc01c86218ea18bcb4064da276441b77d77416c1273470874ccddde7",
+      "bytes": 207457
+    },
+    "1mbo_validation_2fo-fc_map_coef.cif.gz": {
+      "url": "https://files.rcsb.org/pub/pdb/validation_reports/mb/1mbo/1mbo_validation_2fo-fc_map_coef.cif.gz",
+      "sha256": "986575b16daa42d018b0fa528296a37ac4ad559074643a2e807d42f008f8475b",
+      "bytes": 259245
+    },
+    "1mbo.ccp4": {
+      "url": "https://www.ebi.ac.uk/pdbe/entry-files/download/1mbo.ccp4",
+      "sha256": "731a11d7b44daa8c0cbeac6f6749df8090f62f8e8008a9eb75148f6aa9aa008a",
+      "bytes": 692384
+    },
+    "uniprot.json": {
+      "url": "https://rest.uniprot.org/uniprotkb/P02185.json",
+      "sha256": "ef169a71e0865cf48376a1e2c975b01d9163bda0646473b6f8b916625704ed09",
+      "bytes": 75169
+    },
+    "alpha.json": {
+      "url": "https://alphafold.ebi.ac.uk/api/prediction/P02185",
+      "sha256": "2878ac2e1ce57190bbafb50937c5b5968d424c049e4f157c2bab9e01e1cfccdd",
+      "bytes": 1677
+    },
+    "AF-P02185-F1-model_v6.cif": {
+      "url": "https://alphafold.ebi.ac.uk/files/AF-P02185-F1-model_v6.cif",
+      "sha256": "ffc6eeb706fa39b373a4cb701361b1b16c9a89d7ae5c6d7ca4903b3d9aad6f22",
+      "bytes": 153105
+    },
+    "AF-P02185-F1-confidence_v6.json": {
+      "url": "https://alphafold.ebi.ac.uk/files/AF-P02185-F1-confidence_v6.json",
+      "sha256": "0eee8ac4d97874aed28c679b229ff3265ce75036eb4f42a699885b728c5177ed",
+      "bytes": 2091
+    }
+  },
+  "citas": [
+    [
+      "Phillips · Cristalografía de la oximioglobina a 1,6 Å",
+      "https://pubmed.ncbi.nlm.nih.gov/7463482/"
+    ],
+    [
+      "UniProt P02185 · Cachalote, metionina inicial y cadena madura",
+      "https://www.uniprot.org/uniprotkb/P02185/entry"
+    ],
+    [
+      "RCSB · Mapas de densidad electrónica y coeficientes de validación",
+      "https://www.rcsb.org/docs/general-help/electron-density-maps-and-coefficient-files"
+    ],
+    [
+      "Google DeepMind y EMBL-EBI · AlphaFold DB P02185, vista adaptada",
+      "https://alphafold.ebi.ac.uk/entry/P02185"
+    ],
+    [
+      "Jumper y cols. · AlphaFold 2, datos de entrenamiento y método",
+      "https://doi.org/10.1038/s41586-021-03819-2"
+    ],
+    [
+      "Varadi y cols. · AlphaFold Protein Structure Database",
+      "https://doi.org/10.1093/nar/gkab1061"
+    ],
+    [
+      "Varadi y cols. · Actualización de AlphaFold DB de 2024",
+      "https://doi.org/10.1093/nar/gkad1011"
+    ],
+    [
+      "EMBL-EBI · Alcance y limitaciones de AlphaFold 2",
+      "https://www.ebi.ac.uk/training/online/courses/alphafold/an-introductory-guide-to-its-strengths-and-limitations/strengths-and-limitations-of-alphafold/"
+    ],
+    [
+      "EMBL-EBI · Cómo interpretar la confianza local pLDDT",
+      "https://www.ebi.ac.uk/training/online/courses/alphafold/inputs-and-outputs/evaluating-alphafolds-predicted-structures-using-confidence-scores/plddt-understanding-local-confidence/"
+    ],
+    [
+      "Licencia de la predicción adaptada · CC BY 4.0",
+      "https://creativecommons.org/licenses/by/4.0/"
+    ]
+  ],
+  "programas": {
+    "Python": "3.13.2",
+    "NumPy": "2.2.3",
+    "SciPy": "1.18.1",
+    "scikit_image": "0.26.0"
+  },
+  "archivo": {
+    "nombre": "mioglobina_af.bin",
+    "firma": "ASTAFM01",
+    "bytes": 47756,
+    "sha256": "a0329078e2dae94a6cd1cdf169e284d80a79e456511a4dd5724848deb86c946f",
+    "dimensiones": [
+      153,
+      154,
+      457,
+      45,
+      52,
+      14,
+      14,
+      196,
+      2723,
+      1510,
+      18494,
+      17393
+    ]
+  }
+}

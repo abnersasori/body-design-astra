@@ -1,0 +1,83 @@
+﻿ID atlas,Pieza en Anatomy Astra,Índice TC,Estructura de TC,Atlas X (mm),Atlas Y (mm),Atlas Z (mm),TC X (mm),TC Y (mm),TC Z (mm),Llega al borde,Componentes de malla TC,Mayor dimensión de caja atlas sobre TC,Precaución
+80,Glúteo mayor derecho,47,Glúteo mayor derecho,146.809,97.202,264.811,166.500,91.500,204.000,Sí,1,1.298,La máscara de TC alcanza un borde. No inferir longitud o volumen completos.
+81,Glúteo mayor izquierdo,74,Glúteo mayor izquierdo,146.809,97.202,264.811,156.000,99.000,202.500,Sí,1,1.308,La máscara de TC alcanza un borde. No inferir longitud o volumen completos.
+82,Glúteo medio derecho,48,Glúteo medio derecho,90.040,85.063,161.264,103.500,120.000,156.000,No,1,1.034,"La orientación, la postura y la persona pueden cambiar el tamaño de la caja."
+83,Glúteo medio izquierdo,75,Glúteo medio izquierdo,90.040,85.063,161.264,96.000,129.000,145.500,No,1,1.108,"La orientación, la postura y la persona pueden cambiar el tamaño de la caja."
+84,Glúteo menor derecho,49,Glúteo menor derecho,77.371,55.684,139.921,61.500,81.000,108.000,No,1,1.296,"La orientación, la postura y la persona pueden cambiar el tamaño de la caja."
+85,Glúteo menor izquierdo,76,Glúteo menor izquierdo,77.371,55.684,139.921,55.500,85.500,100.500,No,1,1.392,"La orientación, la postura y la persona pueden cambiar el tamaño de la caja."
+480,Hueso coxal derecho,44,Coxal derecho,142.075,137.848,205.440,156.000,174.000,235.500,No,1,0.872,"La orientación, la postura y la persona pueden cambiar el tamaño de la caja."
+482,Vértebra torácica décima,101,Vértebra T10,65.067,76.235,57.317,67.500,91.500,43.500,No,1,0.833,"La orientación, la postura y la persona pueden cambiar el tamaño de la caja."
+483,Vértebra torácica undécima,102,Vértebra T11,51.899,79.483,53.359,64.500,94.500,46.500,No,1,0.841,"La orientación, la postura y la persona pueden cambiar el tamaño de la caja."
+484,Vértebra torácica duodécima,103,Vértebra T12,43.318,78.607,51.614,61.500,94.500,54.000,No,1,0.832,"La orientación, la postura y la persona pueden cambiar el tamaño de la caja."
+485,Vértebra lumbar primera,104,Vértebra L1,70.118,80.257,56.458,87.000,97.500,55.500,No,1,0.823,"La orientación, la postura y la persona pueden cambiar el tamaño de la caja."
+486,Vértebra torácica primera,92,Vértebra T1,73.173,69.784,29.531,82.500,72.000,55.500,No,1,0.887,"La orientación, la postura y la persona pueden cambiar el tamaño de la caja."
+487,Vértebra lumbar segunda,105,Vértebra L2,79.411,80.370,47.317,90.000,100.500,57.000,No,1,0.800,"La orientación, la postura y la persona pueden cambiar el tamaño de la caja."
+488,Vértebra torácica segunda,93,Vértebra T2,70.494,70.443,33.437,75.000,72.000,58.500,No,1,0.940,"La orientación, la postura y la persona pueden cambiar el tamaño de la caja."
+490,Vértebra lumbar tercera,106,Vértebra L3,78.679,85.721,42.005,100.500,102.000,60.000,No,1,0.840,"La orientación, la postura y la persona pueden cambiar el tamaño de la caja."
+491,Vértebra torácica tercera,94,Vértebra T3,64.800,75.201,39.427,67.500,85.500,69.000,No,2,0.880,La caja incluye componentes desconectados. No es una longitud anatómica.
+493,Vértebra lumbar cuarta,107,Vértebra L4,83.928,84.039,44.739,91.500,105.000,51.000,No,1,0.800,"La orientación, la postura y la persona pueden cambiar el tamaño de la caja."
+494,Vértebra torácica cuarta,95,Vértebra T4,69.367,68.780,43.385,67.500,90.000,55.500,No,1,0.771,"La orientación, la postura y la persona pueden cambiar el tamaño de la caja."
+495,Vértebra cervical quinta,89,Vértebra C5,58.028,54.688,24.192,60.000,24.000,15.000,Sí,1,0.967,La máscara de TC alcanza un borde. No inferir longitud o volumen completos.
+496,Vértebra lumbar quinta,108,Vértebra L5,100.576,80.835,50.234,106.500,99.000,46.500,No,1,0.944,"La orientación, la postura y la persona pueden cambiar el tamaño de la caja."
+497,Vértebra torácica quinta,96,Vértebra T5,71.047,65.987,57.291,70.500,93.000,51.000,No,1,0.764,"La orientación, la postura y la persona pueden cambiar el tamaño de la caja."
+498,Vértebra cervical sexta,90,Vértebra C6,61.112,62.403,23.099,64.500,36.000,33.000,Sí,1,0.967,La máscara de TC alcanza un borde. No inferir longitud o volumen completos.
+499,Vértebra torácica sexta,97,Vértebra T6,71.067,64.018,59.322,70.500,93.000,60.000,No,6,0.764,La caja incluye componentes desconectados. No es una longitud anatómica.
+500,Vértebra cervical séptima,91,Vértebra C7,65.165,68.765,27.135,78.000,55.500,46.500,Sí,1,0.882,La máscara de TC alcanza un borde. No inferir longitud o volumen completos.
+501,Vértebra torácica séptima,98,Vértebra T7,73.430,66.119,62.369,73.500,91.500,75.000,No,1,0.803,"La orientación, la postura y la persona pueden cambiar el tamaño de la caja."
+502,Vértebra torácica octava,99,Vértebra T8,65.808,71.016,59.218,69.000,90.000,54.000,No,1,0.789,"La orientación, la postura y la persona pueden cambiar el tamaño de la caja."
+503,Vértebra torácica novena,100,Vértebra T9,67.251,71.431,58.098,67.500,90.000,48.000,No,1,0.794,"La orientación, la postura y la persona pueden cambiar el tamaño de la caja."
+553,Costilla décima izquierda,86,Costilla izquierda 10,106.784,106.276,135.988,97.500,105.000,153.000,No,1,0.889,"La orientación, la postura y la persona pueden cambiar el tamaño de la caja."
+554,Costilla undécima izquierda,87,Costilla izquierda 11,93.656,77.975,113.592,91.500,73.500,114.000,No,1,0.996,"La orientación, la postura y la persona pueden cambiar el tamaño de la caja."
+555,Costilla duodécima izquierda,88,Costilla izquierda 12,68.250,37.969,77.785,70.500,21.000,46.500,No,1,1.103,"La orientación, la postura y la persona pueden cambiar el tamaño de la caja."
+556,Costilla primera izquierda,77,Costilla izquierda 1,54.618,66.002,60.416,48.000,64.500,103.500,No,1,0.638,"La orientación, la postura y la persona pueden cambiar el tamaño de la caja."
+557,Costilla segunda izquierda,78,Costilla izquierda 2,80.923,116.479,85.468,76.500,105.000,124.500,No,1,0.936,"La orientación, la postura y la persona pueden cambiar el tamaño de la caja."
+558,Costilla tercera izquierda,79,Costilla izquierda 3,94.872,142.362,92.082,85.500,139.500,151.500,No,1,0.940,"La orientación, la postura y la persona pueden cambiar el tamaño de la caja."
+559,Costilla cuarta izquierda,80,Costilla izquierda 4,103.314,168.989,104.270,88.500,163.500,169.500,No,1,0.997,"La orientación, la postura y la persona pueden cambiar el tamaño de la caja."
+560,Costilla quinta izquierda,81,Costilla izquierda 5,111.766,184.895,119.087,94.500,178.500,189.000,No,1,0.978,"La orientación, la postura y la persona pueden cambiar el tamaño de la caja."
+561,Costilla sexta izquierda,82,Costilla izquierda 6,120.248,189.823,128.827,97.500,162.000,199.500,No,3,0.951,La caja incluye componentes desconectados. No es una longitud anatómica.
+562,Costilla séptima izquierda,83,Costilla izquierda 7,123.332,175.681,135.024,100.500,154.500,202.500,No,4,0.868,La caja incluye componentes desconectados. No es una longitud anatómica.
+563,Costilla octava izquierda,84,Costilla izquierda 8,119.180,158.097,136.613,102.000,138.000,201.000,No,3,0.787,La caja incluye componentes desconectados. No es una longitud anatómica.
+564,Costilla novena izquierda,85,Costilla izquierda 9,113.180,128.068,135.155,99.000,121.500,177.000,No,2,0.764,La caja incluye componentes desconectados. No es una longitud anatómica.
+565,Clavícula izquierda,67,Clavícula izquierda,135.560,92.657,46.640,165.000,70.500,64.500,No,1,0.822,"La orientación, la postura y la persona pueden cambiar el tamaño de la caja."
+586,Fémur izquierdo,69,Fémur izquierdo,117.964,62.794,465.775,103.500,72.000,124.500,Sí,1,3.741,La máscara de TC alcanza un borde. No inferir longitud o volumen completos.
+589,Húmero izquierdo,70,Húmero izquierdo,100.684,49.081,307.158,57.000,81.000,123.000,Sí,1,2.497,La máscara de TC alcanza un borde. No inferir longitud o volumen completos.
+606,Escápula izquierda,68,Escápula izquierda,109.364,107.900,165.883,124.500,168.000,139.500,No,1,0.987,"La orientación, la postura y la persona pueden cambiar el tamaño de la caja."
+615,Hueso coxal izquierdo,71,Coxal izquierdo,141.749,136.860,206.143,147.000,174.000,240.000,No,2,0.859,La caja incluye componentes desconectados. No es una longitud anatómica.
+657,Costilla décima derecha,59,Costilla derecha 10,106.744,106.331,135.988,114.000,109.500,153.000,No,1,0.889,"La orientación, la postura y la persona pueden cambiar el tamaño de la caja."
+658,Costilla undécima derecha,60,Costilla derecha 11,93.606,78.057,113.618,108.000,75.000,111.000,No,1,1.024,"La orientación, la postura y la persona pueden cambiar el tamaño de la caja."
+659,Costilla duodécima derecha,61,Costilla derecha 12,68.230,38.031,77.733,72.000,25.500,60.000,No,1,1.080,"La orientación, la postura y la persona pueden cambiar el tamaño de la caja."
+661,Costilla primera derecha,50,Costilla derecha 1,54.647,65.987,60.416,49.500,61.500,108.000,No,1,0.611,"La orientación, la postura y la persona pueden cambiar el tamaño de la caja."
+663,Costilla segunda derecha,51,Costilla derecha 2,80.913,116.506,85.468,78.000,99.000,129.000,No,1,0.903,"La orientación, la postura y la persona pueden cambiar el tamaño de la caja."
+665,Costilla tercera derecha,52,Costilla derecha 3,94.862,142.412,92.108,91.500,132.000,153.000,No,1,0.931,"La orientación, la postura y la persona pueden cambiar el tamaño de la caja."
+667,Costilla cuarta derecha,53,Costilla derecha 4,102.523,168.946,104.217,99.000,156.000,169.500,No,2,0.997,La caja incluye componentes desconectados. No es una longitud anatómica.
+669,Costilla quinta derecha,54,Costilla derecha 5,111.756,184.856,119.165,106.500,178.500,184.500,No,1,1.002,"La orientación, la postura y la persona pueden cambiar el tamaño de la caja."
+671,Costilla sexta derecha,55,Costilla derecha 6,119.506,189.862,127.759,106.500,165.000,198.000,No,1,0.959,"La orientación, la postura y la persona pueden cambiar el tamaño de la caja."
+673,Costilla séptima derecha,56,Costilla derecha 7,123.312,175.642,135.050,115.500,160.500,196.500,No,1,0.894,"La orientación, la postura y la persona pueden cambiar el tamaño de la caja."
+674,Costilla octava derecha,57,Costilla derecha 8,119.259,158.074,136.587,121.500,136.500,192.000,No,1,0.823,"La orientación, la postura y la persona pueden cambiar el tamaño de la caja."
+675,Costilla novena derecha,58,Costilla derecha 9,113.180,128.103,135.233,123.000,118.500,172.500,No,2,0.784,La caja incluye componentes desconectados. No es una longitud anatómica.
+689,Clavícula derecha,40,Clavícula derecha,135.541,92.277,46.822,166.500,70.500,52.500,No,1,0.814,"La orientación, la postura y la persona pueden cambiar el tamaño de la caja."
+691,Fémur derecho,42,Fémur derecho,117.687,62.407,465.801,102.000,79.500,117.000,Sí,1,3.981,La máscara de TC alcanza un borde. No inferir longitud o volumen completos.
+694,Húmero derecho,43,Húmero derecho,100.595,49.062,307.001,52.500,91.500,129.000,Sí,1,2.380,La máscara de TC alcanza un borde. No inferir longitud o volumen completos.
+710,Escápula derecha,41,Escápula derecha,109.403,107.915,165.857,306.000,165.000,121.500,No,2,0.542,"El ancho de TC incorpora un vóxel aislado al otro lado. El bloque principal abarca 133,5 mm en X."
+1260,Arteria braquiocefálica,13,Tronco braquiocefálico,37.349,17.506,37.750,34.500,18.000,28.500,No,1,1.094,La orientación y los extremos representados del vaso pueden variar.
+1291,Arteria subclavia izquierda,64,Arteria subclavia izquierda,68.868,18.788,49.060,117.000,42.000,55.500,No,1,0.589,La orientación y los extremos representados del vaso pueden variar.
+1329,Arteria subclavia derecha,37,Arteria subclavia derecha,72.273,17.820,22.073,99.000,16.500,45.000,No,1,0.730,La orientación y los extremos representados del vaso pueden variar.
+1690,Vena braquiocefálica izquierda,62,Vena braquiocefálica izquierda,51.784,21.816,51.982,67.500,28.500,52.500,No,1,0.770,La orientación y los extremos representados del vaso pueden variar.
+1721,Vena braquiocefálica derecha,35,Vena braquiocefálica derecha,21.666,21.835,51.826,31.500,28.500,37.500,No,1,1.382,La orientación y los extremos representados del vaso pueden variar.
+1930,Páncreas,20,Páncreas,120.579,50.942,73.733,133.500,55.500,84.000,No,1,0.903,"La orientación, la postura y la persona pueden cambiar el tamaño de la caja."
+2055,Bazo,29,Bazo,58.200,94.814,70.241,72.000,84.000,81.000,No,1,1.129,"La orientación, la postura y la persona pueden cambiar el tamaño de la caja."
+2056,Esófago,22,Esófago,32.210,57.861,274.155,43.500,84.000,231.000,No,1,1.187,"La orientación, la postura y la persona pueden cambiar el tamaño de la caja."
+2057,Estómago,21,Estómago,134.290,112.823,116.836,160.500,136.500,139.500,No,1,0.837,La distensión modifica la caja.
+2066,Duodeno,23,Duodeno,97.953,52.989,91.069,109.500,54.000,90.000,No,1,0.895,"La orientación, la postura y la persona pueden cambiar el tamaño de la caja."
+2139,Vesícula biliar,19,Vesícula biliar,36.441,48.349,40.309,30.000,40.500,61.500,No,1,0.786,"La orientación, la postura y la persona pueden cambiar el tamaño de la caja."
+2157,Glándula suprarrenal izquierda,27,Suprarrenal izquierda,48.170,20.111,44.849,28.500,28.500,33.000,No,1,1.460,"La orientación, la postura y la persona pueden cambiar el tamaño de la caja."
+2158,Glándula suprarrenal derecha,28,Suprarrenal derecha,31.893,27.129,42.229,24.000,28.500,36.000,No,1,1.173,"La orientación, la postura y la persona pueden cambiar el tamaño de la caja."
+2166,Próstata,31,Próstata,34.201,31.636,20.354,48.000,39.000,36.000,No,1,0.713,"La orientación, la postura y la persona pueden cambiar el tamaño de la caja."
+2172,Riñón izquierdo,15,Riñón izquierdo,57.539,40.535,105.811,55.500,67.500,99.000,No,1,1.069,"La orientación, la postura y la persona pueden cambiar el tamaño de la caja."
+2174,Riñón derecho,16,Riñón derecho,57.093,47.074,104.089,64.500,66.000,106.500,No,1,0.977,"La orientación, la postura y la persona pueden cambiar el tamaño de la caja."
+2176,Vejiga urinaria,17,Vejiga urinaria,66.626,70.486,39.860,93.000,123.000,46.500,No,1,0.573,La distensión modifica la caja.
+2242,"Pulmón derecho, lóbulo superior",1,Lóbulo pulmonar superior derecho,105.821,141.708,124.618,136.500,165.000,181.500,No,1,0.781,Influyen la postura y la inspiración. No se midió equivalencia anatómica.
+2243,"Pulmón derecho, lóbulo medio",2,Lóbulo pulmonar medio derecho,130.903,131.873,83.484,138.000,114.000,117.000,No,1,0.956,Influyen la postura y la inspiración. No se midió equivalencia anatómica.
+2244,"Pulmón derecho, lóbulo inferior",3,Lóbulo pulmonar inferior derecho,119.169,101.070,177.414,141.000,169.500,198.000,No,1,0.896,Influyen la postura y la inspiración. No se midió equivalencia anatómica.
+2245,"Pulmón izquierdo, lóbulo superior",4,Lóbulo pulmonar superior izquierdo,106.410,147.535,193.799,141.000,150.000,279.000,No,1,0.695,Influyen la postura y la inspiración. No se midió equivalencia anatómica.
+2246,"Pulmón izquierdo, lóbulo inferior",5,Lóbulo pulmonar inferior izquierdo,113.255,147.211,199.352,124.500,142.500,229.500,No,3,0.869,Influyen la postura y la inspiración. No se midió equivalencia anatómica.

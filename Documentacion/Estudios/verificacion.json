@@ -1,0 +1,34 @@
+{
+  "ensamblaje": "2DN1.pdb1.gz",
+  "binario_sha256": "c682b17ff0d999880a0832ea2ad7bce0da8d85c74f6462aa210512316b377a72",
+  "bytes": 85204,
+  "cadenas": 4,
+  "coordenadas_atomicas": 228,
+  "max_residuo_coordenadas_A": 1.053781721141356e-06,
+  "centros_de_cinta": 570,
+  "max_residuo_cinta_suavizada_A": 1.284327706663533e-06,
+  "hierros": 4,
+  "moleculas_oxigeno": 4,
+  "distancias": [
+    {
+      "cadena": "alfa1",
+      "hierro_oxigeno_A": 1.817,
+      "hierro_histidina_proximal_A": 2.0709
+    },
+    {
+      "cadena": "beta1",
+      "hierro_oxigeno_A": 1.7753,
+      "hierro_histidina_proximal_A": 2.0635
+    },
+    {
+      "cadena": "alfa2",
+      "hierro_oxigeno_A": 1.817,
+      "hierro_histidina_proximal_A": 2.0709
+    },
+    {
+      "cadena": "beta2",
+      "hierro_oxigeno_A": 1.7753,
+      "hierro_histidina_proximal_A": 2.0635
+    }
+  ]
+}

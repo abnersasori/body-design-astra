@@ -1,0 +1,74 @@
+[
+ {
+  "de": 2242,
+  "a": 1590,
+  "accion": "drena sangre oxigenada hacia la",
+  "fuente": "https://www.ncbi.nlm.nih.gov/books/NBK545205/"
+ },
+ {
+  "de": 2244,
+  "a": 1610,
+  "accion": "drena sangre oxigenada hacia la",
+  "fuente": "https://www.ncbi.nlm.nih.gov/books/NBK545205/"
+ },
+ {
+  "de": 2245,
+  "a": 1549,
+  "accion": "drena sangre oxigenada hacia la",
+  "fuente": "https://www.ncbi.nlm.nih.gov/books/NBK545205/"
+ },
+ {
+  "de": 2246,
+  "a": 1568,
+  "accion": "drena sangre oxigenada hacia la",
+  "fuente": "https://www.ncbi.nlm.nih.gov/books/NBK545205/"
+ },
+ {
+  "de": 1236,
+  "a": 2242,
+  "accion": "aporta sangre al lecho capilar de",
+  "fuente": "https://www.nhlbi.nih.gov/health/heart/blood-flow"
+ },
+ {
+  "de": 1183,
+  "a": 2245,
+  "accion": "aporta sangre al lecho capilar de",
+  "fuente": "https://www.nhlbi.nih.gov/health/heart/blood-flow"
+ },
+ {
+  "de": 1770,
+  "a": 1768,
+  "accion": "transmite sus señales por el",
+  "fuente": "https://www.nei.nih.gov/eye-health-information/healthy-vision/how-eyes-work"
+ },
+ {
+  "de": 1788,
+  "a": 1786,
+  "accion": "transmite sus señales por el",
+  "fuente": "https://www.nei.nih.gov/eye-health-information/healthy-vision/how-eyes-work"
+ },
+ {
+  "de": 1307,
+  "a": 2247,
+  "accion": "irriga una región de la pared abdominal inferior en la",
+  "fuente": "https://anatomy.ttuhscep.edu/gastrointestinal_system/abdo_wall_tables.html"
+ },
+ {
+  "de": 1340,
+  "a": 2247,
+  "accion": "irriga una región de la pared abdominal inferior en la",
+  "fuente": "https://anatomy.ttuhscep.edu/gastrointestinal_system/abdo_wall_tables.html"
+ },
+ {
+  "de": 2247,
+  "a": 1391,
+  "accion": "en el abdomen inferior drena en parte hacia la",
+  "fuente": "https://pubmed.ncbi.nlm.nih.gov/29939686/"
+ },
+ {
+  "de": 2247,
+  "a": 1410,
+  "accion": "en el abdomen inferior drena en parte hacia la",
+  "fuente": "https://pubmed.ncbi.nlm.nih.gov/29939686/"
+ }
+]

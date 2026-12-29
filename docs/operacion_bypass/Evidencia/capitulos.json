@@ -1,0 +1,4098 @@
+{
+  "titulo": "Operación · Un puente para el corazón",
+  "fps": 24,
+  "frecuencia": 24000,
+  "fin_exclusivo": true,
+  "capitulos": [
+    {
+      "capitulo": 1,
+      "id": "cuerpo",
+      "etiqueta": "01 · Un puente para el corazón",
+      "toma": 0,
+      "ruta": 0,
+      "alternativa": "",
+      "origen": "",
+      "caso": "",
+      "inicio": "00:00:00.000",
+      "fin": "00:00:49.667",
+      "muestra_inicio": 0,
+      "muestra_fin": 1192000,
+      "primer_cuadro": 0,
+      "frames": 1192,
+      "relleno": 351,
+      "comando": "bypass cuerpo",
+      "fuentes": [
+        [
+          "Johns Hopkins · Puente sin bomba",
+          "https://www.hopkinsmedicine.org/health/treatment-tests-and-therapies/offpump-coronary-artery-bypass-surgery"
+        ],
+        [
+          "NHLBI · Cirugía de bypass",
+          "https://www.nhlbi.nih.gov/health/coronary-artery-bypass-grafting/during"
+        ],
+        [
+          "BodyParts3D · Atlas",
+          "https://lifesciencedb.jp/bp3d/"
+        ]
+      ],
+      "frases": [
+        {
+          "numero": 1,
+          "local": 0,
+          "desde": 0,
+          "hasta": 174158,
+          "texto": "Vamos a seguir una operación de bypass coronario en el mismo cuerpo que usamos para estudiar fisiología.",
+          "sha256_wav": "e7819c28673cf31e6a107ab42d2769d972d727bad011d4d0809a4d152133a4c8"
+        },
+        {
+          "numero": 2,
+          "local": 1,
+          "desde": 174158,
+          "hasta": 293837,
+          "texto": "Miralo de frente. Su lado izquierdo queda a tu derecha.",
+          "sha256_wav": "8fa35158c60da4e62eb26e7e2842d88a4231e5acf0651a7681aa189a30e8cbb5"
+        },
+        {
+          "numero": 3,
+          "local": 2,
+          "desde": 293837,
+          "hasta": 406757,
+          "texto": "Entre los pulmones y detrás del esternón se encuentra el corazón.",
+          "sha256_wav": "729181d6e7c18109b60b8b670a1d51a63f184e48208a17115196ff61f5e2c56e"
+        },
+        {
+          "numero": 4,
+          "local": 3,
+          "desde": 406757,
+          "hasta": 602507,
+          "texto": "El corazón impulsa sangre al resto del cuerpo. Pero también necesita que le llegue sangre a su propio músculo.",
+          "sha256_wav": "c4391f6e86f92933d49627ae2a29a77d39eed3b924fae7965f52460292e6abf0"
+        },
+        {
+          "numero": 5,
+          "local": 4,
+          "desde": 602507,
+          "hasta": 775730,
+          "texto": "Acercate a la cara anterior del corazón. Ahí vamos a seguir una de las arterias que lo alimentan.",
+          "sha256_wav": "6c7cc2c3dbc6147eafc63fd1c0dac6e9fdbe91bc5a40c9b4829e1343f97c7af5"
+        },
+        {
+          "numero": 6,
+          "local": 5,
+          "desde": 775730,
+          "hasta": 984030,
+          "texto": "Para este recorrido elegimos un puente de una sola arteria, con el corazón latiendo y sin máquina de circulación extracorpórea.",
+          "sha256_wav": "f8d8f2aeb9f9870b429ea6a3c1dc17e7c61952b73c3acfd36d5f6aa53cf8a6c0"
+        },
+        {
+          "numero": 7,
+          "local": 6,
+          "desde": 984030,
+          "hasta": 1191649,
+          "texto": "Es una reconstrucción educativa. Los tiempos se han acortado y el equipo adapta la intervención a cada persona.",
+          "sha256_wav": "f1c285d1cef625833d631d8928ee8ee057d848ba54ae9054b96cd376a635de9f"
+        }
+      ]
+    },
+    {
+      "capitulo": 2,
+      "id": "territorio",
+      "etiqueta": "02 · El territorio en riesgo",
+      "toma": 1,
+      "ruta": 0,
+      "alternativa": "",
+      "origen": "",
+      "caso": "",
+      "inicio": "00:00:49.667",
+      "fin": "00:01:40.458",
+      "muestra_inicio": 1192000,
+      "muestra_fin": 2411000,
+      "primer_cuadro": 1192,
+      "frames": 1219,
+      "relleno": 351,
+      "comando": "bypass territorio",
+      "fuentes": [
+        [
+          "Johns Hopkins · Puente sin bomba",
+          "https://www.hopkinsmedicine.org/health/treatment-tests-and-therapies/offpump-coronary-artery-bypass-surgery"
+        ],
+        [
+          "STS · Elección de conductos arteriales",
+          "https://pubmed.ncbi.nlm.nih.gov/26680310/"
+        ]
+      ],
+      "frases": [
+        {
+          "numero": 8,
+          "local": 0,
+          "desde": 1192000,
+          "hasta": 1368554,
+          "texto": "Buscá la arteria que baja por el surco entre los ventrículos. Se llama descendente anterior.",
+          "sha256_wav": "99e974ab22351ddadc852bd87f587599ed77698c15f8c20b10a41da958247bc8"
+        },
+        {
+          "numero": 9,
+          "local": 1,
+          "desde": 1368554,
+          "hasta": 1549997,
+          "texto": "A su lado hay músculo cardíaco. Las ramas pequeñas llevan sangre desde la arteria hacia ese tejido.",
+          "sha256_wav": "2ad34076a9ff12a466a584b39c33c9daceb88fc6c532328003a958bd06a3c4b7"
+        },
+        {
+          "numero": 10,
+          "local": 2,
+          "desde": 1549997,
+          "hasta": 1741833,
+          "texto": "Ahora mirá el corte. La pared creció hacia dentro y dejó un espacio más estrecho para el paso de la sangre.",
+          "sha256_wav": "9739cd205160db6033cbabe0575912e07384ccba4e98d40497c98fd6aa7a48ea"
+        },
+        {
+          "numero": 11,
+          "local": 3,
+          "desde": 1741833,
+          "hasta": 1900756,
+          "texto": "Al aumentar la demanda de oxígeno, esa estrechez puede impedir que el flujo aumente lo necesario.",
+          "sha256_wav": "be5059d8815c94c4303de086a12be8fc94dc45c90c4429d075dfc19320854bf9"
+        },
+        {
+          "numero": 12,
+          "local": 4,
+          "desde": 1900756,
+          "hasta": 2083585,
+          "texto": "Fijate en el tramo que sigue abierto después de la lesión. Ahí queremos que llegue una segunda vía de sangre.",
+          "sha256_wav": "991cd1549c17e9ccabe3eb41883f1124e29220ba7f6fb2adb3daf4c873130711"
+        },
+        {
+          "numero": 13,
+          "local": 5,
+          "desde": 2083585,
+          "hasta": 2207352,
+          "texto": "Un puente rodea el obstáculo. La placa queda en su lugar.",
+          "sha256_wav": "a434f51077e37942ece23d45bb813523d326aff506eaa6235a4b87a36de8218a"
+        },
+        {
+          "numero": 14,
+          "local": 6,
+          "desde": 2207352,
+          "hasta": 2410649,
+          "texto": "En la práctica, la elección entre tratamientos requiere evaluar la anatomía, los síntomas y el riesgo de la persona.",
+          "sha256_wav": "7eb0d57265f4f1e3131d4555a9db47b85fa0210da531258365de15244ac33bba"
+        }
+      ]
+    },
+    {
+      "capitulo": 3,
+      "id": "preparacion",
+      "etiqueta": "03 · Antes de abrir el tórax",
+      "toma": 2,
+      "ruta": 0,
+      "alternativa": "",
+      "origen": "",
+      "caso": "",
+      "inicio": "00:01:40.458",
+      "fin": "00:02:28.875",
+      "muestra_inicio": 2411000,
+      "muestra_fin": 3573000,
+      "primer_cuadro": 2411,
+      "frames": 1162,
+      "relleno": 538,
+      "comando": "bypass preparacion",
+      "fuentes": [
+        [
+          "Johns Hopkins · Puente sin bomba",
+          "https://www.hopkinsmedicine.org/health/treatment-tests-and-therapies/offpump-coronary-artery-bypass-surgery"
+        ],
+        [
+          "NHLBI · Cirugía de bypass",
+          "https://www.nhlbi.nih.gov/health/coronary-artery-bypass-grafting/during"
+        ]
+      ],
+      "frases": [
+        {
+          "numero": 15,
+          "local": 0,
+          "desde": 2411000,
+          "hasta": 2595189,
+          "texto": "Antes de la apertura, el equipo confirma la identidad, el plan, los antecedentes y los riesgos particulares.",
+          "sha256_wav": "2cec092c26def3c26edf41d070b3544b750dc31134dedeae01b4d2f3f64fe6dd"
+        },
+        {
+          "numero": 16,
+          "local": 1,
+          "desde": 2595189,
+          "hasta": 2776394,
+          "texto": "La persona está bajo anestesia general. En esta operación un ventilador sostiene la respiración.",
+          "sha256_wav": "898229928bb61956ea162aea8bcde1e0537808150a1239212409b5d7486950e4"
+        },
+        {
+          "numero": 17,
+          "local": 2,
+          "desde": 2776394,
+          "hasta": 2974092,
+          "texto": "Los electrodos recogen la señal eléctrica del corazón. La presión arterial aporta otra parte de la historia.",
+          "sha256_wav": "5e39274160f9167f99fc3f2beafa0423b81c1b6bddd53ab4d785f7667f00bae1"
+        },
+        {
+          "numero": 18,
+          "local": 3,
+          "desde": 2974092,
+          "hasta": 3097660,
+          "texto": "Un sensor estima qué proporción de la hemoglobina arterial lleva oxígeno.",
+          "sha256_wav": "6b7fd020f97dcfb707951e491379b5242bf0696422394b0e3f759323b6d5d2ee"
+        },
+        {
+          "numero": 19,
+          "local": 4,
+          "desde": 3097660,
+          "hasta": 3327877,
+          "texto": "Imaginá una saturación estable, pero con menos sangre circulando por minuto. Aun así, puede disminuir el oxígeno que llega a los tejidos.",
+          "sha256_wav": "66dc8274387241d0ee4d75fb89ce59f8f03bb35f3f8c8365472b53ecb4c76990"
+        },
+        {
+          "numero": 20,
+          "local": 5,
+          "desde": 3327877,
+          "hasta": 3472502,
+          "texto": "Por eso se anotan las condiciones iniciales y se interpretan varias señales juntas.",
+          "sha256_wav": "9671fa027350f82e3eb922854ed90723a057d2470b8930a587839d42bc4134f1"
+        },
+        {
+          "numero": 21,
+          "local": 6,
+          "desde": 3472502,
+          "hasta": 3572462,
+          "texto": "Vamos a sumar una mirada desde dentro del cuerpo.",
+          "sha256_wav": "0e80acdc95a8f7f60596fbf6e5b303440a0256d71a50ca1b1c35e63701201b5a"
+        }
+      ]
+    },
+    {
+      "capitulo": 4,
+      "id": "via",
+      "etiqueta": "04 · Dos conductos en el cuello",
+      "toma": 3,
+      "ruta": 0,
+      "alternativa": "",
+      "origen": "",
+      "caso": "",
+      "inicio": "00:02:28.875",
+      "fin": "00:03:16.208",
+      "muestra_inicio": 3573000,
+      "muestra_fin": 4709000,
+      "primer_cuadro": 3573,
+      "frames": 1136,
+      "relleno": 693,
+      "comando": "bypass via",
+      "fuentes": [
+        [
+          "Johns Hopkins · Ecografía transesofágica",
+          "https://www.hopkinsmedicine.org/health/treatment-tests-and-therapies/transesophageal-echocardiogram"
+        ],
+        [
+          "ASE y SCA · Examen de ETE",
+          "https://www.asecho.org/wp-content/uploads/2025/04/2013_Performing-Comprehensive-TEE.pdf"
+        ],
+        [
+          "NHLBI · Trayecto de la sonda",
+          "https://commons.wikimedia.org/wiki/File:Transesophageal_echo.jpg"
+        ]
+      ],
+      "frases": [
+        {
+          "numero": 22,
+          "local": 0,
+          "desde": 3573000,
+          "hasta": 3766827,
+          "texto": "Pasemos al perfil izquierdo de la misma persona. La cara queda hacia tu izquierda y la columna, detrás.",
+          "sha256_wav": "28af80a52a86147917de431d09a9dd66a3b814aeef95641bd98a8caf12681e0e"
+        },
+        {
+          "numero": 23,
+          "local": 1,
+          "desde": 3766827,
+          "hasta": 3911537,
+          "texto": "Seguí la boca hasta la faringe. Desde aquí, distinguí dos caminos vecinos.",
+          "sha256_wav": "b984931709f3311005b60fed119e85ebc972a7cc09f88a22250ba4bf28dd599a"
+        },
+        {
+          "numero": 24,
+          "local": 2,
+          "desde": 3911537,
+          "hasta": 4059173,
+          "texto": "La tráquea, por delante, conduce aire. En el modelo reconocés sus anillos.",
+          "sha256_wav": "1017bd4d4380582bd874796cdc7804b6079e0ac303921f977b0a583d4f9d8c87"
+        },
+        {
+          "numero": 25,
+          "local": 3,
+          "desde": 4059173,
+          "hasta": 4198295,
+          "texto": "Detrás está el esófago, por donde normalmente pasa el alimento hacia el estómago.",
+          "sha256_wav": "356972c9c4f51acabd3883f4196d2cd43d8467a74785a22c23aefeebf5d748ad"
+        },
+        {
+          "numero": 26,
+          "local": 4,
+          "desde": 4198295,
+          "hasta": 4331459,
+          "texto": "En esta intervención el equipo eligió hacer una ecografía transesofágica.",
+          "sha256_wav": "9606d295f24a3c44dd30770fa1efe33b8490b39d3e649bde8949f0fc11ddd770"
+        },
+        {
+          "numero": 27,
+          "local": 5,
+          "desde": 4331459,
+          "hasta": 4516782,
+          "texto": "Antes del estudio revisa si hay antecedentes de dificultad para tragar, estrecheces u otras lesiones del esófago.",
+          "sha256_wav": "266c27be8b2606f433eb03cefee34133795f7ec9fcdaaa316c19b6103b9e82e9"
+        },
+        {
+          "numero": 28,
+          "local": 6,
+          "desde": 4516782,
+          "hasta": 4708307,
+          "texto": "Estos datos pueden cambiar la elección del estudio. El modelo solo explica las relaciones anatómicas.",
+          "sha256_wav": "4f4e7b3dbde1ccb09a2841b76f8fb80bbbed79b8271228a320edbfe9ab421b9d"
+        }
+      ]
+    },
+    {
+      "capitulo": 5,
+      "id": "sonda",
+      "etiqueta": "05 · El viaje de la sonda",
+      "toma": 4,
+      "ruta": 0,
+      "alternativa": "",
+      "origen": "",
+      "caso": "",
+      "inicio": "00:03:16.208",
+      "fin": "00:04:11.042",
+      "muestra_inicio": 4709000,
+      "muestra_fin": 6025000,
+      "primer_cuadro": 4709,
+      "frames": 1316,
+      "relleno": 160,
+      "comando": "bypass sonda",
+      "fuentes": [
+        [
+          "Johns Hopkins · Ecografía transesofágica",
+          "https://www.hopkinsmedicine.org/health/treatment-tests-and-therapies/transesophageal-echocardiogram"
+        ],
+        [
+          "American Heart Association · ETE",
+          "https://www.heart.org/en/health-topics/heart-attack/diagnosing-a-heart-attack/transesophageal-echocardiography"
+        ],
+        [
+          "ASE y SCA · Examen de ETE",
+          "https://www.asecho.org/wp-content/uploads/2025/04/2013_Performing-Comprehensive-TEE.pdf"
+        ],
+        [
+          "Jan y cols. · Video 2, cuatro cámaras",
+          "https://www.frontiersin.org/journals/anesthesiology/articles/10.3389/fanes.2025.1490270/full"
+        ]
+      ],
+      "frases": [
+        {
+          "numero": 29,
+          "local": 0,
+          "desde": 4709000,
+          "hasta": 4893161,
+          "texto": "Seguí el extremo de la sonda. El equipo controla la respiración y las constantes durante el estudio.",
+          "sha256_wav": "4d9074411aa10e3208314c9dbbf9b194bf2317769840606a7dd92f6ed32b0be1"
+        },
+        {
+          "numero": 30,
+          "local": 1,
+          "desde": 4893161,
+          "hasta": 5070212,
+          "texto": "El cabezal contiene un transductor. Su función es emitir ondas sonoras y recoger los ecos.",
+          "sha256_wav": "84ce27ca5c48b753b60da8265a4f13b4dd0437d3ad100a632bbba66ac42ccc27"
+        },
+        {
+          "numero": 31,
+          "local": 2,
+          "desde": 5070212,
+          "hasta": 5179339,
+          "texto": "En el esquema, el dispositivo atraviesa la boca y la faringe.",
+          "sha256_wav": "7e543fab8e5d427a3c6f4ac6029d9fc16fe01950f4b77b16ce148fb93c9e9435"
+        },
+        {
+          "numero": 32,
+          "local": 3,
+          "desde": 5179339,
+          "hasta": 5283160,
+          "texto": "Separá visualmente la vía del aire de la vía digestiva.",
+          "sha256_wav": "b5c0387365c968ea056113bac0bd2623ac054bc6e5082c36fca9b71249ae04e1"
+        },
+        {
+          "numero": 33,
+          "local": 4,
+          "desde": 5283160,
+          "hasta": 5464946,
+          "texto": "Vemos el trayecto dentro del esófago. La orientación cambia a medida que nos acercamos al tórax.",
+          "sha256_wav": "c9a8b43d07341d8509f21da976abfcd6ed0a9053f4446f169eda2c8995c1ea6d"
+        },
+        {
+          "numero": 34,
+          "local": 5,
+          "desde": 5464946,
+          "hasta": 5583642,
+          "texto": "En este punto, la tráquea queda por delante del trayecto que marcamos.",
+          "sha256_wav": "d9080693a27dd4ab9697208de52646dcda2effd0c5aeabb9a7b6e45d74f9ac60"
+        },
+        {
+          "numero": 35,
+          "local": 6,
+          "desde": 5583642,
+          "hasta": 5716848,
+          "texto": "Al llegar detrás del corazón, el transductor queda cerca de la aurícula izquierda.",
+          "sha256_wav": "a6f01514c47f24bfe3d67bca809da5a03b4fe13827e7f338166d22f3675fbb87"
+        },
+        {
+          "numero": 36,
+          "local": 7,
+          "desde": 5716848,
+          "hasta": 5852373,
+          "texto": "Ahora sí, compará la posición del cabezal con el vértice de la imagen en abanico.",
+          "sha256_wav": "40d7c9f8c54e4c5c03fc29ba8fd07320a220a1df4e158fddfc9fb175d7fc2696"
+        },
+        {
+          "numero": 37,
+          "local": 8,
+          "desde": 5852373,
+          "hasta": 6024840,
+          "texto": "La señal publicada muestra la vista final. El trayecto es una reconstrucción del atlas.",
+          "sha256_wav": "f9fdb517e189da73ef66d37dca5d727e7023faac747f0e479d3a6095e1d6d49a"
+        }
+      ]
+    },
+    {
+      "capitulo": 6,
+      "id": "ventana",
+      "etiqueta": "06 · Alternativa 01 · Plano sin identificar · Falta la vista necesaria",
+      "toma": 26,
+      "ruta": 1,
+      "alternativa": "Plano sin identificar",
+      "origen": "sonda",
+      "caso": "",
+      "inicio": "00:04:11.042",
+      "fin": "00:05:14.500",
+      "muestra_inicio": 6025000,
+      "muestra_fin": 7548000,
+      "primer_cuadro": 6025,
+      "frames": 1523,
+      "relleno": 169,
+      "comando": "bypass ventana",
+      "fuentes": [
+        [
+          "ASE y SCA · Examen de ETE",
+          "https://www.asecho.org/wp-content/uploads/2025/04/2013_Performing-Comprehensive-TEE.pdf"
+        ],
+        [
+          "Johns Hopkins · Ecografía transesofágica",
+          "https://www.hopkinsmedicine.org/health/treatment-tests-and-therapies/transesophageal-echocardiogram"
+        ],
+        [
+          "Jan y cols. · Video 2, cuatro cámaras",
+          "https://www.frontiersin.org/journals/anesthesiology/articles/10.3389/fanes.2025.1490270/full"
+        ]
+      ],
+      "frases": [
+        {
+          "numero": 38,
+          "local": 0,
+          "desde": 6025000,
+          "hasta": 6142446,
+          "texto": "Hagamos una pausa antes de la primera vista de cuatro cámaras.",
+          "sha256_wav": "e8721f9c9e9ec5300e4d345e92b71ce6b8b50ae2ef22d8d5217aaef5dfe231ec"
+        },
+        {
+          "numero": 39,
+          "local": 1,
+          "desde": 6142446,
+          "hasta": 6365244,
+          "texto": "En este ensayo aún no hay una imagen interpretable. No podemos reconocer el plano ni identificar la pared que nos interesa.",
+          "sha256_wav": "6e8de5afbd2b01af3213e7b7d66b5cfe95265e69569e3aac2769e6b0c0eddabc"
+        },
+        {
+          "numero": 40,
+          "local": 2,
+          "desde": 6365244,
+          "hasta": 6479344,
+          "texto": "Si alguien dijera que esa pared no se mueve, ¿qué dato le falta?",
+          "sha256_wav": "2061c8e3df39c0ef063c0e7b1dd12c411e20b3614ad9241fd0f5320b875066b4"
+        },
+        {
+          "numero": 41,
+          "local": 3,
+          "desde": 6479344,
+          "hasta": 6677678,
+          "texto": "Una imagen ausente no mide una contracción de cero. La respuesta correcta es que todavía no se puede evaluar.",
+          "sha256_wav": "a8f19691e9240f5bc7b8ba39521f8640386ff1d09b3e47c75c9dd80a85ab825d"
+        },
+        {
+          "numero": 42,
+          "local": 4,
+          "desde": 6677678,
+          "hasta": 6882464,
+          "texto": "Rebobinemos hasta la referencia anatómica. Mirá otra vez la separación entre la vía digestiva y la respiratoria.",
+          "sha256_wav": "2e76fcdd121a3a77a1a051708b53dded364e49866cf245553c44dc6bb119370b"
+        },
+        {
+          "numero": 43,
+          "local": 5,
+          "desde": 6882464,
+          "hasta": 7125122,
+          "texto": "El equipo comprueba la seguridad de la exploración, la señal y las referencias del plano. Si hay dificultades, se reevalúa si conviene continuar.",
+          "sha256_wav": "42f8b72ec2119a268617d5912caca8561b52e0335f25f11189c9673a702e70d7"
+        },
+        {
+          "numero": 44,
+          "local": 6,
+          "desde": 7125122,
+          "hasta": 7341519,
+          "texto": "Ahora usamos una vista publicada en la que se reconocen las cavidades. Aparece la mitral y podemos observar el movimiento.",
+          "sha256_wav": "ce0f3428b238bd52c6ce0469ea40d3d02c92eeb535e51c7a9dcba41f9437f45b"
+        },
+        {
+          "numero": 45,
+          "local": 7,
+          "desde": 7341519,
+          "hasta": 7547831,
+          "texto": "La imagen real es un ejemplo independiente del plano buscado. No es la grabación de una maniobra de corrección.",
+          "sha256_wav": "151aec467792a005659e210616a09368e5d538f5011e52e4d7771d02b4d3ba67"
+        }
+      ]
+    },
+    {
+      "capitulo": 7,
+      "id": "plano",
+      "etiqueta": "07 · De la sonda a la imagen plana",
+      "toma": 5,
+      "ruta": 0,
+      "alternativa": "",
+      "origen": "",
+      "caso": "",
+      "inicio": "00:05:14.500",
+      "fin": "00:06:06.125",
+      "muestra_inicio": 7548000,
+      "muestra_fin": 8787000,
+      "primer_cuadro": 7548,
+      "frames": 1239,
+      "relleno": 569,
+      "comando": "bypass plano",
+      "fuentes": [
+        [
+          "ASE y SCA · Examen de ETE",
+          "https://www.asecho.org/wp-content/uploads/2025/04/2013_Performing-Comprehensive-TEE.pdf"
+        ],
+        [
+          "Johns Hopkins · Ecografía transesofágica",
+          "https://www.hopkinsmedicine.org/health/treatment-tests-and-therapies/transesophageal-echocardiogram"
+        ],
+        [
+          "Torre y Pirri · Fig. 3B, plano medioesofágico",
+          "https://www.mdpi.com/2227-9059/13/11/2680"
+        ]
+      ],
+      "frases": [
+        {
+          "numero": 46,
+          "local": 0,
+          "desde": 7548000,
+          "hasta": 7719006,
+          "texto": "La punta de la sonda está en el esófago. El objetivo está al otro lado de su pared.",
+          "sha256_wav": "0782a75592d28066c181cb0031f18ec0d95c446b557ff6ed68a3cde3ded88d90"
+        },
+        {
+          "numero": 47,
+          "local": 1,
+          "desde": 7719006,
+          "hasta": 7937461,
+          "texto": "En el modelo vemos un plano que atraviesa el corazón. En la imagen plana, el vértice del abanico representa el origen del haz.",
+          "sha256_wav": "7bbbadf48cc0314782625eff187f0a5c7fabf20836a12682696db5ca2596b124"
+        },
+        {
+          "numero": 48,
+          "local": 2,
+          "desde": 7937461,
+          "hasta": 8078061,
+          "texto": "Cada pulso de ultrasonido se refleja en parte al encontrar distintos tejidos.",
+          "sha256_wav": "eeed1a1caa930598691c79ed2634a290eb3f58474d4f81ac06c3a18520715c38"
+        },
+        {
+          "numero": 49,
+          "local": 3,
+          "desde": 8078061,
+          "hasta": 8207961,
+          "texto": "El equipo usa el tiempo que tarda el eco en volver para estimar la profundidad.",
+          "sha256_wav": "72069206309e970c70d66d57bd0e861c7a4a5a6a1b8301dd6de57e946051c86d"
+        },
+        {
+          "numero": 50,
+          "local": 4,
+          "desde": 8207961,
+          "hasta": 8317771,
+          "texto": "Cerca de la punta, arriba en la imagen, buscá la aurícula izquierda.",
+          "sha256_wav": "1162f8c6e9a67c62c77eca393787e6fb52c0329f5f165a6b135a72888b7e8956"
+        },
+        {
+          "numero": 51,
+          "local": 5,
+          "desde": 8317771,
+          "hasta": 8466538,
+          "texto": "Un poco más abajo, la válvula mitral comunica esa aurícula con el ventrículo izquierdo.",
+          "sha256_wav": "f4b567ec75170473a8bf47af06e129ef7be03c4783d4cbbf9e2b4ecdcb05ebc0"
+        },
+        {
+          "numero": 52,
+          "local": 6,
+          "desde": 8466538,
+          "hasta": 8606258,
+          "texto": "En esta vista el lado izquierdo del corazón aparece hacia la derecha de la pantalla.",
+          "sha256_wav": "4c55657b995583ce1625bde3cc09c0671e6b091b7c1e43970f158b51e2585b9c"
+        },
+        {
+          "numero": 53,
+          "local": 7,
+          "desde": 8606258,
+          "hasta": 8786431,
+          "texto": "Es una forma de orientarse en este plano concreto. Al cambiar el plano también cambia la imagen.",
+          "sha256_wav": "0c9b541f87a78f6edb5291554e5e62c9fdd6f8332222ae172b133eb095483fc5"
+        }
+      ]
+    },
+    {
+      "capitulo": 8,
+      "id": "latido",
+      "etiqueta": "08 · Reconocer una contracción",
+      "toma": 6,
+      "ruta": 0,
+      "alternativa": "",
+      "origen": "",
+      "caso": "",
+      "inicio": "00:06:06.125",
+      "fin": "00:07:11.083",
+      "muestra_inicio": 8787000,
+      "muestra_fin": 10346000,
+      "primer_cuadro": 8787,
+      "frames": 1559,
+      "relleno": 8,
+      "comando": "bypass latido",
+      "fuentes": [
+        [
+          "Jan y cols. · Video 2, cuatro cámaras",
+          "https://www.frontiersin.org/journals/anesthesiology/articles/10.3389/fanes.2025.1490270/full"
+        ],
+        [
+          "ASE y SCA · Examen de ETE",
+          "https://www.asecho.org/wp-content/uploads/2025/04/2013_Performing-Comprehensive-TEE.pdf"
+        ],
+        [
+          "Ecografía durante cirugía cardíaca",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC5024836/"
+        ]
+      ],
+      "frases": [
+        {
+          "numero": 54,
+          "local": 0,
+          "desde": 8787000,
+          "hasta": 8900033,
+          "texto": "Ahora vamos a mirar un ecocardiograma real en movimiento.",
+          "sha256_wav": "e39889b7c71089695fa37d9c339ae5daeeb4bd4de632b3efd0077e510e903352"
+        },
+        {
+          "numero": 55,
+          "local": 1,
+          "desde": 8900033,
+          "hasta": 9136999,
+          "texto": "Proviene de otro caso, después de drenar líquido de alrededor del corazón. Los autores describieron función conservada en los dos ventrículos.",
+          "sha256_wav": "f6fff5569142570a015511908d02450aa5a3de9af69832fd9ba641d27f2253f5"
+        },
+        {
+          "numero": 56,
+          "local": 2,
+          "desde": 9136999,
+          "hasta": 9302453,
+          "texto": "Fijate en la cavidad oscura que queda abajo, hacia tu derecha. Es el ventrículo izquierdo.",
+          "sha256_wav": "ea18b39444983f4c3d6e63da0fee3ad5258eddc81d622a5a6e13981f91b53a8b"
+        },
+        {
+          "numero": 57,
+          "local": 3,
+          "desde": 9302453,
+          "hasta": 9416485,
+          "texto": "Cuando se llena, la mitral se abre y la cavidad aumenta de tamaño.",
+          "sha256_wav": "65c0e4f3bd9d174ee8c33e9f4515395f1091eba1ce3a311d5ff1751a834cebb8"
+        },
+        {
+          "numero": 58,
+          "local": 4,
+          "desde": 9416485,
+          "hasta": 9617113,
+          "texto": "Al empezar la contracción, la mitral se cierra. Durante la expulsión se acercan las paredes y el músculo se engrosa.",
+          "sha256_wav": "5ea68b9143db51d3e27a117736471d658d6abb254c33c44397e9d7e9ae3b4cf7"
+        },
+        {
+          "numero": 59,
+          "local": 5,
+          "desde": 9617113,
+          "hasta": 9795104,
+          "texto": "Volvé al modelo. Distinguí la pared que separa los ventrículos de la pared del lado opuesto.",
+          "sha256_wav": "ecb3ae55c541931825ffc39d09ac6634daa034e0cb9a3fe2942a9ce51fd57b59"
+        },
+        {
+          "numero": 60,
+          "local": 6,
+          "desde": 9795104,
+          "hasta": 9998976,
+          "texto": "Probá seguir una sola zona a lo largo de varios latidos. Así podés comparar cómo se mueve respecto de sus vecinas.",
+          "sha256_wav": "be645190e1188e77f63cb954646f799703bc422b4b3aed6096f75933a629713e"
+        },
+        {
+          "numero": 61,
+          "local": 7,
+          "desde": 9998976,
+          "hasta": 10201222,
+          "texto": "Los dos corazones tienen ritmos distintos. Comparamos la anatomía y la función, sin sincronizar a dos personas.",
+          "sha256_wav": "de293013788e15f23ad5e6528a9f03d3dcd7a425b40597fe5819ae100d997108"
+        },
+        {
+          "numero": 62,
+          "local": 8,
+          "desde": 10201222,
+          "hasta": 10345992,
+          "texto": "Antes de operar, una vista de referencia permite revisar después si algo cambió.",
+          "sha256_wav": "7a306b8d8d95140be3441e070859306a75c1f304501fd8d17260c089a25de4ae"
+        }
+      ]
+    },
+    {
+      "capitulo": 9,
+      "id": "segmento",
+      "etiqueta": "09 · Alternativa 02 · Movimiento regional · Una pared se mueve menos",
+      "toma": 27,
+      "ruta": 2,
+      "alternativa": "Movimiento regional",
+      "origen": "latido",
+      "caso": "",
+      "inicio": "00:07:11.083",
+      "fin": "00:08:08.333",
+      "muestra_inicio": 10346000,
+      "muestra_fin": 11720000,
+      "primer_cuadro": 10346,
+      "frames": 1374,
+      "relleno": 944,
+      "comando": "bypass segmento",
+      "fuentes": [
+        [
+          "Ecografía durante cirugía cardíaca",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC5024836/"
+        ],
+        [
+          "AHA · Isquemia tras cirugía cardíaca",
+          "https://www.ahajournals.org/doi/full/10.1161/CIR.0000000000001154"
+        ]
+      ],
+      "frases": [
+        {
+          "numero": 63,
+          "local": 0,
+          "desde": 10346000,
+          "hasta": 10466460,
+          "texto": "Vamos a comparar dos latidos del modelo con la cámara inmóvil.",
+          "sha256_wav": "b8f1c4680b6e81b590634dd46ebaff1bc2b7f207bd8b7ec4f47aededf33bca2c"
+        },
+        {
+          "numero": 64,
+          "local": 1,
+          "desde": 10466460,
+          "hasta": 10671157,
+          "texto": "Buscá la pared lateral del ventrículo izquierdo. Mirá hasta dónde se desplaza durante la contracción de referencia.",
+          "sha256_wav": "a2e02cdeb5261656e0aa0f479ab3102a8273925448e461d878ec53d570105569"
+        },
+        {
+          "numero": 65,
+          "local": 2,
+          "desde": 10671157,
+          "hasta": 10775148,
+          "texto": "Ahora una parte de la pared se mueve menos que sus vecinas.",
+          "sha256_wav": "419c2028bcdf3b1ac94ca59e38c90a39cdfd5a0e3efa4e03255e4914ac619284"
+        },
+        {
+          "numero": 66,
+          "local": 3,
+          "desde": 10775148,
+          "hasta": 10957705,
+          "texto": "A esa disminución de movimiento la llamamos hipocinesia. Es una observación, todavía no una causa.",
+          "sha256_wav": "3a99ec5b85bd1dff639950acfb53183f91102d5475b330b590ed65496bbcd8b0"
+        },
+        {
+          "numero": 67,
+          "local": 4,
+          "desde": 10957705,
+          "hasta": 11168617,
+          "texto": "Una posibilidad es que falte riego, pero también pueden haber cambiado el plano, la carga del corazón o su activación eléctrica.",
+          "sha256_wav": "54b5aa00bc43f07bee82aa5131a911e941ed70fd47f9515866b224a3015c9792"
+        },
+        {
+          "numero": 68,
+          "local": 5,
+          "desde": 11168617,
+          "hasta": 11262906,
+          "texto": "Rebobinemos al mismo instante del latido inicial.",
+          "sha256_wav": "15c56e188af84ea435bc3fb4cf37a9b5d50bd20a6f510740bee0319c8ce32989"
+        },
+        {
+          "numero": 69,
+          "local": 6,
+          "desde": 11262906,
+          "hasta": 11483312,
+          "texto": "Con la cámara y el ritmo constantes, vuelve el movimiento de referencia. Solo modificamos el movimiento local en la simulación.",
+          "sha256_wav": "e7176272e59a7478bdcf9c445dd518ea3c656779b163154c1b56b2f4d5e478cc"
+        },
+        {
+          "numero": 70,
+          "local": 7,
+          "desde": 11483312,
+          "hasta": 11719056,
+          "texto": "En una operación real, el equipo integraría esta señal con la presión, el electrocardiograma y, si corresponde, la evaluación del injerto.",
+          "sha256_wav": "1b3a69bead9e9c1cb8d281244b118d507bccf4232c5f17f02cc5b15f288e2dd1"
+        }
+      ]
+    },
+    {
+      "capitulo": 10,
+      "id": "linea",
+      "etiqueta": "10 · La pared anterior",
+      "toma": 7,
+      "ruta": 0,
+      "alternativa": "",
+      "origen": "",
+      "caso": "",
+      "inicio": "00:08:08.333",
+      "fin": "00:08:50.333",
+      "muestra_inicio": 11720000,
+      "muestra_fin": 12728000,
+      "primer_cuadro": 11720,
+      "frames": 1008,
+      "relleno": 842,
+      "comando": "bypass linea",
+      "fuentes": [
+        [
+          "Cleveland Clinic · Esternotomía",
+          "https://my.clevelandclinic.org/health/treatments/24016-sternotomy"
+        ],
+        [
+          "NHLBI · Cirugía de bypass",
+          "https://www.nhlbi.nih.gov/health/coronary-artery-bypass-grafting/during"
+        ]
+      ],
+      "frases": [
+        {
+          "numero": 71,
+          "local": 0,
+          "desde": 11720000,
+          "hasta": 11912694,
+          "texto": "Volvemos a mirar al paciente desde delante. El equipo ya preparó la piel y delimitó un campo estéril.",
+          "sha256_wav": "8c08a8f35d67a92a3c2033150e3abc0fc842e2f404a1676f776de82d0ba6976c"
+        },
+        {
+          "numero": 72,
+          "local": 1,
+          "desde": 11912694,
+          "hasta": 12089132,
+          "texto": "En la base del cuello hay una depresión entre las clavículas. Es la escotadura yugular del esternón.",
+          "sha256_wav": "52843727867b8225d38c245e85b5f24b6dc6b2a803c3c3eac663dfa47263edbb"
+        },
+        {
+          "numero": 73,
+          "local": 2,
+          "desde": 12089132,
+          "hasta": 12251762,
+          "texto": "Desde ahí seguí el relieve del hueso hacia abajo. Estás en la línea media del tórax.",
+          "sha256_wav": "7ad02dcede6af971635fec70bdacbe3d15289cd4a11497d3df7ce627a4f83591"
+        },
+        {
+          "numero": 74,
+          "local": 3,
+          "desde": 12251762,
+          "hasta": 12447821,
+          "texto": "A los lados están las uniones con los cartílagos costales. Más atrás se encuentra el saco que rodea el corazón.",
+          "sha256_wav": "f30cd52d544e5ae451b476cb1d3b2df4148f47863dcd66fdf8b0824e4b2ffcf9"
+        },
+        {
+          "numero": 75,
+          "local": 4,
+          "desde": 12447821,
+          "hasta": 12553092,
+          "texto": "En esta variante, el equipo accede por el centro del esternón.",
+          "sha256_wav": "13dbe50a8422c99b28211c62f0a2cbe8bd02c392e828bf7831e67384c724b4fa"
+        },
+        {
+          "numero": 76,
+          "local": 5,
+          "desde": 12553092,
+          "hasta": 12727158,
+          "texto": "Vamos a distinguir la piel, el hueso y la envoltura del corazón. Son tres planos distintos.",
+          "sha256_wav": "ebc12933addd6646181beef3b1080096be855171c47bb3a5a9397890ca9ce41a"
+        }
+      ]
+    },
+    {
+      "capitulo": 11,
+      "id": "incision",
+      "etiqueta": "11 · Del borde de la piel al hueso",
+      "toma": 8,
+      "ruta": 0,
+      "alternativa": "",
+      "origen": "",
+      "caso": "",
+      "inicio": "00:08:50.333",
+      "fin": "00:09:25.833",
+      "muestra_inicio": 12728000,
+      "muestra_fin": 13580000,
+      "primer_cuadro": 12728,
+      "frames": 852,
+      "relleno": 871,
+      "comando": "bypass incision",
+      "fuentes": [
+        [
+          "Cleveland Clinic · Esternotomía",
+          "https://my.clevelandclinic.org/health/treatments/24016-sternotomy"
+        ],
+        [
+          "Johns Hopkins · Puente sin bomba",
+          "https://www.hopkinsmedicine.org/health/treatment-tests-and-therapies/offpump-coronary-artery-bypass-surgery"
+        ]
+      ],
+      "frases": [
+        {
+          "numero": 77,
+          "local": 0,
+          "desde": 12728000,
+          "hasta": 12863471,
+          "texto": "El bisturí que ves identifica el comienzo del acceso a través de la piel.",
+          "sha256_wav": "bfaa206f5d4d8e326f29f56b35e33812c9b28af40f587d2c37a83bd248ccbe5b"
+        },
+        {
+          "numero": 78,
+          "local": 1,
+          "desde": 12863471,
+          "hasta": 12994680,
+          "texto": "La marca central muestra hacia dónde se extiende la incisión en este ejemplo.",
+          "sha256_wav": "3776d055b42f7ff21008c078c7d710e09d9fb5cac36ac52fe6ff2ffc916a07a1"
+        },
+        {
+          "numero": 79,
+          "local": 2,
+          "desde": 12994680,
+          "hasta": 13203444,
+          "texto": "Fijate en los bordes. Primero se distinguen los tejidos superficiales y después la superficie más clara del hueso.",
+          "sha256_wav": "595b2dd6f8f719452ce17535610233a9b4c5776af55ce028d4ed8a3767ecf2c9"
+        },
+        {
+          "numero": 80,
+          "local": 3,
+          "desde": 13203444,
+          "hasta": 13393801,
+          "texto": "Los pequeños vasos de estos tejidos pueden sangrar. El equipo revisa el campo y controla ese sangrado.",
+          "sha256_wav": "b42bb772abe81bf0009af3f1f7317ce0ba2bb484a3e147b11ed558a8d27e186e"
+        },
+        {
+          "numero": 81,
+          "local": 4,
+          "desde": 13393801,
+          "hasta": 13579129,
+          "texto": "La continuidad del esternón todavía se conserva. El corazón sigue protegido en profundidad.",
+          "sha256_wav": "4d0c66be2c00a5c038026775ba4f64fae827d39907129672c9211bd3d920822d"
+        }
+      ]
+    },
+    {
+      "capitulo": 12,
+      "id": "esternon",
+      "etiqueta": "12 · El esternón",
+      "toma": 9,
+      "ruta": 0,
+      "alternativa": "",
+      "origen": "",
+      "caso": "",
+      "inicio": "00:09:25.833",
+      "fin": "00:10:02.833",
+      "muestra_inicio": 13580000,
+      "muestra_fin": 14468000,
+      "primer_cuadro": 13580,
+      "frames": 888,
+      "relleno": 910,
+      "comando": "bypass esternon",
+      "fuentes": [
+        [
+          "Cleveland Clinic · Esternotomía",
+          "https://my.clevelandclinic.org/health/treatments/24016-sternotomy"
+        ],
+        [
+          "StatPearls · Cirugía coronaria",
+          "https://www.ncbi.nlm.nih.gov/sites/books/NBK507836/"
+        ]
+      ],
+      "frases": [
+        {
+          "numero": 82,
+          "local": 0,
+          "desde": 13580000,
+          "hasta": 13761280,
+          "texto": "Este es el esternón. Por detrás hay tejido del mediastino y, más profundamente, el pericardio.",
+          "sha256_wav": "4d1e8062d55732a2c5de6c9da7608c2ff18e463c60e3631c3b4bfcc50f9b6f02"
+        },
+        {
+          "numero": 83,
+          "local": 1,
+          "desde": 13761280,
+          "hasta": 13902806,
+          "texto": "La esternotomía media recibe su nombre de la división longitudinal de este hueso.",
+          "sha256_wav": "d2a1cc386958b0115260a9a6687ebde7ec54cc146f5bf7c188f9ca89175879bd"
+        },
+        {
+          "numero": 84,
+          "local": 2,
+          "desde": 13902806,
+          "hasta": 13994836,
+          "texto": "El instrumento ilustrado es una sierra esternal.",
+          "sha256_wav": "f229f4d2c6c60eb2bfb60a4e64920b7356424b05f1c606280a61d68ecf6fe879"
+        },
+        {
+          "numero": 85,
+          "local": 3,
+          "desde": 13994836,
+          "hasta": 14176955,
+          "texto": "Mirá cómo quedan definidos los dos bordes óseos. Esta separación pertenece a la pared del tórax.",
+          "sha256_wav": "6de18efe478829bcb6931bfa331ee7cd72d3b1132f53118eda92d477f61309f3"
+        },
+        {
+          "numero": 86,
+          "local": 4,
+          "desde": 14176955,
+          "hasta": 14310156,
+          "texto": "La profundidad importa porque el corazón y los grandes vasos están cerca.",
+          "sha256_wav": "0009b050ea229201c8c5cf5f4e8e84db2b8e6079e1d9f015e2ff37584a238894"
+        },
+        {
+          "numero": 87,
+          "local": 5,
+          "desde": 14310156,
+          "hasta": 14467090,
+          "texto": "Lo que necesitamos ahora es espacio para ver, sin perder de vista las estructuras vecinas.",
+          "sha256_wav": "83422ddbea558a08650f67ad072ad0dda29ab7a8919408250252c18602100f47"
+        }
+      ]
+    },
+    {
+      "capitulo": 13,
+      "id": "separador",
+      "etiqueta": "13 · Un espacio de trabajo",
+      "toma": 10,
+      "ruta": 0,
+      "alternativa": "",
+      "origen": "",
+      "caso": "",
+      "inicio": "00:10:02.833",
+      "fin": "00:10:40.833",
+      "muestra_inicio": 14468000,
+      "muestra_fin": 15380000,
+      "primer_cuadro": 14468,
+      "frames": 912,
+      "relleno": 927,
+      "comando": "bypass separador",
+      "fuentes": [
+        [
+          "Mecánica de los separadores torácicos",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC6469031/"
+        ],
+        [
+          "Cleveland Clinic · Esternotomía",
+          "https://my.clevelandclinic.org/health/treatments/24016-sternotomy"
+        ]
+      ],
+      "frases": [
+        {
+          "numero": 88,
+          "local": 0,
+          "desde": 14468000,
+          "hasta": 14594449,
+          "texto": "A cada lado de la abertura aparece una pala del separador esternal.",
+          "sha256_wav": "fb236cf636b220fca8ebc1c24f8659c5f250bdf9853ed2b13085ce1bf278187d"
+        },
+        {
+          "numero": 89,
+          "local": 1,
+          "desde": 14594449,
+          "hasta": 14724576,
+          "texto": "Las dos palas se apoyan en los bordes óseos y mantienen el espacio de trabajo.",
+          "sha256_wav": "b7c78f86a9f993e3f3088a095d4be26299b1336fe14ec1fd11a4e51b5e45d8ab"
+        },
+        {
+          "numero": 90,
+          "local": 2,
+          "desde": 14724576,
+          "hasta": 14921029,
+          "texto": "Seguí una costilla hacia el centro. La pared se mueve con el esternón porque esas estructuras están conectadas.",
+          "sha256_wav": "e02acd2b0977775f096a9b65a78ed0dc7ec36551ff88b75097be4b2cf5cf32dc"
+        },
+        {
+          "numero": 91,
+          "local": 3,
+          "desde": 14921029,
+          "hasta": 15062612,
+          "texto": "Al separar los bordes también se transmiten fuerzas al resto de la caja torácica.",
+          "sha256_wav": "34f0f3ecd5aae979b2766a614a8631a8364cccb2732ef50236875053ad725de3"
+        },
+        {
+          "numero": 92,
+          "local": 4,
+          "desde": 15062612,
+          "hasta": 15213726,
+          "texto": "En el espacio central se distingue el pericardio. Es la envoltura del corazón.",
+          "sha256_wav": "2f3d27cdaca26e5d10c872d13377b8e2de094258b78f04658b3ca685b5ac4c4d"
+        },
+        {
+          "numero": 93,
+          "local": 5,
+          "desde": 15213726,
+          "hasta": 15379073,
+          "texto": "Antes de abrirla vamos a localizar en la propia pared una arteria que puede servir como puente.",
+          "sha256_wav": "87f1f2729cceaeaa027e6391c6735c1323c56aabea6eb1bafaa19825b8fdcf9b"
+        }
+      ]
+    },
+    {
+      "capitulo": 14,
+      "id": "mamaria",
+      "etiqueta": "14 · La arteria de la pared",
+      "toma": 11,
+      "ruta": 0,
+      "alternativa": "",
+      "origen": "",
+      "caso": "",
+      "inicio": "00:10:40.833",
+      "fin": "00:11:32.292",
+      "muestra_inicio": 15380000,
+      "muestra_fin": 16615000,
+      "primer_cuadro": 15380,
+      "frames": 1235,
+      "relleno": 864,
+      "comando": "bypass mamaria",
+      "fuentes": [
+        [
+          "STS · Elección de conductos arteriales",
+          "https://pubmed.ncbi.nlm.nih.gov/26680310/"
+        ],
+        [
+          "StatPearls · Cirugía coronaria",
+          "https://www.ncbi.nlm.nih.gov/sites/books/NBK507836/"
+        ],
+        [
+          "Johns Hopkins · Puente sin bomba",
+          "https://www.hopkinsmedicine.org/health/treatment-tests-and-therapies/offpump-coronary-artery-bypass-surgery"
+        ]
+      ],
+      "frases": [
+        {
+          "numero": 94,
+          "local": 0,
+          "desde": 15380000,
+          "hasta": 15566958,
+          "texto": "Ahora mirás la pared anterior desde dentro del tórax. La izquierda de la persona queda a tu izquierda.",
+          "sha256_wav": "3cb15fccef789bb205370195811ba05820835ffdb6861838a092a24f88d44976"
+        },
+        {
+          "numero": 95,
+          "local": 1,
+          "desde": 15566958,
+          "hasta": 15707013,
+          "texto": "Para revelar lo que está detrás de los cartílagos, ocultamos por un momento el corazón.",
+          "sha256_wav": "182570ae8b802bd2b2a2167fe960f92a6c426a13358cde995a709ebb506bd687"
+        },
+        {
+          "numero": 96,
+          "local": 2,
+          "desde": 15707013,
+          "hasta": 15908202,
+          "texto": "Arriba está la subclavia izquierda. De ella nace la arteria torácica interna, también llamada mamaria interna.",
+          "sha256_wav": "d5a39aa7e95e4f801d5fbb1442da7931198d2961d09005359cebeba69bdef8ee"
+        },
+        {
+          "numero": 97,
+          "local": 3,
+          "desde": 15908202,
+          "hasta": 16101701,
+          "texto": "Seguila mientras desciende junto al esternón. Antes de la operación, varias ramas alimentan la pared torácica.",
+          "sha256_wav": "d6f3d6580d6025946c8ff52e7fffe447798812a88c9592c49cca7f9288fad03d"
+        },
+        {
+          "numero": 98,
+          "local": 4,
+          "desde": 16101701,
+          "hasta": 16277535,
+          "texto": "Durante la preparación del conducto, el equipo controla esas pequeñas ramas y cuida la pared de la arteria.",
+          "sha256_wav": "66c260e168b54446cabae40d3686c3e00f5ef606c7c829a1439a7279bbeec998"
+        },
+        {
+          "numero": 99,
+          "local": 5,
+          "desde": 16277535,
+          "hasta": 16410056,
+          "texto": "En el puente elegido se conserva el origen que trae sangre desde la subclavia.",
+          "sha256_wav": "fb32cce256ce5c7e2be0cde47950e1147905ec689b84d36ea2cef5596b99c6ab"
+        },
+        {
+          "numero": 100,
+          "local": 6,
+          "desde": 16410056,
+          "hasta": 16614136,
+          "texto": "Su parte inferior podrá dirigirse hasta el corazón. Guardá esa idea, porque explica qué va a impulsar el flujo.",
+          "sha256_wav": "10190204194815d56b33d1a2bcae39bbb70e8bf92e22be50c43a35ecf7abd06c"
+        }
+      ]
+    },
+    {
+      "capitulo": 15,
+      "id": "pericardio",
+      "etiqueta": "15 · Dentro del pericardio",
+      "toma": 12,
+      "ruta": 0,
+      "alternativa": "",
+      "origen": "",
+      "caso": "",
+      "inicio": "00:11:32.292",
+      "fin": "00:12:13.792",
+      "muestra_inicio": 16615000,
+      "muestra_fin": 17611000,
+      "primer_cuadro": 16615,
+      "frames": 996,
+      "relleno": 473,
+      "comando": "bypass pericardio",
+      "fuentes": [
+        [
+          "Cleveland Clinic · Esternotomía",
+          "https://my.clevelandclinic.org/health/treatments/24016-sternotomy"
+        ],
+        [
+          "StatPearls · Cirugía coronaria",
+          "https://www.ncbi.nlm.nih.gov/sites/books/NBK507836/"
+        ],
+        [
+          "Exposición y estabilización en cirugía sin bomba",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC1200783/"
+        ],
+        [
+          "Cleveland Clinic · Pericardio",
+          "https://my.clevelandclinic.org/health/body/23561-pericardium"
+        ],
+        [
+          "Anatomía del nervio frénico",
+          "https://www.ncbi.nlm.nih.gov/books/NBK513325/"
+        ]
+      ],
+      "frases": [
+        {
+          "numero": 101,
+          "local": 0,
+          "desde": 16615000,
+          "hasta": 16773488,
+          "texto": "Retomamos la vista anterior. El saco que ocupa el centro es el pericardio.",
+          "sha256_wav": "e6b554d3c40c14d5b050339116eeb8fb0a24ac245b4e9026be77be687023ea38"
+        },
+        {
+          "numero": 102,
+          "local": 1,
+          "desde": 16773488,
+          "hasta": 16897167,
+          "texto": "El equipo abre la envoltura y separa sus bordes para exponer el corazón.",
+          "sha256_wav": "f4d41de535c481dc8a52a6ac889239bb2ffe374665a4f72ae89066bc865c8b5f"
+        },
+        {
+          "numero": 103,
+          "local": 2,
+          "desde": 16897167,
+          "hasta": 17082363,
+          "texto": "Buscá ahora la superficie que se desplaza con cada latido. Sobre esa superficie corren las coronarias.",
+          "sha256_wav": "02385bf9672ef0f08a22f1f5e9e8fa7d7634747044bea21e04f4ce1c477273f4"
+        },
+        {
+          "numero": 104,
+          "local": 3,
+          "desde": 17082363,
+          "hasta": 17244859,
+          "texto": "A los lados del saco descienden los nervios frénicos, que participan en el movimiento del diafragma.",
+          "sha256_wav": "1292fd9684692264eb6473f9409920abf3c580b0a4d956d2e904c3ff22ddfd0d"
+        },
+        {
+          "numero": 105,
+          "local": 4,
+          "desde": 17244859,
+          "hasta": 17442049,
+          "texto": "Conservar esas relaciones ayuda a entender por qué una intervención en el tórax también puede afectar la respiración.",
+          "sha256_wav": "be259f638a17e37fd038462490fb1192a6795992dcc641cc6622dce57af47a6a"
+        },
+        {
+          "numero": 106,
+          "local": 5,
+          "desde": 17442049,
+          "hasta": 17610527,
+          "texto": "El próximo punto de referencia es el surco donde habíamos encontrado la descendente anterior.",
+          "sha256_wav": "1e453307386c0e40d60e6f12f140cd68e5e9443c07ba09ecc0f32a628e74aa83"
+        }
+      ]
+    },
+    {
+      "capitulo": 16,
+      "id": "conducto",
+      "etiqueta": "16 · De la subclavia al corazón",
+      "toma": 13,
+      "ruta": 0,
+      "alternativa": "",
+      "origen": "",
+      "caso": "",
+      "inicio": "00:12:13.792",
+      "fin": "00:12:55.583",
+      "muestra_inicio": 17611000,
+      "muestra_fin": 18614000,
+      "primer_cuadro": 17611,
+      "frames": 1003,
+      "relleno": 696,
+      "comando": "bypass conducto",
+      "fuentes": [
+        [
+          "Johns Hopkins · Puente sin bomba",
+          "https://www.hopkinsmedicine.org/health/treatment-tests-and-therapies/offpump-coronary-artery-bypass-surgery"
+        ],
+        [
+          "STS · Elección de conductos arteriales",
+          "https://pubmed.ncbi.nlm.nih.gov/26680310/"
+        ]
+      ],
+      "frases": [
+        {
+          "numero": 107,
+          "local": 0,
+          "desde": 17611000,
+          "hasta": 17808320,
+          "texto": "Partimos otra vez de la subclavia izquierda. Este extremo de la torácica interna se mantiene conectado.",
+          "sha256_wav": "edb81ec4116bf138d913d86d3a99bf5dd3c95b5bfaa7fd5f07ab4c4e18ced642"
+        },
+        {
+          "numero": 108,
+          "local": 1,
+          "desde": 17808320,
+          "hasta": 17921328,
+          "texto": "La sangre puede entrar aquí con cada ciclo de presión arterial.",
+          "sha256_wav": "bceeafa14b114aaa685eb0b756b95611614e8beb4cfe29e6d286e098f83b4d72"
+        },
+        {
+          "numero": 109,
+          "local": 2,
+          "desde": 17921328,
+          "hasta": 18067164,
+          "texto": "Al seguir el trayecto vemos que el vaso ya no termina únicamente en la pared torácica.",
+          "sha256_wav": "bdce47813f2fa632b292efa3400e03413f9e5e5a4ee69bef6877ea6ee70e2ec7"
+        },
+        {
+          "numero": 110,
+          "local": 3,
+          "desde": 18067164,
+          "hasta": 18259482,
+          "texto": "El extremo libre se dirige hacia el corazón. El equipo comprueba que el conducto tenga un recorrido adecuado.",
+          "sha256_wav": "784ad1d5b49f46999acc84661d943a0e40f92a813a6d9cc5874fc982897a3391"
+        },
+        {
+          "numero": 111,
+          "local": 4,
+          "desde": 18259482,
+          "hasta": 18378866,
+          "texto": "Un giro excesivo o una compresión pueden limitar el paso de la sangre.",
+          "sha256_wav": "77f5e894278c81dcd875abee4d6274a5ead40ed902649d65a4388865fe04111f"
+        },
+        {
+          "numero": 112,
+          "local": 5,
+          "desde": 18378866,
+          "hasta": 18613304,
+          "texto": "Volvé a identificar la zona estrecha y después el tramo de coronaria que queda más allá. Esa es nuestra referencia para la unión.",
+          "sha256_wav": "539303e5a1584b4cfd847a1bf3585642ce5daaab0cb7573ab261b7c2fc8b91d3"
+        }
+      ]
+    },
+    {
+      "capitulo": 17,
+      "id": "heparina",
+      "etiqueta": "17 · Coagulación bajo vigilancia",
+      "toma": 14,
+      "ruta": 0,
+      "alternativa": "",
+      "origen": "",
+      "caso": "",
+      "inicio": "00:12:55.583",
+      "fin": "00:13:59.250",
+      "muestra_inicio": 18614000,
+      "muestra_fin": 20142000,
+      "primer_cuadro": 18614,
+      "frames": 1528,
+      "relleno": 562,
+      "comando": "bypass heparina",
+      "fuentes": [
+        [
+          "StatPearls · Heparina",
+          "https://www.ncbi.nlm.nih.gov/books/NBK538247/"
+        ],
+        [
+          "Comparación de anticoagulación con y sin bomba",
+          "https://pubmed.ncbi.nlm.nih.gov/17680178/"
+        ],
+        [
+          "Reversión de heparina sin bomba",
+          "https://pubmed.ncbi.nlm.nih.gov/26495270/"
+        ]
+      ],
+      "frases": [
+        {
+          "numero": 113,
+          "local": 0,
+          "desde": 18614000,
+          "hasta": 18792873,
+          "texto": "Hay un proceso que ocurre en paralelo mientras se prepara el conducto. La sangre puede coagular.",
+          "sha256_wav": "695c36930a73ab3d27fdae2a073d6459d9680304dd5ed70fd3cfaa0aaf316525"
+        },
+        {
+          "numero": 114,
+          "local": 1,
+          "desde": 18792873,
+          "hasta": 19002389,
+          "texto": "Formar un coágulo ayuda a detener una hemorragia. Pero un coágulo dentro de la nueva vía puede impedir el paso de sangre.",
+          "sha256_wav": "da012b2c24f6656ae23afac75050f64e040ce31b0396565d4b1970dd1a165428"
+        },
+        {
+          "numero": 115,
+          "local": 2,
+          "desde": 19002389,
+          "hasta": 19104645,
+          "texto": "En este ejemplo se utiliza heparina durante la operación.",
+          "sha256_wav": "ec57942e676cb93b12a9dcb12d3856c82eb95958bef309265e388920df77fec7"
+        },
+        {
+          "numero": 116,
+          "local": 3,
+          "desde": 19104645,
+          "hasta": 19343331,
+          "texto": "La heparina facilita que una proteína llamada antitrombina inhiba factores de coagulación, entre ellos la trombina y el factor diez activado.",
+          "sha256_wav": "366d2d19f0bf247eccacb76408fd015a69b2ab47d2cc7f76726a5d4a624b5d59"
+        },
+        {
+          "numero": 117,
+          "local": 4,
+          "desde": 19343331,
+          "hasta": 19481970,
+          "texto": "Una de las formas de vigilar el efecto es medir el tiempo de coagulación activado.",
+          "sha256_wav": "0e2bf758c90d1054adb8cd25b66b87d99c9efc1cc7911bafa8acb76bdfd65b0f"
+        },
+        {
+          "numero": 118,
+          "local": 5,
+          "desde": 19481970,
+          "hasta": 19699507,
+          "texto": "Se activa una muestra de sangre y se registra cuánto tarda en formarse un coágulo detectable. La unidad es el segundo.",
+          "sha256_wav": "aa484ee46447567f75cb80ce1d3ca3939bba6692c491b4ab4d3f3e5c632e2e20"
+        },
+        {
+          "numero": 119,
+          "local": 6,
+          "desde": 19699507,
+          "hasta": 19930527,
+          "texto": "El equipo interpreta el resultado según el método y las demás condiciones. Una cifra aislada no permite conocer toda la coagulación.",
+          "sha256_wav": "a97331bc5df4fd22611d2fa43768505c7f307548a489d4b30f70a39aecff6ae5"
+        },
+        {
+          "numero": 120,
+          "local": 7,
+          "desde": 19930527,
+          "hasta": 20141438,
+          "texto": "Guardá la diferencia entre dos preguntas. Cuánto tarda en coagular una muestra, y cuánta sangre atraviesa un vaso.",
+          "sha256_wav": "6e9ecebd187c96b5e195fbfdf7354e55fd6977feb6de698d1229448199018b46"
+        }
+      ]
+    },
+    {
+      "capitulo": 18,
+      "id": "estabilizador",
+      "etiqueta": "18 · Una zona más quieta",
+      "toma": 15,
+      "ruta": 0,
+      "alternativa": "",
+      "origen": "",
+      "caso": "",
+      "inicio": "00:13:59.250",
+      "fin": "00:14:35.292",
+      "muestra_inicio": 20142000,
+      "muestra_fin": 21007000,
+      "primer_cuadro": 20142,
+      "frames": 865,
+      "relleno": 230,
+      "comando": "bypass estabilizador",
+      "fuentes": [
+        [
+          "Exposición y estabilización en cirugía sin bomba",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC1200783/"
+        ],
+        [
+          "Johns Hopkins · Puente sin bomba",
+          "https://www.hopkinsmedicine.org/health/treatment-tests-and-therapies/offpump-coronary-artery-bypass-surgery"
+        ]
+      ],
+      "frases": [
+        {
+          "numero": 121,
+          "local": 0,
+          "desde": 20142000,
+          "hasta": 20316059,
+          "texto": "El corazón sigue latiendo. Fijate primero en la amplitud del movimiento fuera de la arteria.",
+          "sha256_wav": "37d2e17dd89cb71a06919bb9ef04e0d1cfca45470351b87fe7b026c8f3a92bb9"
+        },
+        {
+          "numero": 122,
+          "local": 1,
+          "desde": 20316059,
+          "hasta": 20412845,
+          "texto": "Ahora aparece el cabezal del estabilizador local.",
+          "sha256_wav": "9191500c545d18794a596c258401d5996ac849089c696aa47537d182db62c589"
+        },
+        {
+          "numero": 123,
+          "local": 2,
+          "desde": 20412845,
+          "hasta": 20533073,
+          "texto": "Su función es reducir el movimiento de la zona donde se va a trabajar.",
+          "sha256_wav": "0273cb5b6060a25b3a76172517bb4c1971fd837cda1f7d869c45816b6535e4fa"
+        },
+        {
+          "numero": 124,
+          "local": 3,
+          "desde": 20533073,
+          "hasta": 20675298,
+          "texto": "Compará la región cercana al instrumento con la parte del corazón que queda libre.",
+          "sha256_wav": "5e4338f7b79eece7902d88882dca7e9f132580421190ce42c1b0e9c68f3e527c"
+        },
+        {
+          "numero": 125,
+          "local": 4,
+          "desde": 20675298,
+          "hasta": 20818703,
+          "texto": "Mover o sostener el corazón puede cambiar cuánto se llena y cuánta sangre expulsa.",
+          "sha256_wav": "0591becf5d0b99afbf5830733c77777ee5c694c4ada72f69c2f41a88ab69b750"
+        },
+        {
+          "numero": 126,
+          "local": 5,
+          "desde": 20818703,
+          "hasta": 21006770,
+          "texto": "Por eso el equipo sigue observando las presiones, el ritmo y, cuando corresponde, las imágenes durante esta etapa.",
+          "sha256_wav": "7826e51e37153996414f5e821b975edd0ff9569d912a239204e40690770019bd"
+        }
+      ]
+    },
+    {
+      "capitulo": 19,
+      "id": "encuentro",
+      "etiqueta": "19 · El encuentro de los dos vasos",
+      "toma": 16,
+      "ruta": 0,
+      "alternativa": "",
+      "origen": "",
+      "caso": "",
+      "inicio": "00:14:35.292",
+      "fin": "00:15:18.667",
+      "muestra_inicio": 21007000,
+      "muestra_fin": 22048000,
+      "primer_cuadro": 21007,
+      "frames": 1041,
+      "relleno": 97,
+      "comando": "bypass encuentro",
+      "fuentes": [
+        [
+          "StatPearls · Cirugía coronaria",
+          "https://www.ncbi.nlm.nih.gov/sites/books/NBK507836/"
+        ],
+        [
+          "Exposición y estabilización en cirugía sin bomba",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC1200783/"
+        ],
+        [
+          "Johns Hopkins · Puente sin bomba",
+          "https://www.hopkinsmedicine.org/health/treatment-tests-and-therapies/offpump-coronary-artery-bypass-surgery"
+        ]
+      ],
+      "frases": [
+        {
+          "numero": 127,
+          "local": 0,
+          "desde": 21007000,
+          "hasta": 21194139,
+          "texto": "Guardá como referencia el punto que se mueve menos. Este es el lugar donde se encontrarán los vasos.",
+          "sha256_wav": "36201d254d6fb6aaa196c8a2cc3ca9da624410a1a77422fc7bc6619f06c4d278"
+        },
+        {
+          "numero": 128,
+          "local": 1,
+          "desde": 21194139,
+          "hasta": 21318902,
+          "texto": "Desde arriba se aproxima el extremo libre de la arteria torácica interna.",
+          "sha256_wav": "fdf583670f8e7743f5358b085933f24229bb4e388ed513eba892269cb4aee4dd"
+        },
+        {
+          "numero": 129,
+          "local": 2,
+          "desde": 21318902,
+          "hasta": 21452932,
+          "texto": "El otro elemento es el costado de la descendente anterior, más allá de la lesión.",
+          "sha256_wav": "62a9876435a90bb70ffb6fc8e482162c13efe50d9950dd86ce23d45f67cdf89d"
+        },
+        {
+          "numero": 130,
+          "local": 3,
+          "desde": 21452932,
+          "hasta": 21575521,
+          "texto": "En la reconstrucción se forma un contorno común entre ambas aberturas.",
+          "sha256_wav": "f5960479e2270c430279e83a203a597cdeb11ed7bfc81754575a22c58391fecf"
+        },
+        {
+          "numero": 131,
+          "local": 4,
+          "desde": 21575521,
+          "hasta": 21697547,
+          "texto": "El hilo que aparece alrededor del borde representa la sutura vascular.",
+          "sha256_wav": "2e9d85aeff0e99a5536a49868731908267fb5cfe8b44a7b72b0c78bc6def7994"
+        },
+        {
+          "numero": 132,
+          "local": 5,
+          "desde": 21697547,
+          "hasta": 21853467,
+          "texto": "La unión tiene que mantener el contacto de los tejidos y dejar espacio para que pase la sangre.",
+          "sha256_wav": "e0fcf855215d24bbe0b22012fe5b41f7c83d0e7fb361a6be34a75a7e69df3ede"
+        },
+        {
+          "numero": 133,
+          "local": 6,
+          "desde": 21853467,
+          "hasta": 22047903,
+          "texto": "Hasta ahora vimos la superficie. Para comprobar qué se comunica en el interior tenemos que mirar el corte.",
+          "sha256_wav": "4c659806cc00732df8ca724e10b14759e19ab3649f6e123191fc055d0e600b22"
+        }
+      ]
+    },
+    {
+      "capitulo": 20,
+      "id": "union",
+      "etiqueta": "20 · Dos luces comunicadas",
+      "toma": 17,
+      "ruta": 0,
+      "alternativa": "",
+      "origen": "",
+      "caso": "",
+      "inicio": "00:15:18.667",
+      "fin": "00:16:02.417",
+      "muestra_inicio": 22048000,
+      "muestra_fin": 23098000,
+      "primer_cuadro": 22048,
+      "frames": 1050,
+      "relleno": 70,
+      "comando": "bypass union",
+      "fuentes": [
+        [
+          "StatPearls · Cirugía coronaria",
+          "https://www.ncbi.nlm.nih.gov/sites/books/NBK507836/"
+        ],
+        [
+          "Johns Hopkins · Puente sin bomba",
+          "https://www.hopkinsmedicine.org/health/treatment-tests-and-therapies/offpump-coronary-artery-bypass-surgery"
+        ],
+        [
+          "Exposición y estabilización en cirugía sin bomba",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC1200783/"
+        ]
+      ],
+      "frases": [
+        {
+          "numero": 134,
+          "local": 0,
+          "desde": 22048000,
+          "hasta": 22212591,
+          "texto": "Mirá la línea de sutura desde cerca. A la unión que rodea se le llama anastomosis.",
+          "sha256_wav": "e1de198e3b568aae46f02013f711eb31e45079a0aa68a687cbeeb00b82d9c987"
+        },
+        {
+          "numero": 135,
+          "local": 1,
+          "desde": 22212591,
+          "hasta": 22353233,
+          "texto": "Para coser una estructura pequeña se utiliza instrumental fino, como el portaagujas.",
+          "sha256_wav": "22cc2b4be5d2a62f70a8b1b4e206c1b106954cf80746d1a9abb0db5fb5153ef0"
+        },
+        {
+          "numero": 136,
+          "local": 2,
+          "desde": 22353233,
+          "hasta": 22551087,
+          "texto": "La pared tiene espesor. El límite que vemos desde fuera es distinto del borde que está en contacto con la sangre.",
+          "sha256_wav": "dec897219386d6182f121159d2b6fb2c003f2afb88813b1bd23e9020b653baf0"
+        },
+        {
+          "numero": 137,
+          "local": 3,
+          "desde": 22551087,
+          "hasta": 22708645,
+          "texto": "Ahora abrimos una ventana didáctica. Seguí el espacio que queda libre en el centro.",
+          "sha256_wav": "f951a06ae020b3c63feaec50f79953c4d7c956ee246ecb9a1de28c55e9945340"
+        },
+        {
+          "numero": 138,
+          "local": 4,
+          "desde": 22708645,
+          "hasta": 22899746,
+          "texto": "La sangre puede pasar del extremo de un vaso al lado del otro. Por eso la unión se llama terminolateral.",
+          "sha256_wav": "ccecaac12c31f75ad57aab9927b3e2c3320f8864951e46ad02362af901daa6b5"
+        },
+        {
+          "numero": 139,
+          "local": 5,
+          "desde": 22899746,
+          "hasta": 23097930,
+          "texto": "La continuidad interior, el calibre y el sellado son preguntas distintas. Hay que comprobar el resultado.",
+          "sha256_wav": "e29af4a3e6c5af4b08b37132fdb06675899b4a34840ab67294729d3268a2b921"
+        }
+      ]
+    },
+    {
+      "capitulo": 21,
+      "id": "dos_vias",
+      "etiqueta": "21 · Dos caminos hacia un territorio",
+      "toma": 18,
+      "ruta": 0,
+      "alternativa": "",
+      "origen": "",
+      "caso": "",
+      "inicio": "00:16:02.417",
+      "fin": "00:16:46.500",
+      "muestra_inicio": 23098000,
+      "muestra_fin": 24156000,
+      "primer_cuadro": 23098,
+      "frames": 1058,
+      "relleno": 177,
+      "comando": "bypass dos_vias",
+      "fuentes": [
+        [
+          "Competencia del flujo coronario",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC7826159/"
+        ],
+        [
+          "Halfwerk y cols. · Tabla 2",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC9298124/"
+        ],
+        [
+          "Modelo coronario de parámetros concentrados",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC9983828/"
+        ]
+      ],
+      "frases": [
+        {
+          "numero": 140,
+          "local": 0,
+          "desde": 23098000,
+          "hasta": 23292031,
+          "texto": "El nuevo trayecto ya comunica con la coronaria. Volvé a localizar la placa. Sigue ahí.",
+          "sha256_wav": "2a5c89825715492e8251e056d74ea4278cf69c3076db0c0a586810f5b555c988"
+        },
+        {
+          "numero": 141,
+          "local": 1,
+          "desde": 23292031,
+          "hasta": 23442107,
+          "texto": "Los puntos dorados representan sangre que todavía puede atravesar el camino original.",
+          "sha256_wav": "fe1a7ee9c88fd846126403e9a2c2fbdca72fc2b1b34bd1b6921e6f7f42de3b2a"
+        },
+        {
+          "numero": 142,
+          "local": 2,
+          "desde": 23442107,
+          "hasta": 23566306,
+          "texto": "Los de color turquesa llegan por la torácica interna desde la subclavia.",
+          "sha256_wav": "5ee9551cb796472dda468aec48162ec0edcb15fc24c4ca2d6ed3b3923c7105b1"
+        },
+        {
+          "numero": 143,
+          "local": 3,
+          "desde": 23566306,
+          "hasta": 23694632,
+          "texto": "Ambos trayectos se encuentran en la unión y alimentan el mismo territorio.",
+          "sha256_wav": "c50c535edfcf1d276562f51140b50afd0c2cbbfe9beca92898d27019ddfcc720"
+        },
+        {
+          "numero": 144,
+          "local": 4,
+          "desde": 23694632,
+          "hasta": 23833874,
+          "texto": "Si la coronaria original aporta más, puede hacer falta menos flujo por el puente.",
+          "sha256_wav": "c1d39fd656ce6699ecde266fabed3127445c56955e23468f99e5905c35cc11bb"
+        },
+        {
+          "numero": 145,
+          "local": 5,
+          "desde": 23833874,
+          "hasta": 23993399,
+          "texto": "Esa competencia es una de las razones por las que una cifra baja en el injerto exige contexto.",
+          "sha256_wav": "7b8f5d6d234068d79ce61aaff0615e17052d5e3611f2febe9536c011fe616f36"
+        },
+        {
+          "numero": 146,
+          "local": 6,
+          "desde": 23993399,
+          "hasta": 24155823,
+          "texto": "En la pantalla podés comparar la contribución de cada camino y la suma que recibe la región.",
+          "sha256_wav": "ed7b3727a8c017ea27115e2eb8e22734e21ab19bfcf31f235dc196f19e9608f2"
+        }
+      ]
+    },
+    {
+      "capitulo": 22,
+      "id": "sensor",
+      "etiqueta": "22 · La segunda sonda",
+      "toma": 19,
+      "ruta": 0,
+      "alternativa": "",
+      "origen": "",
+      "caso": "",
+      "inicio": "00:16:46.500",
+      "fin": "00:17:41.042",
+      "muestra_inicio": 24156000,
+      "muestra_fin": 25465000,
+      "primer_cuadro": 24156,
+      "frames": 1309,
+      "relleno": 814,
+      "comando": "bypass sensor",
+      "fuentes": [
+        [
+          "Medición de flujo y pulsatilidad",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC5422662/"
+        ],
+        [
+          "Consenso en medición del flujo · Circulation",
+          "https://doi.org/10.1161/CIRCULATIONAHA.121.054311"
+        ]
+      ],
+      "frases": [
+        {
+          "numero": 147,
+          "local": 0,
+          "desde": 24156000,
+          "hasta": 24281516,
+          "texto": "Para estudiar el movimiento del corazón usamos la sonda del esófago.",
+          "sha256_wav": "5214f8c7d07d0ad34d256ee350223cafed1872b18aee2023d1949678b14d41f8"
+        },
+        {
+          "numero": 148,
+          "local": 1,
+          "desde": 24281516,
+          "hasta": 24427312,
+          "texto": "Ahora la pregunta es otra. ¿Cuánta sangre cruza el nuevo conducto?",
+          "sha256_wav": "43025d1e42b1ba87f535691527acbd90bb7e9d1d5b9177a2ffe6bdae29c07f99"
+        },
+        {
+          "numero": 149,
+          "local": 2,
+          "desde": 24427312,
+          "hasta": 24614759,
+          "texto": "Fijate en la pieza que rodea el injerto por fuera. Es una sonda de medición de flujo por tiempo de tránsito.",
+          "sha256_wav": "3178035e6d79af275389365d9194f674313e2c3f5fa1f8656c803b958496cf8b"
+        },
+        {
+          "numero": 150,
+          "local": 3,
+          "desde": 24614759,
+          "hasta": 24805615,
+          "texto": "Dos elementos envían y reciben ultrasonido. El reflector que ves enfrente forma parte del recorrido.",
+          "sha256_wav": "ef11879b3d674ea902d6690b9f39199b1d8459ed140a1d495bf04f5fd2699df8"
+        },
+        {
+          "numero": 151,
+          "local": 4,
+          "desde": 24805615,
+          "hasta": 25002835,
+          "texto": "Un pulso viaja en parte a favor del flujo y otro en contra. Los tiempos de llegada son ligeramente diferentes.",
+          "sha256_wav": "baaad158a8a65c3163db4a167666d1dc2f68b12645c4242255800e3a186570c7"
+        },
+        {
+          "numero": 152,
+          "local": 5,
+          "desde": 25002835,
+          "hasta": 25149978,
+          "texto": "A partir de esa diferencia el instrumento estima un volumen de sangre por unidad de tiempo.",
+          "sha256_wav": "20b7940661039572444240f52d194b29b490abfbc5c7db278d09c0338347d12b"
+        },
+        {
+          "numero": 153,
+          "local": 6,
+          "desde": 25149978,
+          "hasta": 25301813,
+          "texto": "El contacto acústico, la orientación y la deformación del vaso pueden afectar la lectura.",
+          "sha256_wav": "c3e602f9f1a8cf96a4ca66c7ea859d8f83e69e9d4d49b636b1da48763dd4877d"
+        },
+        {
+          "numero": 154,
+          "local": 7,
+          "desde": 25301813,
+          "hasta": 25464186,
+          "texto": "Antes de interpretar una curva inesperada, el equipo comprueba también la calidad del registro.",
+          "sha256_wav": "2163da4c7ad3f1f70b536c82667f92b80a13b8c536ce615080b56878b023b972"
+        }
+      ]
+    },
+    {
+      "capitulo": 23,
+      "id": "registro",
+      "etiqueta": "23 · Alternativa 03 · Registro incompleto · El sensor pierde la señal",
+      "toma": 28,
+      "ruta": 3,
+      "alternativa": "Registro incompleto",
+      "origen": "sensor",
+      "caso": "",
+      "inicio": "00:17:41.042",
+      "fin": "00:18:32.417",
+      "muestra_inicio": 25465000,
+      "muestra_fin": 26698000,
+      "primer_cuadro": 25465,
+      "frames": 1233,
+      "relleno": 796,
+      "comando": "bypass registro",
+      "fuentes": [
+        [
+          "Consenso en medición del flujo · Circulation",
+          "https://doi.org/10.1161/CIRCULATIONAHA.121.054311"
+        ],
+        [
+          "Medición de flujo y pulsatilidad",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC5422662/"
+        ]
+      ],
+      "frases": [
+        {
+          "numero": 155,
+          "local": 0,
+          "desde": 25465000,
+          "hasta": 25651433,
+          "texto": "Vamos a provocar un problema en la medición. El circuito mantiene por ahora las mismas condiciones.",
+          "sha256_wav": "787774a7989ca0b676e5aee1c0815b6a0c9409cc91c933ec7e6e0897fffd956a"
+        },
+        {
+          "numero": 156,
+          "local": 1,
+          "desde": 25651433,
+          "hasta": 25780524,
+          "texto": "En la primera lectura vemos una curva continua mientras el corazón late.",
+          "sha256_wav": "bd972646ff6895f416a854b5aa637843e56a8f1fd070918bb46ad8a278fd4d40"
+        },
+        {
+          "numero": 157,
+          "local": 2,
+          "desde": 25780524,
+          "hasta": 25947206,
+          "texto": "Durante unos instantes faltan muestras. Mirá el hueco entre los dos extremos de la curva.",
+          "sha256_wav": "055ab453d5dac34f763c653da87db4754e2ec9f9a8410a63098124bff5a37696"
+        },
+        {
+          "numero": 158,
+          "local": 3,
+          "desde": 25947206,
+          "hasta": 26117411,
+          "texto": "¿Significa que se interrumpió la sangre? Por ahora sabemos solamente que faltan datos.",
+          "sha256_wav": "a82eabe92e842500ad13fddcdef3ffd1c1c01d8d537fd123fdc52d5f25f92c79"
+        },
+        {
+          "numero": 159,
+          "local": 4,
+          "desde": 26117411,
+          "hasta": 26362573,
+          "texto": "Cuando el registro es dudoso, el equipo comprueba la sonda, la orientación y el acoplamiento acústico. También revisa si el flujo cambió de verdad.",
+          "sha256_wav": "f55f57dc85dce1f68a79495fbf0b10f98957fb457008cd0e120c4c966ca036e8"
+        },
+        {
+          "numero": 160,
+          "local": 5,
+          "desde": 26362573,
+          "hasta": 26493383,
+          "texto": "Volvamos al inicio de esta prueba y recuperemos las condiciones de registro.",
+          "sha256_wav": "bf83d8c8969c2b8e417b71da6b004ed833bc007aeba18e279741cd0f5d991162"
+        },
+        {
+          "numero": 161,
+          "local": 6,
+          "desde": 26493383,
+          "hasta": 26697204,
+          "texto": "Con la misma circulación reaparece una traza continua. En este ejemplo la diferencia estaba en la medición.",
+          "sha256_wav": "7d38ef06f4ab37f1131efaf8eec5b7cfaac7e4a7b0c7053cc43906523b7eeb9c"
+        }
+      ]
+    },
+    {
+      "capitulo": 24,
+      "id": "lectura",
+      "etiqueta": "24 · Leer el caudal del injerto",
+      "toma": 20,
+      "ruta": 0,
+      "alternativa": "",
+      "origen": "",
+      "caso": "",
+      "inicio": "00:18:32.417",
+      "fin": "00:19:49.542",
+      "muestra_inicio": 26698000,
+      "muestra_fin": 28549000,
+      "primer_cuadro": 26698,
+      "frames": 1851,
+      "relleno": 731,
+      "comando": "bypass lectura",
+      "fuentes": [
+        [
+          "Consenso en medición del flujo · Circulation",
+          "https://doi.org/10.1161/CIRCULATIONAHA.121.054311"
+        ],
+        [
+          "Medición de flujo y pulsatilidad",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC5422662/"
+        ],
+        [
+          "Modelo coronario de parámetros concentrados",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC9983828/"
+        ]
+      ],
+      "frases": [
+        {
+          "numero": 162,
+          "local": 0,
+          "desde": 26698000,
+          "hasta": 26866332,
+          "texto": "Leamos la gráfica desde el principio. Hacia la derecha transcurre el tiempo, en segundos.",
+          "sha256_wav": "d252dd1311ee327558ffb239bd6f1459b1026e252ecb62504df5a480485a95fc"
+        },
+        {
+          "numero": 163,
+          "local": 1,
+          "desde": 26866332,
+          "hasta": 27088344,
+          "texto": "La altura de la línea indica el caudal instantáneo. Se expresa en mililitros por minuto, aunque miremos una fracción de segundo.",
+          "sha256_wav": "db3d85c8a562d402d2ca87472d46344eeb4aff598e53ababf2e57283eba4a811"
+        },
+        {
+          "numero": 164,
+          "local": 2,
+          "desde": 27088344,
+          "hasta": 27308730,
+          "texto": "El cero separa los dos sentidos. Por arriba, la sangre viaja hacia la coronaria. Por debajo, en sentido contrario.",
+          "sha256_wav": "eb529fd8ca2bf93bad6fbe560c0237d5f4df925a27a1674029888428f63023ed"
+        },
+        {
+          "numero": 165,
+          "local": 3,
+          "desde": 27308730,
+          "hasta": 27475283,
+          "texto": "La línea vertical recorre un latido del modelo. Seguila mientras vuelve a empezar el ciclo.",
+          "sha256_wav": "26d0cdcdf232d85bed7a86f798c112506ca1ca2cea51ba312cedd472b964c1c2"
+        },
+        {
+          "numero": 166,
+          "local": 4,
+          "desde": 27475283,
+          "hasta": 27585432,
+          "texto": "Al contraerse, el músculo comprime parte de sus pequeños vasos.",
+          "sha256_wav": "d1c5381562bc07e1fd457f5287bc81e08b06a20f6ed02be0eec81e9ed8039936"
+        },
+        {
+          "numero": 167,
+          "local": 5,
+          "desde": 27585432,
+          "hasta": 27817832,
+          "texto": "Durante la relajación disminuye esa compresión. En este territorio del ventrículo izquierdo suele entrar más sangre durante la diástole.",
+          "sha256_wav": "645197b19f9f2951616ccba3e794d4d1be9d3d80ded23faf1e7c7ba64e247dda"
+        },
+        {
+          "numero": 168,
+          "local": 6,
+          "desde": 27817832,
+          "hasta": 28006001,
+          "texto": "La media tiene en cuenta todo el ciclo. Un instante de retroceso no equivale a tener una media negativa.",
+          "sha256_wav": "37c104595b59f62bdbbd76568096df22a575e59f76c2419458b23dcd708e2327"
+        },
+        {
+          "numero": 169,
+          "local": 7,
+          "desde": 28006001,
+          "hasta": 28167928,
+          "texto": "El índice de pulsatilidad compara la diferencia entre el máximo y el mínimo con la media del flujo.",
+          "sha256_wav": "43a395ab502ae8dec125fe221acfb545f21619df66edf1c2222e6300adf98b7b"
+        },
+        {
+          "numero": 170,
+          "local": 8,
+          "desde": 28167928,
+          "hasta": 28295807,
+          "texto": "Si la media está cerca de cero, dividir por ella vuelve inestable el índice.",
+          "sha256_wav": "c67ab70022b9a1dea109e0979f973b848f3d759f3eb6c330986afe1a71adbebf"
+        },
+        {
+          "numero": 171,
+          "local": 9,
+          "desde": 28295807,
+          "hasta": 28548269,
+          "texto": "La gráfica ayuda a formular preguntas. Para decidir qué ocurre, el equipo también revisa las condiciones de medida y el resto de la circulación.",
+          "sha256_wav": "1d5336b50d6a221c3078beb8c67f63be1f64ed54ba30471d88ff8ac50ed3b069"
+        }
+      ]
+    },
+    {
+      "capitulo": 25,
+      "id": "origen",
+      "etiqueta": "25 · Alternativa 04 · Presión y retorno · Cuando cambia el sentido",
+      "toma": 29,
+      "ruta": 4,
+      "alternativa": "Presión y retorno",
+      "origen": "lectura",
+      "caso": "",
+      "inicio": "00:19:49.542",
+      "fin": "00:21:00.292",
+      "muestra_inicio": 28549000,
+      "muestra_fin": 30247000,
+      "primer_cuadro": 28549,
+      "frames": 1698,
+      "relleno": 586,
+      "comando": "bypass origen",
+      "fuentes": [
+        [
+          "Consenso en medición del flujo · Circulation",
+          "https://doi.org/10.1161/CIRCULATIONAHA.121.054311"
+        ],
+        [
+          "Modelo coronario de parámetros concentrados",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC9983828/"
+        ],
+        [
+          "Gong y cols. · Figuras 1 y 4",
+          "https://www.frontiersin.org/journals/cardiovascular-medicine/articles/10.3389/fcvm.2026.1766112/full"
+        ]
+      ],
+      "frases": [
+        {
+          "numero": 172,
+          "local": 0,
+          "desde": 28549000,
+          "hasta": 28707086,
+          "texto": "En la primera pasada, la línea turquesa representa el aporte del puente hacia la coronaria.",
+          "sha256_wav": "14457364cea01acbd2d2e8693ae62bc5248d661a33b26d1051f2bec7d7c60149"
+        },
+        {
+          "numero": 173,
+          "local": 1,
+          "desde": 28707086,
+          "hasta": 28881254,
+          "texto": "Guardemos este instante del latido. La unión está abierta y vamos a mantener su geometría.",
+          "sha256_wav": "73499eaaebc05eda82e8119565cd5c03832f9abe5709a5531e6c2d8c24a41e3b"
+        },
+        {
+          "numero": 174,
+          "local": 2,
+          "desde": 28881254,
+          "hasta": 29001268,
+          "texto": "Ahora disminuimos la presión de alimentación del puente en el modelo.",
+          "sha256_wav": "527f3db7598bdfbd96690c4d901c72de7649af71b2654a230799ccc2d6c3b123"
+        },
+        {
+          "numero": 175,
+          "local": 3,
+          "desde": 29001268,
+          "hasta": 29209124,
+          "texto": "La presión en el punto donde se encuentran ambas rutas puede superar a la del origen. Seguí la línea por debajo de cero.",
+          "sha256_wav": "e601d1ebfcd7279b87f96d6c82afbdb78e573386af068a6f0a580e5f7351ec27"
+        },
+        {
+          "numero": 176,
+          "local": 4,
+          "desde": 29209124,
+          "hasta": 29357265,
+          "texto": "Cuando el balance del ciclo es negativo, la sangre viaja en promedio al revés por esa vía.",
+          "sha256_wav": "d6754d0886b662fb187b7d7ee3db975f140344fde45872f5b28cfbb6813173c7"
+        },
+        {
+          "numero": 177,
+          "local": 5,
+          "desde": 29357265,
+          "hasta": 29569016,
+          "texto": "El resto del territorio todavía puede recibir sangre de la arteria original. Mirá la diferencia entre la rama y el total.",
+          "sha256_wav": "ea516f2b16381e71357b7b0b45bfa435753448854d6b57525cc6b3f00c2f2c32"
+        },
+        {
+          "numero": 178,
+          "local": 6,
+          "desde": 29569016,
+          "hasta": 29645311,
+          "texto": "Rebobinemos hasta el latido guardado.",
+          "sha256_wav": "750da51f3afa78c3161bb37a46ba5f58fc753309355d8076ba3ad16a6c3a8e55"
+        },
+        {
+          "numero": 179,
+          "local": 7,
+          "desde": 29645311,
+          "hasta": 29844363,
+          "texto": "Recuperamos la presión de entrada sin tocar la unión. El rastro de la desviación queda en color ámbar para comparar.",
+          "sha256_wav": "ccd8ca23d0a4f2d663fecf127a246a757fe3c2de1407ac9cf1fdbe1cbe59b2b0"
+        },
+        {
+          "numero": 180,
+          "local": 8,
+          "desde": 29844363,
+          "hasta": 30071290,
+          "texto": "Con esa variable controlada, la media vuelve a ser positiva. Es una prueba de la simulación, no una recomendación para una persona.",
+          "sha256_wav": "1001e3bc1875712772f6e3fa8a5339c865f9bce6435b8ffaa69f6c74faddc3c2"
+        },
+        {
+          "numero": 181,
+          "local": 9,
+          "desde": 30071290,
+          "hasta": 30246414,
+          "texto": "En el siguiente caso veremos qué otras pistas necesitó un equipo que observó un flujo invertido de verdad.",
+          "sha256_wav": "2e0df482d025c70e197d2cb2492932458d2a7303c297e16d8a09e4ded3011205"
+        }
+      ]
+    },
+    {
+      "capitulo": 26,
+      "id": "competencia",
+      "etiqueta": "26 · Alternativa 05 · Competencia · Dos vías en competencia",
+      "toma": 30,
+      "ruta": 5,
+      "alternativa": "Competencia",
+      "origen": "lectura",
+      "caso": "",
+      "inicio": "00:21:00.292",
+      "fin": "00:21:59.417",
+      "muestra_inicio": 30247000,
+      "muestra_fin": 31666000,
+      "primer_cuadro": 30247,
+      "frames": 1419,
+      "relleno": 246,
+      "comando": "bypass competencia",
+      "fuentes": [
+        [
+          "Halfwerk y cols. · Tabla 2",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC9298124/"
+        ],
+        [
+          "Competencia del flujo coronario",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC7826159/"
+        ],
+        [
+          "Modelo coronario de parámetros concentrados",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC9983828/"
+        ]
+      ],
+      "frases": [
+        {
+          "numero": 182,
+          "local": 0,
+          "desde": 30247000,
+          "hasta": 30441984,
+          "texto": "Vamos a cambiar una sola propiedad de la arteria propia. Dejamos constantes las condiciones del puente.",
+          "sha256_wav": "add363a32c808efab27ba457a1605e3dd4e03a4d9513843d3e0c9bf13ddef084"
+        },
+        {
+          "numero": 183,
+          "local": 1,
+          "desde": 30441984,
+          "hasta": 30627375,
+          "texto": "Antes del cambio, sumá las dos contribuciones. Esa suma es el caudal que entra en el territorio del modelo.",
+          "sha256_wav": "7695824c4464812df9482b7f5df1743bc1eabb961d01a1d904dad6442cc72ed2"
+        },
+        {
+          "numero": 184,
+          "local": 2,
+          "desde": 30627375,
+          "hasta": 30786168,
+          "texto": "Ahora ofrecemos un paso más fácil por la arteria original. Aumenta su conductancia.",
+          "sha256_wav": "b2ffa3f66a4ebcb0a2eade4128278ea4f275840485b425e85a9ca7702fe51692"
+        },
+        {
+          "numero": 185,
+          "local": 3,
+          "desde": 30786168,
+          "hasta": 30926960,
+          "texto": "Mirá la curva del injerto. Su media baja, aunque no lo hemos estrechado.",
+          "sha256_wav": "b6a00c32302427a9624f6331aa8deafea8027c967d33ae8836a298f8d1b458cf"
+        },
+        {
+          "numero": 186,
+          "local": 4,
+          "desde": 30926960,
+          "hasta": 31139878,
+          "texto": "Compará el total. La contribución mayor de la vía nativa compensa la diferencia y en este ejemplo incluso la supera.",
+          "sha256_wav": "15c88793acf6cdadeb15abab174cdd3b6ca1365ca0956176de48162e1a97aac2"
+        },
+        {
+          "numero": 187,
+          "local": 5,
+          "desde": 31139878,
+          "hasta": 31263669,
+          "texto": "Volvamos al estado inicial para ver las dos trazas con los mismos ejes.",
+          "sha256_wav": "3415c08026c6bf8e2a3e730cb2a2409732d8c54c97d411742a1e04c27cfaa230"
+        },
+        {
+          "numero": 188,
+          "local": 6,
+          "desde": 31263669,
+          "hasta": 31474152,
+          "texto": "La de color ámbar recuerda la situación en la que competían más los dos caminos. La turquesa recupera la referencia.",
+          "sha256_wav": "23982c6bc000d2d4456bcf5f9f8264e1b9be8c531d16d1c3cda3ecc2ccf370c1"
+        },
+        {
+          "numero": 189,
+          "local": 7,
+          "desde": 31474152,
+          "hasta": 31665754,
+          "texto": "La misma cifra de flujo en el puente puede tener significados distintos según lo que aporte la arteria vecina.",
+          "sha256_wav": "e45dca03f0535f61cecc3e5288c16c42d56d074ffb3dbaef4160dd7e9d70b6b1"
+        }
+      ]
+    },
+    {
+      "capitulo": 27,
+      "id": "resistencia",
+      "etiqueta": "27 · Alternativa 06 · Resistencia elevada · Cuando cuesta atravesar el puente",
+      "toma": 31,
+      "ruta": 6,
+      "alternativa": "Resistencia elevada",
+      "origen": "lectura",
+      "caso": "",
+      "inicio": "00:21:59.417",
+      "fin": "00:22:56.417",
+      "muestra_inicio": 31666000,
+      "muestra_fin": 33034000,
+      "primer_cuadro": 31666,
+      "frames": 1368,
+      "relleno": 456,
+      "comando": "bypass resistencia",
+      "fuentes": [
+        [
+          "Modelo coronario de parámetros concentrados",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC9983828/"
+        ],
+        [
+          "Consenso en medición del flujo · Circulation",
+          "https://doi.org/10.1161/CIRCULATIONAHA.121.054311"
+        ]
+      ],
+      "frases": [
+        {
+          "numero": 190,
+          "local": 0,
+          "desde": 31666000,
+          "hasta": 31789526,
+          "texto": "Esta vez dejamos quieta la arteria original y miramos la conexión.",
+          "sha256_wav": "851e1abd454df94f52b753ae5e46b2731b16f5d2846bd33032f02a4f6afbd3b7"
+        },
+        {
+          "numero": 191,
+          "local": 1,
+          "desde": 31789526,
+          "hasta": 31937191,
+          "texto": "El modelo resume la facilidad de paso del puente en una propiedad llamada conductancia.",
+          "sha256_wav": "2bc9b5d99cec7c8a2fda09f61339d60d5b7c194fee9531fe52259182669004ee"
+        },
+        {
+          "numero": 192,
+          "local": 2,
+          "desde": 31937191,
+          "hasta": 32117997,
+          "texto": "Al reducir la conductancia, sube la resistencia. Hacemos el cambio sin alterar la presión de entrada.",
+          "sha256_wav": "f19c82dc2e0ae16bbb3137ae26d3464077ab1749939c73f8ae65f98938cd93c9"
+        },
+        {
+          "numero": 193,
+          "local": 3,
+          "desde": 32117997,
+          "hasta": 32261854,
+          "texto": "La media del flujo baja. Fijate que todavía puede viajar hacia delante.",
+          "sha256_wav": "1d9babcb91563efa26b3e997a5a0b7b210156c18e7a64ecf9fbc1724fcd2e432"
+        },
+        {
+          "numero": 194,
+          "local": 4,
+          "desde": 32261854,
+          "hasta": 32474477,
+          "texto": "La vía nativa aporta algo más, pero en este ensayo no alcanza a compensar la pérdida. También baja el total regional.",
+          "sha256_wav": "805533e14e24f5533d3b1d21e489ba0440c81ef457fdc41a1ce3f18ea516aa44"
+        },
+        {
+          "numero": 195,
+          "local": 5,
+          "desde": 32474477,
+          "hasta": 32596717,
+          "texto": "Rebobinemos. Se restaura la conductancia de referencia.",
+          "sha256_wav": "86ca48c146dfc851433e11122a59af48bfd3e1b11f2ccf78b30cba6a96423dee"
+        },
+        {
+          "numero": 196,
+          "local": 6,
+          "desde": 32596717,
+          "hasta": 32802083,
+          "texto": "Compará la altura de ambas curvas. El dibujo del vaso permaneció igual para que se pueda estudiar una sola variable.",
+          "sha256_wav": "87b4a970ad419e47c07957067c4c22e975ca4230b4312dcdfb66c7e5e2111069"
+        },
+        {
+          "numero": 197,
+          "local": 7,
+          "desde": 32802083,
+          "hasta": 33033544,
+          "texto": "Una curva baja no identifica si hay una compresión, una alteración de la pared u otro problema. Hace falta otra observación.",
+          "sha256_wav": "6c28cfc5825b8db5a65d77e35089f66842299f4492f57d09aa25f116d4f8470f"
+        }
+      ]
+    },
+    {
+      "capitulo": 28,
+      "id": "mediciones",
+      "etiqueta": "28 · Alternativa 07 · Datos y ajuste · ¿Se parece a una medición real?",
+      "toma": 32,
+      "ruta": 7,
+      "alternativa": "Datos y ajuste",
+      "origen": "lectura",
+      "caso": "Halfwerk · 50 personas",
+      "inicio": "00:22:56.417",
+      "fin": "00:24:07.250",
+      "muestra_inicio": 33034000,
+      "muestra_fin": 34734000,
+      "primer_cuadro": 33034,
+      "frames": 1700,
+      "relleno": 614,
+      "comando": "bypass mediciones",
+      "fuentes": [
+        [
+          "Halfwerk y cols. · Tabla 2",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC9298124/"
+        ],
+        [
+          "Leviner y cols. · Tabla 3, REQUEST",
+          "https://doi.org/10.1016/j.xjtc.2022.05.002"
+        ],
+        [
+          "Modelo coronario de parámetros concentrados",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC9983828/"
+        ]
+      ],
+      "frases": [
+        {
+          "numero": 198,
+          "local": 0,
+          "desde": 33034000,
+          "hasta": 33262167,
+          "texto": "Pongamos a prueba el modelo con datos publicados. En este estudio participaron cincuenta personas con una operación sin bomba.",
+          "sha256_wav": "9797b972ec8c5daa6dad401155916d1f55988110dd012828655f3a105d600559"
+        },
+        {
+          "numero": 199,
+          "local": 1,
+          "desde": 33262167,
+          "hasta": 33515937,
+          "texto": "El equipo midió primero con el paso por la descendente anterior temporalmente interrumpido antes de la unión. Después lo midió con esa vía abierta.",
+          "sha256_wav": "4d018cd507eb344f4e1dde86887008aa2cb6dae4aef6cf2ef29191862b774ad4"
+        },
+        {
+          "numero": 200,
+          "local": 2,
+          "desde": 33515937,
+          "hasta": 33712027,
+          "texto": "La mediana de flujo por el puente pasó de treinta a veinte mililitros por minuto al quedar disponible el camino original.",
+          "sha256_wav": "e065723969d90a88aee796777d46786477c3bf2f8104e3132d474681524429f6"
+        },
+        {
+          "numero": 201,
+          "local": 3,
+          "desde": 33712027,
+          "hasta": 33970429,
+          "texto": "Mediana significa que la mitad de las observaciones queda a cada lado del valor central. El intervalo que ves contiene la mitad central de las mediciones.",
+          "sha256_wav": "232d3f46ab115f2ab745ba9906df97ee12c57d7bfbbb6369a384604ec2e3e6c8"
+        },
+        {
+          "numero": 202,
+          "local": 4,
+          "desde": 33970429,
+          "hasta": 34201644,
+          "texto": "Para esta prueba usamos las condiciones de referencia del estudio. Ajustamos dos conductancias para reproducir esas dos medianas.",
+          "sha256_wav": "d5c605515784cfe62b83268d0a8e57d7a26b00cd4a8ef5f7a79fff05c207be00"
+        },
+        {
+          "numero": 203,
+          "local": 5,
+          "desde": 34201644,
+          "hasta": 34344383,
+          "texto": "Mirá ahora la pulsatilidad. Esta medida no participó en el ajuste.",
+          "sha256_wav": "018cba29b7a0dcde163151905bc8c3804433c0ca532fa4fff97b2902e72916e4"
+        },
+        {
+          "numero": 204,
+          "local": 6,
+          "desde": 34344383,
+          "hasta": 34541114,
+          "texto": "Con la vía abierta, la mediana observada fue tres. Nuestro modelo calculó aproximadamente uno coma cuatro.",
+          "sha256_wav": "83062ab70f4174fee61af530e84c5790f701acd4e4ead7ebf064cf69197c00d1"
+        },
+        {
+          "numero": 205,
+          "local": 7,
+          "desde": 34541114,
+          "hasta": 34733386,
+          "texto": "Logramos reproducir dos caudales medios. Todavía hay una diferencia importante en la forma de la onda.",
+          "sha256_wav": "81ce439b330c3d887216c182a3e275b6e56aaf080aee9232f23dbccc2837e2a2"
+        }
+      ]
+    },
+    {
+      "capitulo": 29,
+      "id": "externa",
+      "etiqueta": "29 · Alternativa 07 · Contraste externo · La prueba con otro grupo",
+      "toma": 33,
+      "ruta": 7,
+      "alternativa": "Contraste externo",
+      "origen": "lectura",
+      "caso": "REQUEST · 212 injertos",
+      "inicio": "00:24:07.250",
+      "fin": "00:25:05.792",
+      "muestra_inicio": 34734000,
+      "muestra_fin": 36139000,
+      "primer_cuadro": 34734,
+      "frames": 1405,
+      "relleno": 174,
+      "comando": "bypass externa",
+      "fuentes": [
+        [
+          "Leviner y cols. · Tabla 3, REQUEST",
+          "https://doi.org/10.1016/j.xjtc.2022.05.002"
+        ],
+        [
+          "Halfwerk y cols. · Tabla 2",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC9298124/"
+        ],
+        [
+          "Modelo coronario de parámetros concentrados",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC9983828/"
+        ]
+      ],
+      "frases": [
+        {
+          "numero": 206,
+          "local": 0,
+          "desde": 34734000,
+          "hasta": 34864677,
+          "texto": "Cambiamos de publicación y mantenemos el ajuste que acabamos de estudiar.",
+          "sha256_wav": "5d2524755dcf5d56b34f4a50a646a0bbf9085d65991a6fe683ccceb14c205bc4"
+        },
+        {
+          "numero": 207,
+          "local": 1,
+          "desde": 34864677,
+          "hasta": 35056664,
+          "texto": "En otro registro se describieron doscientos doce injertos simples del mismo tipo, también en operaciones sin bomba.",
+          "sha256_wav": "69a16297143853f527f808b1f358030259d09b8308bd5f7367a42a3b8811bdf3"
+        },
+        {
+          "numero": 208,
+          "local": 2,
+          "desde": 35056664,
+          "hasta": 35254907,
+          "texto": "La mediana publicada fue veintiséis mililitros por minuto. Con el ajuste anterior, el modelo sigue dando veinte.",
+          "sha256_wav": "475c21779a6c177214b55c7fb6fa19087c00cd55f31eb4baa066f992ee3e5898"
+        },
+        {
+          "numero": 209,
+          "local": 3,
+          "desde": 35254907,
+          "hasta": 35484381,
+          "texto": "Esta vez la diferencia es de seis mililitros por minuto. El índice de pulsatilidad también queda por debajo de la mediana publicada.",
+          "sha256_wav": "0c8aa6f6651abcdaaae2b8e5779e4570d15e74c14b74d4447e1cdf6135276f7a"
+        },
+        {
+          "numero": 210,
+          "local": 4,
+          "desde": 35484381,
+          "hasta": 35707541,
+          "texto": "Con las resistencias originales, bajo las mismas condiciones de la prueba, el flujo calculado se acercaba más a esa segunda mediana.",
+          "sha256_wav": "cde25b81a3ad3384376e5bcb6c942b36688a65e79f3feffe9caee7bf980c8bde"
+        },
+        {
+          "numero": 211,
+          "local": 5,
+          "desde": 35707541,
+          "hasta": 35955659,
+          "texto": "Ajustar un grupo no garantiza que otro se reproduzca mejor. Además, no conocemos la historia y las condiciones individuales de cada medición.",
+          "sha256_wav": "ec1ba691e5bc9b50e4db17e8c791a3fa93a5e7af1f3a0f50d1b579ca804f5aee"
+        },
+        {
+          "numero": 212,
+          "local": 6,
+          "desde": 35955659,
+          "hasta": 36138826,
+          "texto": "Esta comparación sirve para estudiar el mecanismo y para saber qué partes del modelo hay que seguir revisando.",
+          "sha256_wav": "24195e0451f77387711f75f3cb4456f3850d6a0207d03d805b5815dc2f791094"
+        }
+      ]
+    },
+    {
+      "capitulo": 30,
+      "id": "inversion",
+      "etiqueta": "30 · Alternativa 08 · Una traza real · Una traza por debajo de cero",
+      "toma": 34,
+      "ruta": 8,
+      "alternativa": "Una traza real",
+      "origen": "lectura",
+      "caso": "Gong · Figura 1a",
+      "inicio": "00:25:05.792",
+      "fin": "00:26:20.875",
+      "muestra_inicio": 36139000,
+      "muestra_fin": 37941000,
+      "primer_cuadro": 36139,
+      "frames": 1802,
+      "relleno": 683,
+      "comando": "bypass inversion",
+      "fuentes": [
+        [
+          "Gong y cols. · Figuras 1 y 4",
+          "https://www.frontiersin.org/journals/cardiovascular-medicine/articles/10.3389/fcvm.2026.1766112/full"
+        ],
+        [
+          "Consenso en medición del flujo · Circulation",
+          "https://doi.org/10.1161/CIRCULATIONAHA.121.054311"
+        ]
+      ],
+      "frases": [
+        {
+          "numero": 213,
+          "local": 0,
+          "desde": 36139000,
+          "hasta": 36348469,
+          "texto": "Pasemos a una operación real publicada por Gong y sus colaboradores. Es otro paciente y tiene más de un injerto.",
+          "sha256_wav": "80da0f3d304bb93304820db1f891e0ad23becda7e7de7523e7b9e92b94a80a65"
+        },
+        {
+          "numero": 214,
+          "local": 1,
+          "desde": 36348469,
+          "hasta": 36490657,
+          "texto": "Durante la operación hubo inestabilidad grave y se necesitó apoyo circulatorio.",
+          "sha256_wav": "b43800a9d76771c95422131e1aced91712f8047de32d97cfabe76cd86456e043"
+        },
+        {
+          "numero": 215,
+          "local": 2,
+          "desde": 36490657,
+          "hasta": 36681593,
+          "texto": "A la derecha ves el registro de la torácica interna a la descendente anterior. Buscá la línea de cero.",
+          "sha256_wav": "1ae2a79d5f382db12204a0e60466da50dc603dce7b2f9033b58d212d10b33b3d"
+        },
+        {
+          "numero": 216,
+          "local": 3,
+          "desde": 36681593,
+          "hasta": 36872667,
+          "texto": "La curva vuelve repetidamente por debajo de esa línea. La media fue de menos quince mililitros por minuto.",
+          "sha256_wav": "3c6d813134b9d6aebce67d1c5fec8fb812f7eaa385a51139ea68a47730625e4b"
+        },
+        {
+          "numero": 217,
+          "local": 4,
+          "desde": 36872667,
+          "hasta": 37013691,
+          "texto": "Al mismo tiempo, otro injerto de vena safena seguía llevando sangre hacia el corazón.",
+          "sha256_wav": "61ab415c619406706f003f0ecd5e6c49aecda55de68292fdf5b4fe9ca1197b2e"
+        },
+        {
+          "numero": 218,
+          "local": 5,
+          "desde": 37013691,
+          "hasta": 37263877,
+          "texto": "El equipo comparó dos presiones. La lectura central superaba a la de la arteria radial izquierda en unos treinta a cuarenta milímetros de mercurio.",
+          "sha256_wav": "dea34ad59ee2a1c1e17af9669458ff19873210d4e285e391705349e4bb31f179"
+        },
+        {
+          "numero": 219,
+          "local": 6,
+          "desde": 37263877,
+          "hasta": 37496313,
+          "texto": "Mirá el origen de la torácica interna. Una estrechez de la subclavia, antes de esa salida, puede bajar la presión que alimenta el puente.",
+          "sha256_wav": "6c363fc4046df5bce1428f9438d3014ef3cf5c966144454fbb59999e10a2d808"
+        },
+        {
+          "numero": 220,
+          "local": 7,
+          "desde": 37496313,
+          "hasta": 37712891,
+          "texto": "En este caso la sangre podía ir desde la coronaria hacia la subclavia. A ese fenómeno se le llama robo coronario subclavio.",
+          "sha256_wav": "dc9f6cbb7848878224dedf360a796a0fea2b22447d23f072db2d968d002cb5df"
+        },
+        {
+          "numero": 221,
+          "local": 8,
+          "desde": 37712891,
+          "hasta": 37940317,
+          "texto": "La dirección y la presión aportaron pistas diferentes. Juntas explicaban por qué había que mirar más allá de la unión coronaria.",
+          "sha256_wav": "4019dcb3c6349204d60ed63d45c9e557989daf97a018adfc4cedbe2aa6fcf2ae"
+        }
+      ]
+    },
+    {
+      "capitulo": 31,
+      "id": "relectura",
+      "etiqueta": "31 · Alternativa 08 · Segunda medición · La misma medida después",
+      "toma": 35,
+      "ruta": 8,
+      "alternativa": "Segunda medición",
+      "origen": "lectura",
+      "caso": "Gong · Figura 1b",
+      "inicio": "00:26:20.875",
+      "fin": "00:27:22.333",
+      "muestra_inicio": 37941000,
+      "muestra_fin": 39416000,
+      "primer_cuadro": 37941,
+      "frames": 1475,
+      "relleno": 396,
+      "comando": "bypass relectura",
+      "fuentes": [
+        [
+          "Gong y cols. · Figuras 1 y 4",
+          "https://www.frontiersin.org/journals/cardiovascular-medicine/articles/10.3389/fcvm.2026.1766112/full"
+        ]
+      ],
+      "frases": [
+        {
+          "numero": 222,
+          "local": 0,
+          "desde": 37941000,
+          "hasta": 38080476,
+          "texto": "Volvé a ubicar la descendente anterior y el extremo de la mamaria unido a ella.",
+          "sha256_wav": "e12f8ac9484b056848ce13071980aec080565e8b6e343896ed4a1e036d7b5d65"
+        },
+        {
+          "numero": 223,
+          "local": 1,
+          "desde": 38080476,
+          "hasta": 38183130,
+          "texto": "En esta persona el equipo cambió de dónde venía la sangre.",
+          "sha256_wav": "ba0ed162a3a8e2564453e3330f5f7d9566c1dc13c20c9083d918ea668a42430a"
+        },
+        {
+          "numero": 224,
+          "local": 2,
+          "desde": 38183130,
+          "hasta": 38390876,
+          "texto": "La mamaria quedó conectada a la parte inicial de un injerto de vena safena. En el modelo se ve una unión en forma de ye.",
+          "sha256_wav": "edaf8faae694b91a4ac65b0b868c521a11461a0f098a6d227b2d532a37a964f7"
+        },
+        {
+          "numero": 225,
+          "local": 3,
+          "desde": 38390876,
+          "hasta": 38564216,
+          "texto": "La nueva alimentación dejó de depender de la presión baja que había del otro lado de la estrechez subclavia.",
+          "sha256_wav": "0c2c084adfdd7e73acd244c531896d7a5905e587ad76622922562eb561a1d9f5"
+        },
+        {
+          "numero": 226,
+          "local": 4,
+          "desde": 38564216,
+          "hasta": 38723253,
+          "texto": "En la segunda medición, la media pasó a cuarenta y nueve mililitros por minuto hacia la coronaria.",
+          "sha256_wav": "e2bb89891cdd1653d7ed82cec0858ddf93a98243ce209d06b682d16ce3b06950"
+        },
+        {
+          "numero": 227,
+          "local": 5,
+          "desde": 38723253,
+          "hasta": 38901651,
+          "texto": "Compará ambas trazas con el mismo cero. El signo cambió y la arteria subclavia seguía estrecha.",
+          "sha256_wav": "62a88b1dd0d771c3c18101333c26676eba7134ba7801301b53f0010103aaa8ae"
+        },
+        {
+          "numero": 228,
+          "local": 6,
+          "desde": 38901651,
+          "hasta": 39164664,
+          "texto": "Después de la operación, una ecografía confirmó una estrechez importante en ese vaso. El equipo informó estabilidad durante la recuperación hospitalaria.",
+          "sha256_wav": "b083b8b608897975e084616cac370c0d329bf2af323faec4b60148682e1e4a5c"
+        },
+        {
+          "numero": 229,
+          "local": 7,
+          "desde": 39164664,
+          "hasta": 39415604,
+          "texto": "La decisión fue específica de este caso. Lo que podemos trasladar al aprendizaje es la cadena de observaciones y la comprobación posterior.",
+          "sha256_wav": "9b850e94062c8b5fb7892f2a0b7115030b04437b70237ff199234dfe392d42c3"
+        }
+      ]
+    },
+    {
+      "capitulo": 32,
+      "id": "control",
+      "etiqueta": "32 · Volver a mirar el corazón",
+      "toma": 21,
+      "ruta": 0,
+      "alternativa": "",
+      "origen": "",
+      "caso": "",
+      "inicio": "00:27:22.333",
+      "fin": "00:28:15.875",
+      "muestra_inicio": 39416000,
+      "muestra_fin": 40701000,
+      "primer_cuadro": 39416,
+      "frames": 1285,
+      "relleno": 632,
+      "comando": "bypass control",
+      "fuentes": [
+        [
+          "Ecografía durante cirugía cardíaca",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC5024836/"
+        ],
+        [
+          "AHA · Isquemia tras cirugía cardíaca",
+          "https://www.ahajournals.org/doi/full/10.1161/CIR.0000000000001154"
+        ],
+        [
+          "Jan y cols. · Video 2, cuatro cámaras",
+          "https://www.frontiersin.org/journals/anesthesiology/articles/10.3389/fanes.2025.1490270/full"
+        ]
+      ],
+      "frases": [
+        {
+          "numero": 230,
+          "local": 0,
+          "desde": 39416000,
+          "hasta": 39616483,
+          "texto": "El flujo del injerto informa sobre el conducto. Ahora volvemos a la pregunta de cómo se mueve el corazón.",
+          "sha256_wav": "c2d5494978814e6a26963432211184eaa0e60dc2a87be214bd14a2ce9c2b03e3"
+        },
+        {
+          "numero": 231,
+          "local": 1,
+          "desde": 39616483,
+          "hasta": 39749874,
+          "texto": "La sonda del esófago permite examinar nuevamente las cavidades y las paredes.",
+          "sha256_wav": "28681a84b563aeeb742b2bc4634b9e37d199636372c99c95c263487e3b629716"
+        },
+        {
+          "numero": 232,
+          "local": 2,
+          "desde": 39749874,
+          "hasta": 39944450,
+          "texto": "Para comparar dos momentos interesa recuperar un plano equivalente y revisar las condiciones de presión y llenado.",
+          "sha256_wav": "98b1830da88717d595eddc5ce7e27d338ada2f13b9cbf151475a06953116a450"
+        },
+        {
+          "numero": 233,
+          "local": 3,
+          "desde": 39944450,
+          "hasta": 40164966,
+          "texto": "Si una zona se mueve menos, el equipo estudia qué ocurrió. La presión, el ritmo y la forma de obtener la imagen también importan.",
+          "sha256_wav": "30bad9b6e741430535f5dbc1b0c6317ddba8fba0975bdd4bd17f15b1672696ba"
+        },
+        {
+          "numero": 234,
+          "local": 4,
+          "desde": 40164966,
+          "hasta": 40329459,
+          "texto": "Una alteración de movimiento por sí sola no identifica la causa ni demuestra el cierre de un puente.",
+          "sha256_wav": "61778a480435ef6e86e2ac2aceb9ad362ce1fac9749531725ca44931e6b6dafc"
+        },
+        {
+          "numero": 235,
+          "local": 5,
+          "desde": 40329459,
+          "hasta": 40524294,
+          "texto": "La imagen clínica a tu derecha es la misma referencia de antes. No es un control de nuestro personaje.",
+          "sha256_wav": "365274fbfef374b10a28f6177489e0bbb20825bf1c1f4d411c54e30cb56b59b4"
+        },
+        {
+          "numero": 236,
+          "local": 6,
+          "desde": 40524294,
+          "hasta": 40700368,
+          "texto": "En la rama de comparación podés ensayar un cambio regional y rebobinar para volver al latido inicial.",
+          "sha256_wav": "6a7e36eee441e0921a0d3ac915c1428ab456442b906ddfe703a8a159e68fb386"
+        }
+      ]
+    },
+    {
+      "capitulo": 33,
+      "id": "balance",
+      "etiqueta": "33 · Comprobar antes del cierre",
+      "toma": 22,
+      "ruta": 0,
+      "alternativa": "",
+      "origen": "",
+      "caso": "",
+      "inicio": "00:28:15.875",
+      "fin": "00:28:59.625",
+      "muestra_inicio": 40701000,
+      "muestra_fin": 41751000,
+      "primer_cuadro": 40701,
+      "frames": 1050,
+      "relleno": 928,
+      "comando": "bypass balance",
+      "fuentes": [
+        [
+          "Reversión de heparina sin bomba",
+          "https://pubmed.ncbi.nlm.nih.gov/26495270/"
+        ],
+        [
+          "Comparación de anticoagulación con y sin bomba",
+          "https://pubmed.ncbi.nlm.nih.gov/17680178/"
+        ],
+        [
+          "NHLBI · Cirugía de bypass",
+          "https://www.nhlbi.nih.gov/health/coronary-artery-bypass-grafting/during"
+        ]
+      ],
+      "frases": [
+        {
+          "numero": 237,
+          "local": 0,
+          "desde": 40701000,
+          "hasta": 40845820,
+          "texto": "Alejamos la vista solo lo necesario para revisar el trayecto completo del puente.",
+          "sha256_wav": "70e078428a82e5298ca549693a37ae4a045b907942205d365341b40f6180da70"
+        },
+        {
+          "numero": 238,
+          "local": 1,
+          "desde": 40845820,
+          "hasta": 41029497,
+          "texto": "El equipo observa cómo queda el conducto con el corazón en su posición y comprueba que no haya sangrado relevante.",
+          "sha256_wav": "a5e6d5a70ba87a531593215bd326549881b13acb09788e773bb56dbac96510f2"
+        },
+        {
+          "numero": 239,
+          "local": 2,
+          "desde": 41029497,
+          "hasta": 41180816,
+          "texto": "También revisa la función cardíaca y la anticoagulación que acompañó a la intervención.",
+          "sha256_wav": "5f4860e1b06878291c10cbb952fa8729f284d6c31a902fc4465f7f72328422ea"
+        },
+        {
+          "numero": 240,
+          "local": 3,
+          "desde": 41180816,
+          "hasta": 41439630,
+          "texto": "La protamina puede unirse a la heparina y neutralizar su efecto. El equipo decide la reversión que corresponde al caso y vuelve a controlar la respuesta.",
+          "sha256_wav": "f73784bb7d3ce1f57d951bfba7eb9181aac1b5946e7f45ee940145fe548a232a"
+        },
+        {
+          "numero": 241,
+          "local": 4,
+          "desde": 41439630,
+          "hasta": 41626103,
+          "texto": "Si una prueba sigue alterada, hay que revisar la causa. El sangrado puede tener más de una explicación.",
+          "sha256_wav": "73d7b8b454442d50a486fcddb2af4ff593095da0541116e3f676f6cbfcd16c8a"
+        },
+        {
+          "numero": 242,
+          "local": 5,
+          "desde": 41626103,
+          "hasta": 41750072,
+          "texto": "El cierre se prepara cuando las comprobaciones del equipo lo permiten.",
+          "sha256_wav": "743e00bac9a6bcbd2e7a267837396ff78c399b0a1879de2b661678647212d330"
+        }
+      ]
+    },
+    {
+      "capitulo": 34,
+      "id": "cierre",
+      "etiqueta": "34 · Reconstruir la pared",
+      "toma": 23,
+      "ruta": 0,
+      "alternativa": "",
+      "origen": "",
+      "caso": "",
+      "inicio": "00:28:59.625",
+      "fin": "00:29:46.958",
+      "muestra_inicio": 41751000,
+      "muestra_fin": 42887000,
+      "primer_cuadro": 41751,
+      "frames": 1136,
+      "relleno": 602,
+      "comando": "bypass cierre",
+      "fuentes": [
+        [
+          "Cleveland Clinic · Esternotomía",
+          "https://my.clevelandclinic.org/health/treatments/24016-sternotomy"
+        ],
+        [
+          "NHLBI · Recuperación",
+          "https://www.nhlbi.nih.gov/health/coronary-artery-bypass-grafting/recovery"
+        ],
+        [
+          "NHLBI · Cirugía de bypass",
+          "https://www.nhlbi.nih.gov/health/coronary-artery-bypass-grafting/during"
+        ]
+      ],
+      "frases": [
+        {
+          "numero": 243,
+          "local": 0,
+          "desde": 41751000,
+          "hasta": 41938137,
+          "texto": "Antes del cierre, reconocé el puente sobre el corazón. Ese trayecto permanece dentro del tórax.",
+          "sha256_wav": "9cd377fcba503cb37d1d895f4af52f6df8c830c9af9bea730d72d49c439d63b1"
+        },
+        {
+          "numero": 244,
+          "local": 1,
+          "desde": 41938137,
+          "hasta": 42143368,
+          "texto": "El equipo prepara también los drenajes temporales. Permiten evacuar y observar lo que se acumula en la zona operada.",
+          "sha256_wav": "8e5f053a45b8987313588afcef8a9b76dbe5532c3098303d4ce0a14cd6baf4d5"
+        },
+        {
+          "numero": 245,
+          "local": 2,
+          "desde": 42143368,
+          "hasta": 42269686,
+          "texto": "Para ver los bordes del esternón, en esta reconstrucción ocultamos los tubos.",
+          "sha256_wav": "512f23c8c9d59f9f83b03ee8c4720db267228798e340dbf9f6051ff99e6d4869"
+        },
+        {
+          "numero": 246,
+          "local": 3,
+          "desde": 42269686,
+          "hasta": 42363872,
+          "texto": "Las dos mitades óseas vuelven a aproximarse.",
+          "sha256_wav": "992c64185a7e9eaf4d46d5b86239a6c507fc4dd97e337689b8fdeff104ec6955"
+        },
+        {
+          "numero": 247,
+          "local": 4,
+          "desde": 42363872,
+          "hasta": 42569365,
+          "texto": "Las líneas metálicas representan alambres de fijación. Mantienen juntos los bordes mientras el hueso consolida.",
+          "sha256_wav": "94fd661cac16e3b5930a3db83afaf9a46c98f002d829dca4f943cf624d354c0f"
+        },
+        {
+          "numero": 248,
+          "local": 5,
+          "desde": 42569365,
+          "hasta": 42683519,
+          "texto": "Por encima se vuelven a unir los tejidos superficiales y la piel.",
+          "sha256_wav": "1e39b42f7c32afffc1d6da74bfc319d8e13ced1b59eaf2bff0d09994380db7be"
+        },
+        {
+          "numero": 249,
+          "local": 6,
+          "desde": 42683519,
+          "hasta": 42886398,
+          "texto": "La herida visible está en el exterior. La circulación que acabamos de estudiar continúa detrás de esa pared.",
+          "sha256_wav": "664e308dcdff31b6b3f2d38d7cd070de457c82c89b3cefbf4252d8dc01704a4e"
+        }
+      ]
+    },
+    {
+      "capitulo": 35,
+      "id": "vigilancia",
+      "etiqueta": "35 · Las primeras horas",
+      "toma": 24,
+      "ruta": 0,
+      "alternativa": "",
+      "origen": "",
+      "caso": "",
+      "inicio": "00:29:46.958",
+      "fin": "00:30:35.042",
+      "muestra_inicio": 42887000,
+      "muestra_fin": 44041000,
+      "primer_cuadro": 42887,
+      "frames": 1154,
+      "relleno": 470,
+      "comando": "bypass vigilancia",
+      "fuentes": [
+        [
+          "NHLBI · Recuperación",
+          "https://www.nhlbi.nih.gov/health/coronary-artery-bypass-grafting/recovery"
+        ],
+        [
+          "Consenso ADQI · Riñón y cirugía",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC6015369/"
+        ],
+        [
+          "AHA · Isquemia tras cirugía cardíaca",
+          "https://www.ahajournals.org/doi/full/10.1161/CIR.0000000000001154"
+        ]
+      ],
+      "frases": [
+        {
+          "numero": 250,
+          "local": 0,
+          "desde": 42887000,
+          "hasta": 43011050,
+          "texto": "Al terminar la intervención empieza otra etapa de observación.",
+          "sha256_wav": "99e98eaeb7df13aac21b7d42e8d6dbd3baf3ec39a57599eade6271e3fd92b4f0"
+        },
+        {
+          "numero": 251,
+          "local": 1,
+          "desde": 43011050,
+          "hasta": 43171408,
+          "texto": "En cuidados intensivos se vigilan el ritmo cardíaco, la presión, la respiración y los drenajes.",
+          "sha256_wav": "e8451232aa51037c1391b4932130a12bf7f6647027e6baf459d3a606c4280fb8"
+        },
+        {
+          "numero": 252,
+          "local": 2,
+          "desde": 43171408,
+          "hasta": 43385036,
+          "texto": "La asistencia para respirar puede continuar hasta que el equipo comprueba que la persona está preparada para respirar por sí misma.",
+          "sha256_wav": "e1301069c11d6d3a5cab67214f86eb6a2af399b2b26c5d97467582dc2e75a055"
+        },
+        {
+          "numero": 253,
+          "local": 3,
+          "desde": 43385036,
+          "hasta": 43594613,
+          "texto": "A los lados del corazón están los pulmones. Más abajo aparecen los riñones y los vasos que los conectan a la circulación.",
+          "sha256_wav": "2f02487bded36707ef8916fd0f350e28b64c119f399ff1523d2d03a839fd149c"
+        },
+        {
+          "numero": 254,
+          "local": 4,
+          "desde": 43594613,
+          "hasta": 43762087,
+          "texto": "La cantidad de orina y los cambios de la creatinina en sangre ayudan a evaluar la función renal.",
+          "sha256_wav": "35fd11bbccc50d0196bb89ce50374d1acdbd17c3a9b3b017ec604e379900f7b5"
+        },
+        {
+          "numero": 255,
+          "local": 5,
+          "desde": 43762087,
+          "hasta": 43900878,
+          "texto": "Un cambio local en el puente no basta para predecir lo que pasa en esos órganos.",
+          "sha256_wav": "5c42d297d6d3fa1419ce9801dc13b425871e0ad460ecae02edab56968923c679"
+        },
+        {
+          "numero": 256,
+          "local": 6,
+          "desde": 43900878,
+          "hasta": 44040530,
+          "texto": "Desde aquí podés explorar qué presiones y qué flujos conectan los tres sistemas.",
+          "sha256_wav": "6dff6570486677bcb5d3f1542e96047dfa8e687509a4ea8727b6bd6a94598f8c"
+        }
+      ]
+    },
+    {
+      "capitulo": 36,
+      "id": "espasmo",
+      "etiqueta": "36 · Alternativa 09 · Espasmo del injerto · Un estrechamiento que cambia",
+      "toma": 36,
+      "ruta": 9,
+      "alternativa": "Espasmo del injerto",
+      "origen": "vigilancia",
+      "caso": "Vyas · Figura 3",
+      "inicio": "00:30:35.042",
+      "fin": "00:31:31.125",
+      "muestra_inicio": 44041000,
+      "muestra_fin": 45387000,
+      "primer_cuadro": 44041,
+      "frames": 1346,
+      "relleno": 611,
+      "comando": "bypass espasmo",
+      "fuentes": [
+        [
+          "Vyas y cols. · Figuras 2 a 4",
+          "https://doi.org/10.7759/cureus.7045"
+        ],
+        [
+          "AHA · Isquemia tras cirugía cardíaca",
+          "https://www.ahajournals.org/doi/full/10.1161/CIR.0000000000001154"
+        ]
+      ],
+      "frases": [
+        {
+          "numero": 257,
+          "local": 0,
+          "desde": 44041000,
+          "hasta": 44271634,
+          "texto": "Observemos otro caso, publicado por Vyas y sus colaboradores. Esta vez la señal de alerta apareció después de la operación.",
+          "sha256_wav": "6bdae6b21ad2e0611b8e8f9230b46894b403b643869d390a773eebb9c60b8f00"
+        },
+        {
+          "numero": 258,
+          "local": 1,
+          "desde": 44271634,
+          "hasta": 44438578,
+          "texto": "En las primeras horas se registraron cambios en el electrocardiograma y el equipo estudió las arterias.",
+          "sha256_wav": "33cc0c0da061470ed2d765ca9a492ec82169292a054a3486d7d8e198cc43f89e"
+        },
+        {
+          "numero": 259,
+          "local": 2,
+          "desde": 44438578,
+          "hasta": 44632539,
+          "texto": "La imagen que ves es una angiografía. Los rayos equis muestran la columna de contraste dentro del vaso.",
+          "sha256_wav": "0a936dcdee1d81eba9e905df93600c0dd0ad01ddd9366982d7c05413efce084a"
+        },
+        {
+          "numero": 260,
+          "local": 3,
+          "desde": 44632539,
+          "hasta": 44822198,
+          "texto": "Buscá la flecha roja y seguí la columna fina que señala. Esa región pertenece al injerto de mamaria.",
+          "sha256_wav": "b616de17032210eaf95a782d9eeb18df9f681ae15a3adf74eb3d7fb10c48c2c0"
+        },
+        {
+          "numero": 261,
+          "local": 4,
+          "desde": 44822198,
+          "hasta": 45021025,
+          "texto": "Los autores identificaron un espasmo difuso. La contracción del músculo de la pared estrechó el paso interno.",
+          "sha256_wav": "7c6eb4e894892faec164818fdf6217172007820a3248ca1383cc5f241f06987f"
+        },
+        {
+          "numero": 262,
+          "local": 5,
+          "desde": 45021025,
+          "hasta": 45194437,
+          "texto": "A la izquierda reproducimos el mecanismo en el atlas. La imagen de la derecha corresponde al caso.",
+          "sha256_wav": "2d7ee5846f207dec05f7cd27b5834a89c47594e985d3fe8c7df03538f1c39016"
+        },
+        {
+          "numero": 263,
+          "local": 6,
+          "desde": 45194437,
+          "hasta": 45386389,
+          "texto": "¿Cómo puede cambiar de calibre una arteria en poco tiempo? Para entenderlo, entremos en su pared.",
+          "sha256_wav": "f1a55f02d01635e9e76a5870df15cbe28672e590301d21a031d63a33141a1243"
+        }
+      ]
+    },
+    {
+      "capitulo": 37,
+      "id": "capa_media",
+      "etiqueta": "37 · Alternativa 09 · Del vaso a la célula · El músculo que rodea la luz",
+      "toma": 37,
+      "ruta": 9,
+      "alternativa": "Del vaso a la célula",
+      "origen": "vigilancia",
+      "caso": "Modelo de la pared arterial",
+      "inicio": "00:31:31.125",
+      "fin": "00:32:14.375",
+      "muestra_inicio": 45387000,
+      "muestra_fin": 46425000,
+      "primer_cuadro": 45387,
+      "frames": 1038,
+      "relleno": 433,
+      "comando": "bypass capa_media",
+      "fuentes": [
+        [
+          "Vyas y cols. · Figuras 2 a 4",
+          "https://doi.org/10.7759/cureus.7045"
+        ],
+        [
+          "Vía del GMP cíclico",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC3543991/"
+        ]
+      ],
+      "frases": [
+        {
+          "numero": 264,
+          "local": 0,
+          "desde": 45387000,
+          "hasta": 45584875,
+          "texto": "La zona central es la luz por la que circula la sangre. El corte esquemático muestra una pared contraída.",
+          "sha256_wav": "3ccdf9c0aeef531aec0d01f7489a5482dd1fc1117afb7c9473cb022c65f04c22"
+        },
+        {
+          "numero": 265,
+          "local": 1,
+          "desde": 45584875,
+          "hasta": 45770145,
+          "texto": "Entre el revestimiento interior y la cubierta externa aparece una banda. Es la capa media de la arteria.",
+          "sha256_wav": "df8656cba7ae8a2a0957c9c19b52829ab7a957c939b53d1f2830da65263ffced"
+        },
+        {
+          "numero": 266,
+          "local": 2,
+          "desde": 45770145,
+          "hasta": 45893936,
+          "texto": "En esa capa hay células de músculo liso orientadas alrededor de la luz.",
+          "sha256_wav": "9f33194859d5d3020c78bf1dd3288f3537ed23958d559dc21b9056476330e847"
+        },
+        {
+          "numero": 267,
+          "local": 3,
+          "desde": 45893936,
+          "hasta": 46024158,
+          "texto": "Cuando aumenta la tensión de muchas de esas células, el vaso puede estrecharse.",
+          "sha256_wav": "52b3aa72eff315d959fac4186935e6f49f4a601bce1b6df1eda82f80bfd7fce2"
+        },
+        {
+          "numero": 268,
+          "local": 4,
+          "desde": 46024158,
+          "hasta": 46202203,
+          "texto": "Fijate en la célula marcada en ámbar. Su forma es alargada y el núcleo queda cerca del centro.",
+          "sha256_wav": "3f94adfee05ca1e045454c66cbb90d102c2a5bb353433a096a3c0f47fca5bc14"
+        },
+        {
+          "numero": 269,
+          "local": 5,
+          "desde": 46202203,
+          "hasta": 46424567,
+          "texto": "La imagen clínica permite ver el calibre. Para explicar la respuesta de esta célula necesitamos evidencia de otra escala.",
+          "sha256_wav": "2e73deaecd534b030a6798d5e8d2e071e01661ad0755b01117e96b28feff2720"
+        }
+      ]
+    },
+    {
+      "capitulo": 38,
+      "id": "moleculas",
+      "etiqueta": "38 · Alternativa 09 · Acción molecular · Cómo disminuye el tono vascular",
+      "toma": 38,
+      "ruta": 9,
+      "alternativa": "Acción molecular",
+      "origen": "vigilancia",
+      "caso": "Estructuras PDB · 4FR8, 6JT2 y 4Z07",
+      "inicio": "00:32:14.375",
+      "fin": "00:33:27.083",
+      "muestra_inicio": 46425000,
+      "muestra_fin": 48170000,
+      "primer_cuadro": 46425,
+      "frames": 1745,
+      "relleno": 982,
+      "comando": "bypass moleculas",
+      "fuentes": [
+        [
+          "Bioactivación de nitroglicerina",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC2440601/"
+        ],
+        [
+          "Vía del GMP cíclico",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC3543991/"
+        ],
+        [
+          "RCSB PDB · 4FR8",
+          "https://www.rcsb.org/structure/4FR8"
+        ],
+        [
+          "RCSB PDB · 6JT2",
+          "https://www.rcsb.org/structure/6JT2"
+        ],
+        [
+          "RCSB PDB · 4Z07",
+          "https://www.rcsb.org/structure/4Z07"
+        ]
+      ],
+      "frases": [
+        {
+          "numero": 270,
+          "local": 0,
+          "desde": 46425000,
+          "hasta": 46626704,
+          "texto": "En este caso se utilizó nitroglicerina. Para producir su efecto, la molécula se transforma en los tejidos.",
+          "sha256_wav": "5781d8732f6fc58ac379af281ce574d0ce77225a1607b3563e088e23299e60ec"
+        },
+        {
+          "numero": 271,
+          "local": 1,
+          "desde": 46626704,
+          "hasta": 46856487,
+          "texto": "Una de las enzimas que participan en esa transformación se llama ALDH2. Mirá el pequeño sitio donde se une la molécula.",
+          "sha256_wav": "dc2e643733e3271d3edd6ff7455d9b564a3c85d1ac36bbb04a1e53b419b0ca2e"
+        },
+        {
+          "numero": 272,
+          "local": 2,
+          "desde": 46856487,
+          "hasta": 46969215,
+          "texto": "La bioactivación puede dar lugar a una señal de óxido nítrico.",
+          "sha256_wav": "59205d2a0d93591c96e2160a9fe6dbae600df0099749e8979be95d0400aa3f08"
+        },
+        {
+          "numero": 273,
+          "local": 3,
+          "desde": 46969215,
+          "hasta": 47078397,
+          "texto": "Ahora vemos otra proteína, la guanilato ciclasa soluble.",
+          "sha256_wav": "7274fb5d4e16ca2aabbad35379c87b88eea17539d4d6dac232676bb99291f33a"
+        },
+        {
+          "numero": 274,
+          "local": 4,
+          "desde": 47078397,
+          "hasta": 47275937,
+          "texto": "En el centro del grupo hemo hay un átomo de hierro. La unión del óxido nítrico al hierro ayuda a activar la enzima.",
+          "sha256_wav": "df4f02f48dca60b637f4d6f0b11cfdb6aaae304282fa0c62d430097a9163664a"
+        },
+        {
+          "numero": 275,
+          "local": 5,
+          "desde": 47275937,
+          "hasta": 47458708,
+          "texto": "Seguí la misma proteína hasta su región catalítica. Ahí se produce un mensajero dentro de la célula.",
+          "sha256_wav": "89042ef834014fcea1f107511b59f2fe28e2a3fbade0507c405cf4f67d091d13"
+        },
+        {
+          "numero": 276,
+          "local": 6,
+          "desde": 47458708,
+          "hasta": 47656429,
+          "texto": "La enzima convierte GTP en GMP cíclico. La estructura experimental contiene un análogo del sustrato.",
+          "sha256_wav": "3935e4e71de763d9813de133d801cf7ee4e99a7a5647c804c008c93fe6fe0c0a"
+        },
+        {
+          "numero": 277,
+          "local": 7,
+          "desde": 47656429,
+          "hasta": 47768055,
+          "texto": "El mensajero se une a otra proteína, la proteína cinasa G.",
+          "sha256_wav": "4e541f6a8615c59ca5c8e61c03e42e4661a96ba3fd787997f0cd9851a4c5d85a"
+        },
+        {
+          "numero": 278,
+          "local": 8,
+          "desde": 47768055,
+          "hasta": 47937383,
+          "texto": "Esta vía favorece la relajación del músculo liso al modificar señales que regulan su contracción.",
+          "sha256_wav": "4787d07f1f1737af804a2a524640f17eb72ac3d4df78583fb650b7960604a1aa"
+        },
+        {
+          "numero": 279,
+          "local": 9,
+          "desde": 47937383,
+          "hasta": 48169018,
+          "texto": "Las formas de estas proteínas proceden de estudios estructurales. Sus movimientos y el paso de la señal son una explicación animada.",
+          "sha256_wav": "dd371c30b3eb8f88877c34643ac95d02a9a19e426950b8d5afbc5f8dc928db18"
+        }
+      ]
+    },
+    {
+      "capitulo": 39,
+      "id": "distension",
+      "etiqueta": "39 · Alternativa 09 · Volver a la pared · De la célula al conducto",
+      "toma": 39,
+      "ruta": 9,
+      "alternativa": "Volver a la pared",
+      "origen": "vigilancia",
+      "caso": "Modelo de la pared arterial",
+      "inicio": "00:33:27.083",
+      "fin": "00:34:03.667",
+      "muestra_inicio": 48170000,
+      "muestra_fin": 49048000,
+      "primer_cuadro": 48170,
+      "frames": 878,
+      "relleno": 641,
+      "comando": "bypass distension",
+      "fuentes": [
+        [
+          "Vía del GMP cíclico",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC3543991/"
+        ],
+        [
+          "Vyas y cols. · Figuras 2 a 4",
+          "https://doi.org/10.7759/cureus.7045"
+        ]
+      ],
+      "frases": [
+        {
+          "numero": 280,
+          "local": 0,
+          "desde": 48170000,
+          "hasta": 48349255,
+          "texto": "Volvamos a la célula que habíamos elegido. Al disminuir la tensión muscular, puede alargarse.",
+          "sha256_wav": "4f76fc666ac6e06028319484e6809382458c190bb5f100f61377a0d5fd8d2409"
+        },
+        {
+          "numero": 281,
+          "local": 1,
+          "desde": 48349255,
+          "hasta": 48460948,
+          "texto": "El mismo cambio ocurre en muchas células alrededor de la pared.",
+          "sha256_wav": "21d4a7ec03052a2dbcda9a8c4c47af32fc8d19cd8d00458bc9f69bd6e216ba75"
+        },
+        {
+          "numero": 282,
+          "local": 2,
+          "desde": 48460948,
+          "hasta": 48603131,
+          "texto": "Mientras nos alejamos, seguí el contorno que separa la pared del espacio para la sangre.",
+          "sha256_wav": "c3c921fa3162d1dcc7ba53436fbd5eb2c1f030111aaa3c9f1d048d939dd8913e"
+        },
+        {
+          "numero": 283,
+          "local": 3,
+          "desde": 48603131,
+          "hasta": 48757379,
+          "texto": "El vaso se distiende y aumenta la luz. Estamos de nuevo en el corte inicial.",
+          "sha256_wav": "2f67790889ea7430218a414d3abcfa3bb6f766c679289c5d6fdcd55b915e4484"
+        },
+        {
+          "numero": 284,
+          "local": 4,
+          "desde": 48757379,
+          "hasta": 48876655,
+          "texto": "En una angiografía buscaríamos una columna de contraste más ancha.",
+          "sha256_wav": "ab87c2368ee53e318b15841765cca7ae24e2efb9b429eb4a7c1c93867999621b"
+        },
+        {
+          "numero": 285,
+          "local": 5,
+          "desde": 48876655,
+          "hasta": 49047359,
+          "texto": "Una imagen de calibre todavía no da una medida directa del flujo ni garantiza que el efecto dure.",
+          "sha256_wav": "100d2e121a3345adc816808499d2ac73ed19bc9231d0e5bf01eb6e78541e155b"
+        }
+      ]
+    },
+    {
+      "capitulo": 40,
+      "id": "nitrato",
+      "etiqueta": "40 · Alternativa 09 · Respuesta angiográfica · La respuesta observada",
+      "toma": 40,
+      "ruta": 9,
+      "alternativa": "Respuesta angiográfica",
+      "origen": "vigilancia",
+      "caso": "Vyas · Figura 4",
+      "inicio": "00:34:03.667",
+      "fin": "00:34:51.208",
+      "muestra_inicio": 49048000,
+      "muestra_fin": 50189000,
+      "primer_cuadro": 49048,
+      "frames": 1141,
+      "relleno": 807,
+      "comando": "bypass nitrato",
+      "fuentes": [
+        [
+          "Vyas y cols. · Figuras 2 a 4",
+          "https://doi.org/10.7759/cureus.7045"
+        ],
+        [
+          "Vía del GMP cíclico",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC3543991/"
+        ]
+      ],
+      "frases": [
+        {
+          "numero": 286,
+          "local": 0,
+          "desde": 49048000,
+          "hasta": 49168279,
+          "texto": "Mantené la vista en el segmento del injerto que habíamos señalado.",
+          "sha256_wav": "63a0e740e299b36c772e1788309ebc899411486171a682e685b31dc0da282063"
+        },
+        {
+          "numero": 287,
+          "local": 1,
+          "desde": 49168279,
+          "hasta": 49368314,
+          "texto": "Ahora mirá la segunda angiografía. En el caso publicado, el espasmo cedió después de administrar nitroglicerina.",
+          "sha256_wav": "124472f6591d9c25c887ad004ef66a8ccf14c6e21557706284dc9931918293e9"
+        },
+        {
+          "numero": 288,
+          "local": 2,
+          "desde": 49368314,
+          "hasta": 49514547,
+          "texto": "Seguí la flecha roja. La columna de contraste se reconoce más ancha.",
+          "sha256_wav": "d4985e825c20ec9406e419c6e13c578a52bf7ee4f18d1c30e2b368f69adf81f1"
+        },
+        {
+          "numero": 289,
+          "local": 3,
+          "desde": 49514547,
+          "hasta": 49728310,
+          "texto": "Aunque es la misma persona, la proyección cambió. Fijate en los alambres que cierran el esternón y en el recorrido de la arteria.",
+          "sha256_wav": "01d88414de5da0b83ecee86f3c926752bc5ec66fc86d13a9853a3835fb23ffd8"
+        },
+        {
+          "numero": 290,
+          "local": 4,
+          "desde": 49728310,
+          "hasta": 49960159,
+          "texto": "Podemos comparar el hallazgo que describieron los autores. No podemos calcular el cambio de diámetro contando píxeles entre las dos fotos.",
+          "sha256_wav": "50785d072d9b65950009502a2db5e6fe68f60b41a2fa8ce83a9597c4c5a51ba6"
+        },
+        {
+          "numero": 291,
+          "local": 5,
+          "desde": 49960159,
+          "hasta": 50188193,
+          "texto": "Si termináramos la historia ahora, parecería que el problema se resolvió. Queda una pregunta. ¿Cómo siguió la persona?",
+          "sha256_wav": "d377cd970526d8ba1b623a3536c73c66e339df316eead962b2448f4fee666625"
+        }
+      ]
+    },
+    {
+      "capitulo": 41,
+      "id": "reevaluacion",
+      "etiqueta": "41 · Alternativa 09 · Seguimiento del caso · Al día siguiente",
+      "toma": 41,
+      "ruta": 9,
+      "alternativa": "Seguimiento del caso",
+      "origen": "vigilancia",
+      "caso": "Vyas · Figura 2 y evolución",
+      "inicio": "00:34:51.208",
+      "fin": "00:35:52.125",
+      "muestra_inicio": 50189000,
+      "muestra_fin": 51651000,
+      "primer_cuadro": 50189,
+      "frames": 1462,
+      "relleno": 511,
+      "comando": "bypass reevaluacion",
+      "fuentes": [
+        [
+          "Vyas y cols. · Figuras 2 a 4",
+          "https://doi.org/10.7759/cureus.7045"
+        ],
+        [
+          "AHA · Isquemia tras cirugía cardíaca",
+          "https://www.ahajournals.org/doi/full/10.1161/CIR.0000000000001154"
+        ]
+      ],
+      "frases": [
+        {
+          "numero": 292,
+          "local": 0,
+          "desde": 50189000,
+          "hasta": 50447661,
+          "texto": "A la derecha ves el electrocardiograma de las primeras dos horas. Cada derivación registra la actividad eléctrica desde un ángulo distinto.",
+          "sha256_wav": "8a8365b738b5d65a714e06486c6c4e302a21b8a01a0aa57c59bcab028636a864"
+        },
+        {
+          "numero": 293,
+          "local": 1,
+          "desde": 50447661,
+          "hasta": 50664595,
+          "texto": "Los autores señalaron cambios en el segmento que sigue a la activación de los ventrículos. Ese tramo se llama segmento ese te.",
+          "sha256_wav": "cff9b4cfb4d6be847393d33b4f99b4dc0783b68e9b3c56e0fd47aa4f6789a3ae"
+        },
+        {
+          "numero": 294,
+          "local": 2,
+          "desde": 50664595,
+          "hasta": 50845606,
+          "texto": "Al día siguiente volvió el dolor de angina y persistían cambios en varias derivaciones del electrocardiograma.",
+          "sha256_wav": "e1418c62c3c4fae931c2a5fe69a09b1eedf87e54e679f48494de539e10442353"
+        },
+        {
+          "numero": 295,
+          "local": 3,
+          "desde": 50845606,
+          "hasta": 51033043,
+          "texto": "La imagen de mejoría del día anterior seguía siendo cierta. Lo que había cambiado era el estado clínico.",
+          "sha256_wav": "de5455997b0d35956e51d98852773b72c39ac44a59ee8591e76b74ba39f4255e"
+        },
+        {
+          "numero": 296,
+          "local": 4,
+          "desde": 51033043,
+          "hasta": 51233796,
+          "texto": "El equipo volvió a valorar al paciente y realizó otra revascularización, esta vez con un injerto de vena safena.",
+          "sha256_wav": "39663b48fee206a4d0da72263a568399010a39d7cf246e90a6d99a1733fa622a"
+        },
+        {
+          "numero": 297,
+          "local": 5,
+          "desde": 51233796,
+          "hasta": 51390012,
+          "texto": "Según el informe, se recuperó y salió del hospital nueve días después de la segunda operación.",
+          "sha256_wav": "d19cc50bc95ec364b2322bb2ea061d0757bd47067b06b7f54f10a83a98ce21c0"
+        },
+        {
+          "numero": 298,
+          "local": 6,
+          "desde": 51390012,
+          "hasta": 51650489,
+          "texto": "Esta evolución no determina cómo tratar a otra persona. Enseña por qué conviene guardar por separado la respuesta inmediata y el desenlace posterior.",
+          "sha256_wav": "40d12f2ccddd7db26712f83bef29d0833047e71f29a1cb87fcb2dd1a067b010c"
+        }
+      ]
+    },
+    {
+      "capitulo": 42,
+      "id": "aporte",
+      "etiqueta": "42 · Alternativa 10 · Efectos en otros órganos · De un injerto a todo el organismo",
+      "toma": 42,
+      "ruta": 10,
+      "alternativa": "Efectos en otros órganos",
+      "origen": "vigilancia",
+      "caso": "",
+      "inicio": "00:35:52.125",
+      "fin": "00:36:47.500",
+      "muestra_inicio": 51651000,
+      "muestra_fin": 52980000,
+      "primer_cuadro": 51651,
+      "frames": 1329,
+      "relleno": 400,
+      "comando": "bypass aporte",
+      "fuentes": [
+        [
+          "Fisiología del transporte de oxígeno",
+          "https://www.ncbi.nlm.nih.gov/books/NBK538336/"
+        ],
+        [
+          "Manual MSD · Insuficiencia cardíaca",
+          "https://www.msdmanuals.com/es/professional/trastornos-cardiovasculares/insuficiencia-card%C3%ADaca/generalidades-sobre-la-insuficiencia-card%C3%ADaca"
+        ],
+        [
+          "Consenso ADQI · Riñón y cirugía",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC6015369/"
+        ]
+      ],
+      "frases": [
+        {
+          "numero": 299,
+          "local": 0,
+          "desde": 51651000,
+          "hasta": 51785926,
+          "texto": "Volvamos al cuerpo para separar una arteria local de toda la circulación.",
+          "sha256_wav": "d5ed11937bd6f2d6be3b2deec94712fd650d869cfbdea0bc6120ccfc5677433d"
+        },
+        {
+          "numero": 300,
+          "local": 1,
+          "desde": 51785926,
+          "hasta": 51998734,
+          "texto": "El caudal del puente se mide en mililitros por minuto. El gasto del corazón completo suele expresarse en litros por minuto.",
+          "sha256_wav": "60d4b584c0db92e535861b5c1792165ecf409912356b9bbc7411247c3459ef7d"
+        },
+        {
+          "numero": 301,
+          "local": 2,
+          "desde": 51998734,
+          "hasta": 52148695,
+          "texto": "Vamos a suponer que cambia la cantidad de sangre que expulsa el ventrículo en cada latido.",
+          "sha256_wav": "0f382f6588ec4a3127b117bf6c41da66d99edb8e94047a6bbce2d3f3fe1e85b9"
+        },
+        {
+          "numero": 302,
+          "local": 3,
+          "desde": 52148695,
+          "hasta": 52312086,
+          "texto": "En este ejemplo, el ritmo y la cantidad de oxígeno por volumen de sangre se mantienen constantes.",
+          "sha256_wav": "e79b5ffb62e4a0e6e91c9a452710387d8b35b2da23c875a4e0f731d04cf57591"
+        },
+        {
+          "numero": 303,
+          "local": 4,
+          "desde": 52312086,
+          "hasta": 52512683,
+          "texto": "Mirá qué ocurre al reducir el volumen de cada latido. Baja el gasto por minuto, aunque la saturación siga igual.",
+          "sha256_wav": "544983b577cc50685215b3fc2f974b01999854b13d041dfa2b31729b79f99127"
+        },
+        {
+          "numero": 304,
+          "local": 5,
+          "desde": 52512683,
+          "hasta": 52633922,
+          "texto": "También disminuye el oxígeno que la sangre puede distribuir en un minuto.",
+          "sha256_wav": "36a296e62ba87c8b7aeb66c5fe45f9ec48c90f826e2c87ea44912b679e3e2db7"
+        },
+        {
+          "numero": 305,
+          "local": 6,
+          "desde": 52633922,
+          "hasta": 52753008,
+          "texto": "Al volver a la referencia, fijate qué dos resultados cambian a la vez.",
+          "sha256_wav": "5c76604050c3b78ed6c02c85f10a2fcff6085e7cf1e76e4f93a23209bbfbe612"
+        },
+        {
+          "numero": 306,
+          "local": 7,
+          "desde": 52753008,
+          "hasta": 52979600,
+          "texto": "El aporte global no nos dice todavía cuánto recibe cada órgano. Hay que seguir las conexiones y las presiones de cada territorio.",
+          "sha256_wav": "a11425d4495448208d8b481be2bcbe239d7a3b06372115af2ce0e59fc6661c1f"
+        }
+      ]
+    },
+    {
+      "capitulo": 43,
+      "id": "pulmon",
+      "etiqueta": "43 · Alternativa 10 · Presión pulmonar · Hacia las venas pulmonares",
+      "toma": 43,
+      "ruta": 10,
+      "alternativa": "Presión pulmonar",
+      "origen": "vigilancia",
+      "caso": "",
+      "inicio": "00:36:47.500",
+      "fin": "00:37:46.542",
+      "muestra_inicio": 52980000,
+      "muestra_fin": 54397000,
+      "primer_cuadro": 52980,
+      "frames": 1417,
+      "relleno": 233,
+      "comando": "bypass pulmon",
+      "fuentes": [
+        [
+          "Manual MSD · Insuficiencia cardíaca",
+          "https://www.msdmanuals.com/es/professional/trastornos-cardiovasculares/insuficiencia-card%C3%ADaca/generalidades-sobre-la-insuficiencia-card%C3%ADaca"
+        ],
+        [
+          "ACC y AHA · Resistencia vascular pulmonar",
+          "https://www.jacc.org/doi/full/10.1016/j.jacc.2020.11.012"
+        ]
+      ],
+      "frases": [
+        {
+          "numero": 307,
+          "local": 0,
+          "desde": 52980000,
+          "hasta": 53152296,
+          "texto": "Mirá el corazón desde atrás. Las venas pulmonares desembocan en la aurícula izquierda.",
+          "sha256_wav": "3ecbf3929b6d08914ac1d448447291fe1bea4a6ac777808eab2d26ec2ddee281"
+        },
+        {
+          "numero": 308,
+          "local": 1,
+          "desde": 53152296,
+          "hasta": 53359479,
+          "texto": "Si el ventrículo tiene dificultades para llenarse o vaciarse, en ciertas condiciones puede aumentar la presión de la aurícula.",
+          "sha256_wav": "84dbb1254f7e2ed0ecd8c18905c9c579fc38e40beee4cfa0d71979c7dd9ed5ff"
+        },
+        {
+          "numero": 309,
+          "local": 2,
+          "desde": 53359479,
+          "hasta": 53535063,
+          "texto": "Ahora recorré la vena desde el corazón hacia el pulmón. Estamos siguiendo una relación de presión.",
+          "sha256_wav": "dddf0786ba491b2f4227c07a950c1a80dd82e3decde87dd95fa135d788d2bcea"
+        },
+        {
+          "numero": 310,
+          "local": 3,
+          "desde": 53535063,
+          "hasta": 53697760,
+          "texto": "Observá las flechas. La sangre continúa regresando desde el pulmón hacia la aurícula.",
+          "sha256_wav": "2285c6ecdf6a12072e18a309d2f8adf40d7d9dca1b57988d84edfefabeba31b4"
+        },
+        {
+          "numero": 311,
+          "local": 4,
+          "desde": 53697760,
+          "hasta": 53831184,
+          "texto": "En este modelo mantenemos constantes el flujo y la resistencia pulmonar.",
+          "sha256_wav": "b45f082cb535fbdfadfa33729990a36fd1fa2c426bd75babc89dcc23bbf9cffe"
+        },
+        {
+          "numero": 312,
+          "local": 5,
+          "desde": 53831184,
+          "hasta": 54005248,
+          "texto": "Al subir la presión del lado de la aurícula, sube también la presión necesaria para mantener el mismo caudal.",
+          "sha256_wav": "86eb0f49e5a9da8cd3fb4bb4a43b898918bad6691a8ccea58ae3ebb0c7fffe83"
+        },
+        {
+          "numero": 313,
+          "local": 6,
+          "desde": 54005248,
+          "hasta": 54209336,
+          "texto": "Una presión elevada en los capilares puede favorecer que salga líquido al tejido pulmonar y dificultar el intercambio de gases.",
+          "sha256_wav": "fda86aa843d7839cb624ef94ac3d3bebb24a63029cdb9b883fdfaf2b79f77419"
+        },
+        {
+          "numero": 314,
+          "local": 7,
+          "desde": 54209336,
+          "hasta": 54396767,
+          "texto": "Es un mecanismo posible. Para saber si está ocurriendo de verdad se necesitan otras observaciones.",
+          "sha256_wav": "85d1292e78662134693375f85f9e31e3ec62d6e596b8bac20c783e27ef1e9694"
+        }
+      ]
+    },
+    {
+      "capitulo": 44,
+      "id": "rinon",
+      "etiqueta": "44 · Alternativa 10 · Perfusión renal · La presión a ambos lados del riñón",
+      "toma": 44,
+      "ruta": 10,
+      "alternativa": "Perfusión renal",
+      "origen": "vigilancia",
+      "caso": "",
+      "inicio": "00:37:46.542",
+      "fin": "00:38:49.750",
+      "muestra_inicio": 54397000,
+      "muestra_fin": 55914000,
+      "primer_cuadro": 54397,
+      "frames": 1517,
+      "relleno": 770,
+      "comando": "bypass rinon",
+      "fuentes": [
+        [
+          "Consenso ADQI · Riñón y cirugía",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC6015369/"
+        ],
+        [
+          "Gradiente de perfusión en cirugía cardíaca",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC10566397/"
+        ],
+        [
+          "Perfusión renal y cirugía cardíaca",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC9872411/"
+        ]
+      ],
+      "frases": [
+        {
+          "numero": 315,
+          "local": 0,
+          "desde": 54397000,
+          "hasta": 54501825,
+          "texto": "Ahora seguí la aorta desde el corazón hacia el abdomen.",
+          "sha256_wav": "2c24bd2815cd848d486214b6aa6d34886bb7a49da88a01690188ea72cc76f2c0"
+        },
+        {
+          "numero": 316,
+          "local": 1,
+          "desde": 54501825,
+          "hasta": 54669551,
+          "texto": "El objetivo es el riñón izquierdo de la persona. En la vista anterior aparece a tu derecha.",
+          "sha256_wav": "916c202cee37e4244e9cffbe71d85fd3f5dd14eb999d538bb7d400522c1c2773"
+        },
+        {
+          "numero": 317,
+          "local": 2,
+          "desde": 54669551,
+          "hasta": 54901599,
+          "texto": "La arteria renal lleva sangre al riñón. La vena renal izquierda cruza por delante de la aorta y desemboca en la vena cava inferior.",
+          "sha256_wav": "780f703929f3b392ae188e5b8058fcb8a750253be7aff5b240b1e2a299559fea"
+        },
+        {
+          "numero": 318,
+          "local": 3,
+          "desde": 54901599,
+          "hasta": 55128032,
+          "texto": "Para entender la circulación necesitamos comparar dos presiones. Una empuja la sangre hacia el órgano y la otra se opone a su salida.",
+          "sha256_wav": "d54d7c610e27ed5528c3137eebc64687e1f28729808bfe2e68bf37bdc5390b3c"
+        },
+        {
+          "numero": 319,
+          "local": 4,
+          "desde": 55128032,
+          "hasta": 55274385,
+          "texto": "Como aproximación, restamos la presión venosa central a la presión arterial media.",
+          "sha256_wav": "9e0d5fa5f28bd431a4fef51d9ac3a157d7b556b68566b492568706cb815a212a"
+        },
+        {
+          "numero": 320,
+          "local": 5,
+          "desde": 55274385,
+          "hasta": 55478607,
+          "texto": "En nuestra prueba la presión arterial permanece fija. Cuando aumenta la presión venosa, la diferencia se reduce.",
+          "sha256_wav": "8c53891a6e8678915cc8b53d5a1d57057500282267a801c23f550c03edb701a4"
+        },
+        {
+          "numero": 321,
+          "local": 6,
+          "desde": 55478607,
+          "hasta": 55661873,
+          "texto": "Este cambio puede dificultar la perfusión. Pero esa resta no calcula cuánto filtran los glomérulos.",
+          "sha256_wav": "17258b3c4f995d17604e0e34f6ba357fe870fe9afcdd28daa7be067b6991bb3a"
+        },
+        {
+          "numero": 322,
+          "local": 7,
+          "desde": 55661873,
+          "hasta": 55913230,
+          "texto": "El equipo interpreta además la evolución de la orina, la creatinina y el estado de la persona. Son observaciones de otra escala y de otro plazo.",
+          "sha256_wav": "5ce3bc7cfd319696b58ee31ecc42905b435cf2a0051e281675fb15d32440308c"
+        }
+      ]
+    },
+    {
+      "capitulo": 45,
+      "id": "recuperacion",
+      "etiqueta": "45 · Después del hospital",
+      "toma": 25,
+      "ruta": 0,
+      "alternativa": "",
+      "origen": "",
+      "caso": "",
+      "inicio": "00:38:49.750",
+      "fin": "00:39:39.083",
+      "muestra_inicio": 55914000,
+      "muestra_fin": 57098000,
+      "primer_cuadro": 55914,
+      "frames": 1184,
+      "relleno": 4,
+      "comando": "bypass recuperacion",
+      "fuentes": [
+        [
+          "NHLBI · Recuperación",
+          "https://www.nhlbi.nih.gov/health/coronary-artery-bypass-grafting/recovery"
+        ],
+        [
+          "NHS · Recuperación",
+          "https://www.nhs.uk/tests-and-treatments/coronary-artery-bypass-graft-cabg/recovery/"
+        ],
+        [
+          "Johns Hopkins · Puente sin bomba",
+          "https://www.hopkinsmedicine.org/health/treatment-tests-and-therapies/offpump-coronary-artery-bypass-surgery"
+        ]
+      ],
+      "frases": [
+        {
+          "numero": 323,
+          "local": 0,
+          "desde": 55914000,
+          "hasta": 56081007,
+          "texto": "La cicatriz cambia de aspecto gradualmente. Acá comprimimos el tiempo para mostrarlo.",
+          "sha256_wav": "f47687e611c02a4274761ab28fa25fc66ceeb0dd7b24f13cfbff942a089090fa"
+        },
+        {
+          "numero": 324,
+          "local": 1,
+          "desde": 56081007,
+          "hasta": 56303882,
+          "texto": "La piel y el hueso siguen procesos de reparación distintos. El aspecto externo no permite saber cuánto flujo lleva el injerto.",
+          "sha256_wav": "2ce0808e0ef870d81aed81916ce3814f345434e73d7346705964c5cc873b414d"
+        },
+        {
+          "numero": 325,
+          "local": 2,
+          "desde": 56303882,
+          "hasta": 56486328,
+          "texto": "Con el equipo de rehabilitación, la persona recupera movilidad y retoma las actividades de manera progresiva.",
+          "sha256_wav": "686b624b899cac0d9d4387bcf4582f00cbaf196d1825bc28e0097869c0a65358"
+        },
+        {
+          "numero": 326,
+          "local": 3,
+          "desde": 56486328,
+          "hasta": 56662945,
+          "texto": "Continúan los controles, el tratamiento indicado y el trabajo sobre los factores de riesgo cardiovascular.",
+          "sha256_wav": "6924c0b3e49ae236c5c5de94042bd79e6c1da8315b55f230c17cd10163a446d7"
+        },
+        {
+          "numero": 327,
+          "local": 4,
+          "desde": 56662945,
+          "hasta": 56860170,
+          "texto": "El puente ofrece otra ruta para la sangre. La enfermedad que originó la estrechez sigue necesitando atención.",
+          "sha256_wav": "c90c1877c39f2b8d985ea8d7c692aca6657e43305de542cd11067b57de4356fa"
+        },
+        {
+          "numero": 328,
+          "local": 5,
+          "desde": 56860170,
+          "hasta": 57097996,
+          "texto": "Volvé mentalmente a la primera imagen. Ahora sabés qué estructura cambió, cómo se midió el resultado y qué preguntas siguen abiertas.",
+          "sha256_wav": "edcd406bba1dd17ea533adfb9553cf6e5925dc677b55c1e021a0408061d944b7"
+        }
+      ]
+    }
+  ]
+}

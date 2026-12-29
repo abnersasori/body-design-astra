@@ -1,0 +1,66 @@
+[
+ {
+  "id": "halfwerk_t2",
+  "titulo": "Dos mediciones por persona al cambiar el aporte de la coronaria nativa",
+  "url": "https://doi.org/10.1111/jocs.16103",
+  "referencia": "Halfwerk y cols. · tabla 2 · 50 personas · cirugía sin bomba",
+  "ruta": "Documentacion/Operacion/calibracion/datos_ajuste.csv",
+  "sha256": "3e1ca9fd60dfbc628f8bbbde21a2923bc78d725a64e981b10d724ec766f4bdcf",
+  "descripcion": "Resúmenes de mediciones pareadas de la arteria torácica interna izquierda a la descendente anterior. En C se comparan con curvas simuladas.",
+  "fragmentos": [
+   {
+    "id": "halfwerk_t2_1",
+    "texto": "La sonda midió dos veces el injerto en las mismas 50 personas. Se interrumpió temporalmente la entrada nativa antes de la unión y luego se restableció. En C se puede ver por qué dos caminos comparten el aporte.",
+    "destino": "bypass mediciones",
+    "frase_operacion": 1,
+    "tipo": "epigrafe_propio"
+   },
+   {
+    "id": "halfwerk_t2_2",
+    "texto": "Calibramos dos resistencias con medianas de caudal de 30 y 20 mL/min. En el ensayo usamos presión media de 66 mmHg y 63 latidos por minuto. Reproducir los valores empleados en el ajuste deja otras magnitudes por comprobar.",
+    "destino": "bypass mediciones",
+    "frase_operacion": 4,
+    "tipo": "epigrafe_propio"
+   },
+   {
+    "id": "halfwerk_t2_3",
+    "texto": "Para hallar el índice de pulsatilidad restá el mínimo al máximo de un ciclo y dividí por la media. Con la vía abierta el cálculo de Astra da 1,39 frente a una mediana de 3,0. La forma de la onda sigue sin coincidir.",
+    "destino": "bypass mediciones",
+    "frase_operacion": 6,
+    "tipo": "epigrafe_propio"
+   }
+  ]
+ },
+ {
+  "id": "request_t3",
+  "titulo": "Contraste de la simulación con otro grupo de injertos coronarios",
+  "url": "https://doi.org/10.1016/j.xjtc.2022.05.002",
+  "referencia": "Leviner y cols. · registro REQUEST · tabla 3 · LIMA a LAD sin bomba",
+  "ruta": "Documentacion/Operacion/calibracion/datos_externos.csv",
+  "sha256": "10ba4dd566ba9441d247e22eba70a7faaaecabda0b65d392b8d678500b6760d7",
+  "descripcion": "Resumen externo de referencia, fila leviner_request. El contraste de versiones y los trazos animados son ensayos de Astra.",
+  "fragmentos": [
+   {
+    "id": "request_t3_1",
+    "texto": "El registro REQUEST informa caudal y pulsatilidad de 212 injertos y fracción diastólica de 193. La tabla en C conserva el tamaño de cada muestra y el intervalo que contiene la mitad central de sus observaciones.",
+    "destino": "bypass externa",
+    "frase_operacion": 1,
+    "tipo": "epigrafe_propio"
+   },
+   {
+    "id": "request_t3_2",
+    "texto": "Al recuperar las resistencias originales, con la misma presión y frecuencia del ensayo, el caudal calculado es 23,99 mL/min. Se acerca más a la mediana externa de 26 que los 20 obtenidos tras el ajuste al primer grupo.",
+    "destino": "bypass externa",
+    "frase_operacion": 4,
+    "tipo": "epigrafe_propio"
+   },
+   {
+    "id": "request_t3_3",
+    "texto": "En C, la opción Con compresión permite que el músculo expulse parte de la sangre almacenada. El índice simulado se acerca a 2,4, pero la fracción diastólica ronda el 90 % frente al 74 % publicado. Las definiciones de fase pueden variar.",
+    "destino": "bypass externa",
+    "frase_operacion": 6,
+    "tipo": "epigrafe_propio"
+   }
+  ]
+ }
+]

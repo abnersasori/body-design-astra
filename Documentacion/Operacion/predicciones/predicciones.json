@@ -1,0 +1,3134 @@
+{
+  "$schema": "./predicciones.schema.json",
+  "version": "1.0.0",
+  "atajo": "F8",
+  "finalidad": "Predecir y comprobar cambios en modelos educativos. No se evalúan pacientes ni se indican tratamientos.",
+  "lectura": "El número global empieza en 1. Los índices de celda, caso local y frase empiezan en 0. La tecla de respuesta empieza en 1.",
+  "accesos": {
+    "comando": "bypass practica N",
+    "numeros": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "aviso": "La práctica tiene su propia referencia. El enlace del resultado no copia el estado del relato.",
+    "red": "Si hace falta se abre el laboratorio desde lectura. Una práctica activa conserva la referencia libre previa al primer caso.",
+    "meseta": "Al entrar directamente fuera del laboratorio se inicia la guía de abdomen en la frase de apoyo. Desde Conexiones se visita F7. En una sesión de F7 se aprovecha la visita abierta.",
+    "frases_abdomen": [
+      {
+        "numero": 8,
+        "indice": 17
+      },
+      {
+        "numero": 9,
+        "indice": 20
+      }
+    ],
+    "fuentes": [
+      "motor/AstraOperacion.cpp#Abrir",
+      "motor/AstraOperacionPrediccion.cpp#AbrirPractica"
+    ]
+  },
+  "relaciones_f4": {
+    "relato": "op.hallado.",
+    "practica": "op.practicar.",
+    "posiciones": 6,
+    "regla": "Solo se leen Comando y FraseOperacion del resultado. Los intervalos son inclusivos. Una fila sin relación conserva el acceso al relato. Su puntuación y posición no cambian.",
+    "intervalos": [
+      {
+        "comando": "bypass laboratorio",
+        "guia": "practica",
+        "desde": 0,
+        "hasta": 5,
+        "practica": 1
+      },
+      {
+        "comando": "bypass laboratorio",
+        "guia": "practica",
+        "desde": 6,
+        "hasta": 12,
+        "practica": 2
+      },
+      {
+        "comando": "bypass laboratorio",
+        "guia": "practica",
+        "desde": 13,
+        "hasta": 16,
+        "practica": 3
+      },
+      {
+        "comando": "bypass laboratorio",
+        "guia": "practica",
+        "desde": 17,
+        "hasta": 21,
+        "practica": 4
+      },
+      {
+        "comando": "bypass laboratorio",
+        "guia": "practica",
+        "desde": 22,
+        "hasta": 25,
+        "practica": 6
+      },
+      {
+        "comando": "bypass laboratorio",
+        "guia": "practica",
+        "desde": 26,
+        "hasta": 30,
+        "practica": 7
+      },
+      {
+        "comando": "bypass vinculo",
+        "guia": "vinculo",
+        "desde": 0,
+        "hasta": 0,
+        "practica": 5
+      },
+      {
+        "comando": "bypass vinculo",
+        "guia": "vinculo",
+        "desde": 1,
+        "hasta": 5,
+        "practica": 4
+      },
+      {
+        "comando": "bypass vinculo",
+        "guia": "vinculo",
+        "desde": 6,
+        "hasta": 7,
+        "practica": 1
+      },
+      {
+        "comando": "bypass vinculo",
+        "guia": "vinculo",
+        "desde": 8,
+        "hasta": 13,
+        "practica": 4
+      },
+      {
+        "comando": "bypass vinculo",
+        "guia": "vinculo",
+        "desde": 14,
+        "hasta": 16,
+        "practica": 6
+      },
+      {
+        "comando": "bypass vinculo",
+        "guia": "vinculo",
+        "desde": 17,
+        "hasta": 19,
+        "practica": 7
+      },
+      {
+        "comando": "bypass vinculo",
+        "guia": "vinculo",
+        "desde": 20,
+        "hasta": 30,
+        "practica": 5
+      },
+      {
+        "comando": "bypass vinculo",
+        "guia": "vinculo",
+        "desde": 31,
+        "hasta": 35,
+        "practica": 2
+      },
+      {
+        "comando": "bypass abdomen",
+        "guia": "abdomen",
+        "desde": 11,
+        "hasta": 19,
+        "practica": 8
+      },
+      {
+        "comando": "bypass abdomen",
+        "guia": "abdomen",
+        "desde": 20,
+        "hasta": 24,
+        "practica": 9
+      },
+      {
+        "comando": "bypass abdomen",
+        "guia": "abdomen",
+        "desde": 31,
+        "hasta": 31,
+        "practica": 8
+      }
+    ],
+    "etapas": [
+      {
+        "comando": "bypass sensor",
+        "etapa": "sensor",
+        "practica": 1
+      },
+      {
+        "comando": "bypass registro",
+        "etapa": "registro",
+        "practica": 1
+      },
+      {
+        "comando": "bypass resistencia",
+        "etapa": "resistencia",
+        "practica": 2
+      },
+      {
+        "comando": "bypass competencia",
+        "etapa": "competencia",
+        "practica": 3
+      },
+      {
+        "comando": "bypass dos_vias",
+        "etapa": "dos_vias",
+        "practica": 3
+      },
+      {
+        "comando": "bypass aporte",
+        "etapa": "aporte",
+        "practica": 4
+      },
+      {
+        "comando": "bypass lectura",
+        "etapa": "lectura",
+        "practica": 5
+      },
+      {
+        "comando": "bypass pulmon",
+        "etapa": "pulmon",
+        "practica": 6
+      },
+      {
+        "comando": "bypass rinon",
+        "etapa": "rinon",
+        "practica": 7
+      }
+    ],
+    "sin_practica": [
+      {
+        "comando": "bypass laboratorio",
+        "indices": [
+          31,
+          32
+        ]
+      },
+      {
+        "comando": "bypass vinculo",
+        "indices": [
+          36
+        ]
+      },
+      {
+        "comando": "bypass abdomen",
+        "indices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30
+        ]
+      }
+    ],
+    "codigo": [
+      "motor/AstraRutasPractica.h#Pasos",
+      "motor/AstraOperacionPrediccion.cpp#PracticaDe",
+      "motor/AstraOperacionInterfaz.cpp#PRÁCTICA RELACIONADA",
+      "motor/AstraOperacion.cpp#Orden"
+    ]
+  },
+  "reinicio": {
+    "red": {
+      "acceso": "F8 en la exploración libre de F5 o F6. No entra durante un retorno ni con las notas abiertas.",
+      "abrir": "op.experimento",
+      "numero_inicial": 1,
+      "estados": [
+        "pregunta",
+        "avance",
+        "medido",
+        "retorno"
+      ],
+      "respuesta": "Teclas 1, 2 y 3 para baja, se mantiene o sube. Solo se acepta la primera elección en pregunta.",
+      "regla": "Empieza en los mandos propios de la tarjeta. La elección guarda el reloj, las posiciones de los trazadores y la señal en ese instante. La respuesta no cambia el resultado.",
+      "avance_s": 2.4,
+      "umbral_desconexion": 0.5,
+      "interpolacion": "El mando cambia con peso u² × (3 − 2u). Las salidas se calculan de nuevo. El tiempo de la animación carece de significado clínico.",
+      "repetir": "op.red.volver",
+      "duracion_vuelta_s": 1.46,
+      "vuelta": "R durante el cambio o al terminar recupera los mandos de inicio, la fase y la señal al elegir. Al terminar la vuelta se borra la elección y vuelve la pregunta. R antes de elegir no inicia un cambio.",
+      "camara": "Rebobinar no fuerza el plano de partida. Solo se fija la cifra de origen si coincide con el plano que está a la vista.",
+      "pausa": "op.red.pausa",
+      "notas": "op.red.info",
+      "foco": "op.probar.foco",
+      "efecto": "op.probar.efecto",
+      "recorrido": [
+        "op.probar.anterior",
+        "op.probar.siguiente"
+      ],
+      "cambio_de_tarjeta": "Se recorren las siete tarjetas en círculo. Cambiar de tarjeta restablece sus mandos y deja intacta la copia anterior al ejercicio.",
+      "bloqueados": [
+        "op.red.modo",
+        "op.red.guardar",
+        "op.red.base",
+        "op.red.senal",
+        "op.red.demo",
+        "op.var.*"
+      ],
+      "al_salir": "Se recuperan el modo previo, sus mandos, la comparación, la otra memoria, la señal, los tiempos, los trazadores, el corte, la cifra y la cámara. F7 restaura primero el ensayo y luego visita abdomen.",
+      "fuentes": [
+        "motor/AstraPrediccion.h#Laboratorio",
+        "motor/AstraOperacionPrediccion.cpp#ConfigurarPrediccion",
+        "motor/AstraOperacionPrediccion.cpp#MandarPrediccion",
+        "motor/AstraOperacionPrediccion.cpp#AnimarPrediccion",
+        "motor/AstraOperacionPrediccion.cpp#SalirPrediccion",
+        "motor/AstraOperacionEnlace.cpp#AvanzarRed"
+      ]
+    },
+    "meseta": {
+      "acceso": "F8 en la guía o la exploración de F7, con el cuadro de fuentes cerrado.",
+      "abrir": "op.meseta",
+      "numero_inicial": 8,
+      "estados": [
+        "pregunta",
+        "medido",
+        "retorno",
+        "referencia"
+      ],
+      "respuesta": "Teclas 1 y 2 para la meseta inicial o la meseta aumentada. La pausa se revela con el mismo reloj en ambas hipótesis.",
+      "regla": "Se usa la hipótesis del caso con el aumento completo. Antes de contestar se ocultan su meseta y su separación bajo flujo.",
+      "periodo_visual_s": 4.5,
+      "fase_revelada": 0.51,
+      "pausa_en_s": 2.295,
+      "umbral_cmH2O": 0.01,
+      "repetir": "op.meseta.repetir",
+      "rebobinar": "op.red.volver",
+      "duracion_vuelta_s": 2.0,
+      "vuelta": "R borra la respuesta y lleva la carga y el aumento a cero. Queda en pausa la referencia simulada. Repetir hipótesis recupera el aumento completo con el reloj en cero y una pregunta sin responder. R desde la referencia también permite repetir.",
+      "pausa": "op.red.pausa",
+      "notas": "op.gas.fuentes",
+      "recorrido": [
+        "op.meseta.otra",
+        "op.red.anterior",
+        "op.red.siguiente"
+      ],
+      "cambio_de_tarjeta": "Alterna entre las dos hipótesis y limpia la elección sin pasar a las siete tarjetas de circulación.",
+      "al_salir": "F8 o Esc recupera la guía o la exploración de F7 y su cámara. Si la voz estaba en marcha en la guía, continúa. La visita al laboratorio anterior sigue guardada.",
+      "fuentes": [
+        "motor/AstraOperacionAbdomen.cpp#PreguntarEnAbdomen",
+        "motor/AstraOperacionAbdomen.cpp#MesetaEnPantalla",
+        "motor/AstraPresionAbdominal.h#Mesa",
+        "motor/AstraPresionAbdominal.h#Hipotesis"
+      ]
+    },
+    "comun": {
+      "salir": [
+        "op.volver",
+        "op.red.cerrar",
+        "atras"
+      ],
+      "inicio": "op.inicio",
+      "observacion": "El cuadro de fuentes congela el ensayo. Al volver se cierra primero el cuadro. Inicio abandona el ejercicio.",
+      "teclas": "F8 o Esc para salir del ejercicio, R para rebobinar, Espacio para pausar y Re Pág o Av Pág para cambiar de tarjeta.",
+      "origen": "motor/AstraOperacion.cpp#Tecla"
+    }
+  },
+  "magnitudes": [
+    {
+      "id": "pam",
+      "nombre": "Presión arterial media",
+      "unidad": "mmHg",
+      "roles": [
+        {
+          "modo": "F5",
+          "uso": "mando",
+          "orden": "op.var.media",
+          "fuente": "contrato/pasos.json#/calculo/entradas/0"
+        },
+        {
+          "modo": "F6",
+          "uso": "salida",
+          "orden": null,
+          "fuente": "contrato/pasos.json#/calculo_f6/bloques/0"
+        }
+      ]
+    },
+    {
+      "id": "delta",
+      "nombre": "Presión de origen menos presión aórtica",
+      "unidad": "mmHg",
+      "roles": [
+        {
+          "modo": "F5",
+          "uso": "mando",
+          "orden": "op.var.diferencia",
+          "fuente": "contrato/pasos.json#/calculo/entradas/1"
+        },
+        {
+          "modo": "F6",
+          "uso": "mando",
+          "orden": "op.var.diferencia",
+          "fuente": "contrato/pasos.json#/calculo_f6/entradas/3"
+        }
+      ]
+    },
+    {
+      "id": "gn",
+      "nombre": "Conductancia nativa relativa",
+      "unidad": "1",
+      "roles": [
+        {
+          "modo": "F5",
+          "uso": "mando",
+          "orden": "op.var.nativa",
+          "fuente": "contrato/pasos.json#/calculo/entradas/2"
+        },
+        {
+          "modo": "F6",
+          "uso": "mando",
+          "orden": "op.var.nativa",
+          "fuente": "contrato/pasos.json#/calculo_f6/entradas/4"
+        }
+      ]
+    },
+    {
+      "id": "gp",
+      "nombre": "Conductancia basal relativa del puente",
+      "unidad": "1",
+      "roles": [
+        {
+          "modo": "F5",
+          "uso": "mando",
+          "orden": "op.var.directa",
+          "fuente": "contrato/pasos.json#/calculo/entradas/3"
+        },
+        {
+          "modo": "F6",
+          "uso": "mando",
+          "orden": "op.var.directa",
+          "fuente": "contrato/pasos.json#/calculo_f6/entradas/5"
+        }
+      ]
+    },
+    {
+      "id": "tono",
+      "nombre": "Coordenada gráfica de estrechamiento",
+      "unidad": "1",
+      "roles": [
+        {
+          "modo": "F5",
+          "uso": "mando",
+          "orden": "op.var.radio",
+          "fuente": "contrato/pasos.json#/calculo/entradas/4"
+        },
+        {
+          "modo": "F6",
+          "uso": "mando",
+          "orden": "op.var.radio",
+          "fuente": "contrato/pasos.json#/calculo_f6/entradas/2"
+        }
+      ]
+    },
+    {
+      "id": "vs",
+      "nombre": "Volumen sistólico",
+      "unidad": "mL/latido",
+      "roles": [
+        {
+          "modo": "F5",
+          "uso": "mando",
+          "orden": "op.var.sistole",
+          "fuente": "contrato/pasos.json#/calculo/entradas/5"
+        },
+        {
+          "modo": "F6",
+          "uso": "salida",
+          "orden": null,
+          "fuente": "contrato/pasos.json#/calculo_f6/bloques/0"
+        }
+      ]
+    },
+    {
+      "id": "pai",
+      "nombre": "Presión auricular izquierda",
+      "unidad": "mmHg",
+      "roles": [
+        {
+          "modo": "F5",
+          "uso": "mando",
+          "orden": "op.var.auricula",
+          "fuente": "contrato/pasos.json#/calculo/entradas/6"
+        },
+        {
+          "modo": "F6",
+          "uso": "salida",
+          "orden": null,
+          "fuente": "contrato/pasos.json#/calculo_f6/bloques/0"
+        }
+      ]
+    },
+    {
+      "id": "pvc",
+      "nombre": "Presión venosa de salida",
+      "unidad": "mmHg",
+      "roles": [
+        {
+          "modo": "F5",
+          "uso": "mando",
+          "orden": "op.var.venosa",
+          "fuente": "contrato/pasos.json#/calculo/entradas/7"
+        },
+        {
+          "modo": "F6",
+          "uso": "salida",
+          "orden": null,
+          "fuente": "contrato/pasos.json#/calculo_f6/bloques/0"
+        }
+      ]
+    },
+    {
+      "id": "radio_rel",
+      "nombre": "Radio local",
+      "unidad": "1",
+      "roles": [
+        {
+          "modo": "F5",
+          "uso": "salida",
+          "orden": null,
+          "fuente": "contrato/pasos.json#/calculo/bloques/0"
+        },
+        {
+          "modo": "F6",
+          "uso": "salida",
+          "orden": null,
+          "fuente": "contrato/pasos.json#/calculo_f6/bloques/2"
+        }
+      ]
+    },
+    {
+      "id": "g_local",
+      "nombre": "Conductancia relativa del tramo",
+      "unidad": "1",
+      "roles": [
+        {
+          "modo": "F5",
+          "uso": "salida",
+          "orden": null,
+          "fuente": "contrato/pasos.json#/calculo/bloques/1"
+        },
+        {
+          "modo": "F6",
+          "uso": "salida",
+          "orden": null,
+          "fuente": "contrato/pasos.json#/calculo_f6/bloques/3"
+        }
+      ]
+    },
+    {
+      "id": "gp_efectiva",
+      "nombre": "Conductancia relativa del puente",
+      "unidad": "1",
+      "roles": [
+        {
+          "modo": "F5",
+          "uso": "salida",
+          "orden": null,
+          "fuente": "contrato/pasos.json#/calculo/bloques/2"
+        },
+        {
+          "modo": "F6",
+          "uso": "salida",
+          "orden": null,
+          "fuente": "contrato/pasos.json#/calculo_f6/bloques/4"
+        }
+      ]
+    },
+    {
+      "id": "po",
+      "nombre": "Presión de origen del puente",
+      "unidad": "mmHg",
+      "roles": [
+        {
+          "modo": "F5",
+          "uso": "salida",
+          "orden": null,
+          "fuente": "contrato/pasos.json#/calculo/bloques/3"
+        },
+        {
+          "modo": "F6",
+          "uso": "salida",
+          "orden": null,
+          "fuente": "contrato/pasos.json#/calculo_f6/bloques/5"
+        }
+      ]
+    },
+    {
+      "id": "media_puente",
+      "nombre": "Injerto",
+      "unidad": "mL/min",
+      "roles": [
+        {
+          "modo": "F5",
+          "uso": "salida",
+          "orden": null,
+          "fuente": "contrato/pasos.json#/calculo/bloques/5"
+        },
+        {
+          "modo": "F6",
+          "uso": "salida",
+          "orden": null,
+          "fuente": "contrato/pasos.json#/calculo_f6/bloques/7"
+        }
+      ]
+    },
+    {
+      "id": "media_nativa",
+      "nombre": "Coronaria nativa",
+      "unidad": "mL/min",
+      "roles": [
+        {
+          "modo": "F5",
+          "uso": "salida",
+          "orden": null,
+          "fuente": "contrato/pasos.json#/calculo/bloques/5"
+        },
+        {
+          "modo": "F6",
+          "uso": "salida",
+          "orden": null,
+          "fuente": "contrato/pasos.json#/calculo_f6/bloques/7"
+        }
+      ]
+    },
+    {
+      "id": "media_region",
+      "nombre": "Total de la región",
+      "unidad": "mL/min",
+      "roles": [
+        {
+          "modo": "F5",
+          "uso": "salida",
+          "orden": null,
+          "fuente": "contrato/pasos.json#/calculo/bloques/5"
+        },
+        {
+          "modo": "F6",
+          "uso": "salida",
+          "orden": null,
+          "fuente": "contrato/pasos.json#/calculo_f6/bloques/7"
+        }
+      ]
+    },
+    {
+      "id": "pi",
+      "nombre": "Índice de pulsatilidad",
+      "unidad": "1",
+      "roles": [
+        {
+          "modo": "F5",
+          "uso": "salida",
+          "orden": null,
+          "fuente": "contrato/pasos.json#/calculo/bloques/5"
+        },
+        {
+          "modo": "F6",
+          "uso": "salida",
+          "orden": null,
+          "fuente": "contrato/pasos.json#/calculo_f6/bloques/7"
+        }
+      ]
+    },
+    {
+      "id": "diastolica",
+      "nombre": "Fracción diastólica del volumen anterógrado",
+      "unidad": "%",
+      "roles": [
+        {
+          "modo": "F5",
+          "uso": "salida",
+          "orden": null,
+          "fuente": "contrato/pasos.json#/calculo/bloques/5"
+        },
+        {
+          "modo": "F6",
+          "uso": "salida",
+          "orden": null,
+          "fuente": "contrato/pasos.json#/calculo_f6/bloques/7"
+        }
+      ]
+    },
+    {
+      "id": "retrogrado",
+      "nombre": "Fracción retrógrada",
+      "unidad": "%",
+      "roles": [
+        {
+          "modo": "F5",
+          "uso": "salida",
+          "orden": null,
+          "fuente": "contrato/pasos.json#/calculo/bloques/5"
+        },
+        {
+          "modo": "F6",
+          "uso": "salida",
+          "orden": null,
+          "fuente": "contrato/pasos.json#/calculo_f6/bloques/7"
+        }
+      ]
+    },
+    {
+      "id": "error_balance",
+      "nombre": "Residuo de la suma regional",
+      "unidad": "mL/min",
+      "roles": [
+        {
+          "modo": "F5",
+          "uso": "salida",
+          "orden": null,
+          "fuente": "contrato/pasos.json#/calculo/bloques/5"
+        },
+        {
+          "modo": "F6",
+          "uso": "salida",
+          "orden": null,
+          "fuente": "contrato/pasos.json#/calculo_f6/bloques/7"
+        }
+      ]
+    },
+    {
+      "id": "cao2",
+      "nombre": "Contenido arterial de oxígeno",
+      "unidad": "mL O₂/dL",
+      "roles": [
+        {
+          "modo": "F5",
+          "uso": "salida",
+          "orden": null,
+          "fuente": "contrato/pasos.json#/calculo/bloques/6"
+        },
+        {
+          "modo": "F6",
+          "uso": "salida",
+          "orden": null,
+          "fuente": "contrato/pasos.json#/calculo_f6/bloques/8"
+        }
+      ]
+    },
+    {
+      "id": "gc",
+      "nombre": "Gasto cardíaco",
+      "unidad": "L/min",
+      "roles": [
+        {
+          "modo": "F5",
+          "uso": "salida",
+          "orden": null,
+          "fuente": "contrato/pasos.json#/calculo/bloques/7"
+        },
+        {
+          "modo": "F6",
+          "uso": "salida",
+          "orden": null,
+          "fuente": "contrato/pasos.json#/calculo_f6/bloques/9"
+        }
+      ]
+    },
+    {
+      "id": "do2",
+      "nombre": "Aporte de oxígeno",
+      "unidad": "mL O₂/min",
+      "roles": [
+        {
+          "modo": "F5",
+          "uso": "salida",
+          "orden": null,
+          "fuente": "contrato/pasos.json#/calculo/bloques/8"
+        },
+        {
+          "modo": "F6",
+          "uso": "salida",
+          "orden": null,
+          "fuente": "contrato/pasos.json#/calculo_f6/bloques/10"
+        }
+      ]
+    },
+    {
+      "id": "papm",
+      "nombre": "Media art. pulmonar",
+      "unidad": "mmHg",
+      "roles": [
+        {
+          "modo": "F5",
+          "uso": "salida",
+          "orden": null,
+          "fuente": "contrato/pasos.json#/calculo/bloques/9"
+        },
+        {
+          "modo": "F6",
+          "uso": "salida",
+          "orden": null,
+          "fuente": "contrato/pasos.json#/calculo_f6/bloques/0"
+        }
+      ]
+    },
+    {
+      "id": "gradiente",
+      "nombre": "Gradiente renal*",
+      "unidad": "mmHg",
+      "roles": [
+        {
+          "modo": "F5",
+          "uso": "salida",
+          "orden": null,
+          "fuente": "contrato/pasos.json#/calculo/bloques/10"
+        },
+        {
+          "modo": "F6",
+          "uso": "salida",
+          "orden": null,
+          "fuente": "contrato/pasos.json#/calculo_f6/bloques/11"
+        }
+      ]
+    },
+    {
+      "id": "perdida",
+      "nombre": "Pérdida relativa de elastancia activa del VI",
+      "unidad": "1",
+      "roles": [
+        {
+          "modo": "F6",
+          "uso": "mando",
+          "orden": "op.var.perdida",
+          "fuente": "contrato/pasos.json#/calculo_f6/entradas/0"
+        }
+      ]
+    },
+    {
+      "id": "carga",
+      "nombre": "Factor de resistencia sistémica",
+      "unidad": "1",
+      "roles": [
+        {
+          "modo": "F6",
+          "uso": "mando",
+          "orden": "op.var.carga",
+          "fuente": "contrato/pasos.json#/calculo_f6/entradas/1"
+        }
+      ]
+    },
+    {
+      "id": "fe",
+      "nombre": "Fracción de eyección",
+      "unidad": "%",
+      "roles": [
+        {
+          "modo": "F6",
+          "uso": "salida",
+          "orden": null,
+          "fuente": "contrato/pasos.json#/calculo_f6/bloques/0"
+        }
+      ]
+    },
+    {
+      "id": "vtd",
+      "nombre": "Volumen telediastólico",
+      "unidad": "mL",
+      "roles": [
+        {
+          "modo": "F6",
+          "uso": "salida",
+          "orden": null,
+          "fuente": "contrato/pasos.json#/calculo_f6/bloques/0"
+        }
+      ]
+    },
+    {
+      "id": "vts",
+      "nombre": "Volumen telesistólico",
+      "unidad": "mL",
+      "roles": [
+        {
+          "modo": "F6",
+          "uso": "salida",
+          "orden": null,
+          "fuente": "contrato/pasos.json#/calculo_f6/bloques/0"
+        }
+      ]
+    },
+    {
+      "id": "flujo_pulmonar",
+      "nombre": "Flujo medio pulmonar",
+      "unidad": "L/min",
+      "roles": [
+        {
+          "modo": "F6",
+          "uso": "salida",
+          "orden": null,
+          "fuente": "contrato/pasos.json#/calculo_f6/bloques/0"
+        }
+      ]
+    },
+    {
+      "id": "deriva",
+      "nombre": "Deriva máxima del modelo",
+      "unidad": "mL",
+      "roles": [
+        {
+          "modo": "F6",
+          "uso": "salida",
+          "orden": null,
+          "fuente": "contrato/pasos.json#/calculo_f6/bloques/0"
+        }
+      ]
+    },
+    {
+      "id": "cierre",
+      "nombre": "Diferencia al cerrar el ciclo",
+      "unidad": "mL",
+      "roles": [
+        {
+          "modo": "F6",
+          "uso": "salida",
+          "orden": null,
+          "fuente": "contrato/pasos.json#/calculo_f6/bloques/0"
+        }
+      ]
+    },
+    {
+      "id": "rvp",
+      "nombre": "Resistencia vascular pulmonar",
+      "unidad": "mmHg·min/L",
+      "roles": [
+        {
+          "modo": "F6",
+          "uso": "salida",
+          "orden": null,
+          "fuente": "contrato/pasos.json#/calculo_f6/bloques/1"
+        },
+        {
+          "modo": "F5",
+          "uso": "constante",
+          "orden": null,
+          "fuente": "motor/AstraEnlaceFisiologico.h"
+        }
+      ]
+    },
+    {
+      "id": "PIP",
+      "nombre": "Presión inspiratoria pico",
+      "unidad": "cmH2O",
+      "roles": [
+        {
+          "modo": "F7",
+          "uso": "salida",
+          "orden": null,
+          "fuente": "motor/AstraPresionAbdominal.h#Hipotesis"
+        }
+      ]
+    },
+    {
+      "id": "Pplateau",
+      "nombre": "Presión de meseta",
+      "unidad": "cmH2O",
+      "roles": [
+        {
+          "modo": "F7",
+          "uso": "salida",
+          "orden": null,
+          "fuente": "motor/AstraPresionAbdominal.h#Hipotesis"
+        }
+      ]
+    },
+    {
+      "id": "PIP_menos_Pplateau",
+      "nombre": "Separación entre las dos presiones",
+      "unidad": "cmH2O",
+      "roles": [
+        {
+          "modo": "F7",
+          "uso": "salida",
+          "orden": null,
+          "fuente": "motor/AstraPresionAbdominal.h#Hipotesis"
+        }
+      ]
+    },
+    {
+      "id": "mezcla",
+      "nombre": "Fracción del cambio atribuida a la meseta",
+      "unidad": "1",
+      "roles": [
+        {
+          "modo": "F7",
+          "uso": "parametro",
+          "orden": null,
+          "fuente": "motor/AstraPresionAbdominal.h#Mesa"
+        }
+      ]
+    },
+    {
+      "id": "aumento",
+      "nombre": "Fracción del incremento máximo del pico",
+      "unidad": "1",
+      "roles": [
+        {
+          "modo": "F7",
+          "uso": "parametro",
+          "orden": null,
+          "fuente": "motor/AstraPresionAbdominal.h#Mesa"
+        }
+      ]
+    }
+  ],
+  "practicas": [
+    {
+      "id": "red_1",
+      "numero": 1,
+      "modo": "F5",
+      "indice_local": 0,
+      "tarjeta_local": 1,
+      "nombre_f4": "La señal",
+      "abrir": "bypass practica 1",
+      "titulo": "La señal del sensor",
+      "accion": "Se interrumpe el registro de la sonda. El circuito conserva la misma forma y las mismas presiones.",
+      "pregunta": "¿Qué pasa con el caudal calculado del injerto?",
+      "unidad": "mL/min",
+      "referencia": 35.484119738,
+      "rotulo_inicial": "35,5",
+      "pista": null,
+      "datos_visibles": null,
+      "opciones": [
+        {
+          "tecla": 1,
+          "nombre": "Baja",
+          "orden": "op.probar.0",
+          "valor": null
+        },
+        {
+          "tecla": 2,
+          "nombre": "Se mantiene",
+          "orden": "op.probar.1",
+          "valor": null
+        },
+        {
+          "tecla": 3,
+          "nombre": "Sube",
+          "orden": "op.probar.2",
+          "valor": null
+        }
+      ],
+      "control": {
+        "id": "registro",
+        "significado": "Disponibilidad de la sonda",
+        "unidad": "estado",
+        "origen": "observacion",
+        "reproduccion": "op.red.senal",
+        "disponible_en_practica": false
+      },
+      "antes": {
+        "mandos": {
+          "pam": 95.0,
+          "delta": 0.0,
+          "gn": 0.15,
+          "gp": 1.0,
+          "tono": 0.0,
+          "vs": 70.0,
+          "pai": 8.0,
+          "pvc": 6.0
+        },
+        "barras": {
+          "pam": 0.636363636,
+          "delta": 0.4,
+          "gn": 0.15,
+          "gp": 1.0,
+          "tono": 1.0,
+          "vs": 0.565217391,
+          "pai": 0.0,
+          "pvc": 0.076923077
+        },
+        "salidas": {
+          "papm": 15.875,
+          "radio_rel": 1.0,
+          "g_local": 1.0,
+          "gp_efectiva": 1.0,
+          "po": 95.0,
+          "cao2": 19.7281,
+          "gc": 5.25,
+          "do2": 1035.72525,
+          "gradiente": 89.0,
+          "media_puente": 35.484119738,
+          "media_nativa": 13.306544902,
+          "media_region": 48.790664639,
+          "pi": 1.342551419,
+          "diastolica": 79.917517554,
+          "retrogrado": 0.0,
+          "error_balance": 0.0
+        },
+        "medicion": 35.484119738,
+        "texto": "35,5",
+        "sensor": 35.484119738,
+        "sin_registro": false,
+        "indicadores": [
+          {
+            "id": "sensor",
+            "valor": 35.484119738,
+            "unidad": "mL/min"
+          }
+        ],
+        "mismo_calculo": "contrato/pasos.json#/practica/estados/0"
+      },
+      "despues": {
+        "mandos": {
+          "pam": 95.0,
+          "delta": 0.0,
+          "gn": 0.15,
+          "gp": 1.0,
+          "tono": 0.0,
+          "vs": 70.0,
+          "pai": 8.0,
+          "pvc": 6.0
+        },
+        "barras": {
+          "pam": 0.636363636,
+          "delta": 0.4,
+          "gn": 0.15,
+          "gp": 1.0,
+          "tono": 1.0,
+          "vs": 0.565217391,
+          "pai": 0.0,
+          "pvc": 0.076923077
+        },
+        "salidas": {
+          "papm": 15.875,
+          "radio_rel": 1.0,
+          "g_local": 1.0,
+          "gp_efectiva": 1.0,
+          "po": 95.0,
+          "cao2": 19.7281,
+          "gc": 5.25,
+          "do2": 1035.72525,
+          "gradiente": 89.0,
+          "media_puente": 35.484119738,
+          "media_nativa": 13.306544902,
+          "media_region": 48.790664639,
+          "pi": 1.342551419,
+          "diastolica": 79.917517554,
+          "retrogrado": 0.0,
+          "error_balance": 0.0
+        },
+        "medicion": 35.484119738,
+        "texto": "35,5",
+        "sensor": null,
+        "sin_registro": true,
+        "indicadores": [
+          {
+            "id": "sensor",
+            "valor": null,
+            "unidad": "mL/min"
+          }
+        ],
+        "mismo_calculo": "contrato/pasos.json#/practica/estados/0"
+      },
+      "respuesta": {
+        "criterio": "Comparar los dos valores escalados al número de decimales del panel y redondeados al entero más próximo, con los empates alejados de cero.",
+        "tecla": 2,
+        "indice": 1,
+        "orden": "op.probar.1",
+        "sentido": "Se mantiene",
+        "decimales": 1,
+        "diferencia": 0.0,
+        "motivo": "La sonda queda sin señal y la sangre sigue pasando. Un valor ausente no permite decir si el flujo es alto, bajo o nulo.",
+        "limite": "El dato interrumpido es la lectura de la sonda. La pregunta se refiere al flujo calculado de la rama."
+      },
+      "vista": {
+        "origen": {
+          "indice": 11,
+          "id": "sensor",
+          "plano": 5,
+          "nombre": "Sensor del injerto"
+        },
+        "efecto": {
+          "indice": 6,
+          "id": "media_puente",
+          "plano": 0,
+          "nombre": "Injerto"
+        },
+        "corte_inicial": false,
+        "plano_inicial": 5
+      },
+      "grafo": {
+        "inicio": {
+          "tipologia": "mapa_de_cifras",
+          "origen": "sensor",
+          "desenlace": "media_puente",
+          "sentido": "resultado_a_origen",
+          "aristas": [
+            {
+              "de": "media_puente",
+              "a": "sensor",
+              "auxiliar": false,
+              "grupo": "sensor"
+            }
+          ],
+          "fuente": "contrato/pasos.json#/conexiones/puntero/redes/0"
+        },
+        "fin": {
+          "tipologia": "mapa_de_cifras",
+          "origen": "sensor",
+          "desenlace": "media_puente",
+          "sentido": "sin_camino",
+          "aristas": [],
+          "fuente": "contrato/pasos.json#/conexiones/puntero/redes/1"
+        },
+        "lectura": "La flecha del caudal a la sonda desaparece cuando se interrumpe el registro."
+      },
+      "calculo": {
+        "entrada": "registro",
+        "salida": "media_puente",
+        "aristas": [],
+        "fuente": "contrato/pasos.json#/calculo/bloques"
+      },
+      "reinicio": "red",
+      "fuentes": [
+        "motor/AstraPrediccion.h#Experimento",
+        "motor/AstraPrediccion.h#Datos::Direccion",
+        "motor/AstraOperacionPrediccion.cpp#Casos",
+        "motor/AstraRelacionesRed.h#Mapa",
+        "motor/AstraEnlaceFisiologico.h#Resolver"
+      ]
+    },
+    {
+      "id": "red_2",
+      "numero": 2,
+      "modo": "F5",
+      "indice_local": 1,
+      "tarjeta_local": 2,
+      "nombre_f4": "El calibre",
+      "abrir": "bypass practica 2",
+      "titulo": "Un estrechamiento local",
+      "accion": "Reducimos a la mitad el radio de un tramo corto del injerto. La arteria original sigue abierta.",
+      "pregunta": "¿Qué pasa con el caudal total de la región?",
+      "unidad": "mL/min",
+      "referencia": 48.790664639,
+      "rotulo_inicial": "48,8",
+      "pista": null,
+      "datos_visibles": null,
+      "opciones": [
+        {
+          "tecla": 1,
+          "nombre": "Baja",
+          "orden": "op.probar.0",
+          "valor": null
+        },
+        {
+          "tecla": 2,
+          "nombre": "Se mantiene",
+          "orden": "op.probar.1",
+          "valor": null
+        },
+        {
+          "tecla": 3,
+          "nombre": "Sube",
+          "orden": "op.probar.2",
+          "valor": null
+        }
+      ],
+      "control": {
+        "id": "tono",
+        "significado": "Coordenada gráfica de estrechamiento",
+        "unidad": "1",
+        "origen": "mando",
+        "reproduccion": "op.var.radio",
+        "disponible_en_practica": false
+      },
+      "antes": {
+        "mandos": {
+          "pam": 95.0,
+          "delta": 0.0,
+          "gn": 0.15,
+          "gp": 1.0,
+          "tono": 0.0,
+          "vs": 70.0,
+          "pai": 8.0,
+          "pvc": 6.0
+        },
+        "barras": {
+          "pam": 0.636363636,
+          "delta": 0.4,
+          "gn": 0.15,
+          "gp": 1.0,
+          "tono": 1.0,
+          "vs": 0.565217391,
+          "pai": 0.0,
+          "pvc": 0.076923077
+        },
+        "salidas": {
+          "papm": 15.875,
+          "radio_rel": 1.0,
+          "g_local": 1.0,
+          "gp_efectiva": 1.0,
+          "po": 95.0,
+          "cao2": 19.7281,
+          "gc": 5.25,
+          "do2": 1035.72525,
+          "gradiente": 89.0,
+          "media_puente": 35.484119738,
+          "media_nativa": 13.306544902,
+          "media_region": 48.790664639,
+          "pi": 1.342551419,
+          "diastolica": 79.917517554,
+          "retrogrado": 0.0,
+          "error_balance": 0.0
+        },
+        "medicion": 48.790664639,
+        "texto": "48,8",
+        "sensor": 35.484119738,
+        "sin_registro": false,
+        "indicadores": [
+          {
+            "id": "sensor",
+            "valor": 35.484119738,
+            "unidad": "mL/min"
+          },
+          {
+            "id": "media_nativa",
+            "valor": 13.306544902,
+            "unidad": "mL/min"
+          }
+        ],
+        "mismo_calculo": "contrato/pasos.json#/practica/estados/0"
+      },
+      "despues": {
+        "mandos": {
+          "pam": 95.0,
+          "delta": 0.0,
+          "gn": 0.15,
+          "gp": 1.0,
+          "tono": 0.709219858,
+          "vs": 70.0,
+          "pai": 8.0,
+          "pvc": 6.0
+        },
+        "barras": {
+          "pam": 0.636363636,
+          "delta": 0.4,
+          "gn": 0.15,
+          "gp": 1.0,
+          "tono": 0.290780142,
+          "vs": 0.565217391,
+          "pai": 0.0,
+          "pvc": 0.076923077
+        },
+        "salidas": {
+          "papm": 15.875,
+          "radio_rel": 0.5,
+          "g_local": 0.0625,
+          "gp_efectiva": 0.4,
+          "po": 95.0,
+          "cao2": 19.7281,
+          "gc": 5.25,
+          "do2": 1035.72525,
+          "gradiente": 89.0,
+          "media_puente": 22.54094582,
+          "media_nativa": 21.132136706,
+          "media_region": 43.673082526,
+          "pi": 1.31565767,
+          "diastolica": 78.659344724,
+          "retrogrado": 0.0,
+          "error_balance": 0.0
+        },
+        "medicion": 43.673082526,
+        "texto": "43,7",
+        "sensor": 22.54094582,
+        "sin_registro": false,
+        "indicadores": [
+          {
+            "id": "sensor",
+            "valor": 22.54094582,
+            "unidad": "mL/min"
+          },
+          {
+            "id": "media_nativa",
+            "valor": 21.132136706,
+            "unidad": "mL/min"
+          }
+        ],
+        "mismo_calculo": "contrato/pasos.json#/practica/estados/2"
+      },
+      "respuesta": {
+        "criterio": "Comparar los dos valores escalados al número de decimales del panel y redondeados al entero más próximo, con los empates alejados de cero.",
+        "tecla": 1,
+        "indice": 0,
+        "orden": "op.probar.0",
+        "sentido": "Baja",
+        "decimales": 1,
+        "diferencia": -5.117582113,
+        "motivo": "La arteria original aporta más. En este ejemplo solo compensa parte de lo que se pierde por el puente.",
+        "limite": "El cambio se limita al radio de un tramo ideal. La conductancia de ese tramo y la del puente completo son distintas."
+      },
+      "vista": {
+        "origen": {
+          "indice": 1,
+          "id": "radio_rel",
+          "plano": 1,
+          "nombre": "Radio local"
+        },
+        "efecto": {
+          "indice": 10,
+          "id": "media_region",
+          "plano": 0,
+          "nombre": "Total de la región"
+        },
+        "corte_inicial": false,
+        "plano_inicial": 1
+      },
+      "grafo": {
+        "inicio": {
+          "tipologia": "mapa_de_cifras",
+          "origen": "radio_rel",
+          "desenlace": "media_region",
+          "sentido": "origen_a_resultado",
+          "aristas": [
+            {
+              "de": "radio_rel",
+              "a": "media_puente",
+              "auxiliar": false,
+              "grupo": "injerto"
+            },
+            {
+              "de": "radio_rel",
+              "a": "media_nativa",
+              "auxiliar": true,
+              "grupo": "injerto"
+            },
+            {
+              "de": "media_nativa",
+              "a": "media_region",
+              "auxiliar": false,
+              "grupo": "injerto"
+            },
+            {
+              "de": "media_puente",
+              "a": "media_region",
+              "auxiliar": false,
+              "grupo": "injerto"
+            }
+          ],
+          "fuente": "contrato/pasos.json#/conexiones/puntero/redes/0"
+        },
+        "fin": {
+          "tipologia": "mapa_de_cifras",
+          "origen": "radio_rel",
+          "desenlace": "media_region",
+          "sentido": "origen_a_resultado",
+          "aristas": [
+            {
+              "de": "radio_rel",
+              "a": "media_puente",
+              "auxiliar": false,
+              "grupo": "injerto"
+            },
+            {
+              "de": "radio_rel",
+              "a": "media_nativa",
+              "auxiliar": true,
+              "grupo": "injerto"
+            },
+            {
+              "de": "media_nativa",
+              "a": "media_region",
+              "auxiliar": false,
+              "grupo": "injerto"
+            },
+            {
+              "de": "media_puente",
+              "a": "media_region",
+              "auxiliar": false,
+              "grupo": "injerto"
+            }
+          ],
+          "fuente": "contrato/pasos.json#/conexiones/puntero/redes/0"
+        },
+        "lectura": "Los enlaces se leen en el sentido de las flechas, incluidos los secundarios al destacar una ruta."
+      },
+      "calculo": {
+        "entrada": "tono",
+        "salida": "media_region",
+        "aristas": [
+          {
+            "de": "tono",
+            "a": "radio_rel",
+            "bloque": "calibre"
+          },
+          {
+            "de": "radio_rel",
+            "a": "g_local",
+            "bloque": "conductancia_local"
+          },
+          {
+            "de": "g_local",
+            "a": "gp_efectiva",
+            "bloque": "equivalente"
+          },
+          {
+            "de": "gp_efectiva",
+            "a": "q_region",
+            "bloque": "coronaria"
+          },
+          {
+            "de": "q_region",
+            "a": "media_region",
+            "bloque": "resumen"
+          }
+        ],
+        "fuente": "contrato/pasos.json#/calculo/bloques"
+      },
+      "reinicio": "red",
+      "fuentes": [
+        "motor/AstraPrediccion.h#Experimento",
+        "motor/AstraPrediccion.h#Datos::Direccion",
+        "motor/AstraOperacionPrediccion.cpp#Casos",
+        "motor/AstraRelacionesRed.h#Mapa",
+        "motor/AstraEnlaceFisiologico.h#Resolver"
+      ]
+    },
+    {
+      "id": "red_3",
+      "numero": 3,
+      "modo": "F5",
+      "indice_local": 2,
+      "tarjeta_local": 3,
+      "nombre_f4": "Dos vías",
+      "abrir": "bypass practica 3",
+      "titulo": "Un segundo camino",
+      "accion": "El calibre del injerto se conserva. Aumentamos la facilidad de paso por la arteria original.",
+      "pregunta": "¿Qué pasa con el caudal total de la región?",
+      "unidad": "mL/min",
+      "referencia": 48.790664639,
+      "rotulo_inicial": "48,8",
+      "pista": null,
+      "datos_visibles": null,
+      "opciones": [
+        {
+          "tecla": 1,
+          "nombre": "Baja",
+          "orden": "op.probar.0",
+          "valor": null
+        },
+        {
+          "tecla": 2,
+          "nombre": "Se mantiene",
+          "orden": "op.probar.1",
+          "valor": null
+        },
+        {
+          "tecla": 3,
+          "nombre": "Sube",
+          "orden": "op.probar.2",
+          "valor": null
+        }
+      ],
+      "control": {
+        "id": "gn",
+        "significado": "Conductancia nativa relativa",
+        "unidad": "1",
+        "origen": "mando",
+        "reproduccion": "op.var.nativa",
+        "disponible_en_practica": false
+      },
+      "antes": {
+        "mandos": {
+          "pam": 95.0,
+          "delta": 0.0,
+          "gn": 0.15,
+          "gp": 1.0,
+          "tono": 0.0,
+          "vs": 70.0,
+          "pai": 8.0,
+          "pvc": 6.0
+        },
+        "barras": {
+          "pam": 0.636363636,
+          "delta": 0.4,
+          "gn": 0.15,
+          "gp": 1.0,
+          "tono": 1.0,
+          "vs": 0.565217391,
+          "pai": 0.0,
+          "pvc": 0.076923077
+        },
+        "salidas": {
+          "papm": 15.875,
+          "radio_rel": 1.0,
+          "g_local": 1.0,
+          "gp_efectiva": 1.0,
+          "po": 95.0,
+          "cao2": 19.7281,
+          "gc": 5.25,
+          "do2": 1035.72525,
+          "gradiente": 89.0,
+          "media_puente": 35.484119738,
+          "media_nativa": 13.306544902,
+          "media_region": 48.790664639,
+          "pi": 1.342551419,
+          "diastolica": 79.917517554,
+          "retrogrado": 0.0,
+          "error_balance": 0.0
+        },
+        "medicion": 48.790664639,
+        "texto": "48,8",
+        "sensor": 35.484119738,
+        "sin_registro": false,
+        "indicadores": [
+          {
+            "id": "sensor",
+            "valor": 35.484119738,
+            "unidad": "mL/min"
+          },
+          {
+            "id": "media_nativa",
+            "valor": 13.306544902,
+            "unidad": "mL/min"
+          }
+        ],
+        "mismo_calculo": "contrato/pasos.json#/practica/estados/0"
+      },
+      "despues": {
+        "mandos": {
+          "pam": 95.0,
+          "delta": 0.0,
+          "gn": 1.0,
+          "gp": 1.0,
+          "tono": 0.0,
+          "vs": 70.0,
+          "pai": 8.0,
+          "pvc": 6.0
+        },
+        "barras": {
+          "pam": 0.636363636,
+          "delta": 0.4,
+          "gn": 1.0,
+          "gp": 1.0,
+          "tono": 1.0,
+          "vs": 0.565217391,
+          "pai": 0.0,
+          "pvc": 0.076923077
+        },
+        "salidas": {
+          "papm": 15.875,
+          "radio_rel": 1.0,
+          "g_local": 1.0,
+          "gp_efectiva": 1.0,
+          "po": 95.0,
+          "cao2": 19.7281,
+          "gc": 5.25,
+          "do2": 1035.72525,
+          "gradiente": 89.0,
+          "media_puente": 15.369697064,
+          "media_nativa": 38.424242661,
+          "media_region": 53.793939725,
+          "pi": 2.059694791,
+          "diastolica": 82.58001428,
+          "retrogrado": 5.223489326,
+          "error_balance": 0.0
+        },
+        "medicion": 53.793939725,
+        "texto": "53,8",
+        "sensor": 15.369697064,
+        "sin_registro": false,
+        "indicadores": [
+          {
+            "id": "sensor",
+            "valor": 15.369697064,
+            "unidad": "mL/min"
+          },
+          {
+            "id": "media_nativa",
+            "valor": 38.424242661,
+            "unidad": "mL/min"
+          }
+        ],
+        "mismo_calculo": "contrato/pasos.json#/practica/estados/4"
+      },
+      "respuesta": {
+        "criterio": "Comparar los dos valores escalados al número de decimales del panel y redondeados al entero más próximo, con los empates alejados de cero.",
+        "tecla": 3,
+        "indice": 2,
+        "orden": "op.probar.2",
+        "sentido": "Sube",
+        "decimales": 1,
+        "diferencia": 5.003275086,
+        "motivo": "Pasa menos por el injerto, pero la arteria propia aporta más. La suma aumenta aunque la lectura de la sonda baje.",
+        "limite": "Las dos vías comparten el lecho. La observación de una sola rama no identifica la suma de ambas."
+      },
+      "vista": {
+        "origen": {
+          "indice": 5,
+          "id": "media_nativa",
+          "plano": 0,
+          "nombre": "Coronaria nativa"
+        },
+        "efecto": {
+          "indice": 10,
+          "id": "media_region",
+          "plano": 0,
+          "nombre": "Total de la región"
+        },
+        "corte_inicial": false,
+        "plano_inicial": 0
+      },
+      "grafo": {
+        "inicio": {
+          "tipologia": "mapa_de_cifras",
+          "origen": "media_nativa",
+          "desenlace": "media_region",
+          "sentido": "origen_a_resultado",
+          "aristas": [
+            {
+              "de": "media_nativa",
+              "a": "media_region",
+              "auxiliar": false,
+              "grupo": "injerto"
+            }
+          ],
+          "fuente": "contrato/pasos.json#/conexiones/puntero/redes/0"
+        },
+        "fin": {
+          "tipologia": "mapa_de_cifras",
+          "origen": "media_nativa",
+          "desenlace": "media_region",
+          "sentido": "origen_a_resultado",
+          "aristas": [
+            {
+              "de": "media_nativa",
+              "a": "media_region",
+              "auxiliar": false,
+              "grupo": "injerto"
+            }
+          ],
+          "fuente": "contrato/pasos.json#/conexiones/puntero/redes/0"
+        },
+        "lectura": "Los enlaces se leen en el sentido de las flechas, incluidos los secundarios al destacar una ruta."
+      },
+      "calculo": {
+        "entrada": "gn",
+        "salida": "media_region",
+        "aristas": [
+          {
+            "de": "gn",
+            "a": "q_region",
+            "bloque": "coronaria"
+          },
+          {
+            "de": "q_region",
+            "a": "media_region",
+            "bloque": "resumen"
+          }
+        ],
+        "fuente": "contrato/pasos.json#/calculo/bloques"
+      },
+      "reinicio": "red",
+      "fuentes": [
+        "motor/AstraPrediccion.h#Experimento",
+        "motor/AstraPrediccion.h#Datos::Direccion",
+        "motor/AstraOperacionPrediccion.cpp#Casos",
+        "motor/AstraRelacionesRed.h#Mapa",
+        "motor/AstraEnlaceFisiologico.h#Resolver"
+      ]
+    },
+    {
+      "id": "red_4",
+      "numero": 4,
+      "modo": "F6",
+      "indice_local": 3,
+      "tarjeta_local": 4,
+      "nombre_f4": "Oxígeno",
+      "abrir": "bypass practica 4",
+      "titulo": "El ventrículo pierde fuerza",
+      "accion": "Reducimos la contractilidad en el circuito. Seguimos a 75 latidos por minuto, con el mismo contenido de oxígeno por litro.",
+      "pregunta": "¿Qué pasa con el aporte de oxígeno por minuto?",
+      "unidad": "mL/min",
+      "referencia": 1016.336850281,
+      "rotulo_inicial": "1016",
+      "pista": null,
+      "datos_visibles": null,
+      "opciones": [
+        {
+          "tecla": 1,
+          "nombre": "Baja",
+          "orden": "op.probar.0",
+          "valor": null
+        },
+        {
+          "tecla": 2,
+          "nombre": "Se mantiene",
+          "orden": "op.probar.1",
+          "valor": null
+        },
+        {
+          "tecla": 3,
+          "nombre": "Sube",
+          "orden": "op.probar.2",
+          "valor": null
+        }
+      ],
+      "control": {
+        "id": "perdida",
+        "significado": "Pérdida relativa de elastancia activa del VI",
+        "unidad": "1",
+        "origen": "mando",
+        "reproduccion": "op.var.perdida",
+        "disponible_en_practica": false
+      },
+      "antes": {
+        "mandos": {
+          "perdida": 0.0,
+          "carga": 1.0,
+          "delta": 0.0,
+          "gn": 0.15,
+          "gp": 1.0,
+          "tono": 0.0
+        },
+        "barras": {
+          "perdida": 0.0,
+          "carga": 0.4375,
+          "delta": 0.4,
+          "gn": 0.15,
+          "gp": 1.0,
+          "tono": 1.0
+        },
+        "salidas": {
+          "pam": 94.998390359,
+          "pvc": 6.560498328,
+          "pai": 6.701218134,
+          "vs": 68.689625477,
+          "papm": 17.691557746,
+          "fe": 55.521547484,
+          "vtd": 123.717058672,
+          "vts": 55.027433195,
+          "flujo_pulmonar": 5.151721965,
+          "rvp": 2.133333221,
+          "deriva": 0.0,
+          "cierre": 0.0,
+          "radio_rel": 1.0,
+          "g_local": 1.0,
+          "gp_efectiva": 1.0,
+          "po": 94.998390359,
+          "cao2": 19.7281,
+          "gc": 5.151721911,
+          "do2": 1016.336850281,
+          "gradiente": 88.437892031,
+          "media_puente": 35.315908919,
+          "media_nativa": 13.24348105,
+          "media_region": 48.559389969,
+          "pi": 1.340031619,
+          "diastolica": 79.855168518,
+          "retrogrado": 0.0,
+          "error_balance": 0.0
+        },
+        "medicion": 1016.336850281,
+        "texto": "1016",
+        "sensor": 35.315908919,
+        "sin_registro": false,
+        "indicadores": [
+          {
+            "id": "sensor",
+            "valor": 35.315908919,
+            "unidad": "mL/min"
+          },
+          {
+            "id": "gc",
+            "valor": 5.151721911,
+            "unidad": "L/min"
+          }
+        ],
+        "mismo_calculo": "contrato/pasos.json#/vinculo/estados/0"
+      },
+      "despues": {
+        "mandos": {
+          "perdida": 0.58,
+          "carga": 1.0,
+          "delta": 0.0,
+          "gn": 0.15,
+          "gp": 1.0,
+          "tono": 0.0
+        },
+        "barras": {
+          "perdida": 1.0,
+          "carga": 0.4375,
+          "delta": 0.4,
+          "gn": 0.15,
+          "gp": 1.0,
+          "tono": 1.0
+        },
+        "salidas": {
+          "pam": 83.113730609,
+          "pvc": 5.89890247,
+          "pai": 8.410147145,
+          "vs": 59.972682225,
+          "papm": 18.005775362,
+          "fe": 36.716935278,
+          "vtd": 163.337930497,
+          "vts": 103.365248273,
+          "flujo_pulmonar": 4.497951114,
+          "rvp": 2.133333149,
+          "deriva": 0.0,
+          "cierre": 0.0,
+          "radio_rel": 1.0,
+          "g_local": 1.0,
+          "gp_efectiva": 1.0,
+          "po": 83.113730609,
+          "cao2": 19.7281,
+          "gc": 4.497951167,
+          "do2": 887.360304147,
+          "gradiente": 77.214828138,
+          "media_puente": 31.344023321,
+          "media_nativa": 11.754007801,
+          "media_region": 43.098031122,
+          "pi": 1.310006842,
+          "diastolica": 78.605113814,
+          "retrogrado": 0.0,
+          "error_balance": 0.0
+        },
+        "medicion": 887.360304147,
+        "texto": "887",
+        "sensor": 31.344023321,
+        "sin_registro": false,
+        "indicadores": [
+          {
+            "id": "sensor",
+            "valor": 31.344023321,
+            "unidad": "mL/min"
+          },
+          {
+            "id": "gc",
+            "valor": 4.497951167,
+            "unidad": "L/min"
+          }
+        ],
+        "mismo_calculo": "contrato/pasos.json#/vinculo/estados/2"
+      },
+      "respuesta": {
+        "criterio": "Comparar los dos valores escalados al número de decimales del panel y redondeados al entero más próximo, con los empates alejados de cero.",
+        "tecla": 1,
+        "indice": 0,
+        "orden": "op.probar.0",
+        "sentido": "Baja",
+        "decimales": 0,
+        "diferencia": -128.976546134,
+        "motivo": "En cada latido sale menos sangre. Al circular menos litros por minuto también cae la entrega de oxígeno. El consumo del tejido requeriría otros datos.",
+        "limite": "El contenido arterial de oxígeno y la frecuencia son constantes del ejemplo. La extracción de los tejidos queda sin medir."
+      },
+      "vista": {
+        "origen": {
+          "indice": 3,
+          "id": "vs",
+          "plano": 2,
+          "nombre": "Volumen por latido"
+        },
+        "efecto": {
+          "indice": 13,
+          "id": "do2",
+          "plano": 2,
+          "nombre": "Aporte de oxígeno"
+        },
+        "corte_inicial": true,
+        "plano_inicial": 2
+      },
+      "grafo": {
+        "inicio": {
+          "tipologia": "mapa_de_cifras",
+          "origen": "vs",
+          "desenlace": "do2",
+          "sentido": "origen_a_resultado",
+          "aristas": [
+            {
+              "de": "vs",
+              "a": "gc",
+              "auxiliar": false,
+              "grupo": "arterial"
+            },
+            {
+              "de": "gc",
+              "a": "do2",
+              "auxiliar": false,
+              "grupo": "injerto"
+            }
+          ],
+          "fuente": "contrato/pasos.json#/conexiones/puntero/redes/2"
+        },
+        "fin": {
+          "tipologia": "mapa_de_cifras",
+          "origen": "vs",
+          "desenlace": "do2",
+          "sentido": "origen_a_resultado",
+          "aristas": [
+            {
+              "de": "vs",
+              "a": "gc",
+              "auxiliar": false,
+              "grupo": "arterial"
+            },
+            {
+              "de": "gc",
+              "a": "do2",
+              "auxiliar": false,
+              "grupo": "injerto"
+            }
+          ],
+          "fuente": "contrato/pasos.json#/conexiones/puntero/redes/2"
+        },
+        "lectura": "Los enlaces se leen en el sentido de las flechas, incluidos los secundarios al destacar una ruta."
+      },
+      "calculo": {
+        "entrada": "perdida",
+        "salida": "do2",
+        "aristas": [
+          {
+            "de": "perdida",
+            "a": "vs",
+            "bloque": "circulacion"
+          },
+          {
+            "de": "vs",
+            "a": "gc",
+            "bloque": "bomba"
+          },
+          {
+            "de": "gc",
+            "a": "do2",
+            "bloque": "transporte"
+          }
+        ],
+        "fuente": "contrato/pasos.json#/calculo_f6/bloques"
+      },
+      "reinicio": "red",
+      "fuentes": [
+        "motor/AstraPrediccion.h#Experimento",
+        "motor/AstraPrediccion.h#Datos::Direccion",
+        "motor/AstraOperacionPrediccion.cpp#Casos",
+        "motor/AstraRelacionesRed.h#Mapa",
+        "motor/AstraEnlaceFisiologico.h#Resolver",
+        "motor/AstraOrganosEnRed.h#Resolver"
+      ]
+    },
+    {
+      "id": "red_5",
+      "numero": 5,
+      "modo": "F6",
+      "indice_local": 4,
+      "tarjeta_local": 5,
+      "nombre_f4": "El gasto",
+      "abrir": "bypass practica 5",
+      "titulo": "El sensor vuelve a marcar cerca de 35",
+      "accion": "El ventrículo sigue debilitado. Aumentamos la resistencia de los vasos del cuerpo un 18 %. Compará con el instante previo.",
+      "pregunta": "¿Qué pasa con el gasto cardíaco?",
+      "unidad": "L/min",
+      "referencia": 4.497951167,
+      "rotulo_inicial": "4,50",
+      "pista": null,
+      "datos_visibles": null,
+      "opciones": [
+        {
+          "tecla": 1,
+          "nombre": "Baja",
+          "orden": "op.probar.0",
+          "valor": null
+        },
+        {
+          "tecla": 2,
+          "nombre": "Se mantiene",
+          "orden": "op.probar.1",
+          "valor": null
+        },
+        {
+          "tecla": 3,
+          "nombre": "Sube",
+          "orden": "op.probar.2",
+          "valor": null
+        }
+      ],
+      "control": {
+        "id": "carga",
+        "significado": "Factor de resistencia sistémica",
+        "unidad": "1",
+        "origen": "mando",
+        "reproduccion": "op.var.carga",
+        "disponible_en_practica": false
+      },
+      "antes": {
+        "mandos": {
+          "perdida": 0.58,
+          "carga": 1.0,
+          "delta": 0.0,
+          "gn": 0.15,
+          "gp": 1.0,
+          "tono": 0.0
+        },
+        "barras": {
+          "perdida": 1.0,
+          "carga": 0.4375,
+          "delta": 0.4,
+          "gn": 0.15,
+          "gp": 1.0,
+          "tono": 1.0
+        },
+        "salidas": {
+          "pam": 83.113730609,
+          "pvc": 5.89890247,
+          "pai": 8.410147145,
+          "vs": 59.972682225,
+          "papm": 18.005775362,
+          "fe": 36.716935278,
+          "vtd": 163.337930497,
+          "vts": 103.365248273,
+          "flujo_pulmonar": 4.497951114,
+          "rvp": 2.133333149,
+          "deriva": 0.0,
+          "cierre": 0.0,
+          "radio_rel": 1.0,
+          "g_local": 1.0,
+          "gp_efectiva": 1.0,
+          "po": 83.113730609,
+          "cao2": 19.7281,
+          "gc": 4.497951167,
+          "do2": 887.360304147,
+          "gradiente": 77.214828138,
+          "media_puente": 31.344023321,
+          "media_nativa": 11.754007801,
+          "media_region": 43.098031122,
+          "pi": 1.310006842,
+          "diastolica": 78.605113814,
+          "retrogrado": 0.0,
+          "error_balance": 0.0
+        },
+        "medicion": 4.497951167,
+        "texto": "4,50",
+        "sensor": 31.344023321,
+        "sin_registro": false,
+        "indicadores": [
+          {
+            "id": "sensor",
+            "valor": 31.344023321,
+            "unidad": "mL/min"
+          },
+          {
+            "id": "gc",
+            "valor": 4.497951167,
+            "unidad": "L/min"
+          }
+        ],
+        "mismo_calculo": "contrato/pasos.json#/vinculo/estados/2"
+      },
+      "despues": {
+        "mandos": {
+          "perdida": 0.58,
+          "carga": 1.18,
+          "delta": 0.0,
+          "gn": 0.15,
+          "gp": 1.0,
+          "tono": 0.0
+        },
+        "barras": {
+          "perdida": 1.0,
+          "carga": 1.0,
+          "delta": 0.4,
+          "gn": 0.15,
+          "gp": 1.0,
+          "tono": 1.0
+        },
+        "salidas": {
+          "pam": 92.427632388,
+          "pvc": 5.65885133,
+          "pai": 8.620998964,
+          "vs": 57.112904967,
+          "papm": 17.759062937,
+          "fe": 33.825765607,
+          "vtd": 168.844382207,
+          "vts": 111.73147724,
+          "flujo_pulmonar": 4.283467863,
+          "rvp": 2.133333146,
+          "deriva": 0.0,
+          "cierre": 2e-09,
+          "radio_rel": 1.0,
+          "g_local": 1.0,
+          "gp_efectiva": 1.0,
+          "po": 92.427632388,
+          "cao2": 19.7281,
+          "gc": 4.283467873,
+          "do2": 845.046825356,
+          "gradiente": 86.768781058,
+          "media_puente": 35.448135525,
+          "media_nativa": 13.293059673,
+          "media_region": 48.741195197,
+          "pi": 1.28818816,
+          "diastolica": 78.214528911,
+          "retrogrado": 0.0,
+          "error_balance": 0.0
+        },
+        "medicion": 4.283467873,
+        "texto": "4,28",
+        "sensor": 35.448135525,
+        "sin_registro": false,
+        "indicadores": [
+          {
+            "id": "sensor",
+            "valor": 35.448135525,
+            "unidad": "mL/min"
+          },
+          {
+            "id": "gc",
+            "valor": 4.283467873,
+            "unidad": "L/min"
+          }
+        ],
+        "mismo_calculo": "contrato/pasos.json#/vinculo/estados/4"
+      },
+      "respuesta": {
+        "criterio": "Comparar los dos valores escalados al número de decimales del panel y redondeados al entero más próximo, con los empates alejados de cero.",
+        "tecla": 1,
+        "indice": 0,
+        "orden": "op.probar.0",
+        "sentido": "Baja",
+        "decimales": 2,
+        "diferencia": -0.214483294,
+        "motivo": "La nueva presión favorece al puente y al ventrículo le cuesta más eyectar. El sensor se acerca al valor del primer latido. El gasto sigue por debajo.",
+        "limite": "La referencia es el ventrículo ya debilitado. El flujo de una rama no permite deducir el gasto sistémico."
+      },
+      "vista": {
+        "origen": {
+          "indice": 11,
+          "id": "sensor",
+          "plano": 5,
+          "nombre": "Sensor del injerto"
+        },
+        "efecto": {
+          "indice": 8,
+          "id": "gc",
+          "plano": 2,
+          "nombre": "Gasto cardíaco"
+        },
+        "corte_inicial": false,
+        "plano_inicial": 5
+      },
+      "grafo": {
+        "inicio": {
+          "tipologia": "mapa_de_cifras",
+          "origen": "sensor",
+          "desenlace": "gc",
+          "sentido": "sin_camino",
+          "aristas": [],
+          "fuente": "contrato/pasos.json#/conexiones/puntero/redes/2"
+        },
+        "fin": {
+          "tipologia": "mapa_de_cifras",
+          "origen": "sensor",
+          "desenlace": "gc",
+          "sentido": "sin_camino",
+          "aristas": [],
+          "fuente": "contrato/pasos.json#/conexiones/puntero/redes/2"
+        },
+        "lectura": "La sonda y el gasto son salidas diferentes. El mando de resistencia actúa sobre el ciclo común."
+      },
+      "calculo": {
+        "entrada": "carga",
+        "salida": "gc",
+        "aristas": [
+          {
+            "de": "carga",
+            "a": "vs",
+            "bloque": "circulacion"
+          },
+          {
+            "de": "vs",
+            "a": "gc",
+            "bloque": "bomba"
+          }
+        ],
+        "fuente": "contrato/pasos.json#/calculo_f6/bloques"
+      },
+      "reinicio": "red",
+      "fuentes": [
+        "motor/AstraPrediccion.h#Experimento",
+        "motor/AstraPrediccion.h#Datos::Direccion",
+        "motor/AstraOperacionPrediccion.cpp#Casos",
+        "motor/AstraRelacionesRed.h#Mapa",
+        "motor/AstraEnlaceFisiologico.h#Resolver",
+        "motor/AstraOrganosEnRed.h#Resolver"
+      ]
+    },
+    {
+      "id": "red_6",
+      "numero": 6,
+      "modo": "F5",
+      "indice_local": 5,
+      "tarjeta_local": 6,
+      "nombre_f4": "El pulmón",
+      "abrir": "bypass practica 6",
+      "titulo": "La salida de la circulación pulmonar",
+      "accion": "Subimos de 8 a 14 mmHg la presión de la aurícula izquierda. En este ensayo mantenemos el mismo caudal y la misma resistencia.",
+      "pregunta": "¿Qué pasa con la presión media de la arteria pulmonar?",
+      "unidad": "mmHg",
+      "referencia": 15.875,
+      "rotulo_inicial": "15,9",
+      "pista": null,
+      "datos_visibles": null,
+      "opciones": [
+        {
+          "tecla": 1,
+          "nombre": "Baja",
+          "orden": "op.probar.0",
+          "valor": null
+        },
+        {
+          "tecla": 2,
+          "nombre": "Se mantiene",
+          "orden": "op.probar.1",
+          "valor": null
+        },
+        {
+          "tecla": 3,
+          "nombre": "Sube",
+          "orden": "op.probar.2",
+          "valor": null
+        }
+      ],
+      "control": {
+        "id": "pai",
+        "significado": "Presión auricular izquierda",
+        "unidad": "mmHg",
+        "origen": "mando",
+        "reproduccion": "op.var.auricula",
+        "disponible_en_practica": false
+      },
+      "antes": {
+        "mandos": {
+          "pam": 95.0,
+          "delta": 0.0,
+          "gn": 0.15,
+          "gp": 1.0,
+          "tono": 0.0,
+          "vs": 70.0,
+          "pai": 8.0,
+          "pvc": 6.0
+        },
+        "barras": {
+          "pam": 0.636363636,
+          "delta": 0.4,
+          "gn": 0.15,
+          "gp": 1.0,
+          "tono": 1.0,
+          "vs": 0.565217391,
+          "pai": 0.0,
+          "pvc": 0.076923077
+        },
+        "salidas": {
+          "papm": 15.875,
+          "radio_rel": 1.0,
+          "g_local": 1.0,
+          "gp_efectiva": 1.0,
+          "po": 95.0,
+          "cao2": 19.7281,
+          "gc": 5.25,
+          "do2": 1035.72525,
+          "gradiente": 89.0,
+          "media_puente": 35.484119738,
+          "media_nativa": 13.306544902,
+          "media_region": 48.790664639,
+          "pi": 1.342551419,
+          "diastolica": 79.917517554,
+          "retrogrado": 0.0,
+          "error_balance": 0.0
+        },
+        "medicion": 15.875,
+        "texto": "15,9",
+        "sensor": 35.484119738,
+        "sin_registro": false,
+        "indicadores": [
+          {
+            "id": "pai",
+            "valor": 8.0,
+            "unidad": "mmHg"
+          },
+          {
+            "id": "rvp",
+            "valor": 1.5,
+            "unidad": "mmHg·min/L"
+          }
+        ],
+        "mismo_calculo": "contrato/pasos.json#/practica/estados/0"
+      },
+      "despues": {
+        "mandos": {
+          "pam": 95.0,
+          "delta": 0.0,
+          "gn": 0.15,
+          "gp": 1.0,
+          "tono": 0.0,
+          "vs": 70.0,
+          "pai": 14.0,
+          "pvc": 6.0
+        },
+        "barras": {
+          "pam": 0.636363636,
+          "delta": 0.4,
+          "gn": 0.15,
+          "gp": 1.0,
+          "tono": 1.0,
+          "vs": 0.565217391,
+          "pai": 0.6,
+          "pvc": 0.076923077
+        },
+        "salidas": {
+          "papm": 21.875,
+          "radio_rel": 1.0,
+          "g_local": 1.0,
+          "gp_efectiva": 1.0,
+          "po": 95.0,
+          "cao2": 19.7281,
+          "gc": 5.25,
+          "do2": 1035.72525,
+          "gradiente": 89.0,
+          "media_puente": 35.484119738,
+          "media_nativa": 13.306544902,
+          "media_region": 48.790664639,
+          "pi": 1.342551419,
+          "diastolica": 79.917517554,
+          "retrogrado": 0.0,
+          "error_balance": 0.0
+        },
+        "medicion": 21.875,
+        "texto": "21,9",
+        "sensor": 35.484119738,
+        "sin_registro": false,
+        "indicadores": [
+          {
+            "id": "pai",
+            "valor": 14.0,
+            "unidad": "mmHg"
+          },
+          {
+            "id": "rvp",
+            "valor": 1.5,
+            "unidad": "mmHg·min/L"
+          }
+        ],
+        "mismo_calculo": null
+      },
+      "respuesta": {
+        "criterio": "Comparar los dos valores escalados al número de decimales del panel y redondeados al entero más próximo, con los empates alejados de cero.",
+        "tecla": 3,
+        "indice": 2,
+        "orden": "op.probar.2",
+        "sentido": "Sube",
+        "decimales": 1,
+        "diferencia": 6.0,
+        "motivo": "Para conservar esa diferencia de presión, la entrada también sube 6 mmHg. En el modo vinculado, el caudal y la resistencia pueden cambiar.",
+        "limite": "El ensayo independiente mantiene el gasto y la resistencia. El modelo vinculado obtiene la resistencia efectiva a partir del ciclo."
+      },
+      "vista": {
+        "origen": {
+          "indice": 4,
+          "id": "pai",
+          "plano": 3,
+          "nombre": "Aurícula izquierda"
+        },
+        "efecto": {
+          "indice": 14,
+          "id": "papm",
+          "plano": 3,
+          "nombre": "Media art. pulmonar"
+        },
+        "corte_inicial": false,
+        "plano_inicial": 3
+      },
+      "grafo": {
+        "inicio": {
+          "tipologia": "mapa_de_cifras",
+          "origen": "pai",
+          "desenlace": "papm",
+          "sentido": "origen_a_resultado",
+          "aristas": [
+            {
+              "de": "pai",
+              "a": "condiciones_pulmonares",
+              "auxiliar": false,
+              "grupo": "arterial"
+            },
+            {
+              "de": "condiciones_pulmonares",
+              "a": "papm",
+              "auxiliar": false,
+              "grupo": "arterial"
+            }
+          ],
+          "fuente": "contrato/pasos.json#/conexiones/puntero/redes/0"
+        },
+        "fin": {
+          "tipologia": "mapa_de_cifras",
+          "origen": "pai",
+          "desenlace": "papm",
+          "sentido": "origen_a_resultado",
+          "aristas": [
+            {
+              "de": "pai",
+              "a": "condiciones_pulmonares",
+              "auxiliar": false,
+              "grupo": "arterial"
+            },
+            {
+              "de": "condiciones_pulmonares",
+              "a": "papm",
+              "auxiliar": false,
+              "grupo": "arterial"
+            }
+          ],
+          "fuente": "contrato/pasos.json#/conexiones/puntero/redes/0"
+        },
+        "lectura": "Los enlaces se leen en el sentido de las flechas, incluidos los secundarios al destacar una ruta."
+      },
+      "calculo": {
+        "entrada": "pai",
+        "salida": "papm",
+        "aristas": [
+          {
+            "de": "pai",
+            "a": "papm",
+            "bloque": "presion_pulmonar"
+          }
+        ],
+        "fuente": "contrato/pasos.json#/calculo/bloques"
+      },
+      "reinicio": "red",
+      "fuentes": [
+        "motor/AstraPrediccion.h#Experimento",
+        "motor/AstraPrediccion.h#Datos::Direccion",
+        "motor/AstraOperacionPrediccion.cpp#Casos",
+        "motor/AstraRelacionesRed.h#Mapa",
+        "motor/AstraEnlaceFisiologico.h#Resolver"
+      ]
+    },
+    {
+      "id": "red_7",
+      "numero": 7,
+      "modo": "F5",
+      "indice_local": 6,
+      "tarjeta_local": 7,
+      "nombre_f4": "El riñón",
+      "abrir": "bypass practica 7",
+      "titulo": "La salida del riñón",
+      "accion": "La presión venosa sube de 6 a 16 mmHg. La presión arterial media se mantiene en 95 mmHg.",
+      "pregunta": "¿Qué pasa con el gradiente estimado para el riñón?",
+      "unidad": "mmHg",
+      "referencia": 89.0,
+      "rotulo_inicial": "89,0",
+      "pista": null,
+      "datos_visibles": null,
+      "opciones": [
+        {
+          "tecla": 1,
+          "nombre": "Baja",
+          "orden": "op.probar.0",
+          "valor": null
+        },
+        {
+          "tecla": 2,
+          "nombre": "Se mantiene",
+          "orden": "op.probar.1",
+          "valor": null
+        },
+        {
+          "tecla": 3,
+          "nombre": "Sube",
+          "orden": "op.probar.2",
+          "valor": null
+        }
+      ],
+      "control": {
+        "id": "pvc",
+        "significado": "Presión venosa de salida",
+        "unidad": "mmHg",
+        "origen": "mando",
+        "reproduccion": "op.var.venosa",
+        "disponible_en_practica": false
+      },
+      "antes": {
+        "mandos": {
+          "pam": 95.0,
+          "delta": 0.0,
+          "gn": 0.15,
+          "gp": 1.0,
+          "tono": 0.0,
+          "vs": 70.0,
+          "pai": 8.0,
+          "pvc": 6.0
+        },
+        "barras": {
+          "pam": 0.636363636,
+          "delta": 0.4,
+          "gn": 0.15,
+          "gp": 1.0,
+          "tono": 1.0,
+          "vs": 0.565217391,
+          "pai": 0.0,
+          "pvc": 0.076923077
+        },
+        "salidas": {
+          "papm": 15.875,
+          "radio_rel": 1.0,
+          "g_local": 1.0,
+          "gp_efectiva": 1.0,
+          "po": 95.0,
+          "cao2": 19.7281,
+          "gc": 5.25,
+          "do2": 1035.72525,
+          "gradiente": 89.0,
+          "media_puente": 35.484119738,
+          "media_nativa": 13.306544902,
+          "media_region": 48.790664639,
+          "pi": 1.342551419,
+          "diastolica": 79.917517554,
+          "retrogrado": 0.0,
+          "error_balance": 0.0
+        },
+        "medicion": 89.0,
+        "texto": "89,0",
+        "sensor": 35.484119738,
+        "sin_registro": false,
+        "indicadores": [
+          {
+            "id": "pam",
+            "valor": 95.0,
+            "unidad": "mmHg"
+          },
+          {
+            "id": "pvc",
+            "valor": 6.0,
+            "unidad": "mmHg"
+          }
+        ],
+        "mismo_calculo": "contrato/pasos.json#/practica/estados/0"
+      },
+      "despues": {
+        "mandos": {
+          "pam": 95.0,
+          "delta": 0.0,
+          "gn": 0.15,
+          "gp": 1.0,
+          "tono": 0.0,
+          "vs": 70.0,
+          "pai": 8.0,
+          "pvc": 16.0
+        },
+        "barras": {
+          "pam": 0.636363636,
+          "delta": 0.4,
+          "gn": 0.15,
+          "gp": 1.0,
+          "tono": 1.0,
+          "vs": 0.565217391,
+          "pai": 0.0,
+          "pvc": 0.846153846
+        },
+        "salidas": {
+          "papm": 15.875,
+          "radio_rel": 1.0,
+          "g_local": 1.0,
+          "gp_efectiva": 1.0,
+          "po": 95.0,
+          "cao2": 19.7281,
+          "gc": 5.25,
+          "do2": 1035.72525,
+          "gradiente": 79.0,
+          "media_puente": 32.30280062,
+          "media_nativa": 12.113550233,
+          "media_region": 44.416350853,
+          "pi": 1.299799412,
+          "diastolica": 78.978598913,
+          "retrogrado": 0.0,
+          "error_balance": 0.0
+        },
+        "medicion": 79.0,
+        "texto": "79,0",
+        "sensor": 32.30280062,
+        "sin_registro": false,
+        "indicadores": [
+          {
+            "id": "pam",
+            "valor": 95.0,
+            "unidad": "mmHg"
+          },
+          {
+            "id": "pvc",
+            "valor": 16.0,
+            "unidad": "mmHg"
+          }
+        ],
+        "mismo_calculo": "contrato/pasos.json#/practica/estados/11"
+      },
+      "respuesta": {
+        "criterio": "Comparar los dos valores escalados al número de decimales del panel y redondeados al entero más próximo, con los empates alejados de cero.",
+        "tecla": 1,
+        "indice": 0,
+        "orden": "op.probar.0",
+        "sentido": "Baja",
+        "decimales": 1,
+        "diferencia": -10.0,
+        "motivo": "Restamos una presión de salida mayor a la misma presión de entrada. Para conocer el filtrado faltan otras observaciones.",
+        "limite": "La presión venosa central aproxima la salida renal. La diferencia de presiones no mide el flujo del riñón ni su filtración."
+      },
+      "vista": {
+        "origen": {
+          "indice": 2,
+          "id": "pvc",
+          "plano": 4,
+          "nombre": "Venosa central"
+        },
+        "efecto": {
+          "indice": 12,
+          "id": "gradiente",
+          "plano": 4,
+          "nombre": "Gradiente renal*"
+        },
+        "corte_inicial": false,
+        "plano_inicial": 4
+      },
+      "grafo": {
+        "inicio": {
+          "tipologia": "mapa_de_cifras",
+          "origen": "pvc",
+          "desenlace": "gradiente",
+          "sentido": "origen_a_resultado",
+          "aristas": [
+            {
+              "de": "pvc",
+              "a": "resta_renal",
+              "auxiliar": false,
+              "grupo": "arterial"
+            },
+            {
+              "de": "resta_renal",
+              "a": "gradiente",
+              "auxiliar": false,
+              "grupo": "arterial"
+            }
+          ],
+          "fuente": "contrato/pasos.json#/conexiones/puntero/redes/0"
+        },
+        "fin": {
+          "tipologia": "mapa_de_cifras",
+          "origen": "pvc",
+          "desenlace": "gradiente",
+          "sentido": "origen_a_resultado",
+          "aristas": [
+            {
+              "de": "pvc",
+              "a": "resta_renal",
+              "auxiliar": false,
+              "grupo": "arterial"
+            },
+            {
+              "de": "resta_renal",
+              "a": "gradiente",
+              "auxiliar": false,
+              "grupo": "arterial"
+            }
+          ],
+          "fuente": "contrato/pasos.json#/conexiones/puntero/redes/0"
+        },
+        "lectura": "Los enlaces se leen en el sentido de las flechas, incluidos los secundarios al destacar una ruta."
+      },
+      "calculo": {
+        "entrada": "pvc",
+        "salida": "gradiente",
+        "aristas": [
+          {
+            "de": "pvc",
+            "a": "gradiente",
+            "bloque": "gradiente_renal"
+          }
+        ],
+        "fuente": "contrato/pasos.json#/calculo/bloques"
+      },
+      "reinicio": "red",
+      "fuentes": [
+        "motor/AstraPrediccion.h#Experimento",
+        "motor/AstraPrediccion.h#Datos::Direccion",
+        "motor/AstraOperacionPrediccion.cpp#Casos",
+        "motor/AstraRelacionesRed.h#Mapa",
+        "motor/AstraEnlaceFisiologico.h#Resolver"
+      ]
+    },
+    {
+      "id": "meseta_1",
+      "numero": 8,
+      "modo": "F7",
+      "indice_local": 0,
+      "tarjeta_local": 1,
+      "nombre_f4": "Resistencia",
+      "abrir": "bypass practica 8",
+      "titulo": "¿Cuánto queda al detenerse el flujo?",
+      "accion": "El aire encuentra más resistencia al pasar",
+      "pregunta": "Elegí la meseta que esperás durante la pausa",
+      "unidad": "cmH2O",
+      "referencia": 22.5,
+      "rotulo_inicial": "22,5",
+      "pista": "Suponé que solo aumenta la resistencia al paso del aire. ¿Qué parte de la presión deja de ser necesaria cuando ya no hay flujo?",
+      "datos_visibles": {
+        "antes": {
+          "PIP": 26.2,
+          "Pplateau": 22.5,
+          "PIP_menos_Pplateau": 3.7
+        },
+        "nuevo_pico": 30.3,
+        "reservadas": [
+          "Pplateau",
+          "PIP_menos_Pplateau"
+        ]
+      },
+      "opciones": [
+        {
+          "tecla": 1,
+          "nombre": "Se mantiene",
+          "orden": "op.meseta.0",
+          "valor": 22.5
+        },
+        {
+          "tecla": 2,
+          "nombre": "Aumenta",
+          "orden": "op.meseta.1",
+          "valor": 26.6
+        }
+      ],
+      "control": {
+        "id": "mezcla",
+        "significado": "Reparto del incremento de pico",
+        "unidad": "1",
+        "origen": "hipotesis",
+        "reproduccion": "op.gas.aire",
+        "disponible_en_practica": false
+      },
+      "antes": {
+        "mandos": {
+          "mezcla": 0.0,
+          "aumento": 0.0
+        },
+        "barras": {},
+        "salidas": {
+          "PIP": 26.2,
+          "Pplateau": 22.5,
+          "PIP_menos_Pplateau": 3.7
+        },
+        "medicion": 22.5,
+        "texto": "22,5",
+        "sensor": null,
+        "sin_registro": false,
+        "indicadores": [],
+        "mismo_calculo": null,
+        "carga_ilustrativa": 0.0,
+        "reloj_visual_s": 2.295,
+        "fase_visual": 0.51
+      },
+      "despues": {
+        "mandos": {
+          "mezcla": 0.0,
+          "aumento": 1.0
+        },
+        "barras": {},
+        "salidas": {
+          "PIP": 30.3,
+          "Pplateau": 22.5,
+          "PIP_menos_Pplateau": 7.8
+        },
+        "medicion": 22.5,
+        "texto": "22,5",
+        "sensor": null,
+        "sin_registro": false,
+        "indicadores": [],
+        "mismo_calculo": null,
+        "carga_ilustrativa": 0.0,
+        "reloj_visual_s": 2.295,
+        "fase_visual": 0.51
+      },
+      "respuesta": {
+        "criterio": "La opción de aumento corresponde a una meseta mayor que la referencia más el umbral del visor.",
+        "tecla": 1,
+        "indice": 0,
+        "orden": "op.meseta.0",
+        "sentido": "Se mantiene",
+        "decimales": 1,
+        "diferencia": 0.0,
+        "motivo": "Al detenerse el flujo desaparece la parte resistiva. La meseta queda igual y la distancia hasta el pico aumenta.",
+        "limite": "Dos escenarios ideales, distintos de las medias del estudio. Suponemos ventilación pasiva, igual volumen, igual flujo de entrada y la misma presión total al final de la espiración. No se extrapola a la PaCO₂ ni a personas concretas."
+      },
+      "vista": {
+        "origen": null,
+        "efecto": null,
+        "corte_inicial": false,
+        "plano_inicial": 3
+      },
+      "grafo": {
+        "inicio": null,
+        "fin": null,
+        "lectura": "Se comparan el pico y la meseta en la curva de presión. El mapa de quince celdas pertenece a F5 y F6."
+      },
+      "calculo": {
+        "entrada": "mezcla",
+        "salida": "Pplateau",
+        "aristas": [
+          {
+            "de": "mando",
+            "a": "ensayo"
+          },
+          {
+            "de": "ensayo",
+            "a": "presiones"
+          }
+        ],
+        "fuente": "contrato/pasos.json#/abdomen/calculo/bloques"
+      },
+      "reinicio": "meseta",
+      "fuentes": [
+        "motor/AstraOperacionAbdomen.cpp#MesetaEnPantalla",
+        "motor/AstraPresionAbdominal.h#Hipotesis",
+        "abdomen/contraste.json#/ejemplo_idealizado/extremos_simulados/0",
+        "contrato/pasos.json#/abdomen/calculo"
+      ]
+    },
+    {
+      "id": "meseta_2",
+      "numero": 9,
+      "modo": "F7",
+      "indice_local": 1,
+      "tarjeta_local": 2,
+      "nombre_f4": "Expansión",
+      "abrir": "bypass practica 9",
+      "titulo": "¿Cuánto queda al detenerse el flujo?",
+      "accion": "Cuesta más expandir el tórax y el pulmón",
+      "pregunta": "Elegí la meseta que esperás durante la pausa",
+      "unidad": "cmH2O",
+      "referencia": 22.5,
+      "rotulo_inicial": "22,5",
+      "pista": "La resistencia al paso del aire sigue igual. Pensá cuánta presión haría falta para sostener el mismo volumen si cuesta más expandir el conjunto.",
+      "datos_visibles": {
+        "antes": {
+          "PIP": 26.2,
+          "Pplateau": 22.5,
+          "PIP_menos_Pplateau": 3.7
+        },
+        "nuevo_pico": 30.3,
+        "reservadas": [
+          "Pplateau",
+          "PIP_menos_Pplateau"
+        ]
+      },
+      "opciones": [
+        {
+          "tecla": 1,
+          "nombre": "Se mantiene",
+          "orden": "op.meseta.0",
+          "valor": 22.5
+        },
+        {
+          "tecla": 2,
+          "nombre": "Aumenta",
+          "orden": "op.meseta.1",
+          "valor": 26.6
+        }
+      ],
+      "control": {
+        "id": "mezcla",
+        "significado": "Reparto del incremento de pico",
+        "unidad": "1",
+        "origen": "hipotesis",
+        "reproduccion": "op.gas.carga",
+        "disponible_en_practica": false
+      },
+      "antes": {
+        "mandos": {
+          "mezcla": 1.0,
+          "aumento": 0.0
+        },
+        "barras": {},
+        "salidas": {
+          "PIP": 26.2,
+          "Pplateau": 22.5,
+          "PIP_menos_Pplateau": 3.7
+        },
+        "medicion": 22.5,
+        "texto": "22,5",
+        "sensor": null,
+        "sin_registro": false,
+        "indicadores": [],
+        "mismo_calculo": null,
+        "carga_ilustrativa": 0.0,
+        "reloj_visual_s": 2.295,
+        "fase_visual": 0.51
+      },
+      "despues": {
+        "mandos": {
+          "mezcla": 1.0,
+          "aumento": 1.0
+        },
+        "barras": {},
+        "salidas": {
+          "PIP": 30.3,
+          "Pplateau": 26.6,
+          "PIP_menos_Pplateau": 3.7
+        },
+        "medicion": 26.6,
+        "texto": "26,6",
+        "sensor": null,
+        "sin_registro": false,
+        "indicadores": [],
+        "mismo_calculo": null,
+        "carga_ilustrativa": 1.0,
+        "reloj_visual_s": 2.295,
+        "fase_visual": 0.51
+      },
+      "respuesta": {
+        "criterio": "La opción de aumento corresponde a una meseta mayor que la referencia más el umbral del visor.",
+        "tecla": 2,
+        "indice": 1,
+        "orden": "op.meseta.1",
+        "sentido": "Aumenta",
+        "decimales": 1,
+        "diferencia": 4.1,
+        "motivo": "La meseta subió tanto como el pico. La diferencia entre ambos se conserva porque mantuvimos la resistencia y el flujo de entrada.",
+        "limite": "Dos escenarios ideales, distintos de las medias del estudio. Suponemos ventilación pasiva, igual volumen, igual flujo de entrada y la misma presión total al final de la espiración. No se extrapola a la PaCO₂ ni a personas concretas."
+      },
+      "vista": {
+        "origen": null,
+        "efecto": null,
+        "corte_inicial": false,
+        "plano_inicial": 3
+      },
+      "grafo": {
+        "inicio": null,
+        "fin": null,
+        "lectura": "Se comparan el pico y la meseta en la curva de presión. El mapa de quince celdas pertenece a F5 y F6."
+      },
+      "calculo": {
+        "entrada": "mezcla",
+        "salida": "Pplateau",
+        "aristas": [
+          {
+            "de": "mando",
+            "a": "ensayo"
+          },
+          {
+            "de": "ensayo",
+            "a": "presiones"
+          }
+        ],
+        "fuente": "contrato/pasos.json#/abdomen/calculo/bloques"
+      },
+      "reinicio": "meseta",
+      "fuentes": [
+        "motor/AstraOperacionAbdomen.cpp#MesetaEnPantalla",
+        "motor/AstraPresionAbdominal.h#Hipotesis",
+        "abdomen/contraste.json#/ejemplo_idealizado/extremos_simulados/1",
+        "contrato/pasos.json#/abdomen/calculo"
+      ]
+    }
+  ],
+  "fuentes": {
+    "archivos": [
+      {
+        "ruta": "motor/AstraPrediccion.h",
+        "sha256": "defe677797c73daf4ea7791bd4341dc8eaba85adcd26d758e612358794fc8582"
+      },
+      {
+        "ruta": "motor/AstraRutasPractica.h",
+        "sha256": "32884fdc5db53f8f7badd225b290e79553f518f4086f1a6ed654b2f37dfc4545"
+      },
+      {
+        "ruta": "motor/AstraOperacionPrediccion.cpp",
+        "sha256": "0d2bff74c443f17508744bbe35ef5ee1c545d91178114344746467bc98687e6e"
+      },
+      {
+        "ruta": "motor/AstraPresionAbdominal.h",
+        "sha256": "a37e8f0624a444ee37e5bd229662b2b777ea153a08b8fc235e3fdd6d8cb6e313"
+      },
+      {
+        "ruta": "motor/AstraRelacionesRed.h",
+        "sha256": "a9046dbfeacef803d48d07df63d76a8ddf4061814eb72c02f7a276dc82bbf92e"
+      },
+      {
+        "ruta": "motor/AstraEnlaceFisiologico.h",
+        "sha256": "3cc98b9a40827a833d332d4225f22eb7a6f4b1cea627258c5facf6d86f5c8b05"
+      },
+      {
+        "ruta": "motor/AstraOrganosEnRed.h",
+        "sha256": "7931df194cace6be5748dc531f5abd59f4aa54f06c6b987c892751e0037c5322"
+      },
+      {
+        "ruta": "motor/AstraCircuitoPuente.h",
+        "sha256": "ca0fc5278bd5214c747abe80fe9595d36d50516fe669ce528ac5ef8f8fe94c3a"
+      },
+      {
+        "ruta": "motor/AstraLatido.h",
+        "sha256": "efa26beb77a46240a2e0559421f134a5d5ca02cb4f85bd25f87cc032d62d00b5"
+      },
+      {
+        "ruta": "contrato/pasos.json",
+        "sha256": "502927d4071e1a27ae6cf13fd9116814c23118837d489fa2cefeaea7c6fb466d"
+      }
+    ],
+    "verificaciones": [
+      "motor/AstraPrediccion.h",
+      "motor/AstraRutasPractica.h",
+      "motor/AstraOperacionPrediccion.cpp",
+      "motor/AstraOperacion.cpp",
+      "motor/AstraOperacionInterfaz.cpp",
+      "motor/AstraOperacionEnlace.cpp",
+      "motor/AstraOperacionAbdomen.cpp",
+      "motor/AstraPresionAbdominal.h",
+      "motor/AstraRelacionesRed.h",
+      "motor/AstraEnlaceFisiologico.h",
+      "motor/AstraOrganosEnRed.h",
+      "motor/AstraOperacion.h",
+      "motor/AstraOperacionTinta.h",
+      "motor/AstraCircuitoPuente.h",
+      "motor/AstraLatido.h",
+      "contrato/pasos.json",
+      "operacion/laboratorio.json",
+      "operacion/vinculo.json",
+      "operacion/abdomen.json",
+      "motor/AstraOperacionPractica.cpp",
+      "motor/AstraOperacionVista.cpp",
+      "motor/AstraExplicarCifra.inl",
+      "contrato/generar.py",
+      "contrato/abdomen_docente.py",
+      "contrato/practica_docente.py",
+      "contrato/casos_docente.py",
+      "contrato/comparacion_docente.py",
+      "contrato/calculo_docente.py",
+      "contrato/lectura_docente.py",
+      "contrato/vinculo_docente.py",
+      "documentacion/abdomen.py",
+      "abdomen/contraste.json",
+      "abdomen/relojes.json",
+      "abdomen/cotejar_motor.py",
+      "abdomen/grupo_c.csv",
+      "abdomen/verificar.py",
+      "motor/AstraAbdomenRespira.cpp",
+      "operacion/toracoabdomen.bin"
+    ],
+    "referencia_opcional": "circuito/pruebaPrediccion.cpp",
+    "version_contrato": "1.3.0"
+  }
+}

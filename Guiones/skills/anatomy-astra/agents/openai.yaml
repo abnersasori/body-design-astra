@@ -1,0 +1,4 @@
+interface:
+  display_name: "Anatomy Astra"
+  short_description: "Vincula anatomía, medición y terapia en Unreal."
+  default_prompt: "Usá $anatomy-astra para preparar una clase desde el órgano hasta su evidencia experimental y verificarla dentro del visor."

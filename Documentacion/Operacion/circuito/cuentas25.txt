@@ -1,0 +1,8 @@
+r 1.00 injerto 35.484 nativa 13.307 region 48.791 GC 5.25 DO2 1035.7 pulm 15.875 Renal 89.00 Grel 100.00
+r 0.50 injerto 22.541 nativa 21.132 region 43.673 GC 5.25 DO2 1035.7 pulm 15.875 Renal 89.00 Grel 6.25
+r 1.00 injerto 15.370 nativa 38.424 region 53.794 GC 5.25 DO2 1035.7 pulm 15.875 Renal 89.00 Grel 100.00
+r 1.00 injerto 35.484 nativa 13.307 region 48.791 GC 3.75 DO2 739.8 pulm 13.625 Renal 89.00 Grel 100.00
+r 1.00 injerto 35.484 nativa 13.307 region 48.791 GC 3.75 DO2 739.8 pulm 19.625 Renal 89.00 Grel 100.00
+r 1.00 injerto 32.303 nativa 12.114 region 44.416 GC 5.25 DO2 1035.7 pulm 15.875 Renal 79.00 Grel 100.00
+r 1.00 injerto 27.292 nativa 10.234 region 37.526 GC 5.25 DO2 1035.7 pulm 15.875 Renal 69.00 Grel 100.00
+r 1.00 injerto -8.127 nativa 41.502 region 33.375 GC 5.25 DO2 1035.7 pulm 15.875 Renal 89.00 Grel 100.00

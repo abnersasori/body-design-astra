@@ -1,0 +1,875 @@
+﻿Código,Capítulo,Grupo,Orden,Referencia,Enlace
+p_aire,El primer aliento,Pulmón,1,NHLBI · Cómo funcionan los pulmones,https://www.nhlbi.nih.gov/es/salud/pulmones/sistema-respiratorio
+p_aire,El primer aliento,Pulmón,2,NCBI Bookshelf · Fisiología del pulmón,https://www.ncbi.nlm.nih.gov/books/NBK545177/
+p_aire,El primer aliento,Pulmón,3,Wasserthal y cols. · TotalSegmentator v2.0.1 · CC BY 4.0,https://zenodo.org/records/10047292
+p_aire,El primer aliento,Pulmón,4,"Wasserthal y cols. · Radiology AI, 2023",https://pubmed.ncbi.nlm.nih.gov/37795137/
+p_presion,Una diferencia de presión,Pulmón,1,NHLBI · Cómo funcionan los pulmones,https://www.nhlbi.nih.gov/es/salud/pulmones/sistema-respiratorio
+p_presion,Una diferencia de presión,Pulmón,2,NCBI Bookshelf · Fisiología del pulmón,https://www.ncbi.nlm.nih.gov/books/NBK545177/
+p_presion,Una diferencia de presión,Pulmón,3,NHLBI · Control de la respiración,https://www.nhlbi.nih.gov/es/salud/pulmones/controles-respiratorios-del-cuerpo
+p_ramas,El árbol del aire,Pulmón,1,NHLBI · Cómo funcionan los pulmones,https://www.nhlbi.nih.gov/es/salud/pulmones/sistema-respiratorio
+p_ramas,El árbol del aire,Pulmón,2,NCBI Bookshelf · Ventilación y perfusión,https://www.ncbi.nlm.nih.gov/books/NBK539907/
+p_ramas,El árbol del aire,Pulmón,3,NCBI Bookshelf · Fisiología del pulmón,https://www.ncbi.nlm.nih.gov/books/NBK545177/
+p_saco,Alvéolos en tres dimensiones,Pulmón,1,Microscopía confocal del alvéolo humano · PMID 19213792,https://pubmed.ncbi.nlm.nih.gov/19213792/
+p_saco,Alvéolos en tres dimensiones,Pulmón,2,NHLBI · Cómo funcionan los pulmones,https://www.nhlbi.nih.gov/es/salud/pulmones/sistema-respiratorio
+p_saco,Alvéolos en tres dimensiones,Pulmón,3,NCBI Bookshelf · Ventilación y perfusión,https://www.ncbi.nlm.nih.gov/books/NBK539907/
+p_saco,Alvéolos en tres dimensiones,Pulmón,4,Knudsen y Ochs · Mecánica alveolar y surfactante,https://pmc.ncbi.nlm.nih.gov/articles/PMC6267411/
+p_saco,Alvéolos en tres dimensiones,Pulmón,5,"Salditt, Frohn y cols. · Control CTR2, Zenodo 3892637 · CC BY 4.0",https://zenodo.org/records/3892637
+p_saco,Alvéolos en tres dimensiones,Pulmón,6,Reichardt y cols. · Microtomografía por contraste de fase · Apéndice 3,https://elifesciences.org/articles/60408
+p_barrera,A través de la barrera,Pulmón,1,NCBI Bookshelf · Intercambio gaseoso,https://www.ncbi.nlm.nih.gov/books/NBK557542/
+p_barrera,A través de la barrera,Pulmón,2,NCBI Bookshelf · Ventilación y perfusión,https://www.ncbi.nlm.nih.gov/books/NBK539907/
+p_barrera,A través de la barrera,Pulmón,3,NHLBI · Cómo funcionan los pulmones,https://www.nhlbi.nih.gov/es/salud/pulmones/sistema-respiratorio
+p_barrera,A través de la barrera,Pulmón,4,Knudsen y Ochs · Mecánica alveolar y surfactante,https://pmc.ncbi.nlm.nih.gov/articles/PMC6267411/
+p_hematie,Un capilar a 200 aumentos,Pulmón,1,NCBI Bookshelf · Ventilación y perfusión,https://www.ncbi.nlm.nih.gov/books/NBK539907/
+p_hematie,Un capilar a 200 aumentos,Pulmón,2,NCBI Bookshelf · Intercambio gaseoso,https://www.ncbi.nlm.nih.gov/books/NBK557542/
+p_hematie,Un capilar a 200 aumentos,Pulmón,3,NHLBI · Trayecto de la sangre,https://www.nhlbi.nih.gov/es/salud/corazon/flujo-sanguineo
+p_hematie,Un capilar a 200 aumentos,Pulmón,4,Transporte y oxigenación tisular,https://pmc.ncbi.nlm.nih.gov/articles/PMC3261580/
+p_hematie,Un capilar a 200 aumentos,Pulmón,5,"RCSB PDB · Oxihemoglobina humana 2DN1, difracción a 1,25 Å",https://www.rcsb.org/structure/2DN1
+p_hematie,Un capilar a 200 aumentos,Pulmón,6,"Park y cols. · Estructuras de la hemoglobina humana, 2006",https://pubmed.ncbi.nlm.nih.gov/16765986/
+p_hematie,Un capilar a 200 aumentos,Pulmón,7,NCBI · Ensamblaje tetramérico con cuatro moléculas de oxígeno,https://www.ncbi.nlm.nih.gov/Structure/pdb/2DN1
+p_equilibrio,Aire y sangre en pareja,Pulmón,1,NCBI Bookshelf · Ventilación y perfusión,https://www.ncbi.nlm.nih.gov/books/NBK539907/
+p_equilibrio,Aire y sangre en pareja,Pulmón,2,NHLBI · Control de la respiración,https://www.nhlbi.nih.gov/es/salud/pulmones/controles-respiratorios-del-cuerpo
+p_equilibrio,Aire y sangre en pareja,Pulmón,3,NCBI Bookshelf · Fisiología del pulmón,https://www.ncbi.nlm.nih.gov/books/NBK545177/
+p_equilibrio,Aire y sangre en pareja,Pulmón,4,"Guía EANM · Ventilación, perfusión y SPECT",https://pmc.ncbi.nlm.nih.gov/articles/PMC6813289/
+c_venas,Venas pulmonares,Corazón,1,NHLBI · Recorrido de la sangre,https://www.nhlbi.nih.gov/health/heart/blood-flow
+c_venas,Venas pulmonares,Corazón,2,"Gaeta y col. · Flujo auricular por RM, 2018",https://pubmed.ncbi.nlm.nih.gov/29217489/
+c_pulso,El impulso eléctrico,Corazón,1,NHLBI · Conducción y latido,https://www.nhlbi.nih.gov/health/heart/heart-beats
+c_pulso,El impulso eléctrico,Corazón,2,Desarrollo del sistema de conducción,https://pmc.ncbi.nlm.nih.gov/articles/PMC7706568/
+c_pulso,El impulso eléctrico,Corazón,3,"Durrer y col. · Circulation, 1970",https://doi.org/10.1161/01.CIR.41.6.899
+c_calcio,Del voltaje a la fuerza,Corazón,1,Durrer y col. · Tiempos de activación del corazón humano,https://doi.org/10.1161/01.CIR.41.6.899
+c_calcio,Del voltaje a la fuerza,Corazón,2,NHLBI · Origen de la señal del latido,https://www.nhlbi.nih.gov/health/heart/heart-beats
+c_calcio,Del voltaje a la fuerza,Corazón,3,Cine por resonancia y medición de los volúmenes ventriculares,https://doi.org/10.1038/s41598-024-54164-z
+c_calcio,Del voltaje a la fuerza,Corazón,4,Calcium Signaling in Cardiomyocyte Function,https://pmc.ncbi.nlm.nih.gov/articles/PMC7050587/
+c_calcio,Del voltaje a la fuerza,Corazón,5,Cardiac muscle physiology,https://pmc.ncbi.nlm.nih.gov/articles/PMC10435365/
+c_mitral,Llenado del ventrículo,Corazón,1,StatPearls · Ciclo cardíaco,https://www.ncbi.nlm.nih.gov/books/NBK459327/
+c_mitral,Llenado del ventrículo,Corazón,2,NHLBI · Recorrido de la sangre,https://www.nhlbi.nih.gov/health/heart/blood-flow
+c_aorta,Eyección a la aorta,Corazón,1,StatPearls · Ciclo cardíaco,https://www.ncbi.nlm.nih.gov/books/NBK459327/
+c_aorta,Eyección a la aorta,Corazón,2,StatPearls · Fisiología cardiovascular,https://www.ncbi.nlm.nih.gov/books/NBK493197/
+c_aorta,Eyección a la aorta,Corazón,3,BSE · Guía de ecocardiografía Doppler,https://pmc.ncbi.nlm.nih.gov/articles/PMC8115410/
+c_coronarias,El corazón se irriga,Corazón,1,NHLBI · Recorrido de la sangre,https://www.nhlbi.nih.gov/health/heart/blood-flow
+c_coronarias,El corazón se irriga,Corazón,2,Regulation of Coronary Blood Flow,https://pmc.ncbi.nlm.nih.gov/articles/PMC5966026/
+c_coronarias,El corazón se irriga,Corazón,3,Calcium Signaling in Cardiomyocyte Function,https://pmc.ncbi.nlm.nih.gov/articles/PMC7050587/
+c_arterias,La red arterial,Corazón,1,NHLBI · Recorrido de la sangre,https://www.nhlbi.nih.gov/health/heart/blood-flow
+c_arterias,La red arterial,Corazón,2,StatPearls · Fisiología cardiovascular,https://www.ncbi.nlm.nih.gov/books/NBK493197/
+c_arterias,La red arterial,Corazón,3,BMJ · Principios del transporte de oxígeno,https://pmc.ncbi.nlm.nih.gov/articles/PMC1114207/
+c_territorios,Destinos del oxígeno,Corazón,1,Coste energético de las señales neuronales,https://pmc.ncbi.nlm.nih.gov/articles/PMC2901447/
+c_territorios,Destinos del oxígeno,Corazón,2,Transporte de sodio en la nefrona,https://pmc.ncbi.nlm.nih.gov/articles/PMC4386267/
+c_territorios,Destinos del oxígeno,Corazón,3,StatPearls · Sistema porta hepático,https://www.ncbi.nlm.nih.gov/books/NBK554589/
+c_territorios,Destinos del oxígeno,Corazón,4,StatPearls · Funciones del hígado,https://www.ncbi.nlm.nih.gov/books/NBK535438/
+c_fick,Aporte y consumo,Corazón,1,BMJ · Principios del transporte de oxígeno,https://pmc.ncbi.nlm.nih.gov/articles/PMC1114207/
+c_fick,Aporte y consumo,Corazón,2,StatPearls · Principio de Fick,https://www.ncbi.nlm.nih.gov/books/NBK606091/
+c_fick,Aporte y consumo,Corazón,3,Transporte y oxigenación tisular,https://pmc.ncbi.nlm.nih.gov/articles/PMC3261580/
+c_retorno,La vuelta al pulmón,Corazón,1,NHLBI · Recorrido de la sangre,https://www.nhlbi.nih.gov/health/heart/blood-flow
+c_retorno,La vuelta al pulmón,Corazón,2,StatPearls · Ciclo cardíaco,https://www.ncbi.nlm.nih.gov/books/NBK459327/
+c_retorno,La vuelta al pulmón,Corazón,3,NHLBI · Embolia pulmonar,https://www.nhlbi.nih.gov/health/pulmonary-embolism
+m_pierna,Una pierna en marcha,Músculo,1,NCBI · Arteria poplítea,https://www.ncbi.nlm.nih.gov/books/NBK537125/
+m_pierna,Una pierna en marcha,Músculo,2,"NCBI · Gastrocnemio, función e irrigación",https://www.ncbi.nlm.nih.gov/books/NBK532946/
+m_pierna,Una pierna en marcha,Músculo,3,NCBI · Flujo durante el ejercicio,https://www.ncbi.nlm.nih.gov/books/NBK57139/
+m_balance,Contar el oxígeno,Músculo,1,Fisiología aplicada · Heterogeneidad y principio de Fick,https://journals.physiology.org/doi/full/10.1152/japplphysiol.00739.2003
+m_balance,Contar el oxígeno,Músculo,2,Flujo femoral y consumo durante la recuperación,https://pubmed.ncbi.nlm.nih.gov/18515470/
+m_paso,La última micra,Músculo,1,Vascularización del sóleo · estudio de 50 extremidades,https://pubmed.ncbi.nlm.nih.gov/12673820/
+m_paso,La última micra,Músculo,2,Drenaje venoso del sóleo,https://pmc.ncbi.nlm.nih.gov/articles/PMC5579784/
+m_paso,La última micra,Músculo,3,Organización de las fibras musculares,https://www.ncbi.nlm.nih.gov/books/NBK537139/
+m_paso,La última micra,Músculo,4,Alberts y col. · Cómo obtienen energía las células,https://www.ncbi.nlm.nih.gov/books/NBK26882/
+m_paso,La última micra,Músculo,5,Transporte del dióxido de carbono,https://www.ncbi.nlm.nih.gov/books/NBK532988/
+m_paso,La última micra,Músculo,6,Estructura experimental de GLUT4 humano en nanodisco,https://www.rcsb.org/structure/7WSM
+m_paso,La última micra,Músculo,7,Yuan y col. · Criomicroscopía de GLUT4 y ensayo de transporte,https://doi.org/10.1038/s41467-022-30235-5
+m_paso,La última micra,Músculo,8,Ejercicio y transporte de glucosa en músculo,https://pmc.ncbi.nlm.nih.gov/articles/PMC6835691/
+m_paso,La última micra,Músculo,9,NCBI Bookshelf · Transportador GLUT4,https://www.ncbi.nlm.nih.gov/books/NBK537322/
+m_paso,La última micra,Músculo,10,"Kolk y col. · Captación de FDG durante la marcha, 2019",https://doi.org/10.1371/journal.pone.0215276
+m_paso,La última micra,Músculo,11,Colburn et al. · Gradiente a través del capilar,https://pmc.ncbi.nlm.nih.gov/articles/PMC7677211/
+m_paso,La última micra,Músculo,12,Richardson et al. · Mioglobina durante el ejercicio,https://pubmed.ncbi.nlm.nih.gov/7560083/
+m_paso,La última micra,Músculo,13,NCBI · Mioglobina y unión del oxígeno,https://pubmed.ncbi.nlm.nih.gov/29262167/
+m_paso,La última micra,Músculo,14,Alberts et al. · Cadena respiratoria,https://www.ncbi.nlm.nih.gov/books/NBK26894/
+m_cerebro,Energía para la señal,Músculo,1,Attwell y Laughlin · Energía de la señal cerebral,https://doi.org/10.1097/00004647-200110000-00001
+m_cerebro,Energía para la señal,Músculo,2,Bomba de sodio y potasio · Transporte y gradientes,https://www.ncbi.nlm.nih.gov/books/NBK537088/
+m_cerebro,Energía para la señal,Músculo,3,NCBI · Potencial de acción de la neurona,https://www.ncbi.nlm.nih.gov/books/NBK546639/
+m_hepatico,El hígado y el nitrógeno,Músculo,1,Moorman et al. · Enzimas en el hígado humano,https://pubmed.ncbi.nlm.nih.gov/2563984/
+m_hepatico,El hígado y el nitrógeno,Músculo,2,NCBI · Fisiología del ciclo de la urea,https://www.ncbi.nlm.nih.gov/books/NBK513323/
+m_hepatico,El hígado y el nitrógeno,Músculo,3,Metabolismo y distribución zonal del hígado,https://pmc.ncbi.nlm.nih.gov/articles/PMC6540308/
+m_fibras,Del músculo a la fibra,Músculo,1,NCBI · Estructura y fisiología muscular,https://www.ncbi.nlm.nih.gov/books/NBK537139/
+m_fibras,Del músculo a la fibra,Músculo,2,NCBI · Contracción del músculo esquelético,https://www.ncbi.nlm.nih.gov/books/NBK559006/
+m_placa,Del nervio a la fibra,Músculo,1,NCBI · De la placa motora a la contracción,https://www.ncbi.nlm.nih.gov/books/NBK559006/
+m_placa,Del nervio a la fibra,Músculo,2,NCBI · Receptores y transmisión neuromuscular,https://www.ncbi.nlm.nih.gov/books/NBK27923/
+m_placa,Del nervio a la fibra,Músculo,3,"Fatt y Katz · Potenciales espontáneos de placa, 1952",https://pmc.ncbi.nlm.nih.gov/articles/PMC1392564/
+m_calcio,La señal de calcio,Músculo,1,NCBI · Acoplamiento de excitación y contracción,https://www.ncbi.nlm.nih.gov/books/NBK537139/
+m_calcio,La señal de calcio,Músculo,2,NCBI · Regulación por calcio y relajación,https://www.ncbi.nlm.nih.gov/books/NBK559006/
+m_calcio,La señal de calcio,Músculo,3,Transitorios de calcio en fibras de anfibio · aequorina,https://pmc.ncbi.nlm.nih.gov/articles/PMC1282390/
+m_motor,El paso de la miosina,Músculo,1,NCBI · Ciclo de puentes de actina y miosina,https://www.ncbi.nlm.nih.gov/books/NBK537139/
+m_motor,El paso de la miosina,Músculo,2,"Finer, Simmons y Spudich · Una molécula de miosina",https://pubmed.ncbi.nlm.nih.gov/8139653/
+m_motor,El paso de la miosina,Músculo,3,Doran y cols. · Giro al liberar ADP y reconstrucción de la actomiosina,https://pubmed.ncbi.nlm.nih.gov/36633586/
+m_motor,El paso de la miosina,Músculo,4,"PDB 8EFI · Complejo en rigor con actina y tropomiosina, 3,4 Å",https://www.rcsb.org/structure/8EFI
+m_motor,El paso de la miosina,Músculo,5,"PDB 8EFH · Complejo con ADP y magnesio, 3,3 Å",https://www.rcsb.org/structure/8EFH
+m_motor,El paso de la miosina,Músculo,6,"PDB 8EFD · Palanca y cadena ligera en rigor, 3,8 Å",https://www.rcsb.org/structure/8EFD
+m_motor,El paso de la miosina,Músculo,7,"PDB 8EFE · Palanca y cadena ligera con ADP, 3,8 Å",https://www.rcsb.org/structure/8EFE
+m_motor,El paso de la miosina,Músculo,8,"PDB 37PY · Miosina aislada antes del tirón, 3,2 Å",https://www.rcsb.org/structure/37PY
+m_motor,El paso de la miosina,Músculo,9,"PDB 1FMW · Sitio del ATP en miosina II de Dictyostelium, 2,15 Å",https://www.rcsb.org/structure/1FMW
+m_motor,El paso de la miosina,Músculo,10,NCBI Gene · MYH7 en el ventrículo y en fibras musculares lentas,https://www.ncbi.nlm.nih.gov/gene/4625
+m_motor,El paso de la miosina,Músculo,11,El papel de la superficie de actina y su polaridad en la generación de fuerza,https://pmc.ncbi.nlm.nih.gov/articles/PMC8698748/
+m_motor,El paso de la miosina,Músculo,12,Cooper · Filamentos y dirección del deslizamiento en el sarcómero,https://www.ncbi.nlm.nih.gov/books/NBK9961/
+m_bandas,De un paso al talón,Músculo,1,Fisiología e historia de los filamentos deslizantes,https://pmc.ncbi.nlm.nih.gov/articles/PMC5642817/
+m_bandas,De un paso al talón,Músculo,2,NCBI · Contracción y fuerza muscular,https://www.ncbi.nlm.nih.gov/books/NBK559006/
+k_matriz,Dentro de la fibra,Metabolismo,1,Alberts y cols. · La mitocondria,https://www.ncbi.nlm.nih.gov/books/NBK26894/
+k_matriz,Dentro de la fibra,Metabolismo,2,"Palade, 1952 · Ultraestructura mitocondrial",https://pubmed.ncbi.nlm.nih.gov/12996882/
+k_matriz,Dentro de la fibra,Metabolismo,3,Haddad y Mohiuddin · Ciclo del ácido cítrico,https://www.ncbi.nlm.nih.gov/books/NBK541072/
+k_piruvato,La entrada al ciclo,Metabolismo,1,Alberts y cols. · Energía de los nutrientes,https://www.ncbi.nlm.nih.gov/books/NBK26882/
+k_piruvato,La entrada al ciclo,Metabolismo,2,Haddad y Mohiuddin · Ciclo del ácido cítrico,https://www.ncbi.nlm.nih.gov/books/NBK541072/
+k_piruvato,La entrada al ciclo,Metabolismo,3,Alberts y cols. · La mitocondria,https://www.ncbi.nlm.nih.gov/books/NBK26894/
+k_citrato,Krebs · primera mitad,Metabolismo,1,Haddad y Mohiuddin · Ciclo del ácido cítrico,https://www.ncbi.nlm.nih.gov/books/NBK541072/
+k_citrato,Krebs · primera mitad,Metabolismo,2,"MIT · Bioquímica, destino de los carbonos",https://ocw.mit.edu/courses/7-05-general-biochemistry-spring-2020/cd03756f9711294ddd0ab26ebd19a43f_3fSY92mJwQY.pdf#page=9
+k_vuelta,Krebs · segunda mitad,Metabolismo,1,Haddad y Mohiuddin · Ciclo del ácido cítrico,https://www.ncbi.nlm.nih.gov/books/NBK541072/
+k_vuelta,Krebs · segunda mitad,Metabolismo,2,"Lambeth y cols., 2004 · Dos variantes de la enzima",https://pubmed.ncbi.nlm.nih.gov/15234968/
+k_vuelta,Krebs · segunda mitad,Metabolismo,3,"MIT · Bioquímica, destino de los carbonos",https://ocw.mit.edu/courses/7-05-general-biochemistry-spring-2020/cd03756f9711294ddd0ab26ebd19a43f_3fSY92mJwQY.pdf#page=9
+k_vuelta,Krebs · segunda mitad,Metabolismo,4,NCBI · Cadena respiratoria,https://www.ncbi.nlm.nih.gov/books/NBK526105/
+k_cadena,El destino del oxígeno,Metabolismo,1,Alberts y cols. · La mitocondria,https://www.ncbi.nlm.nih.gov/books/NBK26894/
+k_cadena,El destino del oxígeno,Metabolismo,2,NCBI · Cadena respiratoria,https://www.ncbi.nlm.nih.gov/books/NBK526105/
+k_cadena,El destino del oxígeno,Metabolismo,3,Transporte de protones y electrones,https://pmc.ncbi.nlm.nih.gov/articles/PMC6127682/
+k_sintasa,El rotor molecular,Metabolismo,1,Alberts y cols. · La mitocondria,https://www.ncbi.nlm.nih.gov/books/NBK26894/
+k_sintasa,El rotor molecular,Metabolismo,2,"Mitchell, 1961 · Hipótesis quimiosmótica",https://pubmed.ncbi.nlm.nih.gov/13771349/
+k_sintasa,El rotor molecular,Metabolismo,3,"Lai y cols., 2023 · ATP sintasa humana",https://doi.org/10.1016/j.molcel.2023.04.029
+k_sintasa,El rotor molecular,Metabolismo,4,Mecanismo rotatorio y balance de la ATP sintasa,https://pmc.ncbi.nlm.nih.gov/articles/PMC7594442/
+k_sintasa,El rotor molecular,Metabolismo,5,"RCSB PDB · ATP sintasa humana, 8H9S",https://www.rcsb.org/structure/8H9S
+k_sintasa,El rotor molecular,Metabolismo,6,"RCSB PDB · ATP sintasa humana, 8H9T",https://www.rcsb.org/structure/8H9T
+k_sintasa,El rotor molecular,Metabolismo,7,"RCSB PDB · ATP sintasa humana, 8H9V",https://www.rcsb.org/structure/8H9V
+k_sintasa,El rotor molecular,Metabolismo,8,"RCSB PDB · ATP sintasa humana, 8H9U",https://www.rcsb.org/structure/8H9U
+k_balance,De vuelta al músculo,Metabolismo,1,Alberts y cols. · La mitocondria,https://www.ncbi.nlm.nih.gov/books/NBK26894/
+k_balance,De vuelta al músculo,Metabolismo,2,Oxidación completa y rendimiento teórico,https://pmc.ncbi.nlm.nih.gov/articles/PMC7545035/
+k_balance,De vuelta al músculo,Metabolismo,3,NCBI · Contracción del músculo esquelético,https://www.ncbi.nlm.nih.gov/books/NBK559006/
+k_balance,De vuelta al músculo,Metabolismo,4,NCBI · Transporte del dióxido de carbono,https://www.ncbi.nlm.nih.gov/books/NBK532988/
+r_filtro,El circuito renal,Riñón,1,NIDDK · Función de los riñones,https://www.niddk.nih.gov/health-information/kidney-disease/kidneys-how-they-work
+r_filtro,El circuito renal,Riñón,2,NCBI Bookshelf · Filtración glomerular,https://www.ncbi.nlm.nih.gov/books/NBK500032/
+r_filtro,El circuito renal,Riñón,3,Wasserthal y cols. · TotalSegmentator v2.0.1 · CC BY 4.0,https://zenodo.org/records/10047292
+r_nefrona,Corteza y médula,Riñón,1,NIDDK · Función de los riñones,https://www.niddk.nih.gov/health-information/kidney-disease/kidneys-how-they-work
+r_nefrona,Corteza y médula,Riñón,2,NCBI Bookshelf · Histología de la nefrona,https://www.ncbi.nlm.nih.gov/books/NBK554411/
+r_nefrona,Corteza y médula,Riñón,3,NCBI Bookshelf · Fisiología renal,https://www.ncbi.nlm.nih.gov/books/NBK538339/
+r_glomerulo,La presión que filtra,Riñón,1,NCBI Bookshelf · Filtración glomerular,https://www.ncbi.nlm.nih.gov/books/NBK500032/
+r_glomerulo,La presión que filtra,Riñón,2,NCBI Bookshelf · Histología de la nefrona,https://www.ncbi.nlm.nih.gov/books/NBK554411/
+r_glomerulo,La presión que filtra,Riñón,3,"Cunanan, Zhang, Peired y Barua · Podocitos, 2025",https://doi.org/10.3389/fcell.2025.1564847
+r_barrera,El filtro microscópico,Riñón,1,Glomérulos humanos · da Silva y col. · Fig. 1,https://doi.org/10.1371/journal.pone.0241745
+r_barrera,El filtro microscópico,Riñón,2,TC s0667 · TotalSegmentator 2.0.1,https://zenodo.org/records/10047292
+r_barrera,El filtro microscópico,Riñón,3,NCBI Bookshelf · Histología de la nefrona,https://www.ncbi.nlm.nih.gov/books/NBK554411/
+r_barrera,El filtro microscópico,Riñón,4,"Cunanan, Zhang, Peired y Barua · Podocitos, 2025",https://doi.org/10.3389/fcell.2025.1564847
+r_barrera,El filtro microscópico,Riñón,5,NIDDK · Enfermedad glomerular,https://www.niddk.nih.gov/health-information/kidney-disease/glomerular-disease
+r_proximal,La recuperación de glucosa,Riñón,1,NCBI Bookshelf · Fisiología renal,https://www.ncbi.nlm.nih.gov/books/NBK538339/
+r_proximal,La recuperación de glucosa,Riñón,2,NCBI Bookshelf · Histología de la nefrona,https://www.ncbi.nlm.nih.gov/books/NBK554411/
+r_proximal,La recuperación de glucosa,Riñón,3,Oxigenación renal y enfermedad renal crónica,https://pmc.ncbi.nlm.nih.gov/articles/PMC5487476/
+r_asa,Concentrar la orina,Riñón,1,NCBI Bookshelf · Fisiología renal,https://www.ncbi.nlm.nih.gov/books/NBK538339/
+r_asa,Concentrar la orina,Riñón,2,NIDDK · Función de los riñones,https://www.niddk.nih.gov/health-information/kidney-disease/kidneys-how-they-work
+r_asa,Concentrar la orina,Riñón,3,NCBI Bookshelf · Histología de la nefrona,https://www.ncbi.nlm.nih.gov/books/NBK554411/
+r_acido,Cómo se regula la acidez,Riñón,1,NCBI Bookshelf · Fisiología renal,https://www.ncbi.nlm.nih.gov/books/NBK538339/
+r_acido,Cómo se regula la acidez,Riñón,2,Equilibrio ácido-base y electrolitos en enfermedad renal,https://pmc.ncbi.nlm.nih.gov/articles/PMC5757582/
+r_acido,Cómo se regula la acidez,Riñón,3,Amonio urinario y acidosis en enfermedad renal,https://pmc.ncbi.nlm.nih.gov/articles/PMC5533248/
+r_acido,Cómo se regula la acidez,Riñón,4,Homeostasis ácido-base y excreción neta de ácido,https://pmc.ncbi.nlm.nih.gov/articles/PMC4670772/
+r_balance,Contar lo que sale,Riñón,1,NCBI Bookshelf · Fisiología renal,https://www.ncbi.nlm.nih.gov/books/NBK538339/
+r_balance,Contar lo que sale,Riñón,2,NCBI Bookshelf · Filtración glomerular,https://www.ncbi.nlm.nih.gov/books/NBK500032/
+r_balance,Contar lo que sale,Riñón,3,NIDDK · Función de los riñones,https://www.niddk.nih.gov/health-information/kidney-disease/kidneys-how-they-work
+p_virus,Bronquitis aguda,Pulmón,1,NHLBI · Bronquitis,https://www.nhlbi.nih.gov/es/salud/bronquitis
+p_virus,Bronquitis aguda,Pulmón,2,"Kinkade y Long · Acute Bronchitis, 2016",https://www.aafp.org/pubs/afp/issues/2016/1001/p560.html
+p_virus,Bronquitis aguda,Pulmón,3,NHLBI · Cómo funcionan los pulmones,https://www.nhlbi.nih.gov/es/salud/pulmones/sistema-respiratorio
+p_virus,Bronquitis aguda,Pulmón,4,"Anatomía, fisiología e inflamación de la vía aérea",https://pmc.ncbi.nlm.nih.gov/articles/PMC7122617/
+fx_p_virus,Bronquitis aguda,Pulmón,1,Epitelio respiratorio · Infección y pérdida de cilios,https://pmc.ncbi.nlm.nih.gov/articles/PMC12424396/
+fx_p_virus,Bronquitis aguda,Pulmón,2,CDC · Bronquitis aguda y antibióticos,https://www.cdc.gov/acute-bronchitis/about/
+fx_p_virus,Bronquitis aguda,Pulmón,3,NHLBI · Evolución y síntomas de la bronquitis,https://www.nhlbi.nih.gov/es/salud/bronquitis
+fx_p_virus,Bronquitis aguda,Pulmón,4,MedlinePlus · Qué mide la pulsioximetría,https://medlineplus.gov/spanish/pruebas-de-laboratorio/pulsioximetria/
+fx_p_virus,Bronquitis aguda,Pulmón,5,AAFP · Diagnósticos que pueden parecer bronquitis,https://www.aafp.org/pubs/afp/issues/2016/1001/p560.html
+fx_p_virus,Bronquitis aguda,Pulmón,6,"Bronquitis aguda  ·  Llor y col., 2013",https://pubmed.ncbi.nlm.nih.gov/24097128/
+p_bronquio,El calibre y el flujo,Pulmón,1,NHLBI · Bronquitis,https://www.nhlbi.nih.gov/es/salud/bronquitis
+p_bronquio,El calibre y el flujo,Pulmón,2,"Kinkade y Long · Acute Bronchitis, 2016",https://www.aafp.org/pubs/afp/issues/2016/1001/p560.html
+p_bronquio,El calibre y el flujo,Pulmón,3,MSD · Sibilancias. Alcance clínico del sonido,https://www.msdmanuals.com/es/professional/trastornos-pulmonares/s%C3%ADntomas-de-los-trastornos-pulmonares/sibilancias
+p_bronquio,El calibre y el flujo,Pulmón,4,"Anatomía, fisiología e inflamación de la vía aérea",https://pmc.ncbi.nlm.nih.gov/articles/PMC7122617/
+fx_p_bronquio,El calibre y el flujo,Pulmón,1,NHLBI · Inflamación y secreciones bronquiales,https://www.nhlbi.nih.gov/es/salud/bronquitis
+fx_p_bronquio,El calibre y el flujo,Pulmón,2,DailyMed · Albuterol o salbutamol y receptor beta dos,https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?audience=professional&setid=e31d8d13-ac19-4738-97d4-d7790ce2e8e3
+fx_p_bronquio,El calibre y el flujo,Pulmón,3,NHLBI · Espirometría y respuesta broncodilatadora,https://www.nhlbi.nih.gov/es/salud/asma/diagnostico
+fx_p_bronquio,El calibre y el flujo,Pulmón,4,MedlinePlus · Volumen espiratorio del primer segundo,https://medlineplus.gov/spanish/ency/article/003853.htm
+fx_p_bronquio,El calibre y el flujo,Pulmón,5,NICE · Límites del broncodilatador en la tos aguda,https://www.nice.org.uk/guidance/ng120/chapter/recommendations
+fx_p_bronquio,El calibre y el flujo,Pulmón,6,"MSD · Hinchazón, broncoespasmo y estrechamiento",https://www.msdmanuals.com/es/professional/trastornos-pulmonares/s%C3%ADntomas-de-los-trastornos-pulmonares/sibilancias
+fx_p_bronquio,El calibre y el flujo,Pulmón,7,"PDB 7DHI · Receptor β2 humano modificado con salbutamol, crio-ME a 3,26 Å",https://www.rcsb.org/structure/7DHI
+fx_p_bronquio,El calibre y el flujo,Pulmón,8,PDB 68H · Identidad del (R)-salbutamol modelado,https://www.rcsb.org/ligand/68H
+fx_p_bronquio,El calibre y el flujo,Pulmón,9,EMDB · Mapa tridimensional EMD-30681,https://www.ebi.ac.uk/emdb/EMD-30681
+fx_p_bronquio,El calibre y el flujo,Pulmón,10,"Yang y colaboradores · Agonista parcial, receptor β2 y proteína Gs",https://pubmed.ncbi.nlm.nih.gov/39040950/
+fx_p_bronquio,El calibre y el flujo,Pulmón,11,GOLD y GLI · Respuesta broncodilatadora y reversibilidad en espirometría,https://doi.org/10.1183/13993003.02574-2025
+fx_p_bronquio,El calibre y el flujo,Pulmón,12,"Cochrane  ·  Becker y col., 2015",https://pubmed.ncbi.nlm.nih.gov/26333656/
+p_edema,Líquido en el pulmón,Pulmón,1,NCBI Bookshelf · Ventilación y perfusión,https://www.ncbi.nlm.nih.gov/books/NBK539907/
+p_edema,Líquido en el pulmón,Pulmón,2,NCBI Bookshelf · Intercambio gaseoso,https://www.ncbi.nlm.nih.gov/books/NBK557542/
+p_edema,Líquido en el pulmón,Pulmón,3,NCBI Bookshelf · Fisiología del pulmón,https://www.ncbi.nlm.nih.gov/books/NBK545177/
+p_edema,Líquido en el pulmón,Pulmón,4,NHLBI · Trayecto de la sangre,https://www.nhlbi.nih.gov/es/salud/corazon/flujo-sanguineo
+p_edema,Líquido en el pulmón,Pulmón,5,MSD · Edema pulmonar y presión de llenado,https://www.msdmanuals.com/es/professional/trastornos-cardiovasculares/insuficiencia-card%C3%ADaca/edema-pulmonar
+fx_p_edema,Líquido en el pulmón,Pulmón,1,Edema cardiogénico · Presión y barrera capilar,https://pmc.ncbi.nlm.nih.gov/articles/PMC10604083/
+fx_p_edema,Líquido en el pulmón,Pulmón,2,ESC · Insuficiencia cardíaca aguda y oxígeno,https://academic.oup.com/eurheartj/article/47/38/5346/8766302
+fx_p_edema,Líquido en el pulmón,Pulmón,3,"MSD · Ventilación, cortocircuito e intercambio gaseoso",https://www.msdmanuals.com/es/professional/trastornos-pulmonares/pruebas-de-la-funci%C3%B3n-pulmonar-pfp/medici%C3%B3n-del-intercambio-gaseoso
+fx_p_edema,Líquido en el pulmón,Pulmón,4,MedlinePlus · Gasometría y oxígeno arterial,https://medlineplus.gov/spanish/pruebas-de-laboratorio/prueba-de-gasometria-arterial/
+fx_p_edema,Líquido en el pulmón,Pulmón,5,MedlinePlus · Pulsioximetría,https://medlineplus.gov/spanish/pruebas-de-laboratorio/pulsioximetria/
+fx_p_edema,Líquido en el pulmón,Pulmón,6,"3CPO  ·  Gray y col., 2008",https://pubmed.ncbi.nlm.nih.gov/18614781/
+p_clinica,Del sonido a la hipótesis,Pulmón,1,"Kinkade y Long · Acute Bronchitis, 2016",https://www.aafp.org/pubs/afp/issues/2016/1001/p560.html
+p_clinica,Del sonido a la hipótesis,Pulmón,2,NHLBI · Bronquitis,https://www.nhlbi.nih.gov/es/salud/bronquitis
+p_clinica,Del sonido a la hipótesis,Pulmón,3,MSD · Sibilancias. Alcance clínico del sonido,https://www.msdmanuals.com/es/professional/trastornos-pulmonares/s%C3%ADntomas-de-los-trastornos-pulmonares/sibilancias
+p_clinica,Del sonido a la hipótesis,Pulmón,4,RadiologyInfo · Radiografía de tórax,https://www.radiologyinfo.org/es/info/chestrad
+fx_p_clinica,Del sonido a la hipótesis,Pulmón,1,Fisiología · Células secretoras y moco,https://pmc.ncbi.nlm.nih.gov/articles/PMC9665957/
+fx_p_clinica,Del sonido a la hipótesis,Pulmón,2,AAFP · Auscultación y sospecha de neumonía,https://www.aafp.org/pubs/afp/issues/2016/1001/p560.html
+fx_p_clinica,Del sonido a la hipótesis,Pulmón,3,CDC · Signos vitales y color del esputo,https://www.cdc.gov/antibiotic-use/hcp/clinical-care/adult-outpatient.html
+fx_p_clinica,Del sonido a la hipótesis,Pulmón,4,NHLBI · Antibióticos en neumonía bacteriana,https://www.nhlbi.nih.gov/es/salud/neumonia/tratamiento
+fx_p_clinica,Del sonido a la hipótesis,Pulmón,5,NHLBI · Radiografía y oxígeno en la neumonía,https://www.nhlbi.nih.gov/es/salud/neumonia/diagnostico
+fx_p_clinica,Del sonido a la hipótesis,Pulmón,6,MSD · Sibilancias y estrechamiento de la vía aérea,https://www.msdmanuals.com/es/professional/trastornos-pulmonares/s%C3%ADntomas-de-los-trastornos-pulmonares/sibilancias
+fx_p_clinica,Del sonido a la hipótesis,Pulmón,7,"Color del esputo  ·  Altiner y col., 2009",https://pmc.ncbi.nlm.nih.gov/articles/PMC3410464/
+p_oido,Escuchar el tórax,Pulmón,1,"Torabi, Shirani y Reilly · HLS-CMDS, edición UNIWA (CC BY 4.0)",https://doi.org/10.5281/zenodo.20027993
+p_oido,Escuchar el tórax,Pulmón,2,MSD · Sibilancias. Alcance clínico del sonido,https://www.msdmanuals.com/es/professional/trastornos-pulmonares/s%C3%ADntomas-de-los-trastornos-pulmonares/sibilancias
+p_oido,Escuchar el tórax,Pulmón,3,"Kinkade y Long · Acute Bronchitis, 2016",https://www.aafp.org/pubs/afp/issues/2016/1001/p560.html
+p_organo,El órgano conservado,Pulmón,1,NHLBI · Cómo funcionan los pulmones,https://www.nhlbi.nih.gov/es/salud/pulmones/sistema-respiratorio
+p_organo,El órgano conservado,Pulmón,2,Wasserthal y cols. · TotalSegmentator v2.0.1 · CC BY 4.0,https://zenodo.org/records/10047292
+p_organo,El órgano conservado,Pulmón,3,Yale Rosen · CC BY-SA 2.0,https://commons.wikimedia.org/wiki/File%3ANormal_lung_%283661494812%29.jpg
+p_organo,El órgano conservado,Pulmón,4,Licencia de la imagen,https://creativecommons.org/licenses/by-sa/2.0/
+p_corte,Un corte del pulmón,Pulmón,1,NCBI Bookshelf · Fisiología del pulmón,https://www.ncbi.nlm.nih.gov/books/NBK545177/
+p_corte,Un corte del pulmón,Pulmón,2,NHLBI · Cómo funcionan los pulmones,https://www.nhlbi.nih.gov/es/salud/pulmones/sistema-respiratorio
+p_corte,Un corte del pulmón,Pulmón,3,Yale Rosen · CC BY-SA 2.0,https://commons.wikimedia.org/wiki/File%3ANormal_lung_%283661495238%29.jpg
+p_corte,Un corte del pulmón,Pulmón,4,Licencia de la imagen,https://creativecommons.org/licenses/by-sa/2.0/
+p_micro,Microscopía humana,Pulmón,1,"Yale Rosen · Alvéolos, micrografía humana",https://commons.wikimedia.org/wiki/File:Normal_lung_Alveoli_(3678762542).jpg
+p_micro,Microscopía humana,Pulmón,2,"MedCell · Tabiques, capilares y eritrocitos",https://medcell.org/histology/respiratory_system_lab.php
+p_micro,Microscopía humana,Pulmón,3,Universidad de Leeds · Histología alveolar,https://histology.leeds.ac.uk/home/respiratory/alveoli/
+p_micro,Microscopía humana,Pulmón,4,NCI · Cómo da contraste la tinción H&E,https://www.cancer.gov/publications/dictionaries/cancer-terms/def/hematoxylin-and-eosin-staining
+p_micro,Microscopía humana,Pulmón,5,Microscopía confocal del alvéolo humano · PMID 19213792,https://pubmed.ncbi.nlm.nih.gov/19213792/
+p_micro,Microscopía humana,Pulmón,6,NCBI Bookshelf · Fisiología del pulmón,https://www.ncbi.nlm.nih.gov/books/NBK545177/
+p_micro,Microscopía humana,Pulmón,7,Licencia de la imagen,https://creativecommons.org/licenses/by-sa/2.0/
+p_micro,Microscopía humana,Pulmón,8,Knudsen y Ochs · Mecánica alveolar y surfactante,https://pmc.ncbi.nlm.nih.gov/articles/PMC6267411/
+p_microtc,Un corte dentro del alvéolo,Pulmón,1,"Salditt, Frohn y cols. · Control CTR2, Zenodo 3892637 · CC BY 4.0",https://zenodo.org/records/3892637
+p_microtc,Un corte dentro del alvéolo,Pulmón,2,Reichardt y cols. · Microtomografía por contraste de fase · Apéndice 3,https://elifesciences.org/articles/60408
+p_microtc,Un corte dentro del alvéolo,Pulmón,3,Licencia de los datos · CC BY 4.0,https://creativecommons.org/licenses/by/4.0/
+p_rx,Radiografía frontal,Pulmón,1,RadiologyInfo · Radiografía de tórax,https://www.radiologyinfo.org/es/info/chestrad
+p_rx,Radiografía frontal,Pulmón,2,"Kinkade y Long · Acute Bronchitis, 2016",https://www.aafp.org/pubs/afp/issues/2016/1001/p560.html
+p_rx,Radiografía frontal,Pulmón,3,Mikael Häggström · CC0 1.0,https://commons.wikimedia.org/wiki/File%3ANormal_posteroanterior_%28PA%29_chest_radiograph_%28X-ray%29.jpg
+p_rx,Radiografía frontal,Pulmón,4,Licencia de la imagen,https://creativecommons.org/publicdomain/zero/1.0/
+p_lateral,Radiografía lateral,Pulmón,1,RadiologyInfo · Radiografía de tórax,https://www.radiologyinfo.org/es/info/chestrad
+p_lateral,Radiografía lateral,Pulmón,2,Mikael Häggström · CC0 1.0,https://commons.wikimedia.org/wiki/File%3ANormal_lateral_chest_radiograph_%28X-ray%29.jpg
+p_lateral,Radiografía lateral,Pulmón,3,Licencia de la imagen,https://creativecommons.org/publicdomain/zero/1.0/
+p_tc,De cortes a superficies,Pulmón,1,Wasserthal y cols. · TotalSegmentator v2.0.1 · CC BY 4.0,https://zenodo.org/records/10047292
+p_tc,De cortes a superficies,Pulmón,2,"Wasserthal y cols. · Radiology AI, 2023",https://pubmed.ncbi.nlm.nih.gov/37795137/
+p_pleura,La línea que se mueve,Pulmón,1,"Gillman y Kirkpatrick · Ecografía pulmonar, suplemento 1 (2012)",https://doi.org/10.1186/1757-7241-20-18
+p_pleura,La línea que se mueve,Pulmón,2,Secuencia original · Normal lung sliding · CC BY 2.0,https://commons.wikimedia.org/wiki/File:Portable-bedside-ultrasound-the-visual-stethoscope-of-the-21st-century-1757-7241-20-18-S1.ogv
+p_pleura,La línea que se mueve,Pulmón,3,Licencia de la ecografía · Creative Commons Atribución 2.0,https://creativecommons.org/licenses/by/2.0/
+p_pleura,La línea que se mueve,Pulmón,4,European Respiratory Society · Declaración sobre ecografía torácica,https://pubmed.ncbi.nlm.nih.gov/33033148/
+p_pleura,La línea que se mueve,Pulmón,5,Ecografía en patología pleural · European Respiratory Review,https://doi.org/10.1183/16000617.0136-2019
+p_pleura,La línea que se mueve,Pulmón,6,NCBI Bookshelf · Anatomía de las pleuras,https://www.ncbi.nlm.nih.gov/books/NBK541079/
+p_pleura,La línea que se mueve,Pulmón,7,NCBI Bookshelf · Fisiología del líquido pleural,https://www.ncbi.nlm.nih.gov/books/NBK513353/
+p_espira,Volumen frente a tiempo,Pulmón,1,NHLBI · Pruebas pulmonares,https://www.nhlbi.nih.gov/es/salud/pruebas-pulmonares
+p_espira,Volumen frente a tiempo,Pulmón,2,Hutchinson y los primeros estudios de capacidad vital,https://pubmed.ncbi.nlm.nih.gov/21343823/
+p_espira,Volumen frente a tiempo,Pulmón,3,"ATS y ERS · Estandarización de la espirometría, 2019",https://pmc.ncbi.nlm.nih.gov/articles/PMC6794117/
+p_malpighi,El pulmón de la rana,Pulmón,1,Malpighi · De pulmonibus. Ejemplar histórico de Oxford,https://lister.site.ox.ac.uk/de-pulmonibus-observationes-anatomicae
+p_malpighi,El pulmón de la rana,Pulmón,2,Malpighi y el descubrimiento de los capilares pulmonares,https://pubmed.ncbi.nlm.nih.gov/23377345/
+p_malpighi,El pulmón de la rana,Pulmón,3,"Malpighi · De pulmonibus, lámina I y II · 1661 · Roma",https://archive.org/details/bub_gb_oivCmt0NzbQC/page/n29/mode/1up
+p_malpighi,El pulmón de la rana,Pulmón,4,West · La importancia de comparar movimiento y estructura,https://doi.org/10.1152/ajplung.00016.2013
+p_malpighi,El pulmón de la rana,Pulmón,5,Tonetti · Qué pudo observar Malpighi en el pulmón de rana,https://cris.unibo.it/handle/11585/804888
+p_malpighi,El pulmón de la rana,Pulmón,6,Museo Galileo · Referencia del microscopio compuesto,https://catalogue.museogalileo.it/object/CompoundMicroscopeGalilean.html
+p_malpighi,El pulmón de la rana,Pulmón,7,"Martyniuk, Kovalova y Marchuk · Comparación de frotis sanguíneos",https://commons.wikimedia.org/wiki/File:Comparative_Analysis_of_Frog_Blood_and_Human_Blood.jpg
+p_malpighi,El pulmón de la rana,Pulmón,8,Frotis · CC BY-SA 4.0 · Ampliación y marcas con la misma licencia,https://creativecommons.org/licenses/by-sa/4.0/
+p_malpighi,El pulmón de la rana,Pulmón,9,Florida State University · Eritrocitos de anfibios,https://micro.magnet.fsu.edu/primer/techniques/phasegallery/frogblood.html
+p_malpighi,El pulmón de la rana,Pulmón,10,Histología de la sangre humana · Southern Illinois University,https://histology.siu.edu/intro/bldcells.htm
+p_malpighi,El pulmón de la rana,Pulmón,11,Morfología de los glóbulos rojos · Universidad Médica de Varsovia,https://histologia.wum.edu.pl/system/files/2024-03/10.-formation-of-particular-types-of-blood-cells_0.pdf#page=10
+p_hutch,La campana de agua,Pulmón,1,Hutchinson y los primeros estudios de capacidad vital,https://pubmed.ncbi.nlm.nih.gov/21343823/
+p_hutch,La campana de agua,Pulmón,2,Historia del espirómetro de Hutchinson,https://pubmed.ncbi.nlm.nih.gov/12010855/
+p_rontgen,Una sombra que revela,Pulmón,1,Nobel Prize · El descubrimiento de los rayos X,https://educationalgames-staging.nobelprize.org/educational/physics/x-rays/history.php
+p_rontgen,Una sombra que revela,Pulmón,2,RadiologyInfo · Radiografía de tórax,https://www.radiologyinfo.org/es/info/chestrad
+p_cirugia,Una lobectomía,Pulmón,1,Anatomía de la lobectomía superior derecha · 2023,https://pmc.ncbi.nlm.nih.gov/articles/PMC9830912/
+p_cirugia,Una lobectomía,Pulmón,2,Wasserthal y cols. · TotalSegmentator v2.0.1 · CC BY 4.0,https://zenodo.org/records/10047292
+p_cirugia,Una lobectomía,Pulmón,3,UCLH · Cuidados en la cirugía torácica,https://www.uclh.nhs.uk/patients-and-visitors/patient-information-pages/thoracic-surgery-information-patients-having-vats-thoracotomy-procedure
+p_cirugia,Una lobectomía,Pulmón,4,"CTSNet · Técnica de lobectomía superior derecha, 2024",https://www.youtube.com/watch?v=GY5mU4Ly8YE
+p_incision,La incisión y la cámara,Pulmón,1,Anatomía de la lobectomía superior derecha · 2023,https://pmc.ncbi.nlm.nih.gov/articles/PMC9830912/
+p_incision,La incisión y la cámara,Pulmón,2,Lobectomía toracoscópica de un solo acceso,https://pmc.ncbi.nlm.nih.gov/articles/PMC11184489/
+p_incision,La incisión y la cámara,Pulmón,3,"CTSNet · Técnica de lobectomía superior derecha, 2024",https://www.youtube.com/watch?v=GY5mU4Ly8YE
+p_incision,La incisión y la cámara,Pulmón,4,UCLH · Cuidados en la cirugía torácica,https://www.uclh.nhs.uk/patients-and-visitors/patient-information-pages/thoracic-surgery-information-patients-having-vats-thoracotomy-procedure
+p_incision,La incisión y la cámara,Pulmón,5,Texas Tech University · Anatomía de la pared torácica y la pleura,https://anatomy.ttuhscep.edu/cardiovascular_system/thorax_wall_tables.html
+p_incision,La incisión y la cámara,Pulmón,6,NCBI Bookshelf · Anatomía de las pleuras,https://www.ncbi.nlm.nih.gov/books/NBK541079/
+p_incision,La incisión y la cámara,Pulmón,7,NCBI Bookshelf · Fisiología del líquido pleural,https://www.ncbi.nlm.nih.gov/books/NBK513353/
+p_hilio,El hilio por capas,Pulmón,1,Anatomía de la lobectomía superior derecha · 2023,https://pmc.ncbi.nlm.nih.gov/articles/PMC9830912/
+p_hilio,El hilio por capas,Pulmón,2,Lobectomía toracoscópica de un solo acceso,https://pmc.ncbi.nlm.nih.gov/articles/PMC11184489/
+p_hilio,El hilio por capas,Pulmón,3,"CTSNet · Técnica de lobectomía superior derecha, 2024",https://www.youtube.com/watch?v=GY5mU4Ly8YE
+p_reseccion,Qué queda conectado,Pulmón,1,Lobectomía toracoscópica de un solo acceso,https://pmc.ncbi.nlm.nih.gov/articles/PMC11184489/
+p_reseccion,Qué queda conectado,Pulmón,2,Anatomía de la lobectomía superior derecha · 2023,https://pmc.ncbi.nlm.nih.gov/articles/PMC9830912/
+p_reseccion,Qué queda conectado,Pulmón,3,University Hospital Southampton · Lobectomía por toracoscopia o cirugía robótica,https://www.uhs.nhs.uk/Media/UHS-website-2019/Patientinformation/Cardiovascular-and-thoracic/Lobectomy-VATS-or-RATS-517-PIL.pdf
+p_reseccion,Qué queda conectado,Pulmón,4,Wasserthal y cols. · TotalSegmentator v2.0.1 · CC BY 4.0,https://zenodo.org/records/10047292
+p_recuperacion,Después de la operación,Pulmón,1,UCLH · Cuidados en la cirugía torácica,https://www.uclh.nhs.uk/patients-and-visitors/patient-information-pages/thoracic-surgery-information-patients-having-vats-thoracotomy-procedure
+p_recuperacion,Después de la operación,Pulmón,2,University Hospital Southampton · Lobectomía por toracoscopia o cirugía robótica,https://www.uhs.nhs.uk/Media/UHS-website-2019/Patientinformation/Cardiovascular-and-thoracic/Lobectomy-VATS-or-RATS-517-PIL.pdf
+p_recuperacion,Después de la operación,Pulmón,3,NHLBI · Pruebas pulmonares,https://www.nhlbi.nih.gov/es/salud/pruebas-pulmonares
+p_recuperacion,Después de la operación,Pulmón,4,MSD · Edema pulmonar y presión de llenado,https://www.msdmanuals.com/es/professional/trastornos-cardiovasculares/insuficiencia-card%C3%ADaca/edema-pulmonar
+c_isquemia,Obstrucción coronaria,Corazón,1,NHLBI · Causas del infarto,https://www.nhlbi.nih.gov/health/heart-attack/causes
+c_isquemia,Obstrucción coronaria,Corazón,2,NHLBI · Evaluación del infarto,https://www.nhlbi.nih.gov/health/heart-attack/diagnosis
+c_isquemia,Obstrucción coronaria,Corazón,3,Regulation of Coronary Blood Flow,https://pmc.ncbi.nlm.nih.gov/articles/PMC5966026/
+fx_c_isquemia,Obstrucción coronaria,Corazón,1,NHLBI · Rotura de placa y falta de riego,https://www.nhlbi.nih.gov/health/heart-attack/causes
+fx_c_isquemia,Obstrucción coronaria,Corazón,2,Silvain y colaboradores · Fibrina y plaquetas en trombos coronarios,https://pubmed.ncbi.nlm.nih.gov/21414532/
+fx_c_isquemia,Obstrucción coronaria,Corazón,3,AHA y ACC · Síndrome coronario agudo y antiagregación,https://professional.heart.org/en/science-news/2025-guideline-for-the-management-of-patients-with-acute-coronary-syndromes/top-things-to-know
+fx_c_isquemia,Obstrucción coronaria,Corazón,4,"DailyMed · Ticagrelor, P2Y12 y sangrado",https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f7b3f443-e83d-4bf2-0e96-023448fed9a8
+fx_c_isquemia,Obstrucción coronaria,Corazón,5,NHLBI · Cateterismo y contraste coronario,https://www.nhlbi.nih.gov/es/salud/cateterismo-cardiaco
+fx_c_isquemia,Obstrucción coronaria,Corazón,6,NHLBI · Electrocardiograma y troponina,https://www.nhlbi.nih.gov/es/salud/ataque-cardiaco/diagnostico
+fx_c_isquemia,Obstrucción coronaria,Corazón,7,NHLBI · Restablecer el riego coronario,https://www.nhlbi.nih.gov/es/salud/ataque-cardiaco/tratamiento
+fx_c_isquemia,Obstrucción coronaria,Corazón,8,"PLATO  ·  Wallentin y col., 2009",https://pubmed.ncbi.nlm.nih.gov/19717846/
+c_estenosis,Estenosis aórtica,Corazón,1,AHA · Estenosis aórtica,https://www.heart.org/en/health-topics/heart-valve-problems-and-disease/heart-valve-problems-and-causes/problem-aortic-valve-stenosis
+c_estenosis,Estenosis aórtica,Corazón,2,BSE · Guía de ecocardiografía Doppler,https://pmc.ncbi.nlm.nih.gov/articles/PMC8115410/
+fx_c_estenosis,Estenosis aórtica,Corazón,1,Células valvulares humanas · Mineralización de la válvula,https://pmc.ncbi.nlm.nih.gov/articles/PMC6256176/
+fx_c_estenosis,Estenosis aórtica,Corazón,2,AHA · Consecuencias de la estenosis aórtica,https://www.heart.org/en/health-topics/heart-valve-problems-and-disease/heart-valve-problems-and-causes/problem-aortic-valve-stenosis
+fx_c_estenosis,Estenosis aórtica,Corazón,3,"ESC y EACTS · Indicaciones, opciones y límites de los fármacos",https://academic.oup.com/ejcts/article/67/8/ezaf276/8242828
+fx_c_estenosis,Estenosis aórtica,Corazón,4,"BSE · Doppler, flujo y gradiente aórtico",https://pmc.ncbi.nlm.nih.gov/articles/PMC8115410/
+fx_c_estenosis,Estenosis aórtica,Corazón,5,"PARTNER, cohorte B  ·  Leon y col., 2010",https://pubmed.ncbi.nlm.nih.gov/20961243/
+c_congestion,Congestión pulmonar,Corazón,1,Edema pulmonar de origen cardíaco,https://pmc.ncbi.nlm.nih.gov/articles/PMC4954483/
+c_congestion,Congestión pulmonar,Corazón,2,NHLBI · Insuficiencia cardíaca,https://www.nhlbi.nih.gov/health/heart-failure/symptoms
+c_congestion,Congestión pulmonar,Corazón,3,NHLBI · Choque cardiogénico,https://www.nhlbi.nih.gov/health/cardiogenic-shock
+fx_c_congestion,Congestión pulmonar,Corazón,1,Insuficiencia cardíaca aguda · Presión y redistribución de líquido,https://pmc.ncbi.nlm.nih.gov/articles/PMC10132568/
+fx_c_congestion,Congestión pulmonar,Corazón,2,ESC · Diuréticos en la sobrecarga de volumen,https://academic.oup.com/eurheartj/article/47/38/5346/8766302
+fx_c_congestion,Congestión pulmonar,Corazón,3,"DailyMed · Furosemida, pérdida de líquido y electrolitos",https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d5b9f12e-d1e9-42de-90f2-c9ba33a86457
+fx_c_congestion,Congestión pulmonar,Corazón,4,CJASN · Diuréticos del asa y transportador NKCC2,https://pmc.ncbi.nlm.nih.gov/articles/PMC6682831/
+fx_c_congestion,Congestión pulmonar,Corazón,5,"NICE · Diuresis, peso y función renal",https://www.nice.org.uk/guidance/cg187/chapter/recommendations
+fx_c_congestion,Congestión pulmonar,Corazón,6,"DOSE  ·  Felker y col., 2011",https://pmc.ncbi.nlm.nih.gov/articles/PMC3412356/
+c_bloqueo,Bloqueo dos a uno,Corazón,1,NHLBI · Trastornos de conducción,https://www.nhlbi.nih.gov/health/conduction-disorders
+c_bloqueo,Bloqueo dos a uno,Corazón,2,Bloqueo auriculoventricular de segundo grado,https://pubmed.ncbi.nlm.nih.gov/23224264/
+c_bloqueo,Bloqueo dos a uno,Corazón,3,NCBI · Ondas del electrocardiograma,https://www.ncbi.nlm.nih.gov/books/NBK594493/table/ch7basicecg.T.a_components_and_intervals/
+fx_c_bloqueo,Bloqueo dos a uno,Corazón,1,Barold · Localización y patrón dos a uno,https://pubmed.ncbi.nlm.nih.gov/23224264/
+fx_c_bloqueo,Bloqueo dos a uno,Corazón,2,"MSD · Causas, electrocardiograma y medicamentos",https://www.msdmanuals.com/es/professional/trastornos-cardiovasculares/arritmias-card%C3%ADacas-espec%C3%ADficas/bloqueo-auriculoventricular
+fx_c_bloqueo,Bloqueo dos a uno,Corazón,3,ESC · Bloqueos e indicaciones de estimulación,https://academic.oup.com/eurheartj/article/42/35/3427/6358547
+fx_c_bloqueo,Bloqueo dos a uno,Corazón,4,NHLBI · Funcionamiento del marcapasos,https://www.nhlbi.nih.gov/es/salud/marcapasos/como-funciona
+fx_c_bloqueo,Bloqueo dos a uno,Corazón,5,ESC · Respuesta eléctrica al estímulo,https://www.escardio.org/communities/councils/cardiology-practice/education/cardiopractice/clinical-troubleshooting-of-cardiac-implantable-electronic-devices-a-practical-bedside-approach-for-the-general-cardiologist/
+fx_c_bloqueo,Bloqueo dos a uno,Corazón,6,"BLOCK HF  ·  Curtis y col., 2013",https://pubmed.ncbi.nlm.nih.gov/23614585/
+c_embolia,Embolia pulmonar,Corazón,1,NHLBI · Embolia pulmonar,https://www.nhlbi.nih.gov/health/pulmonary-embolism
+c_embolia,Embolia pulmonar,Corazón,2,Fisiopatología de la embolia pulmonar,https://pmc.ncbi.nlm.nih.gov/articles/PMC9507564/
+c_embolia,Embolia pulmonar,Corazón,3,EANM · Imagen de ventilación y perfusión,https://pmc.ncbi.nlm.nih.gov/articles/PMC6813289/
+fx_c_embolia,Embolia pulmonar,Corazón,1,NHLBI · Gammagrafía y embolia pulmonar,https://www.nhlbi.nih.gov/es/salud/embolia-pulmonar
+fx_c_embolia,Embolia pulmonar,Corazón,2,Fisiología · Sobrecarga del ventrículo derecho,https://pmc.ncbi.nlm.nih.gov/articles/PMC4278597/
+fx_c_embolia,Embolia pulmonar,Corazón,3,ACC · Evaluación ecográfica del riesgo,https://www.acc.org/latest-in-cardiology/ten-points-to-remember/2024/10/07/15/41/international-clinical-practice
+fx_c_embolia,Embolia pulmonar,Corazón,4,"DailyMed · Apixabán, factor Xa, sangrado e inestabilidad",https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7be1f4c1-bb2f-4ded-ae9a-515d2a22f93e
+fx_c_embolia,Embolia pulmonar,Corazón,5,NHLBI · Qué hacen los anticoagulantes,https://www.nhlbi.nih.gov/es/salud/tromboembolia-venosa/tratamiento
+fx_c_embolia,Embolia pulmonar,Corazón,6,AHA y ACC · Riesgo y tratamiento de la embolia pulmonar,https://professional.heart.org/en/science-news/2026-guideline-for-the-evaluation-and-management-of-acute-pulmonary-embolism-in-adults/top-things-to-know
+fx_c_embolia,Embolia pulmonar,Corazón,7,"PDB 2P16 · Apixabán unido al factor Xa humano, rayos X a 2,30 Å",https://www.rcsb.org/structure/2P16
+fx_c_embolia,Embolia pulmonar,Corazón,8,PDB GG2 · Identidad del apixabán modelado,https://www.rcsb.org/ligand/GG2
+fx_c_embolia,Embolia pulmonar,Corazón,9,PDBe · Estructura y densidad electrónica de 2P16,https://www.ebi.ac.uk/pdbe/entry/pdb/2p16
+fx_c_embolia,Embolia pulmonar,Corazón,10,Pinto y colaboradores · Apixabán e inhibición del factor Xa,https://pubmed.ncbi.nlm.nih.gov/17914785/
+fx_c_embolia,Embolia pulmonar,Corazón,11,"AMPLIFY  ·  Agnelli y col., 2013",https://pubmed.ncbi.nlm.nih.gov/23808982/
+c_regurgitacion,Insuficiencia mitral,Corazón,1,American Heart Association · Regurgitación mitral y presión pulmonar,https://www.heart.org/en/health-topics/heart-valve-problems-and-disease/heart-valve-problems-and-causes/problem-mitral-valve-regurgitation
+c_regurgitacion,Insuficiencia mitral,Corazón,2,Robinson y col. · Guía de la Sociedad Británica de Ecocardiografía sobre la mitral,https://pmc.ncbi.nlm.nih.gov/articles/PMC8495880/
+c_regurgitacion,Insuficiencia mitral,Corazón,3,NHLBI · Recorrido de la sangre y válvulas cardíacas,https://www.nhlbi.nih.gov/health/heart/blood-flow
+fx_c_regurgitacion,Insuficiencia mitral,Corazón,1,AHA · Flujo hacia la aurícula y consecuencias,https://www.heart.org/en/health-topics/heart-valve-problems-and-disease/heart-valve-problems-and-causes/problem-mitral-valve-regurgitation/
+fx_c_regurgitacion,Insuficiencia mitral,Corazón,2,NCBI · Músculos papilares y tensión de las cuerdas,https://www.ncbi.nlm.nih.gov/books/NBK567730/
+fx_c_regurgitacion,Insuficiencia mitral,Corazón,3,Regurgitación secundaria · Geometría y músculos papilares,https://pmc.ncbi.nlm.nih.gov/articles/PMC10236886/
+fx_c_regurgitacion,Insuficiencia mitral,Corazón,4,ESC y EACTS · Reparación primaria y tratamiento de la causa ventricular,https://academic.oup.com/ejcts/article/67/8/ezaf276/8242828
+fx_c_regurgitacion,Insuficiencia mitral,Corazón,5,"BSE · Doppler, volumen y zona estrecha del chorro",https://pmc.ncbi.nlm.nih.gov/articles/PMC8495880/
+fx_c_regurgitacion,Insuficiencia mitral,Corazón,6,"COAPT  ·  Stone y col., 2018",https://pubmed.ncbi.nlm.nih.gov/30280640/
+c_tc,Corazón por tomografía,Corazón,1,"Rodero y col. · PLOS Comput Biol, 2021",https://doi.org/10.1371/journal.pcbi.1008851
+c_tc,Corazón por tomografía,Corazón,2,"Rodero y col. · Malla media reducida, CC BY 4.0",https://doi.org/10.5281/zenodo.4593739
+c_tc,Corazón por tomografía,Corazón,3,Creative Commons Atribución 4.0,https://creativecommons.org/licenses/by/4.0/
+c_resonancia,Resonancia de flujo,Corazón,1,"Gaeta y col. · Flujo auricular por RM, 2018",https://pubmed.ncbi.nlm.nih.gov/29217489/
+c_resonancia,Resonancia de flujo,Corazón,2,NHLBI · Recorrido de la sangre,https://www.nhlbi.nih.gov/health/heart/blood-flow
+c_eco,Doppler cardíaco,Corazón,1,BSE · Guía de ecocardiografía Doppler,https://pmc.ncbi.nlm.nih.gov/articles/PMC8115410/
+c_eco,Doppler cardíaco,Corazón,2,AHA · Estenosis aórtica,https://www.heart.org/en/health-topics/heart-valve-problems-and-disease/heart-valve-problems-and-causes/problem-aortic-valve-stenosis
+eco_latido,El latido en ecografía,Corazón,1,"Yuan y col. · Ecocardiografía de seguimiento de moteado, 2014",https://doi.org/10.1186/1476-7120-12-7
+eco_latido,El latido en ecografía,Corazón,2,Yuan y col. · Secuencia del suplemento 2 y licencia de uso,https://commons.wikimedia.org/wiki/File:Normal-and-shear-strains-of-the-left-ventricle-in-healthy-human-subjects-measured-by-two-1476-7120-12-7-S2.ogv
+eco_latido,El latido en ecografía,Corazón,3,NIBIB · Distancia y eco en la formación de la imagen,https://www.nibib.nih.gov/science-education/science-topics/ultrasound
+eco_latido,El latido en ecografía,Corazón,4,"Lang y col. · Cuantificación de cavidades, ASE y EACVI",https://www.asecho.org/wp-content/uploads/2025/04/2015_ChamberQuantificationREV.pdf
+eco_latido,El latido en ecografía,Corazón,5,Licencia Creative Commons Atribución 2.0,https://creativecommons.org/licenses/by/2.0/
+eco_pared,Medir el engrosamiento,Corazón,1,Yuan y col. · Método y límites de la medición de la pared,https://doi.org/10.1186/1476-7120-12-7
+eco_pared,Medir el engrosamiento,Corazón,2,"Yuan y col. · Tabla 2, eje largo paraesternal",https://cardiovascularultrasound.biomedcentral.com/articles/10.1186/1476-7120-12-7/tables/2
+eco_pared,Medir el engrosamiento,Corazón,3,Yuan y col. · Imagen y curvas originales del suplemento 2,https://commons.wikimedia.org/wiki/File:Normal-and-shear-strains-of-the-left-ventricle-in-healthy-human-subjects-measured-by-two-1476-7120-12-7-S2.ogv
+eco_pared,Medir el engrosamiento,Corazón,4,Licencia Creative Commons Atribución 2.0,https://creativecommons.org/licenses/by/2.0/
+c_pet,Perfusión del miocardio,Corazón,1,"Vermeltfoort y col. · Perfusión por capas, 2011",https://pmc.ncbi.nlm.nih.gov/articles/PMC3143328/
+c_pet,Perfusión del miocardio,Corazón,2,"Lubberink y col. · Extracción miocárdica, 2011",https://pubmed.ncbi.nlm.nih.gov/21149492/
+c_electro,Un registro real,Corazón,1,"Wagner y col. · PTB-XL 1.0.3, PhysioNet, CC BY 4.0",https://doi.org/10.13026/kfzx-aw45
+c_electro,Un registro real,Corazón,2,Creative Commons Atribución 4.0,https://creativecommons.org/licenses/by/4.0/
+c_electro,Un registro real,Corazón,3,NCBI · Ondas del electrocardiograma,https://www.ncbi.nlm.nih.gov/books/NBK594493/table/ch7basicecg.T.a_components_and_intervals/
+c_fibrina,La red de fibrina,Corazón,1,"NHLBI · Placa, trombosis e infarto",https://www.nhlbi.nih.gov/health/heart-attack/causes
+c_fibrina,La red de fibrina,Corazón,2,Plaquetas · Interplay between platelets and coagulation,https://pmc.ncbi.nlm.nih.gov/articles/PMC7354275/
+c_fibrina,La red de fibrina,Corazón,3,Kollman y colaboradores · Fibrinógeno humano por rayos X,https://pubmed.ncbi.nlm.nih.gov/19296670/
+c_fibrina,La red de fibrina,Corazón,4,"RCSB PDB · 3GHG, estructura y péptidos sintéticos",https://www.rcsb.org/structure/3GHG
+c_fibrina,La red de fibrina,Corazón,5,"Weisel y Litvinov · Fibrin Formation, Structure and Properties",https://pmc.ncbi.nlm.nih.gov/articles/PMC5536120/
+c_fibrina,La red de fibrina,Corazón,6,Weisel y Litvinov · Mecanismos de polimerización de fibrina,https://pmc.ncbi.nlm.nih.gov/articles/PMC3591795/
+c_fibrina,La red de fibrina,Corazón,7,Weisel · Bandas de fibrina humana por microscopía electrónica,https://pubmed.ncbi.nlm.nih.gov/2445864/
+c_fibrina,La red de fibrina,Corazón,8,Factor XIII · Enlaces y estabilidad del coágulo,https://pmc.ncbi.nlm.nih.gov/articles/PMC5680043/
+c_fibrina,La red de fibrina,Corazón,9,"Houser y colaboradores · Mecánica de fibras individuales, figuras 2 y 3",https://pmc.ncbi.nlm.nih.gov/articles/PMC2965937/
+c_fibrina,La red de fibrina,Corazón,10,Silvain y colaboradores · Microscopía de trombos coronarios,https://pubmed.ncbi.nlm.nih.gov/21414532/
+c_fibrina,La red de fibrina,Corazón,11,"RCSB PDB · 2A45, forma de la trombina humana inhibida",https://www.rcsb.org/structure/2A45
+c_fibrina,La red de fibrina,Corazón,12,PDB-101 · Factores de estructura y densidad electrónica,https://pdb101.rcsb.org/learn/guide-to-understanding-pdb-data/crystallographic-structure-factors-and-electron-density-resolution-and-r-value
+c_cuerda,El hilo de Einthoven,Corazón,1,Einthoven · Conferencia Nobel,https://www.nobelprize.org/uploads/2018/06/einthoven-lecture.pdf
+c_cuerda,El hilo de Einthoven,Corazón,2,El galvanómetro de cuerda de Einthoven,https://pmc.ncbi.nlm.nih.gov/articles/PMC2435435/
+c_cuerda,El hilo de Einthoven,Corazón,3,"Wagner y col. · PTB-XL 1.0.3, PhysioNet, CC BY 4.0",https://doi.org/10.13026/kfzx-aw45
+c_durrer,Mapa de activación,Corazón,1,"Durrer y col. · Circulation, 1970",https://doi.org/10.1161/01.CIR.41.6.899
+c_durrer,Mapa de activación,Corazón,2,NHLBI · Conducción y latido,https://www.nhlbi.nih.gov/health/heart/heart-beats
+p_rana,La contracción de la rana,Corazón,1,S. Ringer · Contracción del corazón y composición del medio (1883),https://doi.org/10.1113/jphysiol.1883.sp000120
+p_rana,La contracción de la rana,Corazón,2,"D. J. Miller · Sydney Ringer, calcium and the contraction of the heart",https://pmc.ncbi.nlm.nih.gov/articles/PMC1664856/
+p_rana,La contracción de la rana,Corazón,3,Sydney Ringer · Contracción del ventrículo (1882),https://pubmed.ncbi.nlm.nih.gov/16991333/
+p_rana,La contracción de la rana,Corazón,4,"Ringer · Lámina I, figura 3B · Journal of Physiology, 1883",https://archive.org/details/sim_journal-of-physiology_the-journal-of-physiology_1882_4/page/n48/mode/1up
+p_rana,La contracción de la rana,Corazón,5,"Roy · Instrumento de registro, 1879",https://pubmed.ncbi.nlm.nih.gov/16991247/
+p_rana,La contracción de la rana,Corazón,6,Roy · Lámina XV · Palanca y cámara del tonómetro,https://archive.org/details/sim_journal-of-physiology_the-journal-of-physiology_1878-1879_1/page/n538/mode/1up
+p_rana,La contracción de la rana,Corazón,7,"Roy · Movimiento del émbolo y la punta de la palanca, p. 456 (1879)",https://archive.org/details/sim_journal-of-physiology_the-journal-of-physiology_1878-1879_1/page/n497/mode/1up
+p_rana,La contracción de la rana,Corazón,8,"Ringer · Sentido de lectura y tonómetro utilizado, p. 30 (1883)",https://archive.org/details/sim_journal-of-physiology_the-journal-of-physiology_1882_4/page/n35/mode/1up
+p_rana,La contracción de la rana,Corazón,9,"Ringer · Lectura de la figura 3B, p. 34 (1883)",https://archive.org/details/sim_journal-of-physiology_the-journal-of-physiology_1882_4/page/n39/mode/1up
+p_rana,La contracción de la rana,Corazón,10,"Ringer · Leyenda de la flecha de la figura 3B, p. 40 (1883)",https://archive.org/details/sim_journal-of-physiology_the-journal-of-physiology_1882_4/page/n45/mode/1up
+p_rana,La contracción de la rana,Corazón,11,Tijskens y colaboradores · Calcio en el corazón de rana (2003),https://pmc.ncbi.nlm.nih.gov/articles/PMC1302685/
+p_rana,La contracción de la rana,Corazón,12,Beuckelmann · Calcio en miocitos ventriculares humanos (1997),https://pubmed.ncbi.nlm.nih.gov/9202850/
+m_distrofia,Distrofia de Duchenne,Músculo,1,Complejo de la distrofina y transmisión lateral de fuerza,https://pmc.ncbi.nlm.nih.gov/articles/PMC3189583/
+m_distrofia,Distrofia de Duchenne,Músculo,2,"Petrof y colaboradores · Tensión de la membrana muscular en ratones, 1993",https://pubmed.ncbi.nlm.nih.gov/8475120/
+m_distrofia,Distrofia de Duchenne,Músculo,3,MedlinePlus · Distrofia muscular de Duchenne,https://medlineplus.gov/spanish/ency/article/000705.htm
+m_distrofia,Distrofia de Duchenne,Músculo,4,Evaluación respiratoria no invasiva en la distrofia de Duchenne,https://pmc.ncbi.nlm.nih.gov/articles/PMC8468718/
+m_distrofia,Distrofia de Duchenne,Músculo,5,"Birnkrant y colaboradores · Función respiratoria y seguimiento, 2018",https://pmc.ncbi.nlm.nih.gov/articles/PMC5889091/
+fx_m_distrofia,Distrofia de Duchenne,Músculo,1,Duan y colaboradores · Distrofia de Duchenne,https://pmc.ncbi.nlm.nih.gov/articles/PMC10557455/
+fx_m_distrofia,Distrofia de Duchenne,Músculo,2,FDA · Eteplirsén y datos de biopsia muscular,https://www.accessdata.fda.gov/drugsatfda_docs/label/2024/206488s035lbl.pdf
+fx_m_distrofia,Distrofia de Duchenne,Músculo,3,Birnkrant y colaboradores · Seguimiento respiratorio en Duchenne,https://pmc.ncbi.nlm.nih.gov/articles/PMC5889091/
+fx_m_distrofia,Distrofia de Duchenne,Músculo,4,Thorax · Guía británica de atención respiratoria en Duchenne,https://pubmed.ncbi.nlm.nih.gov/38123347/
+fx_m_distrofia,Distrofia de Duchenne,Músculo,5,FDA · Seguimiento de la autorización acelerada de eteplirsén,https://www.fda.gov/drugs/accelerated-approval-program/ongoing-non-malignant-hematological-neurological-and-other-disorder-indications-accelerated
+fx_m_distrofia,Distrofia de Duchenne,Músculo,6,Eteplirsén  ·  Estudio 3 de la ficha técnica,https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?audience=professional&setid=33bff678-7829-479e-9110-b8e33a0bc0aa
+m_bomba,Una bomba insuficiente,Músculo,1,JACC · Esfuerzo e insuficiencia cardíaca,https://doi.org/10.1016/j.jacc.2019.01.072
+m_bomba,Una bomba insuficiente,Músculo,2,Músculo y pulmón en la insuficiencia cardíaca,https://pubmed.ncbi.nlm.nih.gov/8049588/
+m_bomba,Una bomba insuficiente,Músculo,3,NHLBI · Evaluación de la insuficiencia cardíaca,https://www.nhlbi.nih.gov/health/heart-failure/diagnosis
+m_bomba,Una bomba insuficiente,Músculo,4,Prueba de ejercicio cardiopulmonar,https://pubmed.ncbi.nlm.nih.gov/15921786/
+fx_m_bomba,Una bomba insuficiente,Músculo,1,"AHA, ACC y HFSA · Guía de insuficiencia cardíaca de 2022, sección sobre betabloqueantes",https://professional.heart.org/en/science-news/2022-%20guideline-for-the-management-of%20heart-failure/-/media/832EA0F4E73948848612F228F7FA2D35.ashx
+fx_m_bomba,Una bomba insuficiente,Músculo,2,DailyMed · Succinato de metoprolol y estudio MERIT-HF,https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4f59e872-8dab-8c35-e063-6294a90a15d5
+fx_m_bomba,Una bomba insuficiente,Músculo,3,NHLBI · Diagnóstico de insuficiencia cardíaca,https://www.nhlbi.nih.gov/health/heart-failure/diagnosis
+fx_m_bomba,Una bomba insuficiente,Músculo,4,Revisión sistemática sobre el consumo de oxígeno de la pierna,https://pubmed.ncbi.nlm.nih.gov/38482572/
+fx_m_bomba,Una bomba insuficiente,Músculo,5,Prueba de ejercicio cardiopulmonar en insuficiencia cardíaca,https://pubmed.ncbi.nlm.nih.gov/29933148/
+fx_m_bomba,Una bomba insuficiente,Músculo,6,"MERIT-HF  ·  Grupo de estudio, 1999",https://pubmed.ncbi.nlm.nih.gov/10376614/
+m_anemia,Anemia y saturación,Músculo,1,Saturación y contenido de oxígeno en la anemia,https://pmc.ncbi.nlm.nih.gov/articles/PMC5790668/
+m_anemia,Anemia y saturación,Músculo,2,Respuesta cardiovascular y extracción de oxígeno,https://pmc.ncbi.nlm.nih.gov/articles/PMC8026750/
+m_anemia,Anemia y saturación,Músculo,3,"NCBI · Hemoglobina, anemia y síntomas",https://www.ncbi.nlm.nih.gov/books/NBK607436/
+m_anemia,Anemia y saturación,Músculo,4,Transporte y oxigenación tisular,https://pmc.ncbi.nlm.nih.gov/articles/PMC3261580/
+fx_m_anemia,Anemia y saturación,Músculo,1,NHLBI · Anemia por deficiencia de hierro,https://www.nhlbi.nih.gov/es/salud/anemia/anemia-ferropenica
+fx_m_anemia,Anemia y saturación,Músculo,2,Revisión del metabolismo del hierro y la formación de eritrocitos,https://pmc.ncbi.nlm.nih.gov/articles/PMC10425177/
+fx_m_anemia,Anemia y saturación,Músculo,3,British Thoracic Society · Interpretación de la saturación en anemia,https://pmc.ncbi.nlm.nih.gov/articles/PMC5531304/
+fx_m_anemia,Anemia y saturación,Músculo,4,OMS · Ferritina e inflamación,https://www.who.int/publications/i/item/9789240008526
+fx_m_anemia,Anemia y saturación,Músculo,5,"Vanobberghen y col., 2021  ·  Tanzania",https://pubmed.ncbi.nlm.nih.gov/33245866/
+m_ictus,Isquemia cerebral,Músculo,1,Alteraciones iónicas y edema en la isquemia,https://pmc.ncbi.nlm.nih.gov/articles/PMC3978072/
+m_ictus,Isquemia cerebral,Músculo,2,Resonancia de difusión en el ictus,https://pmc.ncbi.nlm.nih.gov/articles/PMC5898964/
+m_ictus,Isquemia cerebral,Músculo,3,Disfagia tras un accidente cerebrovascular,https://pmc.ncbi.nlm.nih.gov/articles/PMC4608439/
+m_ictus,Isquemia cerebral,Músculo,4,CDC · Signos de alarma de un derrame cerebral,https://www.cdc.gov/stroke/signs-symptoms/
+fx_m_ictus,Isquemia cerebral,Músculo,1,FDA · Tenecteplasa en ictus isquémico agudo,https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/103909s5197lbl.pdf
+fx_m_ictus,Isquemia cerebral,Músculo,2,AHA y ASA · Guía de atención del ictus isquémico agudo de 2026,https://www.ahajournals.org/doi/10.1161/STR.0000000000000513
+fx_m_ictus,Isquemia cerebral,Músculo,3,RadiologyInfo · Imagen y tratamiento del ictus,https://www.radiologyinfo.org/es/info/stroke
+fx_m_ictus,Isquemia cerebral,Músculo,4,Revisión del fallo de bombas iónicas y edema cerebral,https://pmc.ncbi.nlm.nih.gov/articles/PMC4817841/
+fx_m_ictus,Isquemia cerebral,Músculo,5,Imágenes del ictus isquémico y reperfusión,https://pmc.ncbi.nlm.nih.gov/articles/PMC5898964/
+fx_m_ictus,Isquemia cerebral,Músculo,6,CDC · Signos de alarma del ictus,https://www.cdc.gov/stroke/es/signs-symptoms/signos-y-sintomas-de-accidente-cerebrovascular.html
+fx_m_ictus,Isquemia cerebral,Músculo,7,"EXTEND-IA TNK  ·  Campbell y col., 2018",https://pubmed.ncbi.nlm.nih.gov/29694815/
+m_encefalo,Del hígado al cerebro,Músculo,1,Encefalopatía hepática y alteraciones cerebrales,https://pubmed.ncbi.nlm.nih.gov/22489256/
+m_encefalo,Del hígado al cerebro,Músculo,2,Amoníaco en cirrosis · Utilidad y limitaciones,https://pmc.ncbi.nlm.nih.gov/articles/PMC9050925/
+m_encefalo,Del hígado al cerebro,Músculo,3,Evaluación de la encefalopatía en cirrosis,https://pmc.ncbi.nlm.nih.gov/articles/PMC9168742/
+fx_m_encefalo,Del hígado al cerebro,Músculo,1,AASLD · Evaluación clínica y tratamiento de la encefalopatía hepática,https://www.aasld.org/liver-fellow-network/core-series/back-basics/back-basics-decoding-hepatic-encephalopathy
+fx_m_encefalo,Del hígado al cerebro,Músculo,2,DailyMed · Mecanismo intestinal de la lactulosa,https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2d90e2a4-334f-ab68-e063-6294a90affa6
+fx_m_encefalo,Del hígado al cerebro,Músculo,3,Revisión de la encefalopatía mínima y pruebas psicométricas,https://pmc.ncbi.nlm.nih.gov/articles/PMC3317375/
+fx_m_encefalo,Del hígado al cerebro,Músculo,4,"Sharma y col., 2009  ·  Prevención de recaídas",https://pubmed.ncbi.nlm.nih.gov/19501587/
+m_miastenia,Miastenia grave,Músculo,1,NINDS · Crisis miasténica,https://www.ninds.nih.gov/health-information/disorders/myasthenia-gravis
+m_miastenia,Miastenia grave,Músculo,2,NCBI · Receptores y miastenia,https://www.ncbi.nlm.nih.gov/books/NBK27923/
+m_miastenia,Miastenia grave,Músculo,3,Miastenia grave · Pruebas y manifestaciones,https://pmc.ncbi.nlm.nih.gov/articles/PMC9491427/
+fx_m_miastenia,Miastenia grave,Músculo,1,NINDS · Miastenia grave y crisis respiratoria,https://www.ninds.nih.gov/health-information/disorders/myasthenia-gravis
+fx_m_miastenia,Miastenia grave,Músculo,2,DailyMed · Acción de la piridostigmina en la placa motora,https://www.dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=a851795e-b7a8-40c3-9922-5e79d3eb4d92&type=display
+fx_m_miastenia,Miastenia grave,Músculo,3,NCBI Bookshelf · Estimulación nerviosa repetitiva,https://www.ncbi.nlm.nih.gov/sites/books/NBK594249/?report=printable
+fx_m_miastenia,Miastenia grave,Músculo,4,Milner-Brown y colaboradores · Función neuromuscular y piridostigmina,https://pubmed.ncbi.nlm.nih.gov/3574680/
+fx_m_miastenia,Miastenia grave,Músculo,5,"Goti y col., 1995  ·  Capacidad vital",https://pubmed.ncbi.nlm.nih.gov/7491557/
+m_miopatia,Miopatía mitocondrial,Músculo,1,Estudios de enfermedades mitocondriales primarias,https://pubmed.ncbi.nlm.nih.gov/40177789/
+m_miopatia,Miopatía mitocondrial,Músculo,2,Taivassalo et al. · Ejercicio en 40 pacientes,https://pubmed.ncbi.nlm.nih.gov/12538407/
+m_miopatia,Miopatía mitocondrial,Músculo,3,Miopatía mitocondrial y dificultad al esfuerzo,https://pubmed.ncbi.nlm.nih.gov/21813873/
+fx_m_miopatia,Miopatía mitocondrial,Músculo,1,Taivassalo y colaboradores · Extracción de oxígeno en cuarenta pacientes,https://pubmed.ncbi.nlm.nih.gov/12538407/
+fx_m_miopatia,Miopatía mitocondrial,Músculo,2,Jeppesen y colaboradores · Capacidad oxidativa antes y después del entrenamiento,https://pubmed.ncbi.nlm.nih.gov/16815877/
+fx_m_miopatia,Miopatía mitocondrial,Músculo,3,Mitochondrial Medicine Society · Seguimiento de enfermedades mitocondriales,https://pmc.ncbi.nlm.nih.gov/articles/PMC7804217/
+fx_m_miopatia,Miopatía mitocondrial,Músculo,4,Revisión clínica de diagnóstico y manejo de las miopatías mitocondriales,https://pmc.ncbi.nlm.nih.gov/articles/PMC10903095/
+m_resonancia,Mioglobina en vivo,Músculo,1,"Richardson et al. · Ejercicio y mioglobina, 1995",https://pubmed.ncbi.nlm.nih.gov/7560083/
+m_resonancia,Mioglobina en vivo,Músculo,2,JCI · Métodos y resultados del estudio,https://www.jci.org/articles/view/118237
+m_resonancia,Mioglobina en vivo,Músculo,3,Consenso · Espectroscopia muscular de protones,https://pubmed.ncbi.nlm.nih.gov/32022964/
+m_fdg,El sóleo al caminar,Músculo,1,"Kolk y col. · Captación de FDG durante la marcha, 2019",https://doi.org/10.1371/journal.pone.0215276
+m_fdg,El sóleo al caminar,Músculo,2,Figura 3 · El sóleo izquierdo de tres participantes,https://doi.org/10.1371/journal.pone.0215276.g003
+m_fdg,El sóleo al caminar,Músculo,3,PET de músculo y trazadores metabólicos,https://pmc.ncbi.nlm.nih.gov/articles/PMC11084667/
+m_pet,Riego y consumo cerebral,Músculo,1,"Fox y Raichle · Flujo y metabolismo cerebral, 1986",https://pubmed.ncbi.nlm.nih.gov/3485282/
+m_pet,Riego y consumo cerebral,Músculo,2,Fotones y detección de coincidencias en PET,https://pmc.ncbi.nlm.nih.gov/articles/PMC8490278/
+m_pcr,Recuperar la reserva,Músculo,1,"Isbell et al. · Recuperación de fosfocreatina, 2006",https://pmc.ncbi.nlm.nih.gov/articles/PMC2933934/
+m_pcr,Recuperar la reserva,Músculo,2,Consenso · Espectroscopia muscular de fósforo 31,https://pubmed.ncbi.nlm.nih.gov/32037688/
+m_huxley,1954 · Bandas que viajan,Músculo,1,"A. F. Huxley y Niedergerke · Interferencia, 1954",https://pubmed.ncbi.nlm.nih.gov/13165697/
+m_huxley,1954 · Bandas que viajan,Músculo,2,"H. E. Huxley y Hanson · Estriaciones, 1954",https://www.nature.com/articles/173973a0
+m_huxley,1954 · Bandas que viajan,Músculo,3,Historia y límites del modelo de deslizamiento,https://pmc.ncbi.nlm.nih.gov/articles/PMC5642817/
+m_huxley,1954 · Bandas que viajan,Músculo,4,Hugh Huxley · Microscopía y estructura muscular,https://pmc.ncbi.nlm.nih.gov/articles/PMC4190654/
+m_laser,1994 · Pinzas ópticas,Músculo,1,"Finer, Simmons y Spudich · Pinzas ópticas, 1994",https://pubmed.ncbi.nlm.nih.gov/8139653/
+m_laser,1994 · Pinzas ópticas,Músculo,2,Del ensayo de tres esferas a la fibra muscular,https://pmc.ncbi.nlm.nih.gov/articles/PMC6073448/
+k_deficit,Piruvato acumulado,Metabolismo,1,GeneReviews · Déficit de piruvato deshidrogenasa,https://www.ncbi.nlm.nih.gov/books/NBK571223/
+k_deficit,Piruvato acumulado,Metabolismo,2,Alberts y cols. · Energía de los nutrientes,https://www.ncbi.nlm.nih.gov/books/NBK26882/
+k_deficit,Piruvato acumulado,Metabolismo,3,Haddad y Mohiuddin · Ciclo del ácido cítrico,https://www.ncbi.nlm.nih.gov/books/NBK541072/
+fx_k_deficit,Piruvato acumulado,Metabolismo,1,GeneReviews · Déficit primario y seguimiento,https://www.ncbi.nlm.nih.gov/books/NBK571223/
+fx_k_deficit,Piruvato acumulado,Metabolismo,2,Revisión · Cetonas y cofactor de la enzima,https://pmc.ncbi.nlm.nih.gov/articles/PMC4003492/
+fx_k_deficit,Piruvato acumulado,Metabolismo,3,Sofou y cols. · Evolución de 19 pacientes,https://pubmed.ncbi.nlm.nih.gov/28101805/
+fx_k_deficit,Piruvato acumulado,Metabolismo,4,"Lactato en sangre  ·  Sofou y col., 2017",https://onlinelibrary.wiley.com/doi/full/10.1007/s10545-016-0011-5
+k_bombeo,Poco flujo al músculo,Metabolismo,1,Aporte de oxígeno en insuficiencia cardíaca,https://pubmed.ncbi.nlm.nih.gov/28679061/
+k_bombeo,Poco flujo al músculo,Metabolismo,2,Ejercicio y transporte de oxígeno,https://pubmed.ncbi.nlm.nih.gov/6846163/
+k_bombeo,Poco flujo al músculo,Metabolismo,3,Alberts y cols. · La mitocondria,https://www.ncbi.nlm.nih.gov/books/NBK26894/
+k_bombeo,Poco flujo al músculo,Metabolismo,4,Músculo y reservas durante el ejercicio,https://pmc.ncbi.nlm.nih.gov/articles/PMC10527431/
+fx_k_bombeo,Poco flujo al músculo,Metabolismo,1,Entrega de oxígeno en el esfuerzo · Revisión,https://pubmed.ncbi.nlm.nih.gov/28679061/
+fx_k_bombeo,Poco flujo al músculo,Metabolismo,2,American Heart Association · Fármacos,https://www.heart.org/en/health-topics/heart-failure/treatment-options-for-heart-failure/medications-used-to-treat-heart-failure
+fx_k_bombeo,Poco flujo al músculo,Metabolismo,3,"DailyMed · Carvedilol, efecto y límites",https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=07c619c6-4a0c-445e-94fa-664a54f68a39
+fx_k_bombeo,Poco flujo al músculo,Metabolismo,4,AHA · Fracción de eyección,https://www.heart.org/en/health-topics/heart-failure/diagnosing-heart-failure/ejection-fraction-heart-failure-measurement
+fx_k_bombeo,Poco flujo al músculo,Metabolismo,5,AHA · Prueba de esfuerzo con análisis de gases,https://professional.heart.org/en/science-news/2016-Focused-Update-Clinical-Recommendations-for-Cardiopulmonary-Exercise-Testing-Data-Assessment/commentary
+fx_k_bombeo,Poco flujo al músculo,Metabolismo,6,"Esfuerzo y carvedilol  ·  Castro y col., 2005",https://onlinelibrary.wiley.com/doi/full/10.1016/j.ejheart.2004.11.009
+k_miopatia,Miopatía mitocondrial,Metabolismo,1,"Taivassalo y cols., 2003 · 40 pacientes",https://pubmed.ncbi.nlm.nih.gov/12538407/
+k_miopatia,Miopatía mitocondrial,Metabolismo,2,Miopatías mitocondriales · Evaluación clínica,https://pmc.ncbi.nlm.nih.gov/articles/PMC10903095/
+k_miopatia,Miopatía mitocondrial,Metabolismo,3,Alberts y cols. · La mitocondria,https://www.ncbi.nlm.nih.gov/books/NBK26894/
+fx_k_miopatia,Miopatía mitocondrial,Metabolismo,1,Taivassalo y cols. · Respuesta al ejercicio,https://pubmed.ncbi.nlm.nih.gov/12538407/
+fx_k_miopatia,Miopatía mitocondrial,Metabolismo,2,GeneReviews · Deficiencia primaria de Q10,https://www.ncbi.nlm.nih.gov/books/NBK410087/
+fx_k_miopatia,Miopatía mitocondrial,Metabolismo,3,Revisión sistemática · Q10 y respuesta variable,https://pmc.ncbi.nlm.nih.gov/articles/PMC9443948/
+fx_k_miopatia,Miopatía mitocondrial,Metabolismo,4,Evaluación de las miopatías mitocondriales,https://pmc.ncbi.nlm.nih.gov/articles/PMC10903095/
+fx_k_miopatia,Miopatía mitocondrial,Metabolismo,5,"Oxígeno y miopatía  ·  Taivassalo y col., 2003",https://doi.org/10.1093/brain/awg028
+k_crio,De la imagen al modelo,Metabolismo,1,"Palade, 1952 · Ultraestructura mitocondrial",https://pubmed.ncbi.nlm.nih.gov/12996882/
+k_crio,De la imagen al modelo,Metabolismo,2,"Lai y cols., 2023 · ATP sintasa humana",https://doi.org/10.1016/j.molcel.2023.04.029
+k_crio,De la imagen al modelo,Metabolismo,3,"RCSB PDB · 8H9S, estado 1, datos CC0",https://www.rcsb.org/structure/8H9S
+k_crio,De la imagen al modelo,Metabolismo,4,EMBL-EBI · Reconstrucción desde proyecciones,https://www.ebi.ac.uk/training/online/courses/structural-biology-learning-pathway/intro-to-cryoem-spa/image-processing/
+k_crio,De la imagen al modelo,Metabolismo,5,"RCSB PDB · ATP sintasa humana, 8H9T",https://www.rcsb.org/structure/8H9T
+k_crio,De la imagen al modelo,Metabolismo,6,"RCSB PDB · ATP sintasa humana, 8H9V",https://www.rcsb.org/structure/8H9V
+k_crio,De la imagen al modelo,Metabolismo,7,"RCSB PDB · ATP sintasa humana, 8H9U",https://www.rcsb.org/structure/8H9U
+k_glut,Una puerta para la glucosa,Metabolismo,1,Estructura experimental de GLUT4 humano en nanodisco,https://www.rcsb.org/structure/7WSM
+k_glut,Una puerta para la glucosa,Metabolismo,2,Yuan y col. · Criomicroscopía de GLUT4 y ensayo de transporte,https://doi.org/10.1038/s41467-022-30235-5
+k_glut,Una puerta para la glucosa,Metabolismo,3,Ejercicio y transporte de glucosa en músculo,https://pmc.ncbi.nlm.nih.gov/articles/PMC6835691/
+k_glut,Una puerta para la glucosa,Metabolismo,4,NCBI Bookshelf · Transportador GLUT4,https://www.ncbi.nlm.nih.gov/books/NBK537322/
+k_glut,Una puerta para la glucosa,Metabolismo,5,Mapa de criomicroscopía EMD-32760,https://www.ebi.ac.uk/emdb/EMD-32760
+k_glut,Una puerta para la glucosa,Metabolismo,6,Política de acceso de EMDB,https://www.ebi.ac.uk/emdb/documentation/policies
+k_pliegue,Una proteína se despliega,Metabolismo,1,Mioglobina oxigenada de cachalote · 1MBO,https://www.rcsb.org/structure/1MBO
+k_pliegue,Una proteína se despliega,Metabolismo,2,PDB-101 · Hierro y sitio de unión de mioglobina,https://pdb101.rcsb.org/motm/1
+k_pliegue,Una proteína se despliega,Metabolismo,3,Interacciones electrostáticas en la estructura y el plegamiento,https://pmc.ncbi.nlm.nih.gov/articles/PMC5831536/
+k_pliegue,Una proteína se despliega,Metabolismo,4,Desnaturalización térmica de mioglobina equina y movilidad iónica,https://pmc.ncbi.nlm.nih.gov/articles/PMC7790998/
+k_pliegue,Una proteína se despliega,Metabolismo,5,Respuesta al choque térmico en mamíferos,https://pmc.ncbi.nlm.nih.gov/articles/PMC11113869/
+k_pliegue,Una proteína se despliega,Metabolismo,6,Proteínas auxiliares y control del plegamiento,https://pmc.ncbi.nlm.nih.gov/articles/PMC12550075/
+k_pliegue,Una proteína se despliega,Metabolismo,7,La formación de fibrina,https://pmc.ncbi.nlm.nih.gov/articles/PMC5536120/
+k_pliegue,Una proteína se despliega,Metabolismo,8,"Phillips · Cristalografía de la oximioglobina a 1,6 Å",https://pubmed.ncbi.nlm.nih.gov/7463482/
+k_pliegue,Una proteína se despliega,Metabolismo,9,"UniProt P02185 · Cachalote, metionina inicial y cadena madura",https://www.uniprot.org/uniprotkb/P02185/entry
+k_pliegue,Una proteína se despliega,Metabolismo,10,RCSB · Mapas de densidad electrónica y coeficientes de validación,https://www.rcsb.org/docs/general-help/electron-density-maps-and-coefficient-files
+k_pliegue,Una proteína se despliega,Metabolismo,11,"Google DeepMind y EMBL-EBI · AlphaFold DB P02185, vista adaptada",https://alphafold.ebi.ac.uk/entry/P02185
+k_pliegue,Una proteína se despliega,Metabolismo,12,"Jumper y cols. · AlphaFold 2, datos de entrenamiento y método",https://doi.org/10.1038/s41586-021-03819-2
+k_pliegue,Una proteína se despliega,Metabolismo,13,Varadi y cols. · AlphaFold Protein Structure Database,https://doi.org/10.1093/nar/gkab1061
+k_pliegue,Una proteína se despliega,Metabolismo,14,Varadi y cols. · Actualización de AlphaFold DB de 2024,https://doi.org/10.1093/nar/gkad1011
+k_pliegue,Una proteína se despliega,Metabolismo,15,EMBL-EBI · Alcance y limitaciones de AlphaFold 2,https://www.ebi.ac.uk/training/online/courses/alphafold/an-introductory-guide-to-its-strengths-and-limitations/strengths-and-limitations-of-alphafold/
+k_pliegue,Una proteína se despliega,Metabolismo,16,EMBL-EBI · Cómo interpretar la confianza local pLDDT,https://www.ebi.ac.uk/training/online/courses/alphafold/inputs-and-outputs/evaluating-alphafolds-predicted-structures-using-confidence-scores/plddt-understanding-local-confidence/
+k_pliegue,Una proteína se despliega,Metabolismo,17,Licencia de la predicción adaptada · CC BY 4.0,https://creativecommons.org/licenses/by/4.0/
+k_pliegue,Una proteína se despliega,Metabolismo,18,"wwPDB · Ajuste del cristal y sus ligandos, secciones 6.1 y 6.4",https://files.rcsb.org/validation/view/1mbo_full_validation.pdf#page=18
+k_pliegue,Una proteína se despliega,Metabolismo,19,"Jumper y cols. · AlphaFold 2, datos de entrenamiento y método",https://pmc.ncbi.nlm.nih.gov/articles/PMC8371605/
+k_pliegue,Una proteína se despliega,Metabolismo,20,Varadi y cols. · AlphaFold Protein Structure Database,https://pmc.ncbi.nlm.nih.gov/articles/PMC8728224/
+k_pliegue,Una proteína se despliega,Metabolismo,21,Varadi y cols. · Actualización de AlphaFold DB de 2024,https://pmc.ncbi.nlm.nih.gov/articles/PMC10767828/
+k_resonancia,Seguir el carbono,Metabolismo,1,"Befroy y cols., 2008 · Figura 1 y tabla 2",https://doi.org/10.1073/pnas.0808889105
+k_resonancia,Seguir el carbono,Metabolismo,2,Espectroscopia de resonancia en músculo,https://pmc.ncbi.nlm.nih.gov/articles/PMC4788529/
+k_resonancia,Seguir el carbono,Metabolismo,3,Consenso sobre espectroscopia de fósforo en músculo · NMR in Biomedicine,https://doi.org/10.1002/nbm.4246
+k_manometro,1936 · Medir el aire,Metabolismo,1,"Stare y Baumann, 1936 · Tabla 1 de Krebs",https://www.nobelprize.org/uploads/2018/06/krebs-lecture.pdf#page=3
+k_manometro,1936 · Medir el aire,Metabolismo,2,Manometría · Fundamento de la medición,https://college.holycross.edu/faculty/kprestwi/physiology/phys_labs/phys_resting_metabolism_lab/phys_supplement_manometry.pdf
+k_manometro,1936 · Medir el aire,Metabolismo,3,"Krebs, 1953 · Conferencia Nobel, figs. 2 y 3",https://www.nobelprize.org/uploads/2018/06/krebs-lecture.pdf#page=4
+k_descubrimiento,1937 · Cerrar el ciclo,Metabolismo,1,"Krebs y Johnson, 1937 · Reedición de 1980",https://doi.org/10.1016/0014-5793(80)80564-3
+k_descubrimiento,1937 · Cerrar el ciclo,Metabolismo,2,"Krebs, 1953 · Conferencia Nobel, figs. 2 y 3",https://www.nobelprize.org/uploads/2018/06/krebs-lecture.pdf#page=4
+k_descubrimiento,1937 · Cerrar el ciclo,Metabolismo,3,"Stare y Baumann, 1936 · Tabla 1 de Krebs",https://www.nobelprize.org/uploads/2018/06/krebs-lecture.pdf#page=3
+k_giro,1997 · Ver el giro,Metabolismo,1,"Noji y cols., 1997 · Observación de la rotación",https://pubmed.ncbi.nlm.nih.gov/9069291/
+k_giro,1997 · Ver el giro,Metabolismo,2,"Lai y cols., 2023 · ATP sintasa humana",https://doi.org/10.1016/j.molcel.2023.04.029
+r_proteina,Pérdida de proteínas,Riñón,1,NIDDK · Enfermedad glomerular,https://www.niddk.nih.gov/health-information/kidney-disease/glomerular-disease
+r_proteina,Pérdida de proteínas,Riñón,2,"Cunanan, Zhang, Peired y Barua · Podocitos, 2025",https://doi.org/10.3389/fcell.2025.1564847
+r_proteina,Pérdida de proteínas,Riñón,3,NIDDK · Función de los riñones,https://www.niddk.nih.gov/health-information/kidney-disease/kidneys-how-they-work
+r_proteina,Pérdida de proteínas,Riñón,4,Acidosis y enfermedad renal crónica,https://pmc.ncbi.nlm.nih.gov/articles/PMC5757582/
+fx_r_proteina,Pérdida de proteínas,Riñón,1,NIDDK · Enfermedad glomerular y edema,https://www.niddk.nih.gov/health-information/kidney-disease/glomerular-disease
+fx_r_proteina,Pérdida de proteínas,Riñón,2,Podocitos y barrera glomerular,https://doi.org/10.3389/fcell.2025.1564847
+fx_r_proteina,Pérdida de proteínas,Riñón,3,National Kidney Foundation · Efectos y límites,https://www.kidney.org/kidney-topics/ace-inhibitors-and-arbs
+fx_r_proteina,Pérdida de proteínas,Riñón,4,DailyMed · Losartán y receptor de angiotensina,https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9949448f-c3b9-44ee-94ed-c1aca8c90f39
+fx_r_proteina,Pérdida de proteínas,Riñón,5,"Proteínas en la orina  ·  Webb y col., 2010",https://pmc.ncbi.nlm.nih.gov/articles/PMC2827569/
+r_perfusion,Cuando llega menos sangre,Riñón,1,NCBI Bookshelf · Filtración glomerular,https://www.ncbi.nlm.nih.gov/books/NBK500032/
+r_perfusion,Cuando llega menos sangre,Riñón,2,Oxigenación renal y enfermedad renal crónica,https://pmc.ncbi.nlm.nih.gov/articles/PMC5487476/
+r_perfusion,Cuando llega menos sangre,Riñón,3,NIDDK · Función de los riñones,https://www.niddk.nih.gov/health-information/kidney-disease/kidneys-how-they-work
+fx_r_perfusion,Cuando llega menos sangre,Riñón,1,Interacción entre perfusión renal y congestión,https://pmc.ncbi.nlm.nih.gov/articles/PMC7280015/
+fx_r_perfusion,Cuando llega menos sangre,Riñón,2,"AHA, ACC y HFSA · Manejo de la congestión",https://www.heart.org/-/media/832EA0F4E73948848612F228F7FA2D35.pdf#page=68
+fx_r_perfusion,Cuando llega menos sangre,Riñón,3,"NCBI Bookshelf · Furosemida, NKCC2 y seguridad",https://www.ncbi.nlm.nih.gov/books/NBK499921/
+fx_r_perfusion,Cuando llega menos sangre,Riñón,4,ACC · Diuresis y creatinina en la congestión,https://www.acc.org/Latest-in-Cardiology/ten-points-to-remember/2020/03/09/15/28/Diuretic-Therapy-for-Patients-With-Heart-Failure
+fx_r_perfusion,Cuando llega menos sangre,Riñón,5,"DOSE  ·  Felker y col., 2011",https://pmc.ncbi.nlm.nih.gov/articles/PMC3412356/
+r_anemia,"Riñón, médula y sangre",Riñón,1,NIDDK · Anemia y enfermedad renal crónica,https://www.niddk.nih.gov/health-information/kidney-disease/anemia
+r_anemia,"Riñón, médula y sangre",Riñón,2,Equilibrio ácido-base y electrolitos en enfermedad renal,https://pmc.ncbi.nlm.nih.gov/articles/PMC5757582/
+r_anemia,"Riñón, médula y sangre",Riñón,3,Amonio urinario y acidosis en enfermedad renal,https://pmc.ncbi.nlm.nih.gov/articles/PMC5533248/
+r_anemia,"Riñón, médula y sangre",Riñón,4,Transporte y oxigenación tisular,https://pmc.ncbi.nlm.nih.gov/articles/PMC3261580/
+fx_r_anemia,"Riñón, médula y sangre",Riñón,1,NIDDK · Anemia y enfermedad renal crónica,https://www.niddk.nih.gov/health-information/kidney-disease/anemia
+fx_r_anemia,"Riñón, médula y sangre",Riñón,2,NCBI · Intersticio renal y eritropoyesis,https://www.ncbi.nlm.nih.gov/books/NBK539871/
+fx_r_anemia,"Riñón, médula y sangre",Riñón,3,Eritropoyetina · Receptores en médula ósea,https://pmc.ncbi.nlm.nih.gov/articles/PMC3579209/
+fx_r_anemia,"Riñón, médula y sangre",Riñón,4,"DailyMed · Epoetina alfa, vigilancia y riesgos",https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1f2d0b28-9cc5-4523-80b8-637fdaf3f7a5
+fx_r_anemia,"Riñón, médula y sangre",Riñón,5,"CHOIR  ·  Singh y col., 2006",https://pubmed.ncbi.nlm.nih.gov/17108343/
+r_glucosuria,Glucosa en la orina,Riñón,1,NCBI · Filtración y reabsorción de glucosa,https://www.ncbi.nlm.nih.gov/books/NBK557441/
+r_glucosuria,Glucosa en la orina,Riñón,2,"Nephron, 2015 · Umbral de excreción en la glucosuria familiar",https://pubmed.ncbi.nlm.nih.gov/25896487/
+r_glucosuria,Glucosa en la orina,Riñón,3,Manual MSD · Glucosuria renal sin hiperglucemia,https://www.msdmanuals.com/es/professional/nefrolog%C3%ADa/anomal%C3%ADas-del-transporte-renal/glucosuria-renal
+r_glucosuria,Glucosa en la orina,Riñón,4,Manual MSD · Hiperglucemia y diuresis osmótica,https://www.msdmanuals.com/professional/endocrine-and-metabolic-disorders/diabetes-mellitus-and-hypoglycemia/type-2-diabetes-mellitus
+fx_r_glucosuria,Glucosa en la orina,Riñón,1,NCBI Bookshelf · Transporte de glucosa,https://www.ncbi.nlm.nih.gov/books/NBK557441/
+fx_r_glucosuria,Glucosa en la orina,Riñón,2,Nephron · Glucosuria familiar en ocho personas,https://pubmed.ncbi.nlm.nih.gov/25896487/
+fx_r_glucosuria,Glucosa en la orina,Riñón,3,Manual MSD · Glucosuria renal aislada,https://www.msdmanuals.com/es/professional/nefrolog%C3%ADa/anomal%C3%ADas-del-transporte-renal/glucosuria-renal
+fx_r_glucosuria,Glucosa en la orina,Riñón,4,DailyMed · Empagliflozina y pruebas en orina,https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=942a82a4-cbbd-4e44-9965-8d03f767912b
+r_concentracion,Resistencia a vasopresina,Riñón,1,NIDDK · Diabetes insípida y balance de agua,https://www.niddk.nih.gov/health-information/kidney-disease/diabetes-insipidus
+r_concentracion,Resistencia a vasopresina,Riñón,2,"Nielsen y cols., 1995 · Localización de los canales y paso de agua",https://pubmed.ncbi.nlm.nih.gov/7532304/
+r_concentracion,Resistencia a vasopresina,Riñón,3,"Deen y cols., 1994 · Acuaporina 2 y concentración de la orina humana",https://pubmed.ncbi.nlm.nih.gov/8140421/
+r_concentracion,Resistencia a vasopresina,Riñón,4,GeneReviews · Resistencia renal a la vasopresina,https://www.ncbi.nlm.nih.gov/books/NBK1177/
+fx_r_concentracion,Resistencia a vasopresina,Riñón,1,NIDDK · Diabetes insípida y balance de agua,https://www.niddk.nih.gov/health-information/kidney-disease/diabetes-insipidus
+fx_r_concentracion,Resistencia a vasopresina,Riñón,2,GeneReviews · Resistencia a la vasopresina,https://www.ncbi.nlm.nih.gov/books/NBK1177/
+fx_r_concentracion,Resistencia a vasopresina,Riñón,3,Mecanismo propuesto para las tiazidas,https://pmc.ncbi.nlm.nih.gov/articles/PMC5210200/
+fx_r_concentracion,Resistencia a vasopresina,Riñón,4,Nielsen y cols. · Acuaporinas y agua,https://pubmed.ncbi.nlm.nih.gov/7532304/
+fx_r_concentracion,Resistencia a vasopresina,Riñón,5,"Agua y orina  ·  Caletti y col., 2014",https://pubmed.ncbi.nlm.nih.gov/24337364/
+r_acidosis,Acidosis tubular distal,Riñón,1,NIDDK · Acidosis tubular renal de tipo uno,https://www.niddk.nih.gov/health-information/kidney-disease/renal-tubular-acidosis
+r_acidosis,Acidosis tubular distal,Riñón,2,"Estudio de tejido renal, 1998 · Bomba de protones y células intercaladas",https://pubmed.ncbi.nlm.nih.gov/9582552/
+r_acidosis,Acidosis tubular distal,Riñón,3,"Nature Reviews Nephrology, 2023 · Mecanismos de la acidosis tubular distal",https://pubmed.ncbi.nlm.nih.gov/37016093/
+r_acidosis,Acidosis tubular distal,Riñón,4,Manual MSD · Equilibrio ácido-base y compensación respiratoria,https://www.msdmanuals.com/professional/nephrology/acid-base-regulation-and-disorders/acid-base-regulation
+fx_r_acidosis,Acidosis tubular distal,Riñón,1,NIDDK · Acidosis tubular y reposición de base,https://www.niddk.nih.gov/health-information/kidney-disease/renal-tubular-acidosis
+fx_r_acidosis,Acidosis tubular distal,Riñón,2,Nature Reviews Nephrology · Defecto distal,https://pubmed.ncbi.nlm.nih.gov/37016093/
+fx_r_acidosis,Acidosis tubular distal,Riñón,3,ERKNet y ESPN · Acidosis tubular distal,https://pubmed.ncbi.nlm.nih.gov/33914889/
+fx_r_acidosis,Acidosis tubular distal,Riñón,4,Manual MSD · Compensaciones ácido-base,https://www.msdmanuals.com/professional/multimedia/table/primary-changes-and-compensations-in-simple-acid-base-disorders
+fx_r_acidosis,Acidosis tubular distal,Riñón,5,"AEMPS · Metabolismo del citrato y bicarbonato, sección 5.2",https://cima.aemps.es/cima/dochtml/ft/1201517001/FT_1201517001.html
+fx_r_acidosis,Acidosis tubular distal,Riñón,6,"Acidosis tubular  ·  Bertholet-Thomas y col., 2021",https://pmc.ncbi.nlm.nih.gov/articles/PMC7701073/
+r_tc,Comprobar un riñón,Riñón,1,Wasserthal y cols. · TotalSegmentator v2.0.1 · CC BY 4.0,https://zenodo.org/records/10047292
+r_tc,Comprobar un riñón,Riñón,2,"Wasserthal y cols. · Radiology AI, 2023",https://pubmed.ncbi.nlm.nih.gov/37795137/
+r_tc,Comprobar un riñón,Riñón,3,NIDDK · Función de los riñones,https://www.niddk.nih.gov/health-information/kidney-disease/kidneys-how-they-work
+r_bold,Oxígeno y resonancia,Riñón,1,Prasad y cols. · Resonancia BOLD renal,https://pubmed.ncbi.nlm.nih.gov/8989140/
+r_bold,Oxígeno y resonancia,Riñón,2,Limitaciones de BOLD en el riñón,https://pmc.ncbi.nlm.nih.gov/articles/PMC6106642/
+r_bold,Oxígeno y resonancia,Riñón,3,Oxigenación renal y enfermedad renal crónica,https://pmc.ncbi.nlm.nih.gov/articles/PMC5487476/
+r_podocitos,El podocito al microscopio,Riñón,1,"Cunanan, Zhang, Peired y Barua · Podocitos, 2025",https://doi.org/10.3389/fcell.2025.1564847
+r_podocitos,El podocito al microscopio,Riñón,2,"Cunanan y cols. · Figura 1, CC BY 4.0",https://commons.wikimedia.org/wiki/File:Podocyte_morphology.jpg
+r_micropuncion,Una gota decisiva,Riñón,1,Historia de la medición del filtrado glomerular,https://pmc.ncbi.nlm.nih.gov/articles/PMC8675900/
+r_micropuncion,Una gota decisiva,Riñón,2,NCBI Bookshelf · Filtración glomerular,https://www.ncbi.nlm.nih.gov/books/NBK500032/
+r_micropuncion,Una gota decisiva,Riñón,3,Histología de la nefrona · NCBI,https://www.ncbi.nlm.nih.gov/books/NBK554411/
+r_inulina,Medir sin mirar dentro,Riñón,1,"Shannon y Smith · Aclaramiento de inulina, 1935",https://pubmed.ncbi.nlm.nih.gov/16694313/
+r_inulina,Medir sin mirar dentro,Riñón,2,Historia de la medición del filtrado glomerular,https://pmc.ncbi.nlm.nih.gov/articles/PMC8675900/
+r_inulina,Medir sin mirar dentro,Riñón,3,NCBI Bookshelf · Filtración glomerular,https://www.ncbi.nlm.nih.gov/books/NBK500032/
+r_inulina,Medir sin mirar dentro,Riñón,4,Histología de la nefrona · NCBI,https://www.ncbi.nlm.nih.gov/books/NBK554411/
+n_nervio_corteza,Tocar y corregir,Sistema nervioso,1,NCBI · Áreas motoras y sensitivas de la corteza,https://www.ncbi.nlm.nih.gov/books/NBK575742/
+n_nervio_corteza,Tocar y corregir,Sistema nervioso,2,NCBI · Corteza somatosensorial,https://www.ncbi.nlm.nih.gov/books/NBK555915/
+n_nervio_corteza,Tocar y corregir,Sistema nervioso,3,Neurociencia · Modulación del movimiento por el cerebelo,https://www.ncbi.nlm.nih.gov/books/NBK11043/
+n_nervio_mielina,Un impulso en el axón,Sistema nervioso,1,Neurociencia · Mielina y velocidad de conducción,https://www.ncbi.nlm.nih.gov/books/NBK10921/
+n_nervio_mielina,Un impulso en el axón,Sistema nervioso,2,NCBI · Potencial de acción neuronal,https://www.ncbi.nlm.nih.gov/books/NBK546639/
+n_nervio_esclerosis,Cuando falla la mielina,Sistema nervioso,1,NINDS · Esclerosis múltiple y diagnóstico,https://www.ninds.nih.gov/health-information/disorders/multiple-sclerosis-ms
+n_nervio_esclerosis,Cuando falla la mielina,Sistema nervioso,2,NCBI · Consecuencias de la desmielinización,https://www.ncbi.nlm.nih.gov/books/NBK222386/
+n_nervio_esclerosis,Cuando falla la mielina,Sistema nervioso,3,Resonancia y diagnóstico diferencial,https://pmc.ncbi.nlm.nih.gov/articles/PMC6336166/
+fx_n_nervio_esclerosis,Cuando falla la mielina,Sistema nervioso,1,NINDS · Síntomas y diagnóstico de esclerosis múltiple,https://www.ninds.nih.gov/health-information/disorders/multiple-sclerosis-ms
+fx_n_nervio_esclerosis,Cuando falla la mielina,Sistema nervioso,2,National Academies · Bases celulares de la esclerosis múltiple,https://www.ncbi.nlm.nih.gov/books/NBK222386/?report=printable
+fx_n_nervio_esclerosis,Cuando falla la mielina,Sistema nervioso,3,"FDA · Ocrelizumab, mecanismo y riesgos",https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761053s036lbl.pdf
+fx_n_nervio_esclerosis,Cuando falla la mielina,Sistema nervioso,4,Hauser y colaboradores · Ensayos OPERA I y II,https://pubmed.ncbi.nlm.nih.gov/28002679/
+fx_n_nervio_esclerosis,Cuando falla la mielina,Sistema nervioso,5,Revisión de los límites de la imagen para medir remielinización,https://pmc.ncbi.nlm.nih.gov/articles/PMC4335693/
+n_nervio_difusion,Reconstruir un trayecto,Sistema nervioso,1,"Basser et al. · Tensor de difusión, 1994",https://pubmed.ncbi.nlm.nih.gov/8130344/
+n_nervio_difusion,Reconstruir un trayecto,Sistema nervioso,2,Tractografía y cruces de fibras en la vía visual,https://pmc.ncbi.nlm.nih.gov/articles/PMC7965487/
+n_nervio_difusion,Reconstruir un trayecto,Sistema nervioso,3,Validación de tractografía frente a trazadores,https://pmc.ncbi.nlm.nih.gov/articles/PMC5034837/
+rm_volumen,Resonancia cerebral,Sistema nervioso,1,"Filimonova y cols. · Resonancia y segmentación de glioblastoma, 2026",https://doi.org/10.1038/s41597-026-07953-2
+rm_volumen,Resonancia cerebral,Sistema nervioso,2,"OpenNeuro · Volúmenes y máscaras, versión 3.0.0 · CC0",https://doi.org/10.18112/openneuro.ds007045.v3.0.0
+rm_volumen,Resonancia cerebral,Sistema nervioso,3,NIBIB · Cómo funciona la resonancia magnética,https://www.nibib.nih.gov/sites/default/files/2022-05/Fact-Sheet-Magnetic-Resonance-Imaging-MRI.pdf
+rm_volumen,Resonancia cerebral,Sistema nervioso,4,NiBabel · Coordenadas y orientación de los vóxeles,https://nipy.org/nibabel/coordinate_systems.html
+rm_volumen,Resonancia cerebral,Sistema nervioso,5,"Lewiner y cols. · Extracción de superficies por celdas, 2003",https://thomas.lewiner.org/pub/marching_cubes_jgt.html
+rm_mascara,Medir una lesión,Sistema nervioso,1,"Filimonova y cols. · Resonancia y segmentación de glioblastoma, 2026",https://doi.org/10.1038/s41597-026-07953-2
+rm_mascara,Medir una lesión,Sistema nervioso,2,"OpenNeuro · Volúmenes y máscaras, versión 3.0.0 · CC0",https://doi.org/10.18112/openneuro.ds007045.v3.0.0
+rm_mascara,Medir una lesión,Sistema nervioso,3,Selecting Neuroimaging Techniques · Señal y supresión del líquido en FLAIR,https://pmc.ncbi.nlm.nih.gov/articles/PMC3869600/
+rm_mascara,Medir una lesión,Sistema nervioso,4,"Taha y Hanbury · Cómo evaluar una segmentación 3D, 2015",https://pubmed.ncbi.nlm.nih.gov/26263899/
+rm_mascara,Medir una lesión,Sistema nervioso,5,SciPy · Dilatación binaria de una máscara,https://docs.scipy.org/doc/scipy/reference/generated/scipy.ndimage.binary_dilation.html
+n_nervio_voltaje,1952 · Fijar el voltaje,Sistema nervioso,1,Hodgkin y Huxley · Corrientes de sodio y potasio,https://pubmed.ncbi.nlm.nih.gov/14946713/
+n_nervio_voltaje,1952 · Fijar el voltaje,Sistema nervioso,2,Hodgkin y Huxley · Modelo cuantitativo de 1952,https://pubmed.ncbi.nlm.nih.gov/12991237/
+n_nervio_voltaje,1952 · Fijar el voltaje,Sistema nervioso,3,Historia de la fijación de voltaje y signos,https://pmc.ncbi.nlm.nih.gov/articles/PMC3424716/
+n_nervio_voltaje,1952 · Fijar el voltaje,Sistema nervioso,4,UCSB · Formulación con reposo de −65 mV,https://sites.engineering.ucsb.edu/~moehlis/per_danzl_dissertation.pdf#page=24
+n_ojo_capas,El camino de la luz,Visión,1,Instituto Nacional del Ojo · Cómo funciona el ojo,https://www.nei.nih.gov/eye-health-information/healthy-vision/how-eyes-work
+n_ojo_capas,El camino de la luz,Visión,2,NCBI · Anatomía de la vía visual,https://www.ncbi.nlm.nih.gov/books/NBK553189/
+n_ojo_foton,De la luz a la señal,Visión,1,Neurociencia · Transducción de la luz,https://www.ncbi.nlm.nih.gov/books/NBK10806/
+n_ojo_foton,De la luz a la señal,Visión,2,Bioquímica de la fototransducción,https://www.ncbi.nlm.nih.gov/books/NBK28244/
+n_ojo_foton,De la luz a la señal,Visión,3,NCBI · Vía visual hasta la corteza,https://www.ncbi.nlm.nih.gov/books/NBK553189/
+n_ojo_foton,De la luz a la señal,Visión,4,"Baylor, Lamb y Yau · Respuesta de bastones a fotones individuales",https://pmc.ncbi.nlm.nih.gov/articles/PMC1281447/
+n_ojo_edema,Edema macular diabético,Visión,1,Instituto Nacional del Ojo · Retinopatía diabética,https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/diabetic-retinopathy
+n_ojo_edema,Edema macular diabético,Visión,2,Imagen de la retina en la diabetes,https://pmc.ncbi.nlm.nih.gov/articles/PMC4773981/
+n_ojo_edema,Edema macular diabético,Visión,3,Aplicaciones y límites de la tomografía óptica,https://pmc.ncbi.nlm.nih.gov/articles/PMC6590481/
+fx_n_ojo_edema,Edema macular diabético,Visión,1,National Eye Institute · Retinopatía y evaluación de la mácula,https://www.nei.nih.gov/sites/default/files/2026-10/La-retinopatia-diabetica-lo-que-usted-debe-saber_0.pdf
+fx_n_ojo_edema,Edema macular diabético,Visión,2,National Eye Institute · Tratamientos que bloquean VEGF,https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/diabetic-retinopathy/injections-treat-eye-conditions
+fx_n_ojo_edema,Edema macular diabético,Visión,3,FDA · Aflibercept y receptores del endotelio,https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/761355s005lbl.pdf
+fx_n_ojo_edema,Edema macular diabético,Visión,4,DRCR Retina Network · Protocolo V y agudeza conservada,https://pubmed.ncbi.nlm.nih.gov/31037289/
+fx_n_ojo_edema,Edema macular diabético,Visión,5,Revisión de grosor macular y agudeza visual tras el tratamiento,https://pubmed.ncbi.nlm.nih.gov/37008395/
+fx_n_ojo_edema,Edema macular diabético,Visión,6,NEI · Visión inicial y Protocolo V,https://www.nei.nih.gov/research-and-training/research-news/watchful-waiting-reasonable-patients-diabetic-macular-edema-and-good-vision
+n_ojo_oct,1991 · Cortes con luz,Visión,1,"Huang et al. · Tomografía óptica, 1991",https://pubmed.ncbi.nlm.nih.gov/1957169/
+n_ojo_oct,1991 · Cortes con luz,Visión,2,Retina humana · Estudio clínico de 1995,https://pubmed.ncbi.nlm.nih.gov/7887846/
+n_ojo_oct,1991 · Cortes con luz,Visión,3,Interferometría y medición de la retina,https://pmc.ncbi.nlm.nih.gov/articles/PMC3075740/
+n_hueso_cadera,La carga de una pisada,Hueso,1,Bergmann et al. · Fuerzas de contacto en cadera,https://pubmed.ncbi.nlm.nih.gov/11410170/
+n_hueso_cadera,La carga de una pisada,Hueso,2,Reparto de cargas en el cuello del fémur,https://pubmed.ncbi.nlm.nih.gov/25582355/
+n_hueso_cadera,La carga de una pisada,Hueso,3,Mecánica del hueso sano y enfermo,https://pmc.ncbi.nlm.nih.gov/articles/PMC6053074/
+n_hueso_remodelado,Hueso en renovación,Hueso,1,NCBI · Fisiología del remodelado óseo,https://www.ncbi.nlm.nih.gov/books/NBK499863/
+n_hueso_remodelado,Hueso en renovación,Hueso,2,NCBI · Mecanobiología del hueso,https://www.ncbi.nlm.nih.gov/books/NBK7494/
+n_hueso_osteoporosis,Osteoporosis y fractura,Hueso,1,NIAMS · Osteoporosis y riesgo de fractura,https://www.niams.nih.gov/health-topics/osteoporosis
+n_hueso_osteoporosis,Osteoporosis y fractura,Hueso,2,Estructura ósea y límites de las pruebas,https://pmc.ncbi.nlm.nih.gov/articles/PMC5975657/
+n_hueso_osteoporosis,Osteoporosis y fractura,Hueso,3,Fuerza muscular tras una fractura,https://pubmed.ncbi.nlm.nih.gov/33030682/
+fx_n_hueso_osteoporosis,Osteoporosis y fractura,Hueso,1,NIAMS · Lectura de la densitometría ósea,https://www.niams.nih.gov/es/informacion-de-salud/pruebas-de-densidad-mineral-osea-lo-que-significan-los-numeros
+fx_n_hueso_osteoporosis,Osteoporosis y fractura,Hueso,2,Guía clínica de prevención y tratamiento de la osteoporosis,https://pmc.ncbi.nlm.nih.gov/articles/pmid/35478046/
+fx_n_hueso_osteoporosis,Osteoporosis y fractura,Hueso,3,DailyMed · Alendronato y resorción ósea,https://www.dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=e2fac28d-ad91-4cdc-a003-9fdeac073f76&type=display
+fx_n_hueso_osteoporosis,Osteoporosis y fractura,Hueso,4,Black y colaboradores · Estudio FIT en mujeres con fractura vertebral previa,https://pubmed.ncbi.nlm.nih.gov/8950879/
+n_hueso_dxa,Dos energías de rayos X,Hueso,1,RadiologyInfo · Densitometría por doble energía,https://www.radiologyinfo.org/en/info/dexa
+n_hueso_dxa,Dos energías de rayos X,Hueso,2,Densidad por área y por volumen en osteoporosis,https://pmc.ncbi.nlm.nih.gov/articles/PMC4962923/
+n_hueso_dxa,Dos energías de rayos X,Hueso,3,Técnicas para medir la calidad ósea,https://pmc.ncbi.nlm.nih.gov/articles/PMC5604329/
+n_hueso_tomografia,De vóxeles a cargas,Hueso,1,Microtomografía de 18 fémures y carga simulada,https://pubmed.ncbi.nlm.nih.gov/25582355/
+n_hueso_tomografia,De vóxeles a cargas,Hueso,2,Reconstrucción y análisis por elementos finitos,https://pmc.ncbi.nlm.nih.gov/articles/PMC2766693/
+n_hueso_tomografia,De vóxeles a cargas,Hueso,3,Modelos de conectividad de las trabéculas,https://pmc.ncbi.nlm.nih.gov/articles/PMC11103010/
+n_piel_barrera,Una barrera que cambia,Piel,1,NCBI · Anatomía de la epidermis y la dermis,https://www.ncbi.nlm.nih.gov/books/NBK470464/
+n_piel_barrera,Una barrera que cambia,Piel,2,NCBI · Organización del estrato córneo,https://www.ncbi.nlm.nih.gov/books/NBK513299/
+n_piel_calor,Del esfuerzo al sudor,Piel,1,Regulación de la temperatura bajo estrés térmico,https://pmc.ncbi.nlm.nih.gov/articles/PMC9394784/
+n_piel_calor,Del esfuerzo al sudor,Piel,2,Flujo cutáneo y enfriamiento tras el esfuerzo,https://pmc.ncbi.nlm.nih.gov/articles/PMC8165173/
+n_piel_calor_extremo,Calor extremo,Piel,1,Regulación de la temperatura y límites de la evaporación,https://journals.physiology.org/doi/10.1152/physrev.00047.2021
+n_piel_calor_extremo,Calor extremo,Piel,2,Humedad relativa y temperatura corporal durante la carrera,https://pubmed.ncbi.nlm.nih.gov/28349085/
+n_piel_calor_extremo,Calor extremo,Piel,3,"Deshidratación, hipertermia y volumen por latido en deportistas",https://pubmed.ncbi.nlm.nih.gov/9104860/
+n_piel_calor_extremo,Calor extremo,Piel,4,Función cardiovascular durante el estrés por calor,https://pubmed.ncbi.nlm.nih.gov/20345414/
+n_piel_calor_extremo,Calor extremo,Piel,5,"CDC y NIOSH · Golpe de calor, signos de alarma y respuesta",https://www.cdc.gov/niosh/heat-stress/about/illnesses.html
+fx_n_piel_calor_extremo,Calor extremo,Piel,1,CDC · Signos y gravedad del golpe de calor,https://www.cdc.gov/niosh/heat-stress/about/illnesses.html
+fx_n_piel_calor_extremo,Calor extremo,Piel,2,Society of Critical Care Medicine · Guía de tratamiento del golpe de calor,https://www.sccm.org/clinical-resources/guidelines/guidelines/guideline-for-the-treatment-of-heat-stroke
+fx_n_piel_calor_extremo,Calor extremo,Piel,3,Regulación de la temperatura humana y evaporación del sudor,https://pmc.ncbi.nlm.nih.gov/articles/PMC9394784/
+fx_n_piel_calor_extremo,Calor extremo,Piel,4,"Estudio de humedad, temperatura y circulación en corredores",https://pubmed.ncbi.nlm.nih.gov/28349085/
+fx_n_piel_calor_extremo,Calor extremo,Piel,5,National Athletic Trainers’ Association · Enfermedades por calor durante el esfuerzo,https://pmc.ncbi.nlm.nih.gov/articles/PMC4639891/
+fx_n_piel_calor_extremo,Calor extremo,Piel,6,González-Alonso y colaboradores · Deshidratación y volumen expulsado por latido,https://pubmed.ncbi.nlm.nih.gov/9104860/
+fx_n_piel_calor_extremo,Calor extremo,Piel,7,"Armstrong y col., 1996  ·  Estudio en corredores",https://pubmed.ncbi.nlm.nih.gov/8768154/
+n_piel_quemadura,Una quemadura extensa,Piel,1,NCBI · Pérdida de volumen en quemaduras extensas,https://www.ncbi.nlm.nih.gov/books/NBK537190/
+n_piel_quemadura,Una quemadura extensa,Piel,2,Evaluación y repercusión de quemaduras graves,https://pmc.ncbi.nlm.nih.gov/articles/PMC6904939/
+fx_n_piel_quemadura,Una quemadura extensa,Piel,1,American Burn Association · Guía de reanimación del choque por quemaduras,https://pubmed.ncbi.nlm.nih.gov/38051821/
+fx_n_piel_quemadura,Una quemadura extensa,Piel,2,Manual MSD · Consecuencias y evaluación de quemaduras graves,https://www.msdmanuals.com/es/professional/lesiones-y-envenenamientos/quemaduras/quemaduras
+fx_n_piel_quemadura,Una quemadura extensa,Piel,3,NCBI Bookshelf · Pérdida de volumen y seguimiento de la reposición,https://www.ncbi.nlm.nih.gov/books/NBK537190/
+fx_n_piel_quemadura,Una quemadura extensa,Piel,4,Revisión de la inflamación y lesión vascular en quemaduras extensas,https://pmc.ncbi.nlm.nih.gov/articles/PMC5627559/
+fx_n_piel_quemadura,Una quemadura extensa,Piel,5,"Mosier y col., 2010  ·  Tabla 5",https://pmc.ncbi.nlm.nih.gov/articles/PMC3045668/
+n_piel_doppler,La sangre bajo la piel,Piel,1,"Kloppenberg et al. · Perfusión y cicatrización, 2001",https://pubmed.ncbi.nlm.nih.gov/11348744/
+n_piel_doppler,La sangre bajo la piel,Piel,2,Imagen Doppler en quemaduras · Ensayo clínico,https://pubmed.ncbi.nlm.nih.gov/26710049/
+n_piel_doppler,La sangre bajo la piel,Piel,3,Principios del Doppler y evaluación de quemaduras,https://pmc.ncbi.nlm.nih.gov/articles/PMC6904939/
+v_digestivo_ruta,Digestión y transporte,Digestión,1,NIDDK · Digestión y absorción,https://www.niddk.nih.gov/health-information/digestive-diseases/digestive-system-how-it-works
+v_digestivo_ruta,Digestión y transporte,Digestión,2,"Wasserthal y col. · TC s0667, CC BY 4.0",https://zenodo.org/records/10047292
+v_digestivo_ruta,Digestión y transporte,Digestión,3,Creative Commons Atribución 4.0,https://creativecommons.org/licenses/by/4.0/
+v_digestivo_acido,El ácido del estómago,Digestión,1,NCBI Bookshelf · Célula parietal y bomba de protones,https://www.ncbi.nlm.nih.gov/books/NBK547758/
+v_digestivo_acido,El ácido del estómago,Digestión,2,NCBI Bookshelf · Estómago y secreción,https://www.ncbi.nlm.nih.gov/books/NBK535425/
+v_digestivo_acido,El ácido del estómago,Digestión,3,Fisiología de la célula parietal,https://pmc.ncbi.nlm.nih.gov/articles/PMC7327232/
+v_digestivo_acido,El ácido del estómago,Digestión,4,NCBI Bookshelf · Digestión de proteínas,https://www.ncbi.nlm.nih.gov/books/NBK544242/
+v_digestivo_acido,El ácido del estómago,Digestión,5,Pepsina humana · PDB 1PSN,https://www.rcsb.org/structure/1PSN
+v_digestivo_acido,El ácido del estómago,Digestión,6,Equilibrio de ácidos y bases,https://www.ncbi.nlm.nih.gov/books/NBK507807/
+v_digestivo_acido,El ácido del estómago,Digestión,7,Determinación de gases en sangre,https://www.ncbi.nlm.nih.gov/books/NBK371/
+v_digestivo_acido,El ácido del estómago,Digestión,8,Interacciones electrostáticas en la estructura y el plegamiento,https://pmc.ncbi.nlm.nih.gov/articles/PMC5831536/
+v_digestivo_acido,El ácido del estómago,Digestión,9,Reconstrucción s0667 · TotalSegmentator,https://zenodo.org/records/10047292
+v_digestivo_acido,El ácido del estómago,Digestión,10,"RCSB · Bomba gástrica porcina modificada, 6JXH",https://www.rcsb.org/structure/6JXH
+v_digestivo_acido,El ácido del estómago,Digestión,11,Yamamoto y colaboradores · Intercambio entre protones y potasio,https://doi.org/10.7554/eLife.47701
+v_digestivo_absorcion,La pared intestinal,Digestión,1,NIDDK · Digestión y absorción,https://www.niddk.nih.gov/health-information/digestive-diseases/digestive-system-how-it-works
+v_digestivo_absorcion,La pared intestinal,Digestión,2,Fisiología de los transportadores de glucosa,https://pmc.ncbi.nlm.nih.gov/articles/PMC5425736/
+v_digestivo_absorcion,La pared intestinal,Digestión,3,Transporte de glucosa en el enterocito,https://pmc.ncbi.nlm.nih.gov/articles/PMC4137142/
+v_digestivo_pancreas,La señal de insulina,Digestión,1,Actividad eléctrica y secreción de insulina,https://pmc.ncbi.nlm.nih.gov/articles/PMC5866358/
+v_digestivo_pancreas,La señal de insulina,Digestión,2,NIDDK · Resistencia a la insulina,https://www.niddk.nih.gov/health-information/diabetes/overview/what-is-diabetes/prediabetes-insulin-resistance
+v_digestivo_reflujo,Cuando el ácido asciende,Digestión,1,NIDDK · Tratamiento del reflujo gastroesofágico,https://www.niddk.nih.gov/health-information/digestive-diseases/acid-reflux-ger-gerd-adults/treatment
+v_digestivo_reflujo,Cuando el ácido asciende,Digestión,2,Farmacología de los inhibidores de la bomba de protones,https://pmc.ncbi.nlm.nih.gov/articles/PMC2855237/
+v_digestivo_reflujo,Cuando el ácido asciende,Digestión,3,Activación y bloqueo de la bomba gástrica,https://pmc.ncbi.nlm.nih.gov/articles/PMC3548122/
+v_digestivo_reflujo,Cuando el ácido asciende,Digestión,4,Medición de acidez intragástrica en 24 h · PMID 9305485,https://pubmed.ncbi.nlm.nih.gov/9305485/
+v_digestivo_reflujo,Cuando el ácido asciende,Digestión,5,NCBI Bookshelf · Célula parietal y bomba de protones,https://www.ncbi.nlm.nih.gov/books/NBK547758/
+v_digestivo_reflujo,Cuando el ácido asciende,Digestión,6,NCBI Bookshelf · Estómago y secreción,https://www.ncbi.nlm.nih.gov/books/NBK535425/
+v_digestivo_reflujo,Cuando el ácido asciende,Digestión,7,Fisiología de la célula parietal,https://pmc.ncbi.nlm.nih.gov/articles/PMC7327232/
+v_digestivo_reflujo,Cuando el ácido asciende,Digestión,8,"RCSB · Bomba gástrica porcina modificada, 6JXH",https://www.rcsb.org/structure/6JXH
+v_digestivo_reflujo,Cuando el ácido asciende,Digestión,9,Yamamoto y colaboradores · Intercambio entre protones y potasio,https://doi.org/10.7554/eLife.47701
+v_digestivo_reflujo,Cuando el ácido asciende,Digestión,10,Reflujo con inhibidores de la bomba · pH e impedancia,https://pmc.ncbi.nlm.nih.gov/articles/PMC4991531/
+v_digestivo_reflujo,Cuando el ácido asciende,Digestión,11,Reconstrucción s0667 · TotalSegmentator,https://zenodo.org/records/10047292
+fx_v_digestivo_reflujo,Cuando el ácido asciende,Digestión,1,NIDDK · Tratamiento del reflujo gastroesofágico,https://www.niddk.nih.gov/health-information/digestive-diseases/acid-reflux-ger-gerd-adults/treatment
+fx_v_digestivo_reflujo,Cuando el ácido asciende,Digestión,2,Farmacocinética y farmacodinámica de los inhibidores de la bomba,https://pmc.ncbi.nlm.nih.gov/articles/PMC3548122/
+fx_v_digestivo_reflujo,Cuando el ácido asciende,Digestión,3,Impedancia y reflujo durante la inhibición de ácido,https://pmc.ncbi.nlm.nih.gov/articles/PMC4991531/
+fx_v_digestivo_reflujo,Cuando el ácido asciende,Digestión,4,Ensayo en voluntarios · registro de pH durante 24 horas,https://pubmed.ncbi.nlm.nih.gov/9305485/
+fx_v_digestivo_reflujo,Cuando el ácido asciende,Digestión,5,Bomba gástrica por cristalografía · variante porcina sin omeprazol,https://www.rcsb.org/structure/6JXH
+v_digestivo_celiaquia,Celiaquía y anemia,Digestión,1,"Stefanelli y col. · Atrofia de vellosidades, inflamación y hierro",https://www.mdpi.com/2072-6643/12/8/2176
+v_digestivo_celiaquia,Celiaquía y anemia,Digestión,2,NIDDK · Anticuerpos y biopsia de intestino delgado,https://www.niddk.nih.gov/health-information/professionals/clinical-tools-patient-management/digestive-diseases/celiac-disease-health-care-professionals
+v_digestivo_celiaquia,Celiaquía y anemia,Digestión,3,NHLBI · Anemia por deficiencia de hierro,https://www.nhlbi.nih.gov/health/anemia/iron-deficiency-anemia
+v_digestivo_celiaquia,Celiaquía y anemia,Digestión,4,Mahadev y col. · Metanálisis de celiaquía en la anemia ferropénica,https://pubmed.ncbi.nlm.nih.gov/29689265/
+v_digestivo_celiaquia,Celiaquía y anemia,Digestión,5,"Wasserthal y col. · Duodeno de la tomografía s0667, CC BY 4.0",https://zenodo.org/records/10047292
+fx_v_digestivo_celiaquia,Celiaquía y anemia,Digestión,1,NIDDK · Tratamiento de la enfermedad celíaca,https://www.niddk.nih.gov/health-information/digestive-diseases/celiac-disease/treatment
+fx_v_digestivo_celiaquia,Celiaquía y anemia,Digestión,2,NHLBI · Deficiencia de hierro y anemia,https://www.nhlbi.nih.gov/health/anemia/iron-deficiency-anemia
+fx_v_digestivo_celiaquia,Celiaquía y anemia,Digestión,3,Stefanelli y cols. · Vellosidades y hierro,https://www.mdpi.com/2072-6643/12/8/2176
+fx_v_digestivo_celiaquia,Celiaquía y anemia,Digestión,4,AGA · Seguimiento y límites de los anticuerpos,https://pubmed.ncbi.nlm.nih.gov/30578783/
+fx_v_digestivo_celiaquia,Celiaquía y anemia,Digestión,5,"Celiaquía y hierro  ·  Annibale y col., 2001",https://pubmed.ncbi.nlm.nih.gov/11197242/
+v_digestivo_diabetes,Diabetes de tipo dos,Digestión,1,NIDDK · Resistencia a la insulina,https://www.niddk.nih.gov/health-information/diabetes/overview/what-is-diabetes/prediabetes-insulin-resistance
+v_digestivo_diabetes,Diabetes de tipo dos,Digestión,2,NIDDK · Hemoglobina glucosilada,https://www.niddk.nih.gov/health-information/diagnostic-tests/a1c-test
+v_digestivo_diabetes,Diabetes de tipo dos,Digestión,3,NIDDK · Causas de la enfermedad renal,https://www.niddk.nih.gov/health-information/kidney-disease/chronic-kidney-disease-ckd/causes
+fx_v_digestivo_diabetes,Diabetes de tipo dos,Digestión,1,NIDDK · Resistencia a la insulina,https://www.niddk.nih.gov/health-information/diabetes/overview/what-is-diabetes/prediabetes-insulin-resistance
+fx_v_digestivo_diabetes,Diabetes de tipo dos,Digestión,2,DailyMed · Metformina y función renal,https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e1ebb146-acfd-4301-a79c-f5bb243f8575
+fx_v_digestivo_diabetes,Diabetes de tipo dos,Digestión,3,NIDDK · Hemoglobina glucosilada y sus límites,https://www.niddk.nih.gov/health-information/diagnostic-tests/a1c-test
+fx_v_digestivo_diabetes,Diabetes de tipo dos,Digestión,4,"Glucosa y metformina  ·  Hundal y col., 2000",https://pmc.ncbi.nlm.nih.gov/articles/PMC2995498/
+v_digestivo_ph,Veinticuatro horas de pH,Digestión,1,NIDDK · Tratamiento del reflujo gastroesofágico,https://www.niddk.nih.gov/health-information/digestive-diseases/acid-reflux-ger-gerd-adults/treatment
+v_digestivo_ph,Veinticuatro horas de pH,Digestión,2,Farmacología de los inhibidores de la bomba de protones,https://pmc.ncbi.nlm.nih.gov/articles/PMC2855237/
+v_digestivo_ph,Veinticuatro horas de pH,Digestión,3,Activación y bloqueo de la bomba gástrica,https://pmc.ncbi.nlm.nih.gov/articles/PMC3548122/
+v_digestivo_ph,Veinticuatro horas de pH,Digestión,4,Medición de acidez intragástrica en 24 h · PMID 9305485,https://pubmed.ncbi.nlm.nih.gov/9305485/
+v_digestivo_ph,Veinticuatro horas de pH,Digestión,5,Equilibrio de ácidos y bases,https://www.ncbi.nlm.nih.gov/books/NBK507807/
+v_digestivo_ph,Veinticuatro horas de pH,Digestión,6,Determinación de gases en sangre,https://www.ncbi.nlm.nih.gov/books/NBK371/
+v_digestivo_ph,Veinticuatro horas de pH,Digestión,7,"RCSB · Bomba gástrica porcina modificada, 6JXH",https://www.rcsb.org/structure/6JXH
+v_digestivo_ph,Veinticuatro horas de pH,Digestión,8,Yamamoto y colaboradores · Intercambio entre protones y potasio,https://doi.org/10.7554/eLife.47701
+v_digestivo_ph,Veinticuatro horas de pH,Digestión,9,Reflujo con inhibidores de la bomba · pH e impedancia,https://pmc.ncbi.nlm.nih.gov/articles/PMC4991531/
+v_digestivo_ph,Veinticuatro horas de pH,Digestión,10,Reconstrucción s0667 · TotalSegmentator,https://zenodo.org/records/10047292
+v_digestivo_mucosa,Medir la absorción,Digestión,1,"Virta y col. · Dos biopsias y su superficie, figura 4 · CC BY 4.0",https://www.nature.com/articles/s41598-020-69487-w#Fig4
+v_digestivo_mucosa,Medir la absorción,Digestión,2,"Virta y col. · Histología y microtomografía, figura 1 · CC BY 4.0",https://www.frontiersin.org/journals/immunology/articles/10.3389/fimmu.2022.945197/full
+v_digestivo_mucosa,Medir la absorción,Digestión,3,Barrett y col. · Absorción intestinal de hierro con dos isótopos estables,https://pubmed.ncbi.nlm.nih.gov/1327638/
+v_digestivo_mucosa,Medir la absorción,Digestión,4,Cómo se distingue la absorción del uso del hierro en la sangre,https://doi.org/10.1007/s40262-024-01421-z
+v_digestivo_mucosa,Medir la absorción,Digestión,5,IUPAC · Relación entre masa y carga en un espectro de masas,https://goldbook.iupac.org/terms/view/M03749
+v_digestivo_mucosa,Medir la absorción,Digestión,6,NIDDK · Endoscopia y biopsia del intestino delgado,https://www.niddk.nih.gov/health-information/informacion-de-la-salud/enfermedades-digestivas/enfermedad-celiaca/diagnostico
+v_digestivo_mucosa,Medir la absorción,Digestión,7,"Wasserthal y col. · Duodeno y estómago de la TC s0667, CC BY 4.0",https://zenodo.org/records/10047292
+v_digestivo_mucosa,Medir la absorción,Digestión,8,Licencia de las imágenes de Virta y col. · CC BY 4.0,https://creativecommons.org/licenses/by/4.0/
+v_digestivo_pinza,Medir la resistencia,Digestión,1,"DeFronzo y col. · Pinza de glucosa, 1979",https://pubmed.ncbi.nlm.nih.gov/382871/
+v_digestivo_pinza,Medir la resistencia,Digestión,2,Cómo medir la resistencia a la insulina,https://pmc.ncbi.nlm.nih.gov/articles/PMC9542105/
+v_endocrino_tiroides,La tiroides,Endocrino,1,Endotext · Síntesis y secreción de hormonas tiroideas,https://www.ncbi.nlm.nih.gov/books/NBK285550/
+v_endocrino_tiroides,La tiroides,Endocrino,2,"Endotext · Eje hipotálamo, hipófisis y tiroides",https://www.ncbi.nlm.nih.gov/books/NBK278958/
+v_endocrino_tiroides,La tiroides,Endocrino,3,"Wasserthal y col. · TC s0667, CC BY 4.0",https://zenodo.org/records/10047292
+v_endocrino_tiroides,La tiroides,Endocrino,4,Creative Commons Atribución 4.0,https://creativecommons.org/licenses/by/4.0/
+v_endocrino_foliculo,Dentro del folículo,Endocrino,1,NCBI · La glándula tiroides,https://www.ncbi.nlm.nih.gov/books/NBK28/
+v_endocrino_foliculo,Dentro del folículo,Endocrino,2,Endotext · Síntesis y secreción de hormonas tiroideas,https://www.ncbi.nlm.nih.gov/books/NBK285550/
+v_endocrino_hipo,Hipotiroidismo primario,Endocrino,1,NIDDK · Enfermedad de Hashimoto,https://www.niddk.nih.gov/health-information/endocrine-diseases/hashimotos-disease
+v_endocrino_hipo,Hipotiroidismo primario,Endocrino,2,NIDDK · Estudios de la tiroides,https://www.niddk.nih.gov/health-information/diagnostic-tests/thyroid
+v_endocrino_hipo,Hipotiroidismo primario,Endocrino,3,"Endotext · Eje hipotálamo, hipófisis y tiroides",https://www.ncbi.nlm.nih.gov/books/NBK278958/
+fx_v_endocrino_hipo,Hipotiroidismo primario,Endocrino,1,NIDDK · Tiroiditis de Hashimoto,https://www.niddk.nih.gov/health-information/endocrine-diseases/hashimotos-disease
+fx_v_endocrino_hipo,Hipotiroidismo primario,Endocrino,2,NIDDK · Pruebas tiroideas,https://www.niddk.nih.gov/health-information/diagnostic-tests/thyroid
+fx_v_endocrino_hipo,Hipotiroidismo primario,Endocrino,3,DailyMed · Tiroxina y receptores nucleares,https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=87333260-fe57-4d99-886c-7c66cb063898
+fx_v_endocrino_hipo,Hipotiroidismo primario,Endocrino,4,American Thyroid Association · Anticuerpos,https://www.thyroid.org/hashimotos-thyroiditis/
+fx_v_endocrino_hipo,Hipotiroidismo primario,Endocrino,5,"Ruíz-Pacheco y col., 2023  ·  Tabla 5",https://www.mdpi.com/2227-9059/11/3/811
+v_endocrino_yodo,Seguir el yodo,Endocrino,1,Historia temprana de los estudios con radioyodo,https://pubmed.ncbi.nlm.nih.gov/9133679/
+v_endocrino_yodo,Seguir el yodo,Endocrino,2,RSNA y ACR · Captación y gammagrafía tiroidea,https://www.radiologyinfo.org/en/info/thyroiduptake
+v_endocrino_yodo,Seguir el yodo,Endocrino,3,NIDDK · Estudios de la tiroides,https://www.niddk.nih.gov/health-information/diagnostic-tests/thyroid
+v_linfa_flujo,El retorno linfático,Sistema linfático,1,Transporte y bombeo linfáticos,https://pmc.ncbi.nlm.nih.gov/articles/PMC9899645/
+v_linfa_flujo,El retorno linfático,Sistema linfático,2,StatPearls · Sistema linfático,https://pubmed.ncbi.nlm.nih.gov/30020619/
+v_linfa_flujo,El retorno linfático,Sistema linfático,3,Transporte linfático humano y fluorescencia en el infrarrojo cercano,https://pmc.ncbi.nlm.nih.gov/articles/PMC3000461/
+v_linfa_bazo,El filtro del bazo,Sistema linfático,1,Biomecánica del eritrocito en el bazo humano,https://pmc.ncbi.nlm.nih.gov/articles/PMC4948333/
+v_linfa_bazo,El filtro del bazo,Sistema linfático,2,Compartimentos inmunitarios del bazo humano,https://pmc.ncbi.nlm.nih.gov/articles/PMC12484289/
+v_linfa_bazo,El filtro del bazo,Sistema linfático,3,Hipoesplenismo funcional y frotis,https://pmc.ncbi.nlm.nih.gov/articles/PMC4103047/
+v_linfa_bazo,El filtro del bazo,Sistema linfático,4,"Wasserthal y col. · TC s0667, CC BY 4.0",https://zenodo.org/records/10047292
+v_linfa_asplenia,Cuando falta el bazo,Sistema linfático,1,"Luu, Spelman y Woolley · Funciones del bazo y sepsis tras esplenectomía",https://pmc.ncbi.nlm.nih.gov/articles/PMC6748314/
+v_linfa_asplenia,Cuando falta el bazo,Sistema linfático,2,Kirkineska y col. · Hipoesplenismo funcional y cuerpos de Howell y Jolly,https://pmc.ncbi.nlm.nih.gov/articles/PMC4103047/
+v_linfa_asplenia,Cuando falta el bazo,Sistema linfático,3,CDC · Asplenia funcional o anatómica y enfermedad neumocócica invasiva,https://www.cdc.gov/mmwr/volumes/72/rr/rr7203a1.htm
+v_linfa_asplenia,Cuando falta el bazo,Sistema linfático,4,CDC · Sepsis y disfunción de órganos,https://www.cdc.gov/sepsis/about/index.html
+v_linfa_asplenia,Cuando falta el bazo,Sistema linfático,5,"Wasserthal y col. · Bazo de la tomografía s0667, CC BY 4.0",https://zenodo.org/records/10047292
+fx_v_linfa_asplenia,Cuando falta el bazo,Sistema linfático,1,CDC · Condiciones de riesgo y vacunación antineumocócica,https://www.cdc.gov/pneumococcal/hcp/vaccine-recommendations/risk-indications.html
+fx_v_linfa_asplenia,Cuando falta el bazo,Sistema linfático,2,CDC y ACIP · Vacunas conjugadas y función de los anticuerpos,https://www.cdc.gov/mmwr/volumes/72/rr/rr7203a1.htm
+fx_v_linfa_asplenia,Cuando falta el bazo,Sistema linfático,3,American Society of Hematology · Prevención de infecciones en la asplenia,https://pmc.ncbi.nlm.nih.gov/articles/PMC7727556/
+fx_v_linfa_asplenia,Cuando falta el bazo,Sistema linfático,4,Revisión de las pruebas de función esplénica,https://pubmed.ncbi.nlm.nih.gov/20853172/
+fx_v_linfa_asplenia,Cuando falta el bazo,Sistema linfático,5,"DREVAC  ·  Melica y col., 2023",https://academic.oup.com/cid/article/76/11/1949/7006790
+v_linfa_edema,Linfedema,Sistema linfático,1,NCI · Linfedema y complicaciones,https://www.cancer.gov/about-cancer/treatment/side-effects/lymphedema
+v_linfa_edema,Linfedema,Sistema linfático,2,RSNA y ACR · Linfogammagrafía,https://www.radiologyinfo.org/en/info/lympho
+v_linfa_edema,Linfedema,Sistema linfático,3,Evaluación del drenaje por imagen,https://pmc.ncbi.nlm.nih.gov/articles/PMC10827820/
+fx_v_linfa_edema,Linfedema,Sistema linfático,1,Instituto Nacional del Cáncer · Linfedema y terapia descongestiva,https://www.cancer.gov/espanol/cancer/tratamiento/efectos-secundarios/linfedema
+fx_v_linfa_edema,Linfedema,Sistema linfático,2,Instituto Nacional del Cáncer · Mediciones del linfedema,https://www.cancer.gov/about-cancer/treatment/side-effects/lymphedema/lymphedema-hp-pdq
+fx_v_linfa_edema,Linfedema,Sistema linfático,3,RadiologyInfo · Linfogammagrafía,https://www.radiologyinfo.org/es/info/lympho
+fx_v_linfa_edema,Linfedema,Sistema linfático,4,Revisión clínica del linfedema y los límites de los diuréticos,https://pmc.ncbi.nlm.nih.gov/articles/PMC7755442/
+fx_v_linfa_edema,Linfedema,Sistema linfático,5,Revisión de los vasos linfáticos y el linfedema secundario,https://pmc.ncbi.nlm.nih.gov/articles/PMC5497342/
+fx_v_linfa_edema,Linfedema,Sistema linfático,6,"Dayes y col., 2013  ·  Linfedema del brazo",https://pubmed.ncbi.nlm.nih.gov/24043733/
+v_linfa_filtrado,Medir el filtro del bazo,Sistema linfático,1,"Qiang y col. · Microcanales y cortes de bazo humano, figura 2 · CC BY 4.0",https://pmc.ncbi.nlm.nih.gov/articles/PMC9963977/#fig02
+v_linfa_filtrado,Medir el filtro del bazo,Sistema linfático,2,Deplaine y col. · Microscopía y paso de hematíes entre células endoteliales,https://pmc.ncbi.nlm.nih.gov/articles/PMC3062417/
+v_linfa_filtrado,Medir el filtro del bazo,Sistema linfático,3,Filtración de hematíes a través de las rendijas del bazo humano,https://doi.org/10.1073/pnas.2300095120
+v_linfa_filtrado,Medir el filtro del bazo,Sistema linfático,4,NHLBI · Causa y mecanismo de la enfermedad de células falciformes,https://www.nhlbi.nih.gov/health/sickle-cell-disease/causes
+v_linfa_filtrado,Medir el filtro del bazo,Sistema linfático,5,Evans y Fung · Geometría de referencia de los glóbulos rojos,https://pubmed.ncbi.nlm.nih.gov/4635577/
+v_linfa_filtrado,Medir el filtro del bazo,Sistema linfático,6,"Wasserthal y col. · Bazo de la TC s0667, CC BY 4.0",https://zenodo.org/records/10047292
+v_linfa_filtrado,Medir el filtro del bazo,Sistema linfático,7,Licencia de las imágenes de Qiang y col. · CC BY 4.0,https://creativecommons.org/licenses/by/4.0/
+v_linfa_ganglio,Un ganglio en tres ejes,Sistema linfático,1,"Yao y Browne · Ganglio v1.4, CC BY 4.0",https://doi.org/10.48539/HBM532.TNXR.875
+v_linfa_ganglio,Un ganglio en tres ejes,Sistema linfático,2,"Li, Germain y Gerner · Microscopía Ce3D, 2017",https://pmc.ncbi.nlm.nih.gov/articles/PMC5584454/
+v_linfa_ganglio,Un ganglio en tres ejes,Sistema linfático,3,Transporte de células a los ganglios,https://pubmed.ncbi.nlm.nih.gov/34065513/
+v_linfa_ganglio,Un ganglio en tres ejes,Sistema linfático,4,Creative Commons Atribución 4.0,https://creativecommons.org/licenses/by/4.0/
+v_reproductor_testiculo,Eje testicular,Reproducción,1,StatPearls · Sistema reproductor masculino,https://www.ncbi.nlm.nih.gov/books/NBK538429/
+v_reproductor_testiculo,Eje testicular,Reproducción,2,StatPearls · Fisiología de la testosterona,https://www.ncbi.nlm.nih.gov/books/NBK526128/
+v_reproductor_ovario,Ciclo ovárico,Reproducción,1,Endotext · Folículos y ovulación,https://www.ncbi.nlm.nih.gov/books/NBK279054/
+v_reproductor_ovario,Ciclo ovárico,Reproducción,2,"Browne y Schlehlein · HuBMAP, CC BY 4.0",https://humanatlas.io/3d-reference-library
+v_reproductor_ovario,Ciclo ovárico,Reproducción,3,"Browne y Schlehlein · Útero, 2024",https://doi.org/10.48539/HBM627.VTKD.892
+v_reproductor_ovario,Ciclo ovárico,Reproducción,4,Creative Commons Atribución 4.0,https://creativecommons.org/licenses/by/4.0/
+v_reproductor_hipo,Hipogonadismo primario,Reproducción,1,Endocrine Society · Hipogonadismo masculino,https://www.endocrine.org/clinical-practice-guidelines/testosterone-therapy
+v_reproductor_hipo,Hipogonadismo primario,Reproducción,2,Endocrine Society · Testosterona y hueso,https://www.endocrine.org/patient-engagement/endocrine-library/hypogonadism
+v_reproductor_hipo,Hipogonadismo primario,Reproducción,3,StatPearls · Fisiología de la testosterona,https://www.ncbi.nlm.nih.gov/books/NBK526128/
+fx_v_reproductor_hipo,Hipogonadismo primario,Reproducción,1,Endocrine Society · Diagnóstico y fertilidad,https://www.endocrine.org/clinical-practice-guidelines/testosterone-therapy
+fx_v_reproductor_hipo,Hipogonadismo primario,Reproducción,2,Endotext · Leydig y receptor androgénico,https://www.ncbi.nlm.nih.gov/books/NBK279000/
+fx_v_reproductor_hipo,Hipogonadismo primario,Reproducción,3,Endocrine Society · Vigilancia del hematocrito,https://pubmed.ncbi.nlm.nih.gov/29562364/
+fx_v_reproductor_hipo,Hipogonadismo primario,Reproducción,4,DailyMed · Testosterona y espermatogénesis,https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0d84e5a6-11e9-4940-8991-21c611c4c32f
+fx_v_reproductor_hipo,Hipogonadismo primario,Reproducción,5,"TRAVERSE  ·  Pencina y col., 2023",https://pubmed.ncbi.nlm.nih.gov/37889486/
+v_reproductor_insuf,Insuficiencia ovárica,Reproducción,1,ASRM y ESHRE · Insuficiencia ovárica primaria,https://www.asrm.org/practice-guidance/practice-committee-documents/evidence-based-guideline-premature-ovarian-insufficiency--2024/
+v_reproductor_insuf,Insuficiencia ovárica,Reproducción,2,Endotext · Folículos y ovulación,https://www.ncbi.nlm.nih.gov/books/NBK279054/
+fx_v_reproductor_insuf,Insuficiencia ovárica,Reproducción,1,ASRM y ESHRE · Insuficiencia ovárica primaria,https://www.asrm.org/practice-guidance/practice-committee-documents/evidence-based-guideline-premature-ovarian-insufficiency--2024/
+fx_v_reproductor_insuf,Insuficiencia ovárica,Reproducción,2,Endotext · Granulosa y producción de estradiol,https://www.ncbi.nlm.nih.gov/books/NBK278951/
+fx_v_reproductor_insuf,Insuficiencia ovárica,Reproducción,3,Receptores de estrógeno y resorción ósea,https://pmc.ncbi.nlm.nih.gov/articles/PMC7669703/
+fx_v_reproductor_insuf,Insuficiencia ovárica,Reproducción,4,"Popat y col., 2014  ·  Figura 3B",https://pmc.ncbi.nlm.nih.gov/articles/PMC4154086/
+v_reproductor_pulsos,Pulsos y respuesta,Reproducción,1,"Belchetz y col. · Science, 1978",https://pubmed.ncbi.nlm.nih.gov/100883/
+v_reproductor_pulsos,Pulsos y respuesta,Reproducción,2,StatPearls · Fisiología de la testosterona,https://www.ncbi.nlm.nih.gov/books/NBK526128/
+c_conjunto,Los órganos se comunican,Corazón,1,BMJ · Principios del transporte de oxígeno,https://pmc.ncbi.nlm.nih.gov/articles/PMC1114207/
+c_conjunto,Los órganos se comunican,Corazón,2,"NCBI · Saturación, contenido y entrega de oxígeno",https://www.ncbi.nlm.nih.gov/books/NBK525974/
+c_conjunto,Los órganos se comunican,Corazón,3,Flujo renal y oxigenación · Pflügers Archiv,https://link.springer.com/article/10.1007/s00424-022-02690-y
+c_conjunto,Los órganos se comunican,Corazón,4,NCBI · Filtración y autorregulación renal,https://www.ncbi.nlm.nih.gov/books/NBK500032/
+c_conjunto,Los órganos se comunican,Corazón,5,Wasserthal y cols. · TotalSegmentator v2.0.1 · CC BY 4.0,https://zenodo.org/records/10047292
+c_reserva,Cuando baja la entrega,Corazón,1,BMJ · Principios del transporte de oxígeno,https://pmc.ncbi.nlm.nih.gov/articles/PMC1114207/
+c_reserva,Cuando baja la entrega,Corazón,2,"NCBI · Saturación, contenido y entrega de oxígeno",https://www.ncbi.nlm.nih.gov/books/NBK525974/
+c_reserva,Cuando baja la entrega,Corazón,3,Flujo renal y oxigenación · Pflügers Archiv,https://link.springer.com/article/10.1007/s00424-022-02690-y
+c_reserva,Cuando baja la entrega,Corazón,4,NCBI · Filtración y autorregulación renal,https://www.ncbi.nlm.nih.gov/books/NBK500032/
+c_reserva,Cuando baja la entrega,Corazón,5,Wasserthal y cols. · TotalSegmentator v2.0.1 · CC BY 4.0,https://zenodo.org/records/10047292
+c_reserva,Cuando baja la entrega,Corazón,6,Hemodinámica y oxigenación renal · CJASN,https://pmc.ncbi.nlm.nih.gov/articles/PMC8791344/
+c_reserva,Cuando baja la entrega,Corazón,7,Doppler y evaluación del volumen sistólico,https://pmc.ncbi.nlm.nih.gov/articles/PMC5696447/
+c_reserva,Cuando baja la entrega,Corazón,8,NHLBI · Diagnóstico de anemia,https://www.nhlbi.nih.gov/health/anemia/diagnosis
+fx_c_reserva,Cuando baja la entrega,Corazón,1,Transporte de oxígeno · Hemoglobina y gasto cardíaco,https://pmc.ncbi.nlm.nih.gov/articles/PMC1114207/
+fx_c_reserva,Cuando baja la entrega,Corazón,2,Fisiología · Hierro y producción de glóbulos rojos,https://pmc.ncbi.nlm.nih.gov/articles/PMC10425177/
+fx_c_reserva,Cuando baja la entrega,Corazón,3,"NHLBI · Anemia ferropénica, evaluación y tratamiento",https://www.nhlbi.nih.gov/es/salud/anemia/anemia-ferropenica
+fx_c_reserva,Cuando baja la entrega,Corazón,4,"NIH · Ferritina, inflamación y reservas de hierro",https://ods.od.nih.gov/factsheets/Iron-HealthProfessional/
+fx_c_reserva,Cuando baja la entrega,Corazón,5,Ecocardiografía · Estimación del gasto cardíaco,https://pmc.ncbi.nlm.nih.gov/articles/PMC9885988/
+fx_c_reserva,Cuando baja la entrega,Corazón,6,"FAIR-HF  ·  Anker y col., 2009",https://pubmed.ncbi.nlm.nih.gov/19920054/

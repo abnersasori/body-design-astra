@@ -1,0 +1,908 @@
+{
+ "temas": [
+  {
+   "id": "documental",
+   "titulo": "Recorrido completo",
+   "pregunta": "Desde la primera inspiración hasta los efectos de una alteración en varios órganos. Podés empezar en cualquier capítulo.",
+   "clases": [
+    "p_aire",
+    "p_presion",
+    "p_ramas",
+    "p_saco",
+    "p_organo",
+    "p_corte",
+    "p_micro",
+    "p_microtc",
+    "p_barrera",
+    "p_hematie",
+    "p_equilibrio",
+    "c_venas",
+    "c_pulso",
+    "c_cuerda",
+    "c_electro",
+    "c_durrer",
+    "c_calcio",
+    "c_mitral",
+    "eco_latido",
+    "c_aorta",
+    "c_resonancia",
+    "c_coronarias",
+    "c_arterias",
+    "c_territorios",
+    "c_fick",
+    "c_retorno",
+    "m_pierna",
+    "m_balance",
+    "m_resonancia",
+    "m_paso",
+    "k_glut",
+    "m_fdg",
+    "m_cerebro",
+    "m_hepatico",
+    "m_fibras",
+    "m_placa",
+    "m_calcio",
+    "m_motor",
+    "m_huxley",
+    "m_laser",
+    "m_bandas",
+    "k_matriz",
+    "k_piruvato",
+    "k_citrato",
+    "k_vuelta",
+    "k_cadena",
+    "k_sintasa",
+    "k_crio",
+    "k_giro",
+    "k_balance",
+    "r_filtro",
+    "r_tc",
+    "r_nefrona",
+    "r_glomerulo",
+    "r_barrera",
+    "r_podocitos",
+    "r_proximal",
+    "r_asa",
+    "r_acido",
+    "r_balance",
+    "p_virus",
+    "fx_p_virus",
+    "p_bronquio",
+    "fx_p_bronquio",
+    "p_clinica",
+    "fx_p_clinica",
+    "p_oido",
+    "p_edema",
+    "fx_p_edema",
+    "p_pleura",
+    "p_hutch",
+    "p_espira",
+    "p_malpighi",
+    "p_rana",
+    "p_rontgen",
+    "p_rx",
+    "p_lateral",
+    "p_tc",
+    "p_cirugia",
+    "p_incision",
+    "p_hilio",
+    "p_reseccion",
+    "p_recuperacion",
+    "c_isquemia",
+    "fx_c_isquemia",
+    "c_tc",
+    "c_pet",
+    "k_pliegue",
+    "c_fibrina",
+    "c_embolia",
+    "fx_c_embolia",
+    "c_estenosis",
+    "fx_c_estenosis",
+    "c_eco",
+    "c_regurgitacion",
+    "fx_c_regurgitacion",
+    "eco_pared",
+    "c_congestion",
+    "fx_c_congestion",
+    "c_bloqueo",
+    "fx_c_bloqueo",
+    "m_distrofia",
+    "fx_m_distrofia",
+    "m_bomba",
+    "fx_m_bomba",
+    "m_anemia",
+    "fx_m_anemia",
+    "m_ictus",
+    "fx_m_ictus",
+    "m_pet",
+    "m_encefalo",
+    "fx_m_encefalo",
+    "m_miastenia",
+    "fx_m_miastenia",
+    "m_miopatia",
+    "fx_m_miopatia",
+    "m_pcr",
+    "k_deficit",
+    "fx_k_deficit",
+    "k_manometro",
+    "k_descubrimiento",
+    "k_resonancia",
+    "k_bombeo",
+    "fx_k_bombeo",
+    "k_miopatia",
+    "fx_k_miopatia",
+    "r_proteina",
+    "fx_r_proteina",
+    "r_micropuncion",
+    "r_inulina",
+    "r_perfusion",
+    "fx_r_perfusion",
+    "r_bold",
+    "r_anemia",
+    "fx_r_anemia",
+    "r_glucosuria",
+    "fx_r_glucosuria",
+    "r_concentracion",
+    "fx_r_concentracion",
+    "r_acidosis",
+    "fx_r_acidosis",
+    "n_nervio_corteza",
+    "n_nervio_mielina",
+    "n_nervio_voltaje",
+    "n_nervio_esclerosis",
+    "fx_n_nervio_esclerosis",
+    "n_nervio_difusion",
+    "rm_volumen",
+    "rm_mascara",
+    "n_ojo_capas",
+    "n_ojo_foton",
+    "n_ojo_oct",
+    "n_ojo_edema",
+    "fx_n_ojo_edema",
+    "n_hueso_cadera",
+    "n_hueso_remodelado",
+    "n_hueso_dxa",
+    "n_hueso_tomografia",
+    "n_hueso_osteoporosis",
+    "fx_n_hueso_osteoporosis",
+    "n_piel_barrera",
+    "n_piel_calor",
+    "n_piel_doppler",
+    "n_piel_calor_extremo",
+    "fx_n_piel_calor_extremo",
+    "n_piel_quemadura",
+    "fx_n_piel_quemadura",
+    "v_digestivo_ruta",
+    "v_digestivo_acido",
+    "v_digestivo_reflujo",
+    "fx_v_digestivo_reflujo",
+    "v_digestivo_ph",
+    "v_digestivo_absorcion",
+    "v_digestivo_celiaquia",
+    "fx_v_digestivo_celiaquia",
+    "v_digestivo_mucosa",
+    "v_digestivo_pancreas",
+    "v_digestivo_diabetes",
+    "fx_v_digestivo_diabetes",
+    "v_digestivo_pinza",
+    "v_endocrino_tiroides",
+    "v_endocrino_foliculo",
+    "v_endocrino_hipo",
+    "fx_v_endocrino_hipo",
+    "v_endocrino_yodo",
+    "v_linfa_flujo",
+    "v_linfa_edema",
+    "fx_v_linfa_edema",
+    "v_linfa_ganglio",
+    "v_linfa_bazo",
+    "v_linfa_asplenia",
+    "fx_v_linfa_asplenia",
+    "v_linfa_filtrado",
+    "v_reproductor_testiculo",
+    "v_reproductor_hipo",
+    "fx_v_reproductor_hipo",
+    "v_reproductor_ovario",
+    "v_reproductor_insuf",
+    "fx_v_reproductor_insuf",
+    "v_reproductor_pulsos",
+    "c_conjunto",
+    "c_reserva",
+    "fx_c_reserva"
+   ],
+   "duracion": 23341.5933,
+   "guias": 58
+  },
+  {
+   "id": "oxigeno",
+   "titulo": "Del aire al músculo",
+   "pregunta": "¿Cómo se sigue el oxígeno desde la primera entrada de aire hasta el músculo que mueve el talón?",
+   "clases": [
+    "p_aire",
+    "p_presion",
+    "p_ramas",
+    "p_saco",
+    "p_micro",
+    "p_microtc",
+    "p_barrera",
+    "p_hematie",
+    "p_equilibrio",
+    "c_venas",
+    "c_pulso",
+    "c_calcio",
+    "c_mitral",
+    "c_aorta",
+    "c_resonancia",
+    "c_coronarias",
+    "c_arterias",
+    "c_territorios",
+    "c_fick",
+    "c_retorno",
+    "m_pierna",
+    "m_balance",
+    "m_resonancia",
+    "m_paso",
+    "k_glut",
+    "m_fdg",
+    "m_motor"
+   ],
+   "duracion": 3354.0686,
+   "guias": 3
+  },
+  {
+   "id": "bronquitis",
+   "titulo": "Tos y bronquitis",
+   "pregunta": "¿Qué cambia en la vía aérea y qué distinguen el estetoscopio, la espirometría y un ensayo clínico?",
+   "clases": [
+    "p_ramas",
+    "p_presion",
+    "p_virus",
+    "fx_p_virus",
+    "p_bronquio",
+    "fx_p_bronquio",
+    "p_oido",
+    "p_espira",
+    "p_clinica",
+    "fx_p_clinica",
+    "p_edema",
+    "fx_p_edema",
+    "p_pleura"
+   ],
+   "duracion": 2088.9895,
+   "guias": 7
+  },
+  {
+   "id": "corazon",
+   "titulo": "Electricidad y latido",
+   "pregunta": "¿Cómo viaja un impulso por el corazón y por qué hace falta calcio para que el músculo produzca fuerza?",
+   "clases": [
+    "c_venas",
+    "c_pulso",
+    "c_cuerda",
+    "c_electro",
+    "c_durrer",
+    "c_calcio",
+    "p_rana",
+    "c_mitral",
+    "eco_latido",
+    "c_aorta",
+    "c_resonancia",
+    "c_bloqueo",
+    "fx_c_bloqueo",
+    "c_estenosis",
+    "fx_c_estenosis",
+    "c_eco",
+    "c_regurgitacion",
+    "fx_c_regurgitacion"
+   ],
+   "duracion": 1755.566,
+   "guias": 4
+  },
+  {
+   "id": "coagulacion",
+   "titulo": "Coagulación e infarto",
+   "pregunta": "Compará una coronaria obstruida y una embolia pulmonar. ¿Qué función cumplen las plaquetas, la fibrina y el factor Xa?",
+   "clases": [
+    "c_coronarias",
+    "c_isquemia",
+    "fx_c_isquemia",
+    "c_tc",
+    "c_pet",
+    "c_fibrina",
+    "p_equilibrio",
+    "c_embolia",
+    "fx_c_embolia",
+    "c_congestion",
+    "fx_c_congestion"
+   ],
+   "duracion": 1272.2337,
+   "guias": 4
+  },
+  {
+   "id": "proteinas",
+   "titulo": "Forma de las proteínas",
+   "pregunta": "¿Cómo se relacionan la forma de la mioglobina, el daño por calor y los cambios de carga en un medio ácido?",
+   "clases": [
+    "m_pierna",
+    "m_balance",
+    "m_resonancia",
+    "k_pliegue",
+    "n_piel_calor",
+    "n_piel_doppler",
+    "n_piel_calor_extremo",
+    "fx_n_piel_calor_extremo",
+    "n_piel_quemadura",
+    "fx_n_piel_quemadura",
+    "v_digestivo_acido",
+    "v_digestivo_reflujo",
+    "fx_v_digestivo_reflujo",
+    "v_digestivo_ph"
+   ],
+   "duracion": 1765.9647,
+   "guias": 3
+  },
+  {
+   "id": "ph",
+   "titulo": "Ácidos y bases",
+   "pregunta": "Seguí un protón en la célula parietal y relacioná la secreción gástrica con la regulación del pH de la sangre.",
+   "clases": [
+    "v_digestivo_ruta",
+    "v_digestivo_acido",
+    "v_digestivo_reflujo",
+    "fx_v_digestivo_reflujo",
+    "v_digestivo_ph",
+    "p_barrera",
+    "r_filtro",
+    "r_nefrona",
+    "r_proximal",
+    "r_acido",
+    "r_acidosis",
+    "fx_r_acidosis"
+   ],
+   "duracion": 1343.858,
+   "guias": 2
+  },
+  {
+   "id": "glucosa",
+   "titulo": "Glucosa e insulina",
+   "pregunta": "¿Qué camino sigue una molécula de glucosa hasta la fibra muscular? ¿Cómo cambia el control de la glucemia en la diabetes?",
+   "clases": [
+    "v_digestivo_ruta",
+    "v_digestivo_absorcion",
+    "v_digestivo_pancreas",
+    "m_pierna",
+    "m_paso",
+    "k_glut",
+    "m_fdg",
+    "v_digestivo_diabetes",
+    "fx_v_digestivo_diabetes",
+    "v_digestivo_pinza",
+    "r_proximal",
+    "r_glucosuria",
+    "fx_r_glucosuria",
+    "n_ojo_edema",
+    "fx_n_ojo_edema",
+    "n_ojo_oct"
+   ],
+   "duracion": 2164.4046,
+   "guias": 5
+  },
+  {
+   "id": "krebs",
+   "titulo": "Krebs y energía",
+   "pregunta": "¿Cómo se averiguó que las reacciones forman un ciclo y dónde se utiliza el oxígeno que llega en la sangre?",
+   "clases": [
+    "m_paso",
+    "k_matriz",
+    "k_piruvato",
+    "k_citrato",
+    "k_vuelta",
+    "k_manometro",
+    "k_descubrimiento",
+    "k_resonancia",
+    "k_cadena",
+    "k_sintasa",
+    "k_crio",
+    "k_giro",
+    "k_balance",
+    "k_deficit",
+    "fx_k_deficit",
+    "k_miopatia",
+    "fx_k_miopatia"
+   ],
+   "duracion": 1855.4412,
+   "guias": 2
+  },
+  {
+   "id": "musculo",
+   "titulo": "Motores musculares",
+   "pregunta": "¿Cómo se convierte la energía en un cambio de longitud del sarcómero? Pasá de la pierna a las proteínas y a las mediciones.",
+   "clases": [
+    "m_pierna",
+    "m_fibras",
+    "m_placa",
+    "m_calcio",
+    "m_motor",
+    "m_huxley",
+    "m_bandas",
+    "m_laser",
+    "m_miastenia",
+    "fx_m_miastenia",
+    "m_distrofia",
+    "fx_m_distrofia",
+    "m_miopatia",
+    "fx_m_miopatia",
+    "m_pcr"
+   ],
+   "duracion": 1626.947,
+   "guias": 4
+  },
+  {
+   "id": "rinon",
+   "titulo": "Cómo filtra el riñón",
+   "pregunta": "¿Qué queda en la sangre y qué pasa al filtrado? Mirá la barrera, los túbulos y la respuesta de otros órganos.",
+   "clases": [
+    "r_filtro",
+    "r_tc",
+    "r_nefrona",
+    "r_glomerulo",
+    "r_barrera",
+    "r_podocitos",
+    "r_proteina",
+    "fx_r_proteina",
+    "r_micropuncion",
+    "r_inulina",
+    "r_proximal",
+    "r_asa",
+    "r_concentracion",
+    "fx_r_concentracion",
+    "r_acido",
+    "r_acidosis",
+    "fx_r_acidosis",
+    "r_balance",
+    "r_perfusion",
+    "fx_r_perfusion",
+    "r_bold",
+    "r_anemia",
+    "fx_r_anemia"
+   ],
+   "duracion": 2665.1725,
+   "guias": 8
+  },
+  {
+   "id": "cirugia",
+   "titulo": "Anatomía quirúrgica",
+   "pregunta": "Ubicá el pulmón, el lóbulo, la pared del tórax y el hilio en una lobectomía ilustrativa. La secuencia es de anatomía y orientación.",
+   "clases": [
+    "p_organo",
+    "p_corte",
+    "p_rx",
+    "p_lateral",
+    "p_tc",
+    "p_cirugia",
+    "p_incision",
+    "p_hilio",
+    "p_reseccion",
+    "p_recuperacion"
+   ],
+   "duracion": 1302.0004,
+   "guias": 2
+  },
+  {
+   "id": "imagen",
+   "titulo": "Cómo leer imágenes",
+   "pregunta": "De la radiografía plana a los cortes, las superficies y el movimiento. Identificá la señal de cada técnica y sus límites.",
+   "clases": [
+    "p_rontgen",
+    "p_rx",
+    "p_lateral",
+    "p_tc",
+    "p_organo",
+    "p_pleura",
+    "p_micro",
+    "p_microtc",
+    "eco_latido",
+    "eco_pared",
+    "c_resonancia",
+    "m_fdg",
+    "rm_volumen",
+    "rm_mascara",
+    "n_ojo_oct"
+   ],
+   "duracion": 2301.8596,
+   "guias": 3
+  },
+  {
+   "id": "historia",
+   "titulo": "Cómo se descubrió",
+   "pregunta": "De los vasos en el pulmón de una rana al registro del corazón, la medición de gases y la observación de un motor molecular.",
+   "clases": [
+    "p_malpighi",
+    "p_micro",
+    "p_rana",
+    "c_calcio",
+    "p_hutch",
+    "p_espira",
+    "c_durrer",
+    "m_huxley",
+    "k_manometro",
+    "k_descubrimiento",
+    "k_crio",
+    "k_giro"
+   ],
+   "duracion": 1555.918,
+   "guias": 1
+  },
+  {
+   "id": "farmacologia",
+   "titulo": "Leer estudios clínicos",
+   "pregunta": "Recorré ocho comparaciones. Distinguí cambios de síntomas, medidas instrumentales y resultados clínicos. Cada caso termina con una pregunta.",
+   "clases": [
+    "p_virus",
+    "fx_p_virus",
+    "p_bronquio",
+    "fx_p_bronquio",
+    "c_embolia",
+    "fx_c_embolia",
+    "m_distrofia",
+    "fx_m_distrofia",
+    "n_ojo_edema",
+    "fx_n_ojo_edema",
+    "n_hueso_osteoporosis",
+    "fx_n_hueso_osteoporosis",
+    "r_anemia",
+    "fx_r_anemia",
+    "v_digestivo_reflujo",
+    "fx_v_digestivo_reflujo"
+   ],
+   "duracion": 2438.1877,
+   "guias": 11
+  },
+  {
+   "id": "cerebro",
+   "titulo": "Cerebro y visión",
+   "pregunta": "¿Qué significa una señal nerviosa y cómo se estudian los trastornos del cerebro y la retina?",
+   "clases": [
+    "n_nervio_corteza",
+    "n_nervio_mielina",
+    "n_nervio_voltaje",
+    "n_nervio_esclerosis",
+    "fx_n_nervio_esclerosis",
+    "n_nervio_difusion",
+    "rm_volumen",
+    "rm_mascara",
+    "m_ictus",
+    "fx_m_ictus",
+    "n_ojo_capas",
+    "n_ojo_foton",
+    "n_ojo_oct",
+    "n_ojo_edema",
+    "fx_n_ojo_edema"
+   ],
+   "duracion": 1366.8748,
+   "guias": 3
+  },
+  {
+   "id": "moleculas",
+   "titulo": "Moléculas y tratamientos",
+   "pregunta": "Viajá desde el órgano hasta la molécula, compará sus átomos con un mapa experimental y leé cómo se estudió el efecto en personas.",
+   "clases": [
+    "p_bronquio",
+    "fx_p_bronquio",
+    "c_embolia",
+    "fx_c_embolia",
+    "k_bombeo",
+    "fx_k_bombeo",
+    "r_glucosuria",
+    "fx_r_glucosuria",
+    "r_proteina",
+    "fx_r_proteina",
+    "r_concentracion",
+    "fx_r_concentracion",
+    "n_hueso_osteoporosis",
+    "fx_n_hueso_osteoporosis",
+    "v_digestivo_diabetes",
+    "fx_v_digestivo_diabetes",
+    "v_endocrino_hipo",
+    "fx_v_endocrino_hipo",
+    "v_reproductor_hipo",
+    "fx_v_reproductor_hipo",
+    "v_reproductor_insuf",
+    "fx_v_reproductor_insuf"
+   ],
+   "duracion": 4205.9576,
+   "guias": 22
+  }
+ ],
+ "practicas": [
+  {
+   "id": "taller_aire",
+   "panel": "lupa_aire",
+   "base": "p_presion"
+  },
+  {
+   "id": "taller_arbol",
+   "panel": "lupa_arbol",
+   "base": "p_ramas"
+  },
+  {
+   "id": "taller_cardio",
+   "panel": "lupa_cardio",
+   "base": "c_resonancia"
+  },
+  {
+   "id": "taller_estudio_c_bloqueo",
+   "panel": "aula.publicacion",
+   "base": "fx_c_bloqueo"
+  },
+  {
+   "id": "taller_estudio_c_congestion",
+   "panel": "aula.publicacion",
+   "base": "fx_c_congestion"
+  },
+  {
+   "id": "taller_estudio_c_embolia",
+   "panel": "aula.publicacion",
+   "base": "fx_c_embolia"
+  },
+  {
+   "id": "taller_estudio_c_estenosis",
+   "panel": "aula.publicacion",
+   "base": "fx_c_estenosis"
+  },
+  {
+   "id": "taller_estudio_c_isquemia",
+   "panel": "aula.publicacion",
+   "base": "fx_c_isquemia"
+  },
+  {
+   "id": "taller_estudio_c_regurgitacion",
+   "panel": "aula.publicacion",
+   "base": "fx_c_regurgitacion"
+  },
+  {
+   "id": "taller_estudio_c_reserva",
+   "panel": "aula.publicacion",
+   "base": "fx_c_reserva"
+  },
+  {
+   "id": "taller_estudio_k_bombeo",
+   "panel": "aula.publicacion",
+   "base": "fx_k_bombeo"
+  },
+  {
+   "id": "taller_estudio_k_deficit",
+   "panel": "aula.publicacion",
+   "base": "fx_k_deficit"
+  },
+  {
+   "id": "taller_estudio_k_miopatia",
+   "panel": "aula.publicacion",
+   "base": "fx_k_miopatia"
+  },
+  {
+   "id": "taller_estudio_m_anemia",
+   "panel": "aula.publicacion",
+   "base": "fx_m_anemia"
+  },
+  {
+   "id": "taller_estudio_m_bomba",
+   "panel": "aula.publicacion",
+   "base": "fx_m_bomba"
+  },
+  {
+   "id": "taller_estudio_m_distrofia",
+   "panel": "aula.publicacion",
+   "base": "fx_m_distrofia"
+  },
+  {
+   "id": "taller_estudio_m_encefalo",
+   "panel": "aula.publicacion",
+   "base": "fx_m_encefalo"
+  },
+  {
+   "id": "taller_estudio_m_ictus",
+   "panel": "aula.publicacion",
+   "base": "fx_m_ictus"
+  },
+  {
+   "id": "taller_estudio_m_miastenia",
+   "panel": "aula.publicacion",
+   "base": "fx_m_miastenia"
+  },
+  {
+   "id": "taller_estudio_m_miopatia",
+   "panel": "aula.publicacion",
+   "base": "fx_m_miopatia"
+  },
+  {
+   "id": "taller_estudio_n_hueso_osteoporosis",
+   "panel": "aula.publicacion",
+   "base": "fx_n_hueso_osteoporosis"
+  },
+  {
+   "id": "taller_estudio_n_nervio_esclerosis",
+   "panel": "aula.publicacion",
+   "base": "fx_n_nervio_esclerosis"
+  },
+  {
+   "id": "taller_estudio_n_ojo_edema",
+   "panel": "aula.publicacion",
+   "base": "fx_n_ojo_edema"
+  },
+  {
+   "id": "taller_estudio_n_piel_calor_extremo",
+   "panel": "aula.publicacion",
+   "base": "fx_n_piel_calor_extremo"
+  },
+  {
+   "id": "taller_estudio_n_piel_quemadura",
+   "panel": "aula.publicacion",
+   "base": "fx_n_piel_quemadura"
+  },
+  {
+   "id": "taller_estudio_p_bronquio",
+   "panel": "aula.publicacion",
+   "base": "fx_p_bronquio"
+  },
+  {
+   "id": "taller_estudio_p_clinica",
+   "panel": "aula.publicacion",
+   "base": "fx_p_clinica"
+  },
+  {
+   "id": "taller_estudio_p_edema",
+   "panel": "aula.publicacion",
+   "base": "fx_p_edema"
+  },
+  {
+   "id": "taller_estudio_p_virus",
+   "panel": "aula.publicacion",
+   "base": "fx_p_virus"
+  },
+  {
+   "id": "taller_estudio_r_acidosis",
+   "panel": "aula.publicacion",
+   "base": "fx_r_acidosis"
+  },
+  {
+   "id": "taller_estudio_r_anemia",
+   "panel": "aula.publicacion",
+   "base": "fx_r_anemia"
+  },
+  {
+   "id": "taller_estudio_r_concentracion",
+   "panel": "aula.publicacion",
+   "base": "fx_r_concentracion"
+  },
+  {
+   "id": "taller_estudio_r_glucosuria",
+   "panel": "aula.publicacion",
+   "base": "fx_r_glucosuria"
+  },
+  {
+   "id": "taller_estudio_r_perfusion",
+   "panel": "aula.publicacion",
+   "base": "fx_r_perfusion"
+  },
+  {
+   "id": "taller_estudio_r_proteina",
+   "panel": "aula.publicacion",
+   "base": "fx_r_proteina"
+  },
+  {
+   "id": "taller_estudio_v_digestivo_celiaquia",
+   "panel": "aula.publicacion",
+   "base": "fx_v_digestivo_celiaquia"
+  },
+  {
+   "id": "taller_estudio_v_digestivo_diabetes",
+   "panel": "aula.publicacion",
+   "base": "fx_v_digestivo_diabetes"
+  },
+  {
+   "id": "taller_estudio_v_digestivo_reflujo",
+   "panel": "aula.publicacion",
+   "base": "fx_v_digestivo_reflujo"
+  },
+  {
+   "id": "taller_estudio_v_endocrino_hipo",
+   "panel": "aula.publicacion",
+   "base": "fx_v_endocrino_hipo"
+  },
+  {
+   "id": "taller_estudio_v_linfa_asplenia",
+   "panel": "aula.publicacion",
+   "base": "fx_v_linfa_asplenia"
+  },
+  {
+   "id": "taller_estudio_v_linfa_edema",
+   "panel": "aula.publicacion",
+   "base": "fx_v_linfa_edema"
+  },
+  {
+   "id": "taller_estudio_v_reproductor_hipo",
+   "panel": "aula.publicacion",
+   "base": "fx_v_reproductor_hipo"
+  },
+  {
+   "id": "taller_estudio_v_reproductor_insuf",
+   "panel": "aula.publicacion",
+   "base": "fx_v_reproductor_insuf"
+  },
+  {
+   "id": "taller_formas",
+   "panel": "piezas",
+   "base": "p_organo"
+  },
+  {
+   "id": "taller_mesa",
+   "panel": "aumentada",
+   "base": "p_tc"
+  },
+  {
+   "id": "taller_molecula_c_embolia",
+   "panel": "lupa_molecula",
+   "base": "c_embolia"
+  },
+  {
+   "id": "taller_molecula_k_bombeo",
+   "panel": "lupa_molecula",
+   "base": "k_bombeo"
+  },
+  {
+   "id": "taller_molecula_n_hueso_osteoporosis",
+   "panel": "lupa_molecula",
+   "base": "n_hueso_osteoporosis"
+  },
+  {
+   "id": "taller_molecula_p_bronquio",
+   "panel": "lupa_molecula",
+   "base": "p_bronquio"
+  },
+  {
+   "id": "taller_molecula_r_concentracion",
+   "panel": "lupa_molecula",
+   "base": "r_concentracion"
+  },
+  {
+   "id": "taller_molecula_r_glucosuria",
+   "panel": "lupa_molecula",
+   "base": "r_glucosuria"
+  },
+  {
+   "id": "taller_molecula_r_proteina",
+   "panel": "lupa_molecula",
+   "base": "r_proteina"
+  },
+  {
+   "id": "taller_molecula_v_digestivo_diabetes",
+   "panel": "lupa_molecula",
+   "base": "v_digestivo_diabetes"
+  },
+  {
+   "id": "taller_molecula_v_endocrino_hipo",
+   "panel": "lupa_molecula",
+   "base": "v_endocrino_hipo"
+  },
+  {
+   "id": "taller_molecula_v_reproductor_hipo",
+   "panel": "lupa_molecula",
+   "base": "v_reproductor_hipo"
+  },
+  {
+   "id": "taller_molecula_v_reproductor_insuf",
+   "panel": "lupa_molecula",
+   "base": "v_reproductor_insuf"
+  },
+  {
+   "id": "taller_musculo",
+   "panel": "lupa_musculo",
+   "base": "m_huxley"
+  },
+  {
+   "id": "taller_renal",
+   "panel": "lupa_renal",
+   "base": "r_podocitos"
+  }
+ ]
+}

@@ -1,0 +1,2228 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Anatomy Astra · Prácticas de predicción F8",
+  "description": "Nueve ejercicios con acceso desde las guías. La pregunta, la cifra medida y las comprobaciones se distinguen de la lectura de resultados de F4.",
+  "type": "object",
+  "required": [
+    "$schema",
+    "version",
+    "atajo",
+    "finalidad",
+    "lectura",
+    "accesos",
+    "relaciones_f4",
+    "reinicio",
+    "magnitudes",
+    "practicas",
+    "fuentes"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "$schema": {
+      "const": "./predicciones.schema.json"
+    },
+    "version": {
+      "const": "1.0.0"
+    },
+    "atajo": {
+      "const": "F8"
+    },
+    "finalidad": {
+      "type": "string",
+      "minLength": 1
+    },
+    "lectura": {
+      "type": "string",
+      "minLength": 1
+    },
+    "accesos": {
+      "$ref": "#/$defs/accesos"
+    },
+    "relaciones_f4": {
+      "$ref": "#/$defs/relaciones_f4"
+    },
+    "reinicio": {
+      "$ref": "#/$defs/reinicio"
+    },
+    "magnitudes": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/magnitud"
+      },
+      "minItems": 38,
+      "maxItems": 38,
+      "uniqueItems": true
+    },
+    "practicas": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/practica"
+      },
+      "minItems": 9,
+      "maxItems": 9,
+      "uniqueItems": true
+    },
+    "fuentes": {
+      "$ref": "#/$defs/fuentes"
+    }
+  },
+  "$defs": {
+    "rol": {
+      "type": "object",
+      "required": [
+        "modo",
+        "uso",
+        "orden",
+        "fuente"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "modo": {
+          "enum": [
+            "F5",
+            "F6",
+            "F7"
+          ]
+        },
+        "uso": {
+          "enum": [
+            "mando",
+            "salida",
+            "parametro",
+            "constante"
+          ]
+        },
+        "orden": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^op\\.[a-z0-9_.]+$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "fuente": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "magnitud": {
+      "type": "object",
+      "required": [
+        "id",
+        "nombre",
+        "unidad",
+        "roles"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[A-Za-z][A-Za-z0-9_]*$"
+        },
+        "nombre": {
+          "type": "string",
+          "minLength": 1
+        },
+        "unidad": {
+          "type": "string",
+          "minLength": 1
+        },
+        "roles": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/rol"
+          },
+          "minItems": 1,
+          "maxItems": 2,
+          "uniqueItems": true
+        }
+      }
+    },
+    "accesos": {
+      "type": "object",
+      "required": [
+        "comando",
+        "numeros",
+        "aviso",
+        "red",
+        "meseta",
+        "frases_abdomen",
+        "fuentes"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "comando": {
+          "const": "bypass practica N"
+        },
+        "numeros": {
+          "type": "array",
+          "items": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 9
+          },
+          "minItems": 9,
+          "maxItems": 9,
+          "uniqueItems": true
+        },
+        "aviso": {
+          "type": "string",
+          "minLength": 1
+        },
+        "red": {
+          "type": "string",
+          "minLength": 1
+        },
+        "meseta": {
+          "type": "string",
+          "minLength": 1
+        },
+        "frases_abdomen": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "numero",
+              "indice"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "numero": {
+                "type": "integer",
+                "minimum": 8,
+                "maximum": 9
+              },
+              "indice": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 31
+              }
+            }
+          },
+          "minItems": 2,
+          "maxItems": 2,
+          "uniqueItems": true
+        },
+        "fuentes": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 2,
+          "maxItems": 2,
+          "uniqueItems": true
+        }
+      }
+    },
+    "intervalo": {
+      "type": "object",
+      "required": [
+        "comando",
+        "guia",
+        "desde",
+        "hasta",
+        "practica"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "comando": {
+          "enum": [
+            "bypass laboratorio",
+            "bypass vinculo",
+            "bypass abdomen"
+          ]
+        },
+        "guia": {
+          "enum": [
+            "practica",
+            "vinculo",
+            "abdomen"
+          ]
+        },
+        "desde": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 36
+        },
+        "hasta": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 36
+        },
+        "practica": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 9
+        }
+      }
+    },
+    "etapa": {
+      "type": "object",
+      "required": [
+        "comando",
+        "etapa",
+        "practica"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "comando": {
+          "type": "string",
+          "pattern": "^bypass [a-z_]+$"
+        },
+        "etapa": {
+          "type": "string",
+          "pattern": "^[A-Za-z][A-Za-z0-9_]*$"
+        },
+        "practica": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 9
+        }
+      }
+    },
+    "relaciones_f4": {
+      "type": "object",
+      "required": [
+        "relato",
+        "practica",
+        "posiciones",
+        "regla",
+        "intervalos",
+        "etapas",
+        "sin_practica",
+        "codigo"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "relato": {
+          "const": "op.hallado."
+        },
+        "practica": {
+          "const": "op.practicar."
+        },
+        "posiciones": {
+          "const": 6
+        },
+        "regla": {
+          "type": "string",
+          "minLength": 1
+        },
+        "intervalos": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/intervalo"
+          },
+          "minItems": 1,
+          "maxItems": 102,
+          "uniqueItems": true
+        },
+        "etapas": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/etapa"
+          },
+          "minItems": 1,
+          "maxItems": 45,
+          "uniqueItems": true
+        },
+        "sin_practica": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "comando",
+              "indices"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "comando": {
+                "type": "string",
+                "minLength": 1
+              },
+              "indices": {
+                "type": "array",
+                "items": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 36
+                },
+                "minItems": 0,
+                "maxItems": 37,
+                "uniqueItems": true
+              }
+            }
+          },
+          "minItems": 3,
+          "maxItems": 3,
+          "uniqueItems": true
+        },
+        "codigo": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 4,
+          "maxItems": 4,
+          "uniqueItems": true
+        }
+      }
+    },
+    "red": {
+      "type": "object",
+      "required": [
+        "acceso",
+        "abrir",
+        "numero_inicial",
+        "estados",
+        "respuesta",
+        "regla",
+        "avance_s",
+        "umbral_desconexion",
+        "interpolacion",
+        "repetir",
+        "duracion_vuelta_s",
+        "vuelta",
+        "camara",
+        "pausa",
+        "notas",
+        "foco",
+        "efecto",
+        "recorrido",
+        "cambio_de_tarjeta",
+        "bloqueados",
+        "al_salir",
+        "fuentes"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "acceso": {
+          "type": "string",
+          "minLength": 1
+        },
+        "abrir": {
+          "const": "op.experimento"
+        },
+        "numero_inicial": {
+          "const": 1
+        },
+        "estados": {
+          "type": "array",
+          "items": {
+            "enum": [
+              "pregunta",
+              "avance",
+              "medido",
+              "retorno"
+            ]
+          },
+          "minItems": 4,
+          "maxItems": 4,
+          "uniqueItems": true
+        },
+        "respuesta": {
+          "type": "string",
+          "minLength": 1
+        },
+        "regla": {
+          "type": "string",
+          "minLength": 1
+        },
+        "avance_s": {
+          "type": "number",
+          "minimum": 0.0
+        },
+        "umbral_desconexion": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 1.0
+        },
+        "interpolacion": {
+          "type": "string",
+          "minLength": 1
+        },
+        "repetir": {
+          "const": "op.red.volver"
+        },
+        "duracion_vuelta_s": {
+          "type": "number",
+          "minimum": 0.0
+        },
+        "vuelta": {
+          "type": "string",
+          "minLength": 1
+        },
+        "camara": {
+          "type": "string",
+          "minLength": 1
+        },
+        "pausa": {
+          "type": "string",
+          "pattern": "^op\\.[a-z0-9_.]+$"
+        },
+        "notas": {
+          "type": "string",
+          "pattern": "^op\\.[a-z0-9_.]+$"
+        },
+        "foco": {
+          "type": "string",
+          "pattern": "^op\\.[a-z0-9_.]+$"
+        },
+        "efecto": {
+          "type": "string",
+          "pattern": "^op\\.[a-z0-9_.]+$"
+        },
+        "recorrido": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^op\\.[a-z0-9_.]+$"
+          },
+          "minItems": 2,
+          "maxItems": 2,
+          "uniqueItems": true
+        },
+        "cambio_de_tarjeta": {
+          "type": "string",
+          "minLength": 1
+        },
+        "bloqueados": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 6,
+          "maxItems": 6,
+          "uniqueItems": true
+        },
+        "al_salir": {
+          "type": "string",
+          "minLength": 1
+        },
+        "fuentes": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 6,
+          "maxItems": 6,
+          "uniqueItems": true
+        }
+      }
+    },
+    "meseta": {
+      "type": "object",
+      "required": [
+        "acceso",
+        "abrir",
+        "numero_inicial",
+        "estados",
+        "respuesta",
+        "regla",
+        "periodo_visual_s",
+        "fase_revelada",
+        "pausa_en_s",
+        "umbral_cmH2O",
+        "repetir",
+        "rebobinar",
+        "duracion_vuelta_s",
+        "vuelta",
+        "pausa",
+        "notas",
+        "recorrido",
+        "cambio_de_tarjeta",
+        "al_salir",
+        "fuentes"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "acceso": {
+          "type": "string",
+          "minLength": 1
+        },
+        "abrir": {
+          "const": "op.meseta"
+        },
+        "numero_inicial": {
+          "const": 8
+        },
+        "estados": {
+          "type": "array",
+          "items": {
+            "enum": [
+              "pregunta",
+              "medido",
+              "retorno",
+              "referencia"
+            ]
+          },
+          "minItems": 4,
+          "maxItems": 4,
+          "uniqueItems": true
+        },
+        "respuesta": {
+          "type": "string",
+          "minLength": 1
+        },
+        "regla": {
+          "type": "string",
+          "minLength": 1
+        },
+        "periodo_visual_s": {
+          "type": "number",
+          "minimum": 0.0
+        },
+        "fase_revelada": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 1.0
+        },
+        "pausa_en_s": {
+          "type": "number",
+          "minimum": 0.0
+        },
+        "umbral_cmH2O": {
+          "type": "number",
+          "minimum": 0.0
+        },
+        "repetir": {
+          "const": "op.meseta.repetir"
+        },
+        "rebobinar": {
+          "const": "op.red.volver"
+        },
+        "duracion_vuelta_s": {
+          "type": "number",
+          "minimum": 0.0
+        },
+        "vuelta": {
+          "type": "string",
+          "minLength": 1
+        },
+        "pausa": {
+          "type": "string",
+          "pattern": "^op\\.[a-z0-9_.]+$"
+        },
+        "notas": {
+          "type": "string",
+          "pattern": "^op\\.[a-z0-9_.]+$"
+        },
+        "recorrido": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^op\\.[a-z0-9_.]+$"
+          },
+          "minItems": 3,
+          "maxItems": 3,
+          "uniqueItems": true
+        },
+        "cambio_de_tarjeta": {
+          "type": "string",
+          "minLength": 1
+        },
+        "al_salir": {
+          "type": "string",
+          "minLength": 1
+        },
+        "fuentes": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 4,
+          "maxItems": 4,
+          "uniqueItems": true
+        }
+      }
+    },
+    "reinicio": {
+      "type": "object",
+      "required": [
+        "red",
+        "meseta",
+        "comun"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "red": {
+          "$ref": "#/$defs/red"
+        },
+        "meseta": {
+          "$ref": "#/$defs/meseta"
+        },
+        "comun": {
+          "type": "object",
+          "required": [
+            "salir",
+            "inicio",
+            "observacion",
+            "teclas",
+            "origen"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "salir": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              },
+              "minItems": 3,
+              "maxItems": 3,
+              "uniqueItems": true
+            },
+            "inicio": {
+              "const": "op.inicio"
+            },
+            "observacion": {
+              "type": "string",
+              "minLength": 1
+            },
+            "teclas": {
+              "type": "string",
+              "minLength": 1
+            },
+            "origen": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        }
+      }
+    },
+    "opcion": {
+      "type": "object",
+      "required": [
+        "tecla",
+        "nombre",
+        "orden",
+        "valor"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "tecla": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 3
+        },
+        "nombre": {
+          "type": "string",
+          "minLength": 1
+        },
+        "orden": {
+          "type": "string",
+          "pattern": "^op\\.(?:probar\\.[0-2]|meseta\\.[01])$"
+        },
+        "valor": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      }
+    },
+    "control": {
+      "type": "object",
+      "required": [
+        "id",
+        "significado",
+        "unidad",
+        "origen",
+        "reproduccion",
+        "disponible_en_practica"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[A-Za-z][A-Za-z0-9_]*$"
+        },
+        "significado": {
+          "type": "string",
+          "minLength": 1
+        },
+        "unidad": {
+          "type": "string",
+          "minLength": 1
+        },
+        "origen": {
+          "enum": [
+            "mando",
+            "observacion",
+            "hipotesis"
+          ]
+        },
+        "reproduccion": {
+          "type": "string",
+          "pattern": "^op\\.[a-z0-9_.]+$"
+        },
+        "disponible_en_practica": {
+          "const": false
+        }
+      }
+    },
+    "indicador": {
+      "type": "object",
+      "required": [
+        "id",
+        "valor",
+        "unidad"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[A-Za-z][A-Za-z0-9_]*$"
+        },
+        "valor": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "unidad": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "foco": {
+      "type": "object",
+      "required": [
+        "indice",
+        "id",
+        "plano",
+        "nombre"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "indice": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 14
+        },
+        "id": {
+          "type": "string",
+          "pattern": "^[A-Za-z][A-Za-z0-9_]*$"
+        },
+        "plano": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 5
+        },
+        "nombre": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "vista": {
+      "type": "object",
+      "required": [
+        "origen",
+        "efecto",
+        "corte_inicial",
+        "plano_inicial"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "origen": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/foco"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "efecto": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/foco"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "corte_inicial": {
+          "type": "boolean"
+        },
+        "plano_inicial": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 5
+        }
+      }
+    },
+    "arista": {
+      "type": "object",
+      "required": [
+        "de",
+        "a",
+        "auxiliar",
+        "grupo"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "de": {
+          "type": "string",
+          "pattern": "^[A-Za-z][A-Za-z0-9_]*$"
+        },
+        "a": {
+          "type": "string",
+          "pattern": "^[A-Za-z][A-Za-z0-9_]*$"
+        },
+        "auxiliar": {
+          "type": "boolean"
+        },
+        "grupo": {
+          "enum": [
+            "arterial",
+            "injerto",
+            "sensor"
+          ]
+        }
+      }
+    },
+    "trama": {
+      "type": "object",
+      "required": [
+        "tipologia",
+        "origen",
+        "desenlace",
+        "sentido",
+        "aristas",
+        "fuente"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "tipologia": {
+          "const": "mapa_de_cifras"
+        },
+        "origen": {
+          "type": "string",
+          "pattern": "^[A-Za-z][A-Za-z0-9_]*$"
+        },
+        "desenlace": {
+          "type": "string",
+          "pattern": "^[A-Za-z][A-Za-z0-9_]*$"
+        },
+        "sentido": {
+          "enum": [
+            "origen_a_resultado",
+            "resultado_a_origen",
+            "sin_camino"
+          ]
+        },
+        "aristas": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/arista"
+          },
+          "minItems": 0,
+          "maxItems": 17,
+          "uniqueItems": true
+        },
+        "fuente": {
+          "type": "string",
+          "pattern": "^contrato/pasos\\.json#/conexiones/puntero/redes/[0-3]$"
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "sentido": {
+                "const": "sin_camino"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "aristas": {
+                "const": []
+              }
+            }
+          }
+        }
+      ]
+    },
+    "grafo": {
+      "type": "object",
+      "required": [
+        "inicio",
+        "fin",
+        "lectura"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "inicio": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/trama"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "fin": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/trama"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "lectura": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "arco_calculo": {
+      "anyOf": [
+        {
+          "type": "object",
+          "required": [
+            "de",
+            "a",
+            "bloque"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "de": {
+              "type": "string",
+              "pattern": "^[A-Za-z][A-Za-z0-9_]*$"
+            },
+            "a": {
+              "type": "string",
+              "pattern": "^[A-Za-z][A-Za-z0-9_]*$"
+            },
+            "bloque": {
+              "type": "string",
+              "pattern": "^[A-Za-z][A-Za-z0-9_]*$"
+            }
+          }
+        },
+        {
+          "type": "object",
+          "required": [
+            "de",
+            "a"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "de": {
+              "type": "string",
+              "pattern": "^[A-Za-z][A-Za-z0-9_]*$"
+            },
+            "a": {
+              "type": "string",
+              "pattern": "^[A-Za-z][A-Za-z0-9_]*$"
+            }
+          }
+        }
+      ]
+    },
+    "calculo": {
+      "type": "object",
+      "required": [
+        "entrada",
+        "salida",
+        "aristas",
+        "fuente"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "entrada": {
+          "type": "string",
+          "pattern": "^[A-Za-z][A-Za-z0-9_]*$"
+        },
+        "salida": {
+          "type": "string",
+          "pattern": "^[A-Za-z][A-Za-z0-9_]*$"
+        },
+        "aristas": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/arco_calculo"
+          },
+          "minItems": 0,
+          "maxItems": 40,
+          "uniqueItems": true
+        },
+        "fuente": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "respuesta": {
+      "type": "object",
+      "required": [
+        "criterio",
+        "tecla",
+        "indice",
+        "orden",
+        "sentido",
+        "decimales",
+        "diferencia",
+        "motivo",
+        "limite"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "criterio": {
+          "type": "string",
+          "minLength": 1
+        },
+        "tecla": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 3
+        },
+        "indice": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 2
+        },
+        "orden": {
+          "type": "string",
+          "pattern": "^op\\.[a-z0-9_.]+$"
+        },
+        "sentido": {
+          "enum": [
+            "Baja",
+            "Se mantiene",
+            "Sube",
+            "Aumenta"
+          ]
+        },
+        "decimales": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 2
+        },
+        "diferencia": {
+          "type": "number"
+        },
+        "motivo": {
+          "type": "string",
+          "minLength": 1
+        },
+        "limite": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "presiones": {
+      "type": "object",
+      "required": [
+        "PIP",
+        "Pplateau",
+        "PIP_menos_Pplateau"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "PIP": {
+          "type": "number"
+        },
+        "Pplateau": {
+          "type": "number"
+        },
+        "PIP_menos_Pplateau": {
+          "type": "number"
+        }
+      }
+    },
+    "visibles": {
+      "type": "object",
+      "required": [
+        "antes",
+        "nuevo_pico",
+        "reservadas"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "antes": {
+          "$ref": "#/$defs/presiones"
+        },
+        "nuevo_pico": {
+          "type": "number"
+        },
+        "reservadas": {
+          "type": "array",
+          "items": {
+            "enum": [
+              "Pplateau",
+              "PIP_menos_Pplateau"
+            ]
+          },
+          "minItems": 2,
+          "maxItems": 2,
+          "uniqueItems": true
+        }
+      }
+    },
+    "mandos_F5": {
+      "type": "object",
+      "required": [
+        "pam",
+        "delta",
+        "gn",
+        "gp",
+        "tono",
+        "vs",
+        "pai",
+        "pvc"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "pam": {
+          "type": "number",
+          "minimum": 60,
+          "maximum": 115
+        },
+        "delta": {
+          "type": "number",
+          "minimum": -45,
+          "maximum": 30
+        },
+        "gn": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "gp": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "tono": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "vs": {
+          "type": "number",
+          "minimum": 44,
+          "maximum": 90
+        },
+        "pai": {
+          "type": "number",
+          "minimum": 8,
+          "maximum": 18
+        },
+        "pvc": {
+          "type": "number",
+          "minimum": 5,
+          "maximum": 18
+        }
+      }
+    },
+    "salidas_F5": {
+      "type": "object",
+      "required": [
+        "papm",
+        "radio_rel",
+        "g_local",
+        "gp_efectiva",
+        "po",
+        "cao2",
+        "gc",
+        "do2",
+        "gradiente",
+        "media_puente",
+        "media_nativa",
+        "media_region",
+        "pi",
+        "diastolica",
+        "retrogrado",
+        "error_balance"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "papm": {
+          "type": "number"
+        },
+        "radio_rel": {
+          "type": "number"
+        },
+        "g_local": {
+          "type": "number"
+        },
+        "gp_efectiva": {
+          "type": "number"
+        },
+        "po": {
+          "type": "number"
+        },
+        "cao2": {
+          "type": "number"
+        },
+        "gc": {
+          "type": "number"
+        },
+        "do2": {
+          "type": "number"
+        },
+        "gradiente": {
+          "type": "number"
+        },
+        "media_puente": {
+          "type": "number"
+        },
+        "media_nativa": {
+          "type": "number"
+        },
+        "media_region": {
+          "type": "number"
+        },
+        "pi": {
+          "type": "number"
+        },
+        "diastolica": {
+          "type": "number"
+        },
+        "retrogrado": {
+          "type": "number"
+        },
+        "error_balance": {
+          "type": "number"
+        }
+      }
+    },
+    "estado_F5": {
+      "type": "object",
+      "required": [
+        "mandos",
+        "barras",
+        "salidas",
+        "medicion",
+        "texto",
+        "sensor",
+        "sin_registro",
+        "indicadores",
+        "mismo_calculo"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "mandos": {
+          "$ref": "#/$defs/mandos_F5"
+        },
+        "barras": {
+          "type": "object",
+          "required": [
+            "pam",
+            "delta",
+            "gn",
+            "gp",
+            "tono",
+            "vs",
+            "pai",
+            "pvc"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "pam": {
+              "type": "number",
+              "minimum": 0.0,
+              "maximum": 1.0
+            },
+            "delta": {
+              "type": "number",
+              "minimum": 0.0,
+              "maximum": 1.0
+            },
+            "gn": {
+              "type": "number",
+              "minimum": 0.0,
+              "maximum": 1.0
+            },
+            "gp": {
+              "type": "number",
+              "minimum": 0.0,
+              "maximum": 1.0
+            },
+            "tono": {
+              "type": "number",
+              "minimum": 0.0,
+              "maximum": 1.0
+            },
+            "vs": {
+              "type": "number",
+              "minimum": 0.0,
+              "maximum": 1.0
+            },
+            "pai": {
+              "type": "number",
+              "minimum": 0.0,
+              "maximum": 1.0
+            },
+            "pvc": {
+              "type": "number",
+              "minimum": 0.0,
+              "maximum": 1.0
+            }
+          }
+        },
+        "salidas": {
+          "$ref": "#/$defs/salidas_F5"
+        },
+        "medicion": {
+          "type": "number"
+        },
+        "texto": {
+          "type": "string",
+          "minLength": 1
+        },
+        "sensor": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "sin_registro": {
+          "type": "boolean"
+        },
+        "indicadores": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/indicador"
+          },
+          "minItems": 1,
+          "maxItems": 2,
+          "uniqueItems": true
+        },
+        "mismo_calculo": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^contrato/pasos\\.json#/practica/estados/[0-9]+$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "sin_registro": {
+                "const": true
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "sensor": {
+                "const": null
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "sin_registro": {
+                "const": false
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "sensor": {
+                "type": "number"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "mandos_F6": {
+      "type": "object",
+      "required": [
+        "perdida",
+        "carga",
+        "tono",
+        "delta",
+        "gn",
+        "gp"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "perdida": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 0.58
+        },
+        "carga": {
+          "type": "number",
+          "minimum": 0.86,
+          "maximum": 1.18
+        },
+        "tono": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "delta": {
+          "type": "number",
+          "minimum": -45,
+          "maximum": 30
+        },
+        "gn": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "gp": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        }
+      }
+    },
+    "salidas_F6": {
+      "type": "object",
+      "required": [
+        "pam",
+        "pvc",
+        "pai",
+        "vs",
+        "papm",
+        "fe",
+        "vtd",
+        "vts",
+        "flujo_pulmonar",
+        "rvp",
+        "radio_rel",
+        "g_local",
+        "gp_efectiva",
+        "po",
+        "cao2",
+        "gc",
+        "do2",
+        "gradiente",
+        "media_puente",
+        "media_nativa",
+        "media_region",
+        "pi",
+        "diastolica",
+        "retrogrado",
+        "deriva",
+        "cierre",
+        "error_balance"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "pam": {
+          "type": "number"
+        },
+        "pvc": {
+          "type": "number"
+        },
+        "pai": {
+          "type": "number"
+        },
+        "vs": {
+          "type": "number"
+        },
+        "papm": {
+          "type": "number"
+        },
+        "fe": {
+          "type": "number"
+        },
+        "vtd": {
+          "type": "number"
+        },
+        "vts": {
+          "type": "number"
+        },
+        "flujo_pulmonar": {
+          "type": "number"
+        },
+        "rvp": {
+          "type": "number"
+        },
+        "radio_rel": {
+          "type": "number"
+        },
+        "g_local": {
+          "type": "number"
+        },
+        "gp_efectiva": {
+          "type": "number"
+        },
+        "po": {
+          "type": "number"
+        },
+        "cao2": {
+          "type": "number"
+        },
+        "gc": {
+          "type": "number"
+        },
+        "do2": {
+          "type": "number"
+        },
+        "gradiente": {
+          "type": "number"
+        },
+        "media_puente": {
+          "type": "number"
+        },
+        "media_nativa": {
+          "type": "number"
+        },
+        "media_region": {
+          "type": "number"
+        },
+        "pi": {
+          "type": "number"
+        },
+        "diastolica": {
+          "type": "number"
+        },
+        "retrogrado": {
+          "type": "number"
+        },
+        "deriva": {
+          "type": "number"
+        },
+        "cierre": {
+          "type": "number"
+        },
+        "error_balance": {
+          "type": "number"
+        }
+      }
+    },
+    "estado_F6": {
+      "type": "object",
+      "required": [
+        "mandos",
+        "barras",
+        "salidas",
+        "medicion",
+        "texto",
+        "sensor",
+        "sin_registro",
+        "indicadores",
+        "mismo_calculo"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "mandos": {
+          "$ref": "#/$defs/mandos_F6"
+        },
+        "barras": {
+          "type": "object",
+          "required": [
+            "perdida",
+            "carga",
+            "tono",
+            "delta",
+            "gn",
+            "gp"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "perdida": {
+              "type": "number",
+              "minimum": 0.0,
+              "maximum": 1.0
+            },
+            "carga": {
+              "type": "number",
+              "minimum": 0.0,
+              "maximum": 1.0
+            },
+            "tono": {
+              "type": "number",
+              "minimum": 0.0,
+              "maximum": 1.0
+            },
+            "delta": {
+              "type": "number",
+              "minimum": 0.0,
+              "maximum": 1.0
+            },
+            "gn": {
+              "type": "number",
+              "minimum": 0.0,
+              "maximum": 1.0
+            },
+            "gp": {
+              "type": "number",
+              "minimum": 0.0,
+              "maximum": 1.0
+            }
+          }
+        },
+        "salidas": {
+          "$ref": "#/$defs/salidas_F6"
+        },
+        "medicion": {
+          "type": "number"
+        },
+        "texto": {
+          "type": "string",
+          "minLength": 1
+        },
+        "sensor": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "sin_registro": {
+          "type": "boolean"
+        },
+        "indicadores": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/indicador"
+          },
+          "minItems": 1,
+          "maxItems": 2,
+          "uniqueItems": true
+        },
+        "mismo_calculo": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^contrato/pasos\\.json#/vinculo/estados/[0-9]+$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "sin_registro": {
+                "const": true
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "sensor": {
+                "const": null
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "sin_registro": {
+                "const": false
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "sensor": {
+                "type": "number"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "estado_F7": {
+      "type": "object",
+      "required": [
+        "mandos",
+        "barras",
+        "salidas",
+        "medicion",
+        "texto",
+        "sensor",
+        "sin_registro",
+        "indicadores",
+        "mismo_calculo",
+        "carga_ilustrativa",
+        "reloj_visual_s",
+        "fase_visual"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "mandos": {
+          "type": "object",
+          "required": [
+            "mezcla",
+            "aumento"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "mezcla": {
+              "type": "number",
+              "minimum": 0.0,
+              "maximum": 1.0
+            },
+            "aumento": {
+              "type": "number",
+              "minimum": 0.0,
+              "maximum": 1.0
+            }
+          }
+        },
+        "barras": {
+          "type": "object",
+          "required": [],
+          "additionalProperties": false,
+          "properties": {}
+        },
+        "salidas": {
+          "$ref": "#/$defs/presiones"
+        },
+        "medicion": {
+          "type": "number"
+        },
+        "texto": {
+          "type": "string",
+          "minLength": 1
+        },
+        "sensor": {
+          "const": null
+        },
+        "sin_registro": {
+          "const": false
+        },
+        "indicadores": {
+          "const": []
+        },
+        "mismo_calculo": {
+          "const": null
+        },
+        "carga_ilustrativa": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 1.0
+        },
+        "reloj_visual_s": {
+          "type": "number",
+          "minimum": 0.0
+        },
+        "fase_visual": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 1.0
+        }
+      }
+    },
+    "practica": {
+      "type": "object",
+      "required": [
+        "id",
+        "numero",
+        "modo",
+        "indice_local",
+        "tarjeta_local",
+        "nombre_f4",
+        "abrir",
+        "titulo",
+        "accion",
+        "pregunta",
+        "unidad",
+        "referencia",
+        "rotulo_inicial",
+        "pista",
+        "datos_visibles",
+        "opciones",
+        "control",
+        "antes",
+        "despues",
+        "respuesta",
+        "vista",
+        "grafo",
+        "calculo",
+        "reinicio",
+        "fuentes"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^(?:red_[1-7]|meseta_[12])$"
+        },
+        "numero": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 9
+        },
+        "modo": {
+          "enum": [
+            "F5",
+            "F6",
+            "F7"
+          ]
+        },
+        "indice_local": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 6
+        },
+        "tarjeta_local": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 7
+        },
+        "nombre_f4": {
+          "type": "string",
+          "minLength": 1
+        },
+        "abrir": {
+          "type": "string",
+          "pattern": "^bypass practica [1-9]$"
+        },
+        "titulo": {
+          "type": "string",
+          "minLength": 1
+        },
+        "accion": {
+          "type": "string",
+          "minLength": 1
+        },
+        "pregunta": {
+          "type": "string",
+          "minLength": 1
+        },
+        "unidad": {
+          "enum": [
+            "cmH2O",
+            "mmHg",
+            "L/min",
+            "mL/min"
+          ]
+        },
+        "referencia": {
+          "type": "number"
+        },
+        "rotulo_inicial": {
+          "type": "string",
+          "minLength": 1
+        },
+        "pista": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "datos_visibles": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/visibles"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "opciones": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/opcion"
+          },
+          "minItems": 2,
+          "maxItems": 3,
+          "uniqueItems": true
+        },
+        "control": {
+          "$ref": "#/$defs/control"
+        },
+        "antes": {
+          "type": "object"
+        },
+        "despues": {
+          "type": "object"
+        },
+        "respuesta": {
+          "$ref": "#/$defs/respuesta"
+        },
+        "vista": {
+          "$ref": "#/$defs/vista"
+        },
+        "grafo": {
+          "$ref": "#/$defs/grafo"
+        },
+        "calculo": {
+          "$ref": "#/$defs/calculo"
+        },
+        "reinicio": {
+          "enum": [
+            "red",
+            "meseta"
+          ]
+        },
+        "fuentes": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 4,
+          "maxItems": 6,
+          "uniqueItems": true
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "modo": {
+                "const": "F5"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "antes": {
+                "$ref": "#/$defs/estado_F5"
+              },
+              "despues": {
+                "$ref": "#/$defs/estado_F5"
+              },
+              "opciones": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/$defs/opcion"
+                },
+                "minItems": 3,
+                "maxItems": 3,
+                "uniqueItems": true
+              },
+              "reinicio": {
+                "const": "red"
+              },
+              "datos_visibles": {
+                "const": null
+              },
+              "pista": {
+                "const": null
+              },
+              "numero": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 7
+              },
+              "grafo": {
+                "properties": {
+                  "inicio": {
+                    "$ref": "#/$defs/trama"
+                  },
+                  "fin": {
+                    "$ref": "#/$defs/trama"
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "modo": {
+                "const": "F6"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "antes": {
+                "$ref": "#/$defs/estado_F6"
+              },
+              "despues": {
+                "$ref": "#/$defs/estado_F6"
+              },
+              "opciones": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/$defs/opcion"
+                },
+                "minItems": 3,
+                "maxItems": 3,
+                "uniqueItems": true
+              },
+              "reinicio": {
+                "const": "red"
+              },
+              "datos_visibles": {
+                "const": null
+              },
+              "pista": {
+                "const": null
+              },
+              "numero": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 7
+              },
+              "grafo": {
+                "properties": {
+                  "inicio": {
+                    "$ref": "#/$defs/trama"
+                  },
+                  "fin": {
+                    "$ref": "#/$defs/trama"
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "modo": {
+                "const": "F7"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "antes": {
+                "$ref": "#/$defs/estado_F7"
+              },
+              "despues": {
+                "$ref": "#/$defs/estado_F7"
+              },
+              "opciones": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/$defs/opcion"
+                },
+                "minItems": 2,
+                "maxItems": 2,
+                "uniqueItems": true
+              },
+              "reinicio": {
+                "const": "meseta"
+              },
+              "datos_visibles": {
+                "$ref": "#/$defs/visibles"
+              },
+              "pista": {
+                "type": "string",
+                "minLength": 1
+              },
+              "numero": {
+                "type": "integer",
+                "minimum": 8,
+                "maximum": 9
+              },
+              "grafo": {
+                "properties": {
+                  "inicio": {
+                    "const": null
+                  },
+                  "fin": {
+                    "const": null
+                  }
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "fuentes": {
+      "type": "object",
+      "required": [
+        "archivos",
+        "verificaciones",
+        "referencia_opcional",
+        "version_contrato"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "archivos": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "ruta",
+              "sha256"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "ruta": {
+                "type": "string",
+                "pattern": "^(?:contrato|motor|operacion|documentacion|abdomen|circuito)/[A-Za-z0-9_]+\\.[A-Za-z0-9]+$"
+              },
+              "sha256": {
+                "type": "string",
+                "pattern": "^[0-9a-f]{64}$"
+              }
+            }
+          },
+          "minItems": 10,
+          "maxItems": 10,
+          "uniqueItems": true
+        },
+        "verificaciones": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^(?:contrato|motor|operacion|documentacion|abdomen|circuito)/[A-Za-z0-9_]+\\.[A-Za-z0-9]+$"
+          },
+          "minItems": 38,
+          "maxItems": 38,
+          "uniqueItems": true
+        },
+        "referencia_opcional": {
+          "const": "circuito/pruebaPrediccion.cpp"
+        },
+        "version_contrato": {
+          "type": "string",
+          "pattern": "^1\\.3\\.[0-9]+$"
+        }
+      }
+    }
+  }
+}

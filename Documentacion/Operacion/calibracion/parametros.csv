@@ -1,0 +1,5 @@
+modelo,PAM_mmHg,FC_lpm,factor_VI,transmural,puente_rel,nativa_abierta_rel,Gp_mL_min_mmHg,Gn_abierta_mL_min_mmHg
+original,95,75,1,0,1,0.15,3.6,1.35
+condiciones,66,63,1,0,1,0.15,3.6,1.35
+ajuste,66,63,1,0,0.8294334728711,0.2147829521722,2.985960502336,1.93304656955
+transmural,66,63,1,1,0.8294334728711,0.2147829521722,2.985960502336,1.93304656955

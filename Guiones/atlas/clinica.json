@@ -1,0 +1,617 @@
+[
+ {
+  "id": "p_virus",
+  "titulo": "Bronquitis aguda",
+  "subtitulo": "De una partícula respiratoria a la tos",
+  "tipo": "recreación celular",
+  "seccion": "patologias",
+  "frases": [
+   "Volvemos a un bronquio. En esta escena, una infección viral desencadena una bronquitis aguda. Los puntos que se acercan llegan en pequeñas gotas respiratorias.",
+   "Sobre la superficie se distingue una capa de moco. Debajo, millones de cilios baten en grupos y empujan ese material hacia la garganta. Es una forma de limpiar la vía aérea.",
+   "Una partícula alcanza una célula susceptible y se une a componentes de su superficie. El virus puede entrar y emplear la maquinaria de la célula para producir nuevas partículas.",
+   "La célula reconoce señales de infección y libera mensajeros. Entre ellos hay interferones, que alertan a células vecinas y favorecen una respuesta antiviral.",
+   "El epitelio dañado elimina peor el moco. La inflamación puede aumentar las secreciones y volver más sensibles las terminaciones que desencadenan la tos.",
+   "Fijate en el movimiento de los cilios. En el modelo hay zonas que pierden coordinación. Las secreciones se quedan más tiempo y la tos pasa a cumplir parte de esa tarea de limpieza.",
+   "Los cambios se presentan en un tiempo comprimido. Su magnitud y el tipo de respuesta varían según el virus y la persona."
+  ],
+  "fuentes": [
+   [
+    "NHLBI · Bronquitis",
+    "https://www.nhlbi.nih.gov/es/salud/bronquitis"
+   ],
+   [
+    "Kinkade y Long · Acute Bronchitis, 2016",
+    "https://www.aafp.org/pubs/afp/issues/2016/1001/p560.html"
+   ],
+   [
+    "NHLBI · Cómo funcionan los pulmones",
+    "https://www.nhlbi.nih.gov/es/salud/pulmones/sistema-respiratorio"
+   ],
+   [
+    "Anatomía, fisiología e inflamación de la vía aérea",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC7122617/"
+   ]
+  ],
+  "caso": "bronquitis"
+ },
+ {
+  "id": "p_bronquio",
+  "titulo": "El calibre y el flujo",
+  "subtitulo": "Comparación entre una vía abierta y otra inflamada",
+  "tipo": "modelo de flujo",
+  "seccion": "patologias",
+  "frases": [
+   "A la izquierda tenemos una sección de referencia. A la derecha, el revestimiento está hinchado y el moco ocupa parte del espacio por donde tendría que circular el aire.",
+   "El área abierta disminuye con el cuadrado del radio. La resistencia del segmento aumenta y hace falta más presión para mantener el mismo flujo.",
+   "Durante la espiración, el calibre de las vías dentro del tórax puede reducirse aún más. El flujo puede hacer oscilar paredes estrechas y producir un sonido musical.",
+   "En el gráfico podés cambiar el radio y ver el flujo resultante. La curva usa una sola resistencia y una sola distensibilidad para resumir el conjunto de los pulmones.",
+   "En una bronquitis aguda sin complicaciones, la saturación puede mantenerse normal. La tos por sí sola no indica que todos los alvéolos estén recibiendo poco aire.",
+   "Si la ventilación disminuye lo suficiente en una región que sigue recibiendo sangre, la mezcla arterial puede transportar menos oxígeno a los tejidos."
+  ],
+  "fuentes": [
+   [
+    "NHLBI · Bronquitis",
+    "https://www.nhlbi.nih.gov/es/salud/bronquitis"
+   ],
+   [
+    "Kinkade y Long · Acute Bronchitis, 2016",
+    "https://www.aafp.org/pubs/afp/issues/2016/1001/p560.html"
+   ],
+   [
+    "MSD · Sibilancias. Alcance clínico del sonido",
+    "https://www.msdmanuals.com/es/professional/trastornos-pulmonares/s%C3%ADntomas-de-los-trastornos-pulmonares/sibilancias"
+   ],
+   [
+    "Anatomía, fisiología e inflamación de la vía aérea",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC7122617/"
+   ]
+  ],
+  "caso": "bronquitis"
+ },
+ {
+  "id": "p_edema",
+  "titulo": "Líquido en el pulmón",
+  "subtitulo": "Cuando la presión del corazón afecta a la respiración",
+  "tipo": "mecanismo ilustrativo",
+  "seccion": "patologias",
+  "frases": [
+   "Ahora la dificultad aparece en otro lugar. El ventrículo izquierdo no logra vaciarse adecuadamente y, en este ejemplo, aumenta la presión que se transmite hacia las venas pulmonares.",
+   "La presión hidrostática de los capilares favorece el paso de líquido desde la sangre al tejido. Al principio, el drenaje linfático puede retirar parte del exceso.",
+   "Cuando la filtración supera ese drenaje, se acumula líquido en el intersticio. En situaciones más graves también puede ocupar el interior de algunos alvéolos.",
+   "Esas regiones reciben poco aire. Parte de la sangre las recorre sin llegar a oxigenarse bien. Además, distender el pulmón requiere mayor trabajo.",
+   "En esta recreación reducimos la eficiencia del intercambio para observar la caída de la presión arterial de oxígeno. La cantidad de líquido dibujada es ilustrativa.",
+   "Así se entiende por qué un problema en la bomba izquierda puede manifestarse como dificultad para respirar y menor disponibilidad de oxígeno para el resto del cuerpo."
+  ],
+  "fuentes": [
+   [
+    "NCBI Bookshelf · Ventilación y perfusión",
+    "https://www.ncbi.nlm.nih.gov/books/NBK539907/"
+   ],
+   [
+    "NCBI Bookshelf · Intercambio gaseoso",
+    "https://www.ncbi.nlm.nih.gov/books/NBK557542/"
+   ],
+   [
+    "NCBI Bookshelf · Fisiología del pulmón",
+    "https://www.ncbi.nlm.nih.gov/books/NBK545177/"
+   ],
+   [
+    "NHLBI · Trayecto de la sangre",
+    "https://www.nhlbi.nih.gov/es/salud/corazon/flujo-sanguineo"
+   ],
+   [
+    "MSD · Edema pulmonar y presión de llenado",
+    "https://www.msdmanuals.com/es/professional/trastornos-cardiovasculares/insuficiencia-card%C3%ADaca/edema-pulmonar"
+   ]
+  ],
+  "caso": "hipoxia"
+ },
+ {
+  "id": "p_clinica",
+  "titulo": "Del sonido a la hipótesis",
+  "subtitulo": "Qué permite inferir la auscultación y qué falta medir",
+  "tipo": "razonamiento clínico",
+  "seccion": "patologias",
+  "frases": [
+   "Una persona consulta por tos. Para interpretar lo que se oye, primero interesa saber cuánto lleva así, si tiene fiebre, dolor al respirar, falta de aire y enfermedades previas.",
+   "Se observan el esfuerzo respiratorio y los signos vitales. La saturación aporta otra pista sobre el intercambio de gases, aunque no identifica el germen.",
+   "El profesional compara regiones equivalentes de ambos pulmones. Escucha la inspiración y la espiración, y comprueba si el ruido se modifica después de toser.",
+   "Un ruido grave que cambia con la tos puede sugerir secreciones en las vías grandes. Un silbido puede acompañar a una vía estrecha. También ocurre en el asma, entre otras causas.",
+   "La presencia de signos focales, fiebre importante o dificultad para respirar puede hacer pensar en neumonía u otra enfermedad que requiere evaluación adicional.",
+   "En un cuadro típico de bronquitis aguda sin complicaciones puede bastar la evaluación clínica. Si se sospecha neumonía, una radiografía puede aportar información.",
+   "El razonamiento combina antecedentes, exploración y pruebas cuando se necesitan. Ningún sonido aislado confirma por sí mismo una bronquitis."
+  ],
+  "fuentes": [
+   [
+    "Kinkade y Long · Acute Bronchitis, 2016",
+    "https://www.aafp.org/pubs/afp/issues/2016/1001/p560.html"
+   ],
+   [
+    "NHLBI · Bronquitis",
+    "https://www.nhlbi.nih.gov/es/salud/bronquitis"
+   ],
+   [
+    "MSD · Sibilancias. Alcance clínico del sonido",
+    "https://www.msdmanuals.com/es/professional/trastornos-pulmonares/s%C3%ADntomas-de-los-trastornos-pulmonares/sibilancias"
+   ],
+   [
+    "RadiologyInfo · Radiografía de tórax",
+    "https://www.radiologyinfo.org/es/info/chestrad"
+   ]
+  ]
+ },
+ {
+  "id": "p_organo",
+  "titulo": "El órgano conservado",
+  "subtitulo": "Forma externa de una pieza pulmonar humana",
+  "tipo": "imagen real",
+  "seccion": "analisis",
+  "frases": [
+   "Este es un pulmón humano conservado. La fotografía pertenece a la colección de anatomía patológica de Yale Rosen.",
+   "Seguí el contorno exterior. Arriba está el vértice. La base, más ancha, se adapta en el cuerpo a la superficie curva del diafragma.",
+   "Las hendiduras profundas corresponden a cisuras entre lóbulos. No todas las líneas que se ven en una fotografía corresponden a una división anatómica.",
+   "La fijación, el vaciamiento de los vasos y la ausencia de presión dentro del tórax cambian el color y la forma. Por eso esta pieza y la reconstrucción de tomografía se ven diferentes.",
+   "Podés ampliar la fotografía para observar el tejido. La siguiente imagen muestra una sección del órgano."
+  ],
+  "fuentes": [
+   [
+    "NHLBI · Cómo funcionan los pulmones",
+    "https://www.nhlbi.nih.gov/es/salud/pulmones/sistema-respiratorio"
+   ],
+   [
+    "Wasserthal y cols. · TotalSegmentator v2.0.1 · CC BY 4.0",
+    "https://zenodo.org/records/10047292"
+   ],
+   [
+    "Yale Rosen · CC BY-SA 2.0",
+    "https://commons.wikimedia.org/wiki/File%3ANormal_lung_%283661494812%29.jpg"
+   ],
+   [
+    "Licencia de la imagen",
+    "https://creativecommons.org/licenses/by-sa/2.0/"
+   ]
+  ],
+  "imagen": "pulmon",
+  "credito": "Yale Rosen · CC BY-SA 2.0"
+ },
+ {
+  "id": "p_corte",
+  "titulo": "Un corte del pulmón",
+  "subtitulo": "De los orificios visibles a las vías microscópicas",
+  "tipo": "imagen real",
+  "seccion": "analisis",
+  "frases": [
+   "Al observar una superficie de corte se distinguen huecos de distinto calibre. Algunos corresponden a vías aéreas y otros a vasos.",
+   "Un bronquio grande conserva en su pared piezas de cartílago. En un vaso, la pared tiene otra organización y carece de esas placas.",
+   "La apariencia de cada orificio también depende del ángulo de corte. Si el plano atraviesa una estructura de forma oblicua, su perfil aparece alargado.",
+   "Para reconocer con más seguridad el tejido de la pared y los tabiques entre los alvéolos, necesitamos un corte mucho más fino y un microscopio."
+  ],
+  "fuentes": [
+   [
+    "NCBI Bookshelf · Fisiología del pulmón",
+    "https://www.ncbi.nlm.nih.gov/books/NBK545177/"
+   ],
+   [
+    "NHLBI · Cómo funcionan los pulmones",
+    "https://www.nhlbi.nih.gov/es/salud/pulmones/sistema-respiratorio"
+   ],
+   [
+    "Yale Rosen · CC BY-SA 2.0",
+    "https://commons.wikimedia.org/wiki/File%3ANormal_lung_%283661495238%29.jpg"
+   ],
+   [
+    "Licencia de la imagen",
+    "https://creativecommons.org/licenses/by-sa/2.0/"
+   ]
+  ],
+  "imagen": "corte",
+  "credito": "Yale Rosen · CC BY-SA 2.0"
+ },
+ {
+  "id": "p_micro",
+  "titulo": "Microscopía humana",
+  "subtitulo": "Cómo orientarse en una muestra de pulmón humano",
+  "tipo": "imagen real",
+  "seccion": "analisis",
+  "frases": [
+   "Ubicate en el tórax. El corazón queda entre los pulmones. Vamos a acercarnos al pulmón derecho de este modelo, que ves a tu izquierda.",
+   "La tomografía distingue tres lóbulos en ese pulmón. Señalamos una región del lóbulo superior para orientarnos. La muestra que veremos después procede de otra fuente.",
+   "Dentro del lóbulo, los bronquios se dividen en ramas más pequeñas. Las ramas finas de esta animación explican el recorrido del aire y no se midieron en esa tomografía.",
+   "Sigamos una rama hasta una región del pulmón donde hay muchos espacios pequeños que se comunican. Allí ocurre el intercambio de gases.",
+   "Los espacios de aire se llaman alvéolos. Dos alvéolos vecinos pueden compartir una pared muy fina, llamada tabique. Dentro de ella pasan vasos diminutos, los capilares.",
+   "Imaginá una lámina que atraviesa varios de esos espacios. Al examinar un corte delgado con el microscopio vemos perfiles de sus paredes. Vamos a reconocerlos en una fotografía real.",
+   "La fotografía de Yale Rosen muestra pulmón humano al microscopio. Antes de leer los nombres, buscá la zona clara más grande que veas y fijate en qué la limita.",
+   "Vamos a tomar como ejemplo este espacio claro. En el pulmón, esta región corresponde a una cavidad que se llena de aire. En la preparación vemos el lugar que ocupaba ese aire.",
+   "¿Por qué se ve claro? En una preparación delgada observada con luz transmitida, la zona sin tejido teñido deja pasar más luz que la pared que la rodea.",
+   "Ahora mirá el borde derecho del espacio. Seguí la línea violeta hacia abajo. Al otro lado de esa línea aparece otra zona clara.",
+   "Una misma pared delgada separa esos dos espacios. Esa relación entre los dos lados es lo que nos permite reconocer un tabique entre alvéolos.",
+   "Los colores ayudan a distinguir estructuras. En una tinción frecuente, la hematoxilina resalta los núcleos en azul violáceo y la eosina tiñe de rosa otras partes del tejido.",
+   "Es una guía para leer los colores. La fotografía publicada no especifica aquí el protocolo de tinción. Para identificar un tejido también importan la forma y la posición de sus partes.",
+   "Buscá los pequeños óvalos oscuros a lo largo del tabique. Son perfiles compatibles con núcleos. El contorno completo de cada célula es mucho más difícil de separar.",
+   "En algunos tramos aparecen elementos rojizos dentro de la pared. Su forma, su posición y su agrupación son pistas de que allí puede haber glóbulos rojos en un capilar.",
+   "Un capilar es un vaso tan fino que, visto en este corte, a veces se reconoce mejor por su contenido que por el borde del vaso. Una mancha roja aislada sería una pista insuficiente.",
+   "Volvamos a la imagen completa. Buscá otro lugar en el que dos espacios claros compartan una pared. ¿Dónde apoyarías el dedo?",
+   "Una opción está aquí, en la mitad derecha. Hay una zona clara encima y otra debajo. La línea de tejido que las separa vuelve a formar un tabique.",
+   "En el pulmón vivo, el oxígeno atraviesa la capa que recubre el alvéolo y la pared capilar. En esta imagen fija reconocemos una parte de la estructura que permite ese paso.",
+   "¿Podríamos medir con esta foto la velocidad a la que cruza el oxígeno? Para conocer una velocidad necesitamos información sobre el tiempo, y esta fotografía muestra un solo instante.",
+   "Tampoco podemos calcular el tamaño en micrómetros contando píxeles sin una calibración. Mirá cómo cambia el tamaño en la pantalla al acercar la cámara. El tejido sigue siendo el mismo.",
+   "Un perfil casi circular puede corresponder a un conducto que cortamos de través o a una cavidad. Para distinguirlos ayuda seguir la misma región en cortes sucesivos.",
+   "Conviene distinguir esta fotografía de otro estudio, realizado en personas vivas mediante una pequeña sonda de microscopía confocal introducida por broncoscopia.",
+   "En ese estudio, el diámetro medio de las entradas de los alvéolos fue de doscientos setenta y ocho micrómetros. La desviación estándar fue de cincuenta y tres micrómetros.",
+   "Se midió la abertura. Trasladar ese número al diámetro de una esfera introduciría un supuesto geométrico. La fotografía en pantalla tampoco tiene una escala calibrada por ese estudio."
+  ],
+  "fuentes": [
+   [
+    "Yale Rosen · Alvéolos, micrografía humana",
+    "https://commons.wikimedia.org/wiki/File:Normal_lung_Alveoli_(3678762542).jpg"
+   ],
+   [
+    "MedCell · Tabiques, capilares y eritrocitos",
+    "https://medcell.org/histology/respiratory_system_lab.php"
+   ],
+   [
+    "Universidad de Leeds · Histología alveolar",
+    "https://histology.leeds.ac.uk/home/respiratory/alveoli/"
+   ],
+   [
+    "NCI · Cómo da contraste la tinción H&E",
+    "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/hematoxylin-and-eosin-staining"
+   ],
+   [
+    "Microscopía confocal del alvéolo humano · PMID 19213792",
+    "https://pubmed.ncbi.nlm.nih.gov/19213792/"
+   ],
+   [
+    "NCBI Bookshelf · Fisiología del pulmón",
+    "https://www.ncbi.nlm.nih.gov/books/NBK545177/"
+   ],
+   [
+    "Licencia de la imagen",
+    "https://creativecommons.org/licenses/by-sa/2.0/"
+   ],
+   [
+    "Knudsen y Ochs · Mecánica alveolar y surfactante",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC6267411/"
+   ]
+  ],
+  "imagen": "alveolo",
+  "credito": "Yale Rosen · CC BY-SA 2.0",
+  "via": [
+   0,
+   0.99,
+   1.9,
+   2.68,
+   3.52,
+   4.38,
+   5.0
+  ],
+  "pausas": {
+   "6": 3.2,
+   "16": 5.3,
+   "19": 2.1
+  }
+ },
+ {
+  "id": "p_rx",
+  "titulo": "Radiografía frontal",
+  "subtitulo": "Cómo se superponen las estructuras del tórax",
+  "tipo": "imagen real",
+  "seccion": "analisis",
+  "frases": [
+   "En esta recreación, alguien señala una placa. Para aprender a leerla vamos a volver a la imagen original.",
+   "Esta radiografía de tórax es real y se presenta como referencia de anatomía normal. El lado derecho de la persona aparece a tu izquierda.",
+   "Los tejidos atenúan los rayos equis de manera diferente. El aire los atenúa poco y por eso los campos pulmonares se ven oscuros.",
+   "Seguí las líneas curvas más claras de las costillas. En el centro se suman la columna, los grandes vasos y la silueta del corazón.",
+   "Más abajo, las dos cúpulas del diafragma delimitan la base de los pulmones. El pulmón no termina en una línea horizontal.",
+   "Una proyección reúne en cada punto la atenuación de todo un trayecto. Dos estructuras situadas a distinta profundidad pueden quedar superpuestas.",
+   "Esa pérdida de profundidad explica por qué una placa frontal aislada no determina la forma tridimensional exacta de cada órgano."
+  ],
+  "fuentes": [
+   [
+    "RadiologyInfo · Radiografía de tórax",
+    "https://www.radiologyinfo.org/es/info/chestrad"
+   ],
+   [
+    "Kinkade y Long · Acute Bronchitis, 2016",
+    "https://www.aafp.org/pubs/afp/issues/2016/1001/p560.html"
+   ],
+   [
+    "Mikael Häggström · CC0 1.0",
+    "https://commons.wikimedia.org/wiki/File%3ANormal_posteroanterior_%28PA%29_chest_radiograph_%28X-ray%29.jpg"
+   ],
+   [
+    "Licencia de la imagen",
+    "https://creativecommons.org/publicdomain/zero/1.0/"
+   ]
+  ],
+  "imagen": "frente",
+  "credito": "Mikael Häggström · CC0 1.0"
+ },
+ {
+  "id": "p_lateral",
+  "titulo": "Radiografía lateral",
+  "subtitulo": "Lo que aporta una segunda proyección",
+  "tipo": "imagen real",
+  "seccion": "analisis",
+  "frases": [
+   "En esta segunda proyección miramos el tórax de lado. La columna queda hacia atrás y el esternón hacia delante.",
+   "Ahora se pueden reconocer espacios que en la placa frontal se superponían con el corazón. Mirá la zona clara que queda detrás del esternón.",
+   "Al cambiar la dirección de observación, una misma región anatómica puede separarse de otra en la imagen.",
+   "Dos proyecciones ayudan a localizar estructuras. Para obtener una serie de secciones con profundidad definida vamos a cambiar de instrumento."
+  ],
+  "fuentes": [
+   [
+    "RadiologyInfo · Radiografía de tórax",
+    "https://www.radiologyinfo.org/es/info/chestrad"
+   ],
+   [
+    "Mikael Häggström · CC0 1.0",
+    "https://commons.wikimedia.org/wiki/File%3ANormal_lateral_chest_radiograph_%28X-ray%29.jpg"
+   ],
+   [
+    "Licencia de la imagen",
+    "https://creativecommons.org/publicdomain/zero/1.0/"
+   ]
+  ],
+  "imagen": "lado",
+  "credito": "Mikael Häggström · CC0 1.0"
+ },
+ {
+  "id": "p_tc",
+  "titulo": "De cortes a superficies",
+  "subtitulo": "Comprobación del lóbulo derecho en la tomografía",
+  "tipo": "tomografía real",
+  "seccion": "analisis",
+  "frases": [
+   "Esta vez la imagen y la superficie proceden de la misma tomografía. El corte de la derecha atraviesa la estructura que se reconstruye a la izquierda.",
+   "Cada elemento de volumen tiene una posición y un valor de atenuación. En esta serie, la cuadrícula reconstruida tiene un espaciado de un milímetro y medio en las tres direcciones.",
+   "Una máscara asigna una etiqueta a los elementos que pertenecen a cada estructura. Mirá el borde coloreado al avanzar de un corte al siguiente.",
+   "Un algoritmo busca la frontera de esa etiqueta y genera triángulos. La superficie se suaviza y se reduce para poder moverla en tiempo real.",
+   "Comparamos el volumen que encierran los triángulos con el volumen de los elementos seleccionados. Una diferencia pequeña indica que conservamos bien la máscara.",
+   "Para confirmar que esa máscara sigue el límite anatómico se necesita además una evaluación independiente. En la sección de cortes podés activar y desactivar el color e inspeccionar los tres planos."
+  ],
+  "fuentes": [
+   [
+    "Wasserthal y cols. · TotalSegmentator v2.0.1 · CC BY 4.0",
+    "https://zenodo.org/records/10047292"
+   ],
+   [
+    "Wasserthal y cols. · Radiology AI, 2023",
+    "https://pubmed.ncbi.nlm.nih.gov/37795137/"
+   ]
+  ]
+ },
+ {
+  "id": "p_espira",
+  "titulo": "Volumen frente a tiempo",
+  "subtitulo": "Qué mide un espirómetro y qué no puede medir",
+  "tipo": "medición simulada",
+  "seccion": "analisis",
+  "frases": [
+   "El espirómetro mide el aire que se mueve por la boca. Un sensor de flujo registra la velocidad del paso de aire. Al integrar ese flujo en el tiempo obtenemos un cambio de volumen.",
+   "Mirá la curva durante una respiración tranquila. Sube cuando aumenta el volumen y vuelve a bajar durante la espiración.",
+   "Para una maniobra forzada se parte de una inspiración máxima. Interesan tanto el volumen total que se logra expulsar como el volumen que sale en el primer segundo.",
+   "Si el aire sale más despacio, la relación entre esos volúmenes puede disminuir. El resultado se interpreta con referencias adecuadas y maniobras de calidad reproducible.",
+   "El aire que queda después de una espiración máxima nunca pasa por el sensor. La espirometría simple por sí sola no mide ese volumen residual."
+  ],
+  "fuentes": [
+   [
+    "NHLBI · Pruebas pulmonares",
+    "https://www.nhlbi.nih.gov/es/salud/pruebas-pulmonares"
+   ],
+   [
+    "Hutchinson y los primeros estudios de capacidad vital",
+    "https://pubmed.ncbi.nlm.nih.gov/21343823/"
+   ],
+   [
+    "ATS y ERS · Estandarización de la espirometría, 2019",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC6794117/"
+   ]
+  ]
+ },
+ {
+  "id": "p_malpighi",
+  "titulo": "El pulmón de la rana",
+  "subtitulo": "Malpighi y la continuidad de la circulación en 1661",
+  "tipo": "recreación de 1661",
+  "seccion": "historia",
+  "frases": [
+   "Retrocedamos a mil seiscientos sesenta y uno. La circulación de la sangre dejaba abierta una pregunta. ¿Cómo se comunicaban las ramas más pequeñas de las arterias con las venas?",
+   "Marcelo Malpighi examinó pulmones de rana. Su pared delgada dejaba pasar luz. Con una lente, podían distinguirse detalles que a simple vista se perdían.",
+   "Esta reconstrucción de un microscopio de época explica cómo se mira una muestra. El objetivo está cerca de la muestra y el ocular cerca del ojo. No sabemos si Malpighi usó este diseño exacto.",
+   "En lugar de empezar por nuestro dibujo, leamos el suyo. Esta lámina pertenece a la obra de mil seiscientos sesenta y uno que publicó sobre los pulmones.",
+   "Buscá dos letras en la figura de arriba. La letra D señala la superficie externa de un pulmón. La G ayuda a reconocer la cara interna de la pared.",
+   "Ahora mirá la segunda figura. Es un detalle idealizado de la pared desplegada. Las ramas grandes llegan a una trama muy fina. Imaginá que seguimos un tramo de esa red y nos acercamos.",
+   "En el tejido vivo, Malpighi vio la sangre en movimiento. Aun así, quedaba una duda. ¿Se mantenía dentro de vasos en todo el trayecto?",
+   "Una muestra seca le permitió distinguir una red de conductos diminutos. Hoy los llamamos capilares. En esta reconstrucción, mirá cómo se divide la rama que trae la sangre.",
+   "Para reunir esas dos observaciones, vamos a animar la red. Seguí la marca dorada. Pasa de una rama arterial a los capilares y llega al lado venoso. La línea queda encendida para que puedas volver sobre sus pasos.",
+   "La continuidad del trayecto era la pista que faltaba. La sangre podía completar el circuito circulando por vasos, sin tener que derramarse libremente sobre el tejido.",
+   "En esta ampliación moderna podemos representar detalles que van más allá del grabado. Mirá la forma ovalada de un glóbulo rojo de rana. En el centro tiene un núcleo.",
+   "Comprobemos la forma en dos muestras actuales de sangre extendidas sobre vidrio. Arriba hay sangre de rana. Abajo, sangre humana. Ambas imágenes están teñidas.",
+   "En el panel de la rana se repite un patrón. Cada uno de estos óvalos contiene una región central más oscura. Es el núcleo del glóbulo rojo.",
+   "En el panel humano buscá los discos rosados. En el centro son más delgados y se ven más claros. Los glóbulos rojos humanos maduros carecen de núcleo.",
+   "Las fotos sirven para comparar formas. Cada una tiene su propia escala. Tampoco nos dicen en qué dirección circulaba la sangre. Para eso tenemos que seguir el movimiento.",
+   "Volvamos a la red. La continuidad de los vasos apoyaba la idea de una circulación cerrada. Entender el papel del oxígeno exigiría otros instrumentos y otras observaciones."
+  ],
+  "fuentes": [
+   [
+    "Malpighi · De pulmonibus. Ejemplar histórico de Oxford",
+    "https://lister.site.ox.ac.uk/de-pulmonibus-observationes-anatomicae"
+   ],
+   [
+    "Malpighi y el descubrimiento de los capilares pulmonares",
+    "https://pubmed.ncbi.nlm.nih.gov/23377345/"
+   ],
+   [
+    "Malpighi · De pulmonibus, lámina I y II · 1661 · Roma",
+    "https://archive.org/details/bub_gb_oivCmt0NzbQC/page/n29/mode/1up"
+   ],
+   [
+    "West · La importancia de comparar movimiento y estructura",
+    "https://doi.org/10.1152/ajplung.00016.2013"
+   ],
+   [
+    "Tonetti · Qué pudo observar Malpighi en el pulmón de rana",
+    "https://cris.unibo.it/handle/11585/804888"
+   ],
+   [
+    "Museo Galileo · Referencia del microscopio compuesto",
+    "https://catalogue.museogalileo.it/object/CompoundMicroscopeGalilean.html"
+   ],
+   [
+    "Martyniuk, Kovalova y Marchuk · Comparación de frotis sanguíneos",
+    "https://commons.wikimedia.org/wiki/File:Comparative_Analysis_of_Frog_Blood_and_Human_Blood.jpg"
+   ],
+   [
+    "Frotis · CC BY-SA 4.0 · Ampliación y marcas con la misma licencia",
+    "https://creativecommons.org/licenses/by-sa/4.0/"
+   ],
+   [
+    "Florida State University · Eritrocitos de anfibios",
+    "https://micro.magnet.fsu.edu/primer/techniques/phasegallery/frogblood.html"
+   ],
+   [
+    "Histología de la sangre humana · Southern Illinois University",
+    "https://histology.siu.edu/intro/bldcells.htm"
+   ],
+   [
+    "Morfología de los glóbulos rojos · Universidad Médica de Varsovia",
+    "https://histologia.wum.edu.pl/system/files/2024-03/10.-formation-of-particular-types-of-blood-cells_0.pdf#page=10"
+   ]
+  ],
+  "pausas": {
+   "3": 1.15,
+   "4": 1.05,
+   "5": 1.24,
+   "7": 0.89,
+   "8": 1.27,
+   "11": 1.21,
+   "12": 0.92,
+   "14": 1.04
+  }
+ },
+ {
+  "id": "p_hutch",
+  "titulo": "La campana de agua",
+  "subtitulo": "Hutchinson y la capacidad vital en el siglo XIX",
+  "tipo": "recreación de 1846",
+  "seccion": "historia",
+  "frases": [
+   "En mil ochocientos cuarenta y seis, John Hutchinson publicó un trabajo que relacionaba la capacidad vital con características como la estatura.",
+   "El instrumento parecía una campana invertida sobre agua. Un tubo comunicaba el interior de la campana con la boca de la persona examinada.",
+   "Al espirar dentro del tubo, el aire quedaba atrapado y la campana subía. El agua mantenía el cierre mientras la campana se desplazaba.",
+   "Conociendo el área de la sección, la altura recorrida permitía calcular el volumen desplazado. El contrapeso ayudaba a mover la campana con poca resistencia.",
+   "Comparar personas de distintas estaturas revelaba que una cifra aislada era difícil de interpretar. La medición ganaba valor al compararla con una referencia."
+  ],
+  "fuentes": [
+   [
+    "Hutchinson y los primeros estudios de capacidad vital",
+    "https://pubmed.ncbi.nlm.nih.gov/21343823/"
+   ],
+   [
+    "Historia del espirómetro de Hutchinson",
+    "https://pubmed.ncbi.nlm.nih.gov/12010855/"
+   ]
+  ]
+ },
+ {
+  "id": "p_rana",
+  "titulo": "La contracción de la rana",
+  "subtitulo": "Cómo se vinculó el calcio con la contracción cardíaca",
+  "tipo": "experimento reconstruido",
+  "seccion": "historia",
+  "frases": [
+   "Este es otro experimento. Pasaron más de dos siglos desde Malpighi. Ahora el órgano estudiado es el corazón de una rana y la pregunta trata de la contracción.",
+   "En la década de mil ochocientos ochenta, Sydney Ringer investigó qué componentes del líquido que rodeaba al tejido cardíaco le permitían seguir latiendo.",
+   "En el montaje reconstruido, la contracción mueve una palanca. El extremo de la palanca amplifica el desplazamiento y deja un trazo. Compará la altura de las ondas.",
+   "Una pista surgió al preparar soluciones con aguas distintas. El agua de la red londinense contenía sales que faltaban en el agua destilada.",
+   "En este modelo de célula cardíaca humana disminuye el calcio del medio. El trazo de fuerza pierde altura. La señal eléctrica y la producción de fuerza se pueden estudiar por separado.",
+   "Al recuperar el calcio en condiciones adecuadas, la fuerza puede volver a aumentar. Repetir la comparación y variar los componentes ayudó a identificar el papel de los iones.",
+   "En términos actuales, la entrada de calcio y los cambios del calcio dentro de la célula permiten activar las proteínas contráctiles.",
+   "El tonómetro de Roy respondía al cambio de volumen del ventrículo. Un líquido transmitía ese movimiento a la palanca.",
+   "El papel conserva una medida mecánica. No registra electricidad ni permite deducir por sí solo la fuerza absoluta del músculo.",
+   "Esta es la lámina publicada por Ringer en mil ochocientos ochenta y tres. En la figura tres be, la flecha señala el cambio en el aporte de calcio.",
+   "Seguí la línea hacia la derecha. Las primeras ondas siguen siendo bajas. Después crecen, y antes del último pico se ve una pausa.",
+   "Volvamos a las curvas en color. Proceden de una simulación de una célula cardíaca humana guardada en Body Design. Sus valores son distintos de los registros de la rana."
+  ],
+  "fuentes": [
+   [
+    "S. Ringer · Contracción del corazón y composición del medio (1883)",
+    "https://doi.org/10.1113/jphysiol.1883.sp000120"
+   ],
+   [
+    "D. J. Miller · Sydney Ringer, calcium and the contraction of the heart",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC1664856/"
+   ],
+   [
+    "Sydney Ringer · Contracción del ventrículo (1882)",
+    "https://pubmed.ncbi.nlm.nih.gov/16991333/"
+   ],
+   [
+    "Ringer · Lámina I, figura 3B · Journal of Physiology, 1883",
+    "https://archive.org/details/sim_journal-of-physiology_the-journal-of-physiology_1882_4/page/n48/mode/1up"
+   ],
+   [
+    "Roy · Instrumento de registro, 1879",
+    "https://pubmed.ncbi.nlm.nih.gov/16991247/"
+   ],
+   [
+    "Roy · Lámina XV · Palanca y cámara del tonómetro",
+    "https://archive.org/details/sim_journal-of-physiology_the-journal-of-physiology_1878-1879_1/page/n538/mode/1up"
+   ],
+   [
+    "Roy · Movimiento del émbolo y la punta de la palanca, p. 456 (1879)",
+    "https://archive.org/details/sim_journal-of-physiology_the-journal-of-physiology_1878-1879_1/page/n497/mode/1up"
+   ],
+   [
+    "Ringer · Sentido de lectura y tonómetro utilizado, p. 30 (1883)",
+    "https://archive.org/details/sim_journal-of-physiology_the-journal-of-physiology_1882_4/page/n35/mode/1up"
+   ],
+   [
+    "Ringer · Lectura de la figura 3B, p. 34 (1883)",
+    "https://archive.org/details/sim_journal-of-physiology_the-journal-of-physiology_1882_4/page/n39/mode/1up"
+   ],
+   [
+    "Ringer · Leyenda de la flecha de la figura 3B, p. 40 (1883)",
+    "https://archive.org/details/sim_journal-of-physiology_the-journal-of-physiology_1882_4/page/n45/mode/1up"
+   ],
+   [
+    "Tijskens y colaboradores · Calcio en el corazón de rana (2003)",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC1302685/"
+   ],
+   [
+    "Beuckelmann · Calcio en miocitos ventriculares humanos (1997)",
+    "https://pubmed.ncbi.nlm.nih.gov/9202850/"
+   ]
+  ],
+  "pausas": {
+   "7": 0.9,
+   "9": 1.14,
+   "10": 1.6
+  }
+ },
+ {
+  "id": "p_rontgen",
+  "titulo": "Una sombra que revela",
+  "subtitulo": "Röntgen y la primera evidencia radiográfica",
+  "tipo": "recreación de 1895",
+  "seccion": "historia",
+  "frases": [
+   "En mil ochocientos noventa y cinco, Guillermo Röntgen observó que una pantalla fluorescente emitía luz cerca de un tubo de descarga cubierto.",
+   "La cubierta bloqueaba la luz visible del tubo. Algo capaz de atravesarla seguía llegando a la pantalla. Röntgen llamó rayos equis a esa radiación desconocida.",
+   "Al interponer materiales distintos, las sombras cambiaban de intensidad. El hueso atenuaba la radiación más que gran parte del tejido que lo rodeaba.",
+   "La placa fotográfica permitió conservar esas diferencias. La imagen de un objeto interno podía ahora estudiarse sin exponerlo mediante una disección.",
+   "La misma propiedad explica el contraste entre costillas, tejidos blandos y aire en una radiografía moderna del pulmón."
+  ],
+  "fuentes": [
+   [
+    "Nobel Prize · El descubrimiento de los rayos X",
+    "https://educationalgames-staging.nobelprize.org/educational/physics/x-rays/history.php"
+   ],
+   [
+    "RadiologyInfo · Radiografía de tórax",
+    "https://www.radiologyinfo.org/es/info/chestrad"
+   ]
+  ]
+ }
+]

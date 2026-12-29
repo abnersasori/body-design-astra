@@ -1,0 +1,1241 @@
+{
+ "pdb": "2DN1",
+ "titulo": "Oxihemoglobina humana adulta",
+ "ensamblaje_biologico": 1,
+ "autores": "S.-Y. Park, T. Yokoyama, N. Shibayama, Y. Shiro y J. R. H. Tame (2006)",
+ "datos": "https://files.rcsb.org/download/2DN1.pdb",
+ "sha256_origen": "4251fa525fb3378c87094495d39e449fb2368aad40d94c3ee8f2e61c130e44e1",
+ "licencia_datos": "CC0 1.0",
+ "politica": "https://www.rcsb.org/pages/usage-policy",
+ "estudio": "https://doi.org/10.1016/j.jmb.2006.05.036",
+ "resolucion_A": 1.25,
+ "origen_pdb_A": [
+  28.662117543859637,
+  28.662117543859672,
+  -7.0882870723085434e-15
+ ],
+ "pdb_a_local": [
+  [
+   0.6777840615266115,
+   0.7345773401049724,
+   0.03170011584827756
+  ],
+  [
+   0.6102912812897846,
+   -0.586105681238671,
+   0.5329396611263104
+  ],
+  [
+   -0.41006501670120993,
+   0.3418717037487267,
+   0.8455592352128732
+  ]
+ ],
+ "detalle_xyzw": [
+  -0.185495324877446,
+  0.15391901606824354,
+  -0.21819594025734163,
+  0.9456695789737604
+ ],
+ "unidades": "ångström",
+ "subunidades": [
+  {
+   "id": "alfa1",
+   "cadena": "A",
+   "operador_biomt": 1,
+   "residuos_con_CA": 140,
+   "residuo_1": "Valina sin localizar en el depósito",
+   "Fe_O1_A": 1.817,
+   "O1_O2_A": 1.2344,
+   "Fe_NE2_proximal_A": 2.0709,
+   "O2_NE2_distal_A": 2.6987,
+   "secciones": 557,
+   "sitio": [
+    {
+     "grupo": "hemo",
+     "nombre": "FE",
+     "serie_pdb": 2217
+    },
+    {
+     "grupo": "oxigeno",
+     "nombre": "O1",
+     "serie_pdb": 2218
+    },
+    {
+     "grupo": "oxigeno",
+     "nombre": "O2",
+     "serie_pdb": 2219
+    },
+    {
+     "grupo": "his_prox",
+     "nombre": "NE2",
+     "serie_pdb": 643
+    },
+    {
+     "grupo": "his_dist",
+     "nombre": "NE2",
+     "serie_pdb": 436
+    },
+    {
+     "grupo": "his_dist",
+     "nombre": "CB",
+     "serie_pdb": 431
+    },
+    {
+     "grupo": "his_dist",
+     "nombre": "CG",
+     "serie_pdb": 432
+    },
+    {
+     "grupo": "his_dist",
+     "nombre": "ND1",
+     "serie_pdb": 433
+    },
+    {
+     "grupo": "his_dist",
+     "nombre": "CD2",
+     "serie_pdb": 434
+    },
+    {
+     "grupo": "his_dist",
+     "nombre": "CE1",
+     "serie_pdb": 435
+    },
+    {
+     "grupo": "his_prox",
+     "nombre": "CB",
+     "serie_pdb": 638
+    },
+    {
+     "grupo": "his_prox",
+     "nombre": "CG",
+     "serie_pdb": 639
+    },
+    {
+     "grupo": "his_prox",
+     "nombre": "ND1",
+     "serie_pdb": 640
+    },
+    {
+     "grupo": "his_prox",
+     "nombre": "CD2",
+     "serie_pdb": 641
+    },
+    {
+     "grupo": "his_prox",
+     "nombre": "CE1",
+     "serie_pdb": 642
+    },
+    {
+     "grupo": "hemo",
+     "nombre": "CHA",
+     "serie_pdb": 2175
+    },
+    {
+     "grupo": "hemo",
+     "nombre": "CHB",
+     "serie_pdb": 2176
+    },
+    {
+     "grupo": "hemo",
+     "nombre": "CHC",
+     "serie_pdb": 2177
+    },
+    {
+     "grupo": "hemo",
+     "nombre": "CHD",
+     "serie_pdb": 2178
+    },
+    {
+     "grupo": "hemo",
+     "nombre": "C1A",
+     "serie_pdb": 2179
+    },
+    {
+     "grupo": "hemo",
+     "nombre": "C2A",
+     "serie_pdb": 2180
+    },
+    {
+     "grupo": "hemo",
+     "nombre": "C3A",
+     "serie_pdb": 2181
+    },
+    {
+     "grupo": "hemo",
+     "nombre": "C4A",
+     "serie_pdb": 2182
+    },
+    {
+     "grupo": "hemo",
+     "nombre": "CMA",
+     "serie_pdb": 2183
+    },
+    {
+     "grupo": "hemo",
+     "nombre": "CAA",
+     "serie_pdb": 2184
+    },
+    {
+     "grupo": "hemo",
+     "nombre": "CBA",
+     "serie_pdb": 2185
+    },
+    {
+     "grupo": "hemo",
+     "nombre": "CGA",
+     "serie_pdb": 2186
+    },
+    {
+     "grupo": "hemo",
+     "nombre": "O1A",
+     "serie_pdb": 2187
+    },
+    {
+     "grupo": "hemo",
+     "nombre": "O2A",
+     "serie_pdb": 2188
+    },
+    {
+     "grupo": "hemo",
+     "nombre": "C1B",
+     "serie_pdb": 2189
+    },
+    {
+     "grupo": "hemo",
+     "nombre": "C2B",
+     "serie_pdb": 2190
+    },
+    {
+     "grupo": "hemo",
+     "nombre": "C3B",
+     "serie_pdb": 2191
+    },
+    {
+     "grupo": "hemo",
+     "nombre": "C4B",
+     "serie_pdb": 2192
+    },
+    {
+     "grupo": "hemo",
+     "nombre": "CMB",
+     "serie_pdb": 2193
+    },
+    {
+     "grupo": "hemo",
+     "nombre": "CAB",
+     "serie_pdb": 2194
+    },
+    {
+     "grupo": "hemo",
+     "nombre": "CBB",
+     "serie_pdb": 2195
+    },
+    {
+     "grupo": "hemo",
+     "nombre": "C1C",
+     "serie_pdb": 2196
+    },
+    {
+     "grupo": "hemo",
+     "nombre": "C2C",
+     "serie_pdb": 2197
+    },
+    {
+     "grupo": "hemo",
+     "nombre": "C3C",
+     "serie_pdb": 2198
+    },
+    {
+     "grupo": "hemo",
+     "nombre": "C4C",
+     "serie_pdb": 2199
+    },
+    {
+     "grupo": "hemo",
+     "nombre": "CMC",
+     "serie_pdb": 2200
+    },
+    {
+     "grupo": "hemo",
+     "nombre": "CAC",
+     "serie_pdb": 2201
+    },
+    {
+     "grupo": "hemo",
+     "nombre": "CBC",
+     "serie_pdb": 2202
+    },
+    {
+     "grupo": "hemo",
+     "nombre": "C1D",
+     "serie_pdb": 2203
+    },
+    {
+     "grupo": "hemo",
+     "nombre": "C2D",
+     "serie_pdb": 2204
+    },
+    {
+     "grupo": "hemo",
+     "nombre": "C3D",
+     "serie_pdb": 2205
+    },
+    {
+     "grupo": "hemo",
+     "nombre": "C4D",
+     "serie_pdb": 2206
+    },
+    {
+     "grupo": "hemo",
+     "nombre": "CMD",
+     "serie_pdb": 2207
+    },
+    {
+     "grupo": "hemo",
+     "nombre": "CAD",
+     "serie_pdb": 2208
+    },
+    {
+     "grupo": "hemo",
+     "nombre": "CBD",
+     "serie_pdb": 2209
+    },
+    {
+     "grupo": "hemo",
+     "nombre": "CGD",
+     "serie_pdb": 2210
+    },
+    {
+     "grupo": "hemo",
+     "nombre": "O1D",
+     "serie_pdb": 2211
+    },
+    {
+     "grupo": "hemo",
+     "nombre": "O2D",
+     "serie_pdb": 2212
+    },
+    {
+     "grupo": "hemo",
+     "nombre": "NA",
+     "serie_pdb": 2213
+    },
+    {
+     "grupo": "hemo",
+     "nombre": "NB",
+     "serie_pdb": 2214
+    },
+    {
+     "grupo": "hemo",
+     "nombre": "NC",
+     "serie_pdb": 2215
+    },
+    {
+     "grupo": "hemo",
+     "nombre": "ND",
+     "serie_pdb": 2216
+    }
+   ]
+  },
+  {
+   "id": "beta1",
+   "cadena": "B",
+   "operador_biomt": 1,
+   "residuos_con_CA": 145,
+   "residuo_1": "Valina sin localizar en el depósito",
+   "Fe_O1_A": 1.7753,
+   "O1_O2_A": 1.4057,
+   "Fe_NE2_proximal_A": 2.0635,
+   "O2_NE2_distal_A": 3.0176,
+   "secciones": 577,
+   "sitio": [
+    {
+     "grupo": "hemo",
+     "nombre": "FE",
+     "serie_pdb": 2276
+    },
+    {
+     "grupo": "oxigeno",
+     "nombre": "O1",
+     "serie_pdb": 2277
+    },
+    {
+     "grupo": "oxigeno",
+     "nombre": "O2",
+     "serie_pdb": 2278
+    },
+    {
+     "grupo": "his_prox",
+     "nombre": "NE2",
+     "serie_pdb": 1751
+    },
+    {
+     "grupo": "his_dist",
+     "nombre": "NE2",
+     "serie_pdb": 1537
+    },
+    {
+     "grupo": "his_dist",
+     "nombre": "CB",
+     "serie_pdb": 1532
+    },
+    {
+     "grupo": "his_dist",
+     "nombre": "CG",
+     "serie_pdb": 1533
+    },
+    {
+     "grupo": "his_dist",
+     "nombre": "ND1",
+     "serie_pdb": 1534
+    },
+    {
+     "grupo": "his_dist",
+     "nombre": "CD2",
+     "serie_pdb": 1535
+    },
+    {
+     "grupo": "his_dist",
+     "nombre": "CE1",
+     "serie_pdb": 1536
+    },
+    {
+     "grupo": "his_prox",
+     "nombre": "CB",
+     "serie_pdb": 1746
+    },
+    {
+     "grupo": "his_prox",
+     "nombre": "CG",
+     "serie_pdb": 1747
+    },
+    {
+     "grupo": "his_prox",
+     "nombre": "ND1",
+     "serie_pdb": 1748
+    },
+    {
+     "grupo": "his_prox",
+     "nombre": "CD2",
+     "serie_pdb": 1749
+    },
+    {
+     "grupo": "his_prox",
+     "nombre": "CE1",
+     "serie_pdb": 1750
+    },
+    {
+     "grupo": "hemo",
+     "nombre": "CHA",
+     "serie_pdb": 2234
+    },
+    {
+     "grupo": "hemo",
+     "nombre": "CHB",
+     "serie_pdb": 2235
+    },
+    {
+     "grupo": "hemo",
+     "nombre": "CHC",
+     "serie_pdb": 2236
+    },
+    {
+     "grupo": "hemo",
+     "nombre": "CHD",
+     "serie_pdb": 2237
+    },
+    {
+     "grupo": "hemo",
+     "nombre": "C1A",
+     "serie_pdb": 2238
+    },
+    {
+     "grupo": "hemo",
+     "nombre": "C2A",
+     "serie_pdb": 2239
+    },
+    {
+     "grupo": "hemo",
+     "nombre": "C3A",
+     "serie_pdb": 2240
+    },
+    {
+     "grupo": "hemo",
+     "nombre": "C4A",
+     "serie_pdb": 2241
+    },
+    {
+     "grupo": "hemo",
+     "nombre": "CMA",
+     "serie_pdb": 2242
+    },
+    {
+     "grupo": "hemo",
+     "nombre": "CAA",
+     "serie_pdb": 2243
+    },
+    {
+     "grupo": "hemo",
+     "nombre": "CBA",
+     "serie_pdb": 2244
+    },
+    {
+     "grupo": "hemo",
+     "nombre": "CGA",
+     "serie_pdb": 2245
+    },
+    {
+     "grupo": "hemo",
+     "nombre": "O1A",
+     "serie_pdb": 2246
+    },
+    {
+     "grupo": "hemo",
+     "nombre": "O2A",
+     "serie_pdb": 2247
+    },
+    {
+     "grupo": "hemo",
+     "nombre": "C1B",
+     "serie_pdb": 2248
+    },
+    {
+     "grupo": "hemo",
+     "nombre": "C2B",
+     "serie_pdb": 2249
+    },
+    {
+     "grupo": "hemo",
+     "nombre": "C3B",
+     "serie_pdb": 2250
+    },
+    {
+     "grupo": "hemo",
+     "nombre": "C4B",
+     "serie_pdb": 2251
+    },
+    {
+     "grupo": "hemo",
+     "nombre": "CMB",
+     "serie_pdb": 2252
+    },
+    {
+     "grupo": "hemo",
+     "nombre": "CAB",
+     "serie_pdb": 2253
+    },
+    {
+     "grupo": "hemo",
+     "nombre": "CBB",
+     "serie_pdb": 2254
+    },
+    {
+     "grupo": "hemo",
+     "nombre": "C1C",
+     "serie_pdb": 2255
+    },
+    {
+     "grupo": "hemo",
+     "nombre": "C2C",
+     "serie_pdb": 2256
+    },
+    {
+     "grupo": "hemo",
+     "nombre": "C3C",
+     "serie_pdb": 2257
+    },
+    {
+     "grupo": "hemo",
+     "nombre": "C4C",
+     "serie_pdb": 2258
+    },
+    {
+     "grupo": "hemo",
+     "nombre": "CMC",
+     "serie_pdb": 2259
+    },
+    {
+     "grupo": "hemo",
+     "nombre": "CAC",
+     "serie_pdb": 2260
+    },
+    {
+     "grupo": "hemo",
+     "nombre": "CBC",
+     "serie_pdb": 2261
+    },
+    {
+     "grupo": "hemo",
+     "nombre": "C1D",
+     "serie_pdb": 2262
+    },
+    {
+     "grupo": "hemo",
+     "nombre": "C2D",
+     "serie_pdb": 2263
+    },
+    {
+     "grupo": "hemo",
+     "nombre": "C3D",
+     "serie_pdb": 2264
+    },
+    {
+     "grupo": "hemo",
+     "nombre": "C4D",
+     "serie_pdb": 2265
+    },
+    {
+     "grupo": "hemo",
+     "nombre": "CMD",
+     "serie_pdb": 2266
+    },
+    {
+     "grupo": "hemo",
+     "nombre": "CAD",
+     "serie_pdb": 2267
+    },
+    {
+     "grupo": "hemo",
+     "nombre": "CBD",
+     "serie_pdb": 2268
+    },
+    {
+     "grupo": "hemo",
+     "nombre": "CGD",
+     "serie_pdb": 2269
+    },
+    {
+     "grupo": "hemo",
+     "nombre": "O1D",
+     "serie_pdb": 2270
+    },
+    {
+     "grupo": "hemo",
+     "nombre": "O2D",
+     "serie_pdb": 2271
+    },
+    {
+     "grupo": "hemo",
+     "nombre": "NA",
+     "serie_pdb": 2272
+    },
+    {
+     "grupo": "hemo",
+     "nombre": "NB",
+     "serie_pdb": 2273
+    },
+    {
+     "grupo": "hemo",
+     "nombre": "NC",
+     "serie_pdb": 2274
+    },
+    {
+     "grupo": "hemo",
+     "nombre": "ND",
+     "serie_pdb": 2275
+    }
+   ]
+  },
+  {
+   "id": "alfa2",
+   "cadena": "A",
+   "operador_biomt": 2,
+   "residuos_con_CA": 140,
+   "residuo_1": "Valina sin localizar en el depósito",
+   "Fe_O1_A": 1.817,
+   "O1_O2_A": 1.2344,
+   "Fe_NE2_proximal_A": 2.0709,
+   "O2_NE2_distal_A": 2.6987,
+   "secciones": 557,
+   "sitio": [
+    {
+     "grupo": "hemo",
+     "nombre": "FE",
+     "serie_pdb": 2217
+    },
+    {
+     "grupo": "oxigeno",
+     "nombre": "O1",
+     "serie_pdb": 2218
+    },
+    {
+     "grupo": "oxigeno",
+     "nombre": "O2",
+     "serie_pdb": 2219
+    },
+    {
+     "grupo": "his_prox",
+     "nombre": "NE2",
+     "serie_pdb": 643
+    },
+    {
+     "grupo": "his_dist",
+     "nombre": "NE2",
+     "serie_pdb": 436
+    },
+    {
+     "grupo": "his_dist",
+     "nombre": "CB",
+     "serie_pdb": 431
+    },
+    {
+     "grupo": "his_dist",
+     "nombre": "CG",
+     "serie_pdb": 432
+    },
+    {
+     "grupo": "his_dist",
+     "nombre": "ND1",
+     "serie_pdb": 433
+    },
+    {
+     "grupo": "his_dist",
+     "nombre": "CD2",
+     "serie_pdb": 434
+    },
+    {
+     "grupo": "his_dist",
+     "nombre": "CE1",
+     "serie_pdb": 435
+    },
+    {
+     "grupo": "his_prox",
+     "nombre": "CB",
+     "serie_pdb": 638
+    },
+    {
+     "grupo": "his_prox",
+     "nombre": "CG",
+     "serie_pdb": 639
+    },
+    {
+     "grupo": "his_prox",
+     "nombre": "ND1",
+     "serie_pdb": 640
+    },
+    {
+     "grupo": "his_prox",
+     "nombre": "CD2",
+     "serie_pdb": 641
+    },
+    {
+     "grupo": "his_prox",
+     "nombre": "CE1",
+     "serie_pdb": 642
+    },
+    {
+     "grupo": "hemo",
+     "nombre": "CHA",
+     "serie_pdb": 2175
+    },
+    {
+     "grupo": "hemo",
+     "nombre": "CHB",
+     "serie_pdb": 2176
+    },
+    {
+     "grupo": "hemo",
+     "nombre": "CHC",
+     "serie_pdb": 2177
+    },
+    {
+     "grupo": "hemo",
+     "nombre": "CHD",
+     "serie_pdb": 2178
+    },
+    {
+     "grupo": "hemo",
+     "nombre": "C1A",
+     "serie_pdb": 2179
+    },
+    {
+     "grupo": "hemo",
+     "nombre": "C2A",
+     "serie_pdb": 2180
+    },
+    {
+     "grupo": "hemo",
+     "nombre": "C3A",
+     "serie_pdb": 2181
+    },
+    {
+     "grupo": "hemo",
+     "nombre": "C4A",
+     "serie_pdb": 2182
+    },
+    {
+     "grupo": "hemo",
+     "nombre": "CMA",
+     "serie_pdb": 2183
+    },
+    {
+     "grupo": "hemo",
+     "nombre": "CAA",
+     "serie_pdb": 2184
+    },
+    {
+     "grupo": "hemo",
+     "nombre": "CBA",
+     "serie_pdb": 2185
+    },
+    {
+     "grupo": "hemo",
+     "nombre": "CGA",
+     "serie_pdb": 2186
+    },
+    {
+     "grupo": "hemo",
+     "nombre": "O1A",
+     "serie_pdb": 2187
+    },
+    {
+     "grupo": "hemo",
+     "nombre": "O2A",
+     "serie_pdb": 2188
+    },
+    {
+     "grupo": "hemo",
+     "nombre": "C1B",
+     "serie_pdb": 2189
+    },
+    {
+     "grupo": "hemo",
+     "nombre": "C2B",
+     "serie_pdb": 2190
+    },
+    {
+     "grupo": "hemo",
+     "nombre": "C3B",
+     "serie_pdb": 2191
+    },
+    {
+     "grupo": "hemo",
+     "nombre": "C4B",
+     "serie_pdb": 2192
+    },
+    {
+     "grupo": "hemo",
+     "nombre": "CMB",
+     "serie_pdb": 2193
+    },
+    {
+     "grupo": "hemo",
+     "nombre": "CAB",
+     "serie_pdb": 2194
+    },
+    {
+     "grupo": "hemo",
+     "nombre": "CBB",
+     "serie_pdb": 2195
+    },
+    {
+     "grupo": "hemo",
+     "nombre": "C1C",
+     "serie_pdb": 2196
+    },
+    {
+     "grupo": "hemo",
+     "nombre": "C2C",
+     "serie_pdb": 2197
+    },
+    {
+     "grupo": "hemo",
+     "nombre": "C3C",
+     "serie_pdb": 2198
+    },
+    {
+     "grupo": "hemo",
+     "nombre": "C4C",
+     "serie_pdb": 2199
+    },
+    {
+     "grupo": "hemo",
+     "nombre": "CMC",
+     "serie_pdb": 2200
+    },
+    {
+     "grupo": "hemo",
+     "nombre": "CAC",
+     "serie_pdb": 2201
+    },
+    {
+     "grupo": "hemo",
+     "nombre": "CBC",
+     "serie_pdb": 2202
+    },
+    {
+     "grupo": "hemo",
+     "nombre": "C1D",
+     "serie_pdb": 2203
+    },
+    {
+     "grupo": "hemo",
+     "nombre": "C2D",
+     "serie_pdb": 2204
+    },
+    {
+     "grupo": "hemo",
+     "nombre": "C3D",
+     "serie_pdb": 2205
+    },
+    {
+     "grupo": "hemo",
+     "nombre": "C4D",
+     "serie_pdb": 2206
+    },
+    {
+     "grupo": "hemo",
+     "nombre": "CMD",
+     "serie_pdb": 2207
+    },
+    {
+     "grupo": "hemo",
+     "nombre": "CAD",
+     "serie_pdb": 2208
+    },
+    {
+     "grupo": "hemo",
+     "nombre": "CBD",
+     "serie_pdb": 2209
+    },
+    {
+     "grupo": "hemo",
+     "nombre": "CGD",
+     "serie_pdb": 2210
+    },
+    {
+     "grupo": "hemo",
+     "nombre": "O1D",
+     "serie_pdb": 2211
+    },
+    {
+     "grupo": "hemo",
+     "nombre": "O2D",
+     "serie_pdb": 2212
+    },
+    {
+     "grupo": "hemo",
+     "nombre": "NA",
+     "serie_pdb": 2213
+    },
+    {
+     "grupo": "hemo",
+     "nombre": "NB",
+     "serie_pdb": 2214
+    },
+    {
+     "grupo": "hemo",
+     "nombre": "NC",
+     "serie_pdb": 2215
+    },
+    {
+     "grupo": "hemo",
+     "nombre": "ND",
+     "serie_pdb": 2216
+    }
+   ]
+  },
+  {
+   "id": "beta2",
+   "cadena": "B",
+   "operador_biomt": 2,
+   "residuos_con_CA": 145,
+   "residuo_1": "Valina sin localizar en el depósito",
+   "Fe_O1_A": 1.7753,
+   "O1_O2_A": 1.4057,
+   "Fe_NE2_proximal_A": 2.0635,
+   "O2_NE2_distal_A": 3.0176,
+   "secciones": 577,
+   "sitio": [
+    {
+     "grupo": "hemo",
+     "nombre": "FE",
+     "serie_pdb": 2276
+    },
+    {
+     "grupo": "oxigeno",
+     "nombre": "O1",
+     "serie_pdb": 2277
+    },
+    {
+     "grupo": "oxigeno",
+     "nombre": "O2",
+     "serie_pdb": 2278
+    },
+    {
+     "grupo": "his_prox",
+     "nombre": "NE2",
+     "serie_pdb": 1751
+    },
+    {
+     "grupo": "his_dist",
+     "nombre": "NE2",
+     "serie_pdb": 1537
+    },
+    {
+     "grupo": "his_dist",
+     "nombre": "CB",
+     "serie_pdb": 1532
+    },
+    {
+     "grupo": "his_dist",
+     "nombre": "CG",
+     "serie_pdb": 1533
+    },
+    {
+     "grupo": "his_dist",
+     "nombre": "ND1",
+     "serie_pdb": 1534
+    },
+    {
+     "grupo": "his_dist",
+     "nombre": "CD2",
+     "serie_pdb": 1535
+    },
+    {
+     "grupo": "his_dist",
+     "nombre": "CE1",
+     "serie_pdb": 1536
+    },
+    {
+     "grupo": "his_prox",
+     "nombre": "CB",
+     "serie_pdb": 1746
+    },
+    {
+     "grupo": "his_prox",
+     "nombre": "CG",
+     "serie_pdb": 1747
+    },
+    {
+     "grupo": "his_prox",
+     "nombre": "ND1",
+     "serie_pdb": 1748
+    },
+    {
+     "grupo": "his_prox",
+     "nombre": "CD2",
+     "serie_pdb": 1749
+    },
+    {
+     "grupo": "his_prox",
+     "nombre": "CE1",
+     "serie_pdb": 1750
+    },
+    {
+     "grupo": "hemo",
+     "nombre": "CHA",
+     "serie_pdb": 2234
+    },
+    {
+     "grupo": "hemo",
+     "nombre": "CHB",
+     "serie_pdb": 2235
+    },
+    {
+     "grupo": "hemo",
+     "nombre": "CHC",
+     "serie_pdb": 2236
+    },
+    {
+     "grupo": "hemo",
+     "nombre": "CHD",
+     "serie_pdb": 2237
+    },
+    {
+     "grupo": "hemo",
+     "nombre": "C1A",
+     "serie_pdb": 2238
+    },
+    {
+     "grupo": "hemo",
+     "nombre": "C2A",
+     "serie_pdb": 2239
+    },
+    {
+     "grupo": "hemo",
+     "nombre": "C3A",
+     "serie_pdb": 2240
+    },
+    {
+     "grupo": "hemo",
+     "nombre": "C4A",
+     "serie_pdb": 2241
+    },
+    {
+     "grupo": "hemo",
+     "nombre": "CMA",
+     "serie_pdb": 2242
+    },
+    {
+     "grupo": "hemo",
+     "nombre": "CAA",
+     "serie_pdb": 2243
+    },
+    {
+     "grupo": "hemo",
+     "nombre": "CBA",
+     "serie_pdb": 2244
+    },
+    {
+     "grupo": "hemo",
+     "nombre": "CGA",
+     "serie_pdb": 2245
+    },
+    {
+     "grupo": "hemo",
+     "nombre": "O1A",
+     "serie_pdb": 2246
+    },
+    {
+     "grupo": "hemo",
+     "nombre": "O2A",
+     "serie_pdb": 2247
+    },
+    {
+     "grupo": "hemo",
+     "nombre": "C1B",
+     "serie_pdb": 2248
+    },
+    {
+     "grupo": "hemo",
+     "nombre": "C2B",
+     "serie_pdb": 2249
+    },
+    {
+     "grupo": "hemo",
+     "nombre": "C3B",
+     "serie_pdb": 2250
+    },
+    {
+     "grupo": "hemo",
+     "nombre": "C4B",
+     "serie_pdb": 2251
+    },
+    {
+     "grupo": "hemo",
+     "nombre": "CMB",
+     "serie_pdb": 2252
+    },
+    {
+     "grupo": "hemo",
+     "nombre": "CAB",
+     "serie_pdb": 2253
+    },
+    {
+     "grupo": "hemo",
+     "nombre": "CBB",
+     "serie_pdb": 2254
+    },
+    {
+     "grupo": "hemo",
+     "nombre": "C1C",
+     "serie_pdb": 2255
+    },
+    {
+     "grupo": "hemo",
+     "nombre": "C2C",
+     "serie_pdb": 2256
+    },
+    {
+     "grupo": "hemo",
+     "nombre": "C3C",
+     "serie_pdb": 2257
+    },
+    {
+     "grupo": "hemo",
+     "nombre": "C4C",
+     "serie_pdb": 2258
+    },
+    {
+     "grupo": "hemo",
+     "nombre": "CMC",
+     "serie_pdb": 2259
+    },
+    {
+     "grupo": "hemo",
+     "nombre": "CAC",
+     "serie_pdb": 2260
+    },
+    {
+     "grupo": "hemo",
+     "nombre": "CBC",
+     "serie_pdb": 2261
+    },
+    {
+     "grupo": "hemo",
+     "nombre": "C1D",
+     "serie_pdb": 2262
+    },
+    {
+     "grupo": "hemo",
+     "nombre": "C2D",
+     "serie_pdb": 2263
+    },
+    {
+     "grupo": "hemo",
+     "nombre": "C3D",
+     "serie_pdb": 2264
+    },
+    {
+     "grupo": "hemo",
+     "nombre": "C4D",
+     "serie_pdb": 2265
+    },
+    {
+     "grupo": "hemo",
+     "nombre": "CMD",
+     "serie_pdb": 2266
+    },
+    {
+     "grupo": "hemo",
+     "nombre": "CAD",
+     "serie_pdb": 2267
+    },
+    {
+     "grupo": "hemo",
+     "nombre": "CBD",
+     "serie_pdb": 2268
+    },
+    {
+     "grupo": "hemo",
+     "nombre": "CGD",
+     "serie_pdb": 2269
+    },
+    {
+     "grupo": "hemo",
+     "nombre": "O1D",
+     "serie_pdb": 2270
+    },
+    {
+     "grupo": "hemo",
+     "nombre": "O2D",
+     "serie_pdb": 2271
+    },
+    {
+     "grupo": "hemo",
+     "nombre": "NA",
+     "serie_pdb": 2272
+    },
+    {
+     "grupo": "hemo",
+     "nombre": "NB",
+     "serie_pdb": 2273
+    },
+    {
+     "grupo": "hemo",
+     "nombre": "NC",
+     "serie_pdb": 2274
+    },
+    {
+     "grupo": "hemo",
+     "nombre": "ND",
+     "serie_pdb": 2275
+    }
+   ]
+  }
+ ],
+ "sha256_bin": "c682b17ff0d999880a0832ea2ad7bce0da8d85c74f6462aa210512316b377a72",
+ "sha256_generador": "2ebd9d463819aadd61fd959e68dd4a83e9d1483cd9346ebcb5a7f058ca678f38"
+}

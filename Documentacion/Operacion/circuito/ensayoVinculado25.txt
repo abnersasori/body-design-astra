@@ -1,0 +1,4 @@
+Perdida 0 %: VS 68.690, GC 5.152, PAM 94.998, PVC 6.560, AI 6.701, AP 17.692, DO2 1016.3, FE 55.52, DPr 88.44, Qg 35.316
+Perdida 29 %: VS 65.793, GC 4.935, PAM 91.050, PVC 6.341, AI 7.263, AP 17.790, DO2 973.5, FE 48.11, DPr 84.71, Qg 34.174
+Perdida 58 %: VS 59.973, GC 4.498, PAM 83.114, PVC 5.899, AI 8.410, AP 18.006, DO2 887.4, FE 36.72, DPr 77.21, Qg 31.344
+2244 casos, maximo error regional 2.13e-13 mL/min, deriva 5.09e-11 mL, periodicidad 1.75e-09 mL, |QP-QS| 0.000000 L/min, PAM 0.0001 mmHg. 15.4 ms/ciclo con 12 variaciones

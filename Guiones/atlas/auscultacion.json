@@ -1,0 +1,60 @@
+[
+ {
+  "id": "p_oido",
+  "titulo": "Escuchar el tórax",
+  "subtitulo": "Cuatro grabaciones de estetoscopio en un maniquí clínico",
+  "tipo": "maniquí clínico",
+  "seccion": "analisis",
+  "frases": [
+   "Vamos a escuchar cuatro grabaciones de un maniquí clínico con estetoscopio digital en la misma zona del pecho. Las usamos para comparar sonidos, sin atribuirlos a una persona.",
+   "Este es el sonido de referencia. Prestá atención al paso suave del aire y a la pausa que separa dos ciclos.",
+   "Ahora cambiamos a un ruido más grave y sostenido. A este tipo de ruido se lo conoce como roncus.",
+   "Puede aparecer al moverse secreciones en una vía aérea relativamente grande. En una exploración se observa si cambia después de toser. Escuchá la diferencia.",
+   "El siguiente sonido tiene un tono más musical. Se llama sibilancia y puede destacar durante la salida del aire.",
+   "Una vía estrecha puede oscilar con el flujo. Ese mecanismo aparece en más de una enfermedad. Escuchá ahora el tono sostenido.",
+   "Por último, cambiamos a crepitantes finos. Son ruidos breves y discontinuos que suelen oírse durante la inspiración.",
+   "Se han relacionado, entre otros mecanismos, con la reapertura súbita de pequeñas vías aéreas. Compará los chasquidos con el silbido anterior.",
+   "El lugar, el momento del ciclo respiratorio y la respuesta a la tos ayudan a interpretar lo que se oye. El diagnóstico exige además el contexto de cada persona."
+  ],
+  "fuentes": [
+   [
+    "Torabi, Shirani y Reilly · HLS-CMDS, edición UNIWA (CC BY 4.0)",
+    "https://doi.org/10.5281/zenodo.20027993"
+   ],
+   [
+    "MSD · Sibilancias. Alcance clínico del sonido",
+    "https://www.msdmanuals.com/es/professional/trastornos-pulmonares/s%C3%ADntomas-de-los-trastornos-pulmonares/sibilancias"
+   ],
+   [
+    "Kinkade y Long · Acute Bronchitis, 2016",
+    "https://www.aafp.org/pubs/afp/issues/2016/1001/p560.html"
+   ]
+  ],
+  "audio": [
+   {
+    "archivo": "hls_normal.pcm",
+    "fuente": "HLS_v1/lung_set/respiratory/normal/M_N_RUA.wav",
+    "despues": 1,
+    "segundos": 7.6
+   },
+   {
+    "archivo": "hls_rhonchi.pcm",
+    "fuente": "HLS_v1/lung_set/respiratory/rhonchi/M_R_RUA.wav",
+    "despues": 3,
+    "segundos": 7.6
+   },
+   {
+    "archivo": "hls_wheeze.pcm",
+    "fuente": "HLS_v1/lung_set/respiratory/wheeze/M_W_RUA.wav",
+    "despues": 5,
+    "segundos": 7.6
+   },
+   {
+    "archivo": "hls_fine_crackles.pcm",
+    "fuente": "HLS_v1/lung_set/respiratory/fine_crackles/M_FC_RUA.wav",
+    "despues": 7,
+    "segundos": 7.6
+   }
+  ]
+ }
+]

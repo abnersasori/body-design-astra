@@ -1,0 +1,12 @@
+{
+  "titulo": "Conexiones · Una lectura, dos estados del corazón",
+  "sha256": "891f994b28958d729a15fa13798d47844da9b676a47dd8898a91d02498dc940c",
+  "fuente": "bd13e7d46df8e2d57484a9ec40f076f6e162d298b8a9bd596fd6b142da6d87b8",
+  "cuadros": 8172,
+  "audio": "20b2d0acb1187c2f7fbeeb0ce563c878aa72016d6ffb2db2adcde3a549f11b69",
+  "frases": 37,
+  "capitulos": 11,
+  "vacios": 0,
+  "error_maximo_cuadros": 0,
+  "menor_correlacion_voz": 0.999799
+}

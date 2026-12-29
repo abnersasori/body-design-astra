@@ -1,0 +1,4 @@
+﻿eje,orientacion,id_atlas_mayor,id_atlas_menor,coord_atlas_mayor_mm,coord_atlas_menor_mm,tc_mayor,tc_menor,coord_tc_mayor_mm,coord_tc_menor_mm
+X,izquierda frente a derecha,2172,2174,61.62,-59.03,kidney_left,kidney_right,82.5,-75.0
+Y,anterior frente a posterior,506,499,89.54,-66.8,sternum,vertebrae_T6,73.5,-77.25
+Z,superior frente a inferior,486,496,582.08,149.73,vertebrae_T1,vertebrae_L5,309.75,-120.75

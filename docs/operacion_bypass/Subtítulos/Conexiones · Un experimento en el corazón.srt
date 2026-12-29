@@ -1,0 +1,132 @@
+﻿1
+00:00:00,000 --> 00:00:07,491
+Mirá los dos caminos que llegan al mismo músculo. El sensor rodea el injerto, de color turquesa.
+
+2
+00:00:07,491 --> 00:00:17,080
+Empezá por el centro del mapa. Arriba están los dos caudales. A la derecha se suman para calcular lo que recibe esa región.
+
+3
+00:00:17,080 --> 00:00:25,069
+Por el injerto pasan unos treinta y cinco mililitros por minuto. La arteria original añade otros trece.
+
+4
+00:00:25,069 --> 00:00:32,782
+Guardemos este instante para repetir el experimento. ¿Qué pasa si el sensor deja de informar?
+
+5
+00:00:32,782 --> 00:00:42,815
+Mirá el recuadro del sensor. Se perdió la lectura. Los puntos siguen circulando y el cálculo del aporte regional sigue activo.
+
+6
+00:00:42,815 --> 00:00:48,786
+Recuperamos la señal. Ahora vamos a cambiar algo en el propio vaso.
+
+7
+00:00:48,786 --> 00:00:55,614
+Acercate a la pared del injerto. La zona central por donde pasa la sangre se llama luz.
+
+8
+00:00:55,614 --> 00:01:01,814
+En el mapa, seguí el radio local. Lo reducimos a la mitad en un tramo corto.
+
+9
+00:01:01,814 --> 00:01:07,830
+Para entender el efecto, imaginá un tubo rígido y un flujo estable que avanza en capas.
+
+10
+00:01:07,830 --> 00:01:15,380
+En ese caso ideal, la facilidad para dejar pasar el líquido depende del radio elevado a la cuarta potencia.
+
+11
+00:01:15,380 --> 00:01:21,884
+Si dividimos el radio por dos, la conductancia de ese tramo queda en una dieciseisava parte.
+
+12
+00:01:21,884 --> 00:01:31,690
+El resto del puente conserva su calibre. En este ejemplo, el tramo que cambiamos aportaba al principio la décima parte de la resistencia.
+
+13
+00:01:31,690 --> 00:01:42,080
+Volvamos a los dos caminos. El injerto aporta menos y la arteria nativa compensa una parte. A la derecha, el total de la región bajó.
+
+14
+00:01:42,080 --> 00:01:50,412
+Rebobinemos. Volvemos al radio inicial. Ahora vamos a producir otra disminución de la lectura.
+
+15
+00:01:50,412 --> 00:01:57,605
+Esta vez facilitamos el paso por la arteria original. Fijate en los dos números del centro.
+
+16
+00:01:57,605 --> 00:02:05,661
+Por el puente pasan unos quince mililitros por minuto. Sin embargo, la suma que recibe la región ha aumentado.
+
+17
+00:02:05,661 --> 00:02:14,533
+Vimos dos lecturas bajas con efectos distintos. Para entender una medición necesitamos saber qué ocurre en el otro camino.
+
+18
+00:02:14,533 --> 00:02:23,039
+Recuperemos la referencia y cambiemos de escala. Un solo injerto no nos dice cuánto bombea el corazón en conjunto.
+
+19
+00:02:23,039 --> 00:02:32,896
+Seguí la fila del volumen por latido. En este ejemplo, el corazón expulsa setenta mililitros y late setenta y cinco veces por minuto.
+
+20
+00:02:32,896 --> 00:02:39,889
+Al multiplicar, obtenemos cinco litros y cuarto por minuto. Ese es el gasto cardíaco.
+
+21
+00:02:39,889 --> 00:02:49,549
+Ahora reducimos el volumen a cincuenta mililitros por latido. El ritmo y el contenido de oxígeno en la sangre se mantienen constantes.
+
+22
+00:02:49,549 --> 00:02:59,084
+El gasto baja a tres litros y tres cuartos por minuto. También cae la cantidad de oxígeno que puede distribuir la sangre en ese tiempo.
+
+23
+00:02:59,084 --> 00:03:07,010
+Fijate en la última fila. También cambió la presión que haría falta para mover ese caudal por los pulmones.
+
+24
+00:03:07,010 --> 00:03:17,009
+Desde atrás vemos las venas pulmonares que desembocan en la aurícula izquierda. El flujo medio pulmonar es aquí igual al gasto cardíaco.
+
+25
+00:03:17,009 --> 00:03:26,698
+Sin cambiar ese flujo ni la resistencia, aumentamos la presión en la aurícula. Es la presión que encuentra la sangre al salir de los pulmones.
+
+26
+00:03:26,698 --> 00:03:36,947
+En el extremo derecho, la presión arterial pulmonar media sube en la misma cantidad. El resultado depende de haber fijado las otras variables.
+
+27
+00:03:36,947 --> 00:03:44,056
+Para la siguiente prueba volvemos a las condiciones de partida. Ahora seguí los vasos del riñón.
+
+28
+00:03:44,056 --> 00:03:55,546
+La presión arterial media es de noventa y cinco milímetros de mercurio. Restamos seis de presión venosa central. La diferencia es ochenta y nueve.
+
+29
+00:03:55,546 --> 00:04:02,364
+Aumentamos solamente la presión venosa. Mirá cómo se reduce el gradiente de presión.
+
+30
+00:04:02,364 --> 00:04:12,119
+También cambiaron los caudales de arriba. En el circuito, la misma presión venosa influye sobre la salida de la circulación coronaria.
+
+31
+00:04:12,119 --> 00:04:22,732
+Esto permite explorar una relación. Para conocer la función renal harían falta otras observaciones, como la evolución de la orina y la creatinina.
+
+32
+00:04:22,732 --> 00:04:33,221
+Volvamos al inicio. Las flechas muestran qué datos usamos para cada cálculo. El color ámbar indica cuánto cambió cada resultado.
+
+33
+00:04:33,221 --> 00:04:41,917
+En Operación, abrí Conexiones. Podés guardar tu referencia, mover una sola variable y rebobinar para comparar.
+

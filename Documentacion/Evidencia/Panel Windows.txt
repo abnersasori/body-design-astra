@@ -1,0 +1,45 @@
+ANATOMY ASTRA  /  Comprobación de la aplicación nativa
+OK  panel_00_inicio
+OK  panel_01_oseo  selección
+OK  panel_01_oseo  267 piezas  0 ocultas  0 ajenas
+OK  panel_02_muscular  selección
+OK  panel_02_muscular  447 piezas  0 ocultas  0 ajenas
+OK  panel_03_circulatorio  selección
+OK  panel_03_circulatorio  1065 piezas  0 ocultas  0 ajenas
+OK  panel_04_entradas  selección
+OK  panel_04_entradas  1066 piezas  0 ocultas  0 ajenas
+OK  panel_04_entradas  enlace activo
+OK  panel_05_salidas  selección
+OK  panel_05_salidas  1066 piezas  0 ocultas  0 ajenas
+OK  panel_05_salidas  enlace activo
+OK  panel_06_detalle  selección
+OK  panel_06_detalle  1065 piezas  0 ocultas  0 ajenas
+OK  panel_07_funcion  c_venas
+OK  panel_08_respiratorio  p_aire
+OK  panel_09_digestivo  selección
+OK  panel_09_digestivo  109 piezas  0 ocultas  0 ajenas
+OK  panel_10_nervioso  selección
+OK  panel_10_nervioso  154 piezas  0 ocultas  0 ajenas
+OK  panel_11_sentidos  selección
+OK  panel_11_sentidos  48 piezas  0 ocultas  0 ajenas
+OK  panel_12_urinario  selección
+OK  panel_12_urinario  6 piezas  0 ocultas  0 ajenas
+OK  panel_13_reproductor  selección
+OK  panel_13_reproductor  12 piezas  0 ocultas  0 ajenas
+OK  panel_14_endocrino  selección
+OK  panel_14_endocrino  8 piezas  0 ocultas  0 ajenas
+OK  panel_15_linfatico  selección
+OK  panel_15_linfatico  3 piezas  0 ocultas  0 ajenas
+OK  panel_16_piel  n_piel_barrera
+OK  panel_17_doble  selección
+OK  panel_17_doble  6 piezas  0 ocultas  0 ajenas
+OK  Doble clic reduce encuadre
+OK  panel_18_laboratorio
+OK  panel_19_presion
+OK  panel_20_general
+OK  panel_21_integrado  c_conjunto
+OK  panel_22_cirugia  p_cirugia
+OK  panel_23_oxigeno  p_aire
+OK  panel_24_camara
+OK  panel_25_restaurado
+FIN   fallos=0

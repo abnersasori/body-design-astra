@@ -1,0 +1,11 @@
+original  Q_abierta 35.4841197  Q_ocluida 46.2112592  PI_abierta 1.34255142  PI_ocluida 1.27549287
+condiciones  Q_abierta 23.9936057  Q_ocluida 31.2208615  PI_abierta 1.35910321  PI_ocluida 1.29427899
+ajuste  Q_abierta 20  Q_ocluida 30  PI_abierta 1.38628087  PI_ocluida 1.2860668
+transmural  Q_abierta 19.7528342  Q_ocluida 29.3865565  PI_abierta 2.36510133  PI_ocluida 2.25567021
+Series comprobadas 36
+Diferencia maxima con motor base 0
+Balance maximo de nudo y media en mL/min 3.19744231e-13
+Residuo trapezoidal maximo en mL/min 1.15387699e-11
+Error maximo de reloj periodico en mL/min 1.63424829e-13
+Mismos parámetros al retirar PI, DF y los dos estudios externos antes del ajuste.
+Se verificaron 8 curvas de 200 muestras, 16 comparaciones con dos índices, 4 diferencias y 28 escenarios.

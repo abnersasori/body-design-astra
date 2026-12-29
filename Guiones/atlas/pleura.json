@@ -1,0 +1,51 @@
+[
+ {
+  "id": "p_pleura",
+  "titulo": "La línea que se mueve",
+  "subtitulo": "La ecografía pulmonar y el deslizamiento pleural",
+  "tipo": "Ecografía real y modelo",
+  "seccion": "analisis",
+  "frases": [
+   "Mirá el movimiento de la franja clara entre las sombras de las costillas. Es una ecografía pulmonar real, publicada por Gillman y Kirkpatrick. Vamos a repetir el mismo fragmento.",
+   "En el borde de arriba, cerca del transductor, se distinguen los tejidos de la pared torácica. Cuanto más abajo miramos, mayor es la profundidad representada.",
+   "A los lados hay dos sombras oscuras. Se forman porque el hueso de las costillas devuelve y atenúa gran parte del sonido.",
+   "En la ventana que queda entre las costillas aparece una línea brillante. Nace de la reflexión del sonido en la zona donde el tejido se encuentra con el pulmón lleno de aire.",
+   "Esa línea es una señal acústica. La imagen por sí sola no separa cada hoja microscópica de la pleura. Por eso las hemos dibujado ampliadas a la derecha.",
+   "La hoja parietal acompaña a la pared del tórax. La visceral sigue al pulmón. Prestá atención al pequeño desplazamiento de los ecos cuando las superficies se deslizan al respirar.",
+   "Ahora cambiamos solo el modelo de la derecha. Cuando se acumula líquido entre las hojas, estas se separan. A esa acumulación se la llama derrame pleural.",
+   "Un derrame simple puede verse como una zona oscura en la ecografía. La secuencia de la izquierda sigue siendo la referencia con deslizamiento. El derrame está ilustrado únicamente en el modelo.",
+   "Este registro muestra un lugar y un momento concretos. Para interpretarlo se comparan otras regiones del tórax, el movimiento, los síntomas y el resto de los hallazgos."
+  ],
+  "credito": "Gillman y Kirkpatrick, 2012 · Suplemento 1 · CC BY 2.0 · Recorte sin cabecera ni audio y conversión a grises.",
+  "fuentes": [
+   [
+    "Gillman y Kirkpatrick · Ecografía pulmonar, suplemento 1 (2012)",
+    "https://doi.org/10.1186/1757-7241-20-18"
+   ],
+   [
+    "Secuencia original · Normal lung sliding · CC BY 2.0",
+    "https://commons.wikimedia.org/wiki/File:Portable-bedside-ultrasound-the-visual-stethoscope-of-the-21st-century-1757-7241-20-18-S1.ogv"
+   ],
+   [
+    "Licencia de la ecografía · Creative Commons Atribución 2.0",
+    "https://creativecommons.org/licenses/by/2.0/"
+   ],
+   [
+    "European Respiratory Society · Declaración sobre ecografía torácica",
+    "https://pubmed.ncbi.nlm.nih.gov/33033148/"
+   ],
+   [
+    "Ecografía en patología pleural · European Respiratory Review",
+    "https://doi.org/10.1183/16000617.0136-2019"
+   ],
+   [
+    "NCBI Bookshelf · Anatomía de las pleuras",
+    "https://www.ncbi.nlm.nih.gov/books/NBK541079/"
+   ],
+   [
+    "NCBI Bookshelf · Fisiología del líquido pleural",
+    "https://www.ncbi.nlm.nih.gov/books/NBK513353/"
+   ]
+  ]
+ }
+]

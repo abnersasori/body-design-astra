@@ -1,0 +1,44 @@
+[
+ {
+  "id": "frente",
+  "autor": "Mikael Häggström · CC0 1.0",
+  "url": "https://commons.wikimedia.org/wiki/File%3ANormal_posteroanterior_%28PA%29_chest_radiograph_%28X-ray%29.jpg",
+  "licencia": "https://creativecommons.org/publicdomain/zero/1.0/"
+ },
+ {
+  "id": "lado",
+  "autor": "Mikael Häggström · CC0 1.0",
+  "url": "https://commons.wikimedia.org/wiki/File%3ANormal_lateral_chest_radiograph_%28X-ray%29.jpg",
+  "licencia": "https://creativecommons.org/publicdomain/zero/1.0/"
+ },
+ {
+  "id": "alveolo",
+  "autor": "Yale Rosen · CC BY-SA 2.0",
+  "url": "https://commons.wikimedia.org/wiki/File%3ANormal_lung_Alveoli_%283678762542%29.jpg",
+  "licencia": "https://creativecommons.org/licenses/by-sa/2.0/"
+ },
+ {
+  "id": "pulmon",
+  "autor": "Yale Rosen · CC BY-SA 2.0",
+  "url": "https://commons.wikimedia.org/wiki/File%3ANormal_lung_%283661494812%29.jpg",
+  "licencia": "https://creativecommons.org/licenses/by-sa/2.0/"
+ },
+ {
+  "id": "corte",
+  "autor": "Yale Rosen · CC BY-SA 2.0",
+  "url": "https://commons.wikimedia.org/wiki/File%3ANormal_lung_%283661495238%29.jpg",
+  "licencia": "https://creativecommons.org/licenses/by-sa/2.0/"
+ },
+ {
+  "id": "ct80",
+  "autor": "Mikael Häggström · CC0 1.0",
+  "url": "https://commons.wikimedia.org/wiki/File%3AHigh-resolution_computed_tomograph_of_a_normal_thorax%2C_axial_plane_%2880%29.jpg",
+  "licencia": "https://creativecommons.org/publicdomain/zero/1.0/"
+ },
+ {
+  "id": "podocito",
+  "autor": "Cunanan, Zhang, Peired y Barua · 2025 · CC BY 4.0",
+  "url": "https://doi.org/10.3389/fcell.2025.1564847",
+  "licencia": "https://creativecommons.org/licenses/by/4.0/"
+ }
+]

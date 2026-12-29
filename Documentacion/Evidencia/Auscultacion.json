@@ -1,0 +1,32 @@
+{
+ "origen": "Yasaman Torabi, Shahram Shirani, James P. Reilly · HLS-CMDS. Revisión por Konstantinos Evgenikos y Dimitrios Papageorgiou · UNIWA ICU-LAB.",
+ "doi": "https://doi.org/10.5281/zenodo.20027993",
+ "licencia": "https://creativecommons.org/licenses/by/4.0/",
+ "edicion": "Maniquí clínico. Región anterior superior derecha. Fragmentos desde 2 s. Filtro paso alto, normalización, recorte y fundidos.",
+ "clips": [
+  {
+   "archivo": "hls_normal.pcm",
+   "fuente": "HLS_v1/lung_set/respiratory/normal/M_N_RUA.wav",
+   "despues": 1,
+   "segundos": 7.6
+  },
+  {
+   "archivo": "hls_rhonchi.pcm",
+   "fuente": "HLS_v1/lung_set/respiratory/rhonchi/M_R_RUA.wav",
+   "despues": 3,
+   "segundos": 7.6
+  },
+  {
+   "archivo": "hls_wheeze.pcm",
+   "fuente": "HLS_v1/lung_set/respiratory/wheeze/M_W_RUA.wav",
+   "despues": 5,
+   "segundos": 7.6
+  },
+  {
+   "archivo": "hls_fine_crackles.pcm",
+   "fuente": "HLS_v1/lung_set/respiratory/fine_crackles/M_FC_RUA.wav",
+   "despues": 7,
+   "segundos": 7.6
+  }
+ ]
+}

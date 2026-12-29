@@ -1,0 +1,216 @@
+{
+  "id": "abdomen_presiones",
+  "modo": "F7",
+  "ambito": "Ejemplo docente independiente del bypass",
+  "estudio": {
+    "doi": "10.1007/s11695-020-04551-y",
+    "pmcid": "PMC7224081",
+    "grupo": "C",
+    "n": 30,
+    "poblacion": "Grupo control del estudio de gastrectomía vertical laparoscópica de Sümer y colaboradores.",
+    "estadistico": "Media y desviación estándar de cada variable en cada momento.",
+    "momento": "Los minutos se cuentan desde el evento indicado en cada fila. Se registraron mecánica y gasometría simultáneamente en T1 a T4. T5 solo aporta gasometría.",
+    "variables": {
+      "PIP": {
+        "etiqueta": "Presión inspiratoria pico",
+        "unidad": "cmH2O",
+        "tabla": 3
+      },
+      "Pplateau": {
+        "etiqueta": "Presión de meseta",
+        "unidad": "cmH2O",
+        "tabla": 3
+      },
+      "PaCO2": {
+        "etiqueta": "Presión parcial de CO₂ en sangre arterial",
+        "unidad": "mmHg",
+        "tabla": 2
+      }
+    },
+    "datos_publicados": [
+      {
+        "momento": "T1",
+        "evento": "inducción",
+        "min_desde_evento": 10,
+        "PIP": {
+          "media": 26.2,
+          "DE": 4.5
+        },
+        "Pplateau": {
+          "media": 22.5,
+          "DE": 4.7
+        },
+        "PaCO2": {
+          "media": 40.8,
+          "DE": 5.9
+        }
+      },
+      {
+        "momento": "T2",
+        "evento": "insuflación",
+        "min_desde_evento": 10,
+        "PIP": {
+          "media": 30.3,
+          "DE": 3.8
+        },
+        "Pplateau": {
+          "media": 26.1,
+          "DE": 5.6
+        },
+        "PaCO2": {
+          "media": 44.6,
+          "DE": 4.8
+        }
+      },
+      {
+        "momento": "T3",
+        "evento": "desinsuflación",
+        "min_desde_evento": 5,
+        "PIP": {
+          "media": 24.5,
+          "DE": 3.3
+        },
+        "Pplateau": {
+          "media": 21.3,
+          "DE": 3.0
+        },
+        "PaCO2": {
+          "media": 42.7,
+          "DE": 4.9
+        }
+      },
+      {
+        "momento": "T4",
+        "evento": "desinsuflación",
+        "min_desde_evento": 15,
+        "PIP": {
+          "media": 25.0,
+          "DE": 3.3
+        },
+        "Pplateau": {
+          "media": 21.8,
+          "DE": 3.2
+        },
+        "PaCO2": {
+          "media": 40.4,
+          "DE": 5.7
+        }
+      }
+    ]
+  },
+  "calculo_descriptivo": {
+    "regla": "Se restan medias publicadas y redondeadas. Para cada momento, la separación es la media del pico menos la media de la meseta. Los cambios son el valor del momento menos T1.",
+    "limite": "Las desviaciones marginales no permiten conocer la dispersión de los cambios sin información conjunta. No se estiman desviaciones de diferencias, intervalos ni significación.",
+    "datos_derivados": [
+      {
+        "momento": "T1",
+        "pico_menos_meseta_cmH2O": 3.7,
+        "frente_T1": {
+          "PIP_cmH2O": 0.0,
+          "Pplateau_cmH2O": 0.0,
+          "PaCO2_mmHg": 0.0,
+          "pico_menos_meseta_cmH2O": 0.0
+        }
+      },
+      {
+        "momento": "T2",
+        "pico_menos_meseta_cmH2O": 4.2,
+        "frente_T1": {
+          "PIP_cmH2O": 4.1,
+          "Pplateau_cmH2O": 3.6,
+          "PaCO2_mmHg": 3.8,
+          "pico_menos_meseta_cmH2O": 0.5
+        }
+      },
+      {
+        "momento": "T3",
+        "pico_menos_meseta_cmH2O": 3.2,
+        "frente_T1": {
+          "PIP_cmH2O": -1.7,
+          "Pplateau_cmH2O": -1.2,
+          "PaCO2_mmHg": 1.9,
+          "pico_menos_meseta_cmH2O": -0.5
+        }
+      },
+      {
+        "momento": "T4",
+        "pico_menos_meseta_cmH2O": 3.2,
+        "frente_T1": {
+          "PIP_cmH2O": -1.2,
+          "Pplateau_cmH2O": -0.7,
+          "PaCO2_mmHg": -0.4,
+          "pico_menos_meseta_cmH2O": -0.5
+        }
+      }
+    ]
+  },
+  "ejemplo_idealizado": {
+    "unidad": "cmH2O",
+    "regla": "En un modelo pasivo de un compartimento, el pico al final de la inspiración con flujo constante equivale a la meseta más el componente resistivo bajo flujo.",
+    "supuestos": [
+      "Volumen corriente, flujo inspiratorio constante de comparación y PEEP total iguales entre ejemplos.",
+      "Sin esfuerzo respiratorio activo. La pausa conserva el volumen y el flujo en la abertura de la vía aérea se anula.",
+      "La meseta se lee tras la equilibración. La comparación usa la misma fase de la pausa."
+    ],
+    "inicio_desde_T1": {
+      "pico": 26.2,
+      "meseta": 22.5,
+      "componente_bajo_flujo": 3.7
+    },
+    "extremos_simulados": [
+      {
+        "id": "cambio_bajo_flujo",
+        "pico": 30.3,
+        "meseta": 22.5,
+        "componente_bajo_flujo": 7.8,
+        "diferencia_frente_T1": {
+          "pico": 4.1,
+          "meseta": 0.0,
+          "componente_bajo_flujo": 4.1
+        },
+        "diferencia_frente_T2": {
+          "pico": 0.0,
+          "meseta": -3.6,
+          "componente_bajo_flujo": 3.6
+        }
+      },
+      {
+        "id": "cambio_de_meseta",
+        "pico": 30.3,
+        "meseta": 26.6,
+        "componente_bajo_flujo": 3.7,
+        "diferencia_frente_T1": {
+          "pico": 4.1,
+          "meseta": 4.1,
+          "componente_bajo_flujo": 0.0
+        },
+        "diferencia_frente_T2": {
+          "pico": 0.0,
+          "meseta": 0.5,
+          "componente_bajo_flujo": -0.5
+        }
+      }
+    ],
+    "contraste_T2": {
+      "pico": 30.3,
+      "meseta": 26.1,
+      "pico_menos_meseta": 4.2
+    },
+    "lectura": "Los dos extremos reproducen la misma presión pico. En T2 las medias publicadas se sitúan entre ambos. La diferencia entre pico y meseta es una presión. La resistencia necesitaría además un flujo conocido.",
+    "limites": [
+      "Los supuestos pertenecen al ejemplo. Las medias publicadas no acreditan que se mantuvieran idénticos el flujo inspiratorio y la PEEP total.",
+      "La presión de la vía aérea incluye efectos del pulmón y de la pared torácica. La diferencia pico y meseta también puede reflejar relajación y redistribución de gas durante la pausa.",
+      "La PaCO₂ es una medición arterial independiente. Este cálculo de presiones no la predice.",
+      "La comparación no atribuye una causa individual a los cambios ni propone decisiones de tratamiento."
+    ]
+  },
+  "fuentes": {
+    "metodos": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7224081/",
+    "gasometria": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7224081/#Tab2",
+    "mecanica": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7224081/#Tab3",
+    "modelo": "https://www.merckmanuals.com/professional/critical-care-medicine/respiratory-failure-and-mechanical-ventilation/overview-of-mechanical-ventilation",
+    "presion_y_flujo": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8360707/",
+    "duracion_pausa": "https://pubmed.ncbi.nlm.nih.gov/12528034/",
+    "dispersion": "https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-06"
+  }
+}

@@ -1,0 +1,5 @@
+interface:
+  display_name: "Realidad aumentada por escalas"
+  short_description: "Uní el modelo 3D, la medición y sus efectos"
+  default_prompt: "Usá $realidad-aumentada-por-escalas para crear un recorrido nativo que relacione una estructura, su señal, una alteración y la comparación al volver al mismo instante."
+

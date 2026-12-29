@@ -1,0 +1,31 @@
+ANATOMY ASTRA    •    Micrografías y microtomografías de mucosa y bazo
+
+Material de PubMed Central y Frontiers. El JPEG de la figura de Scientific Reports corresponde al archivo íntegro incorporado al PDF de la revista en la página 8 (objeto de imagen Im0), extraído sin volver a codificar. Los derechos pertenecen a sus respectivos autores.
+Creative Commons Atribución 4.0 Internacional (CC BY 4.0). https://creativecommons.org/licenses/by/4.0/
+
+Los archivos JPEG originales se conservan íntegros, sin retoques. Durante la presentación, el visor encuadra paneles, permite ampliación y añade rótulos en español fuera de la fotografía. Los esquemas tridimensionales se generan aparte y no se adjudican a los autores.
+La figura de Qiang y colaboradores conserva las flechas, colores, anotaciones y escalas de la publicación original. Los autores colorearon el panel A para diferenciar células.
+
+ev_visceral_corte.jpg   •   Figura 1   •   CC BY 4.0
+Validation of the X-ray microtomography in the assessment of duodenal morphometry and surface area in celiac disease
+Frontiers in Immunology (2022). © 2022 Johannes Virta, Markus Hannula, Katri Lindfors, Ilmari Tamminen, Juha Taavela, Heini Huhtala, Katri Kaukinen, Päivi Saavalainen, Jari Hyttinen, Kalle Kurppa.
+https://doi.org/10.3389/fimmu.2022.945197
+https://pmc.ncbi.nlm.nih.gov/articles/PMC9539806/#f1
+https://www.frontiersin.org/files/Articles/945197/fimmu-13-945197-HTML/image_m/fimmu-13-945197-g001.jpg
+SHA-256 5a67d43d42ec5ebca81d77a10bc4e45623ecc6f6a3dcc6914952d21843477e7a
+
+ev_visceral_relieve.jpg   •   Figura 4   •   CC BY 4.0
+X-ray microtomography is a novel method for accurate evaluation of small-bowel mucosal morphology and surface area
+Scientific Reports (2020). © 2020 Johannes Virta, Markus Hannula, Ilmari Tamminen, Katri Lindfors, Katri Kaukinen, Alina Popp, Juha Taavela, Päivi Saavalainen, Pauliina Hiltunen, Jari Hyttinen, Kalle Kurppa.
+https://doi.org/10.1038/s41598-020-69487-w
+https://pmc.ncbi.nlm.nih.gov/articles/PMC7403326/#Fig4
+https://pmc-oa-opendata.s3.amazonaws.com/PMC7403326.1/PMC7403326.1.pdf#page=8
+SHA-256 d864cce0e7d392b4765cc3f33eec8bc234799f69941fe0939d9e519b24e0b596
+
+ev_visceral_bazo.jpg   •   Figura 2   •   CC BY 4.0
+Microfluidic study of retention and elimination of abnormal red blood cells by human spleen with implications for sickle cell disease
+Proceedings of the National Academy of Sciences of the United States of America (2023). © 2023 Yuhao Qiang, Abdoulaye Sissoko, Zixiang L. Liu, Ting Dong, Fuyin Zheng, Fang Kong, John M. Higgins, George E. Karniadakis, Pierre A. Buffet, Subra Suresh, Ming Dao.
+https://doi.org/10.1073/pnas.2217607120
+https://pmc.ncbi.nlm.nih.gov/articles/PMC9963977/#fig02
+https://pmc-oa-opendata.s3.amazonaws.com/PMC9963977.1/pnas.2217607120fig02.jpg
+SHA-256 047f813e48e9e541d6cc94a28734c4b6fb1cdea061c8993e40b091d76a36a9ed

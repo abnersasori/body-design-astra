@@ -1,0 +1,15 @@
+﻿Programa,Archivo,Modificación local,SHA256,Comprobación
+Body Design,Salida/Windows/BodyDesign/Binaries/Win64/BodyDesign-Win64-Shipping.exe,"25/12/2026, 01:52:21",6512cfd377bfede54e771f9bd3d478a9a11fb8c47d95ad65fc5d4af2becfd6d9,Salida anterior
+Body Design,Salida_nueva/Windows/BodyDesign/Binaries/Win64/BodyDesign-Win64-Shipping.exe,"27/12/2026, 16:50:52",d1af43384714d6de99bae8752cab7e93444afcbdcbba9dc38fc0ee4d1d5986d4,Mismo contenido que el binario del compilador
+Body Design,Salida_nueva/Windows/BodyDesign.exe,"27/12/2026, 16:52:46",f2b6cf091f1120295e1bc726af1c0623bf6ece6ccab5d170fb3106bcca6d4859,Lanzador de escritorio
+Anatomy Astra,Salida_Astra/Windows/AnatomyAstra/Binaries/Win64/AnatomyAstra-Win64-Shipping.exe,"28/12/2026, 05:58:33",856d165cbba0a92e60b36af2033ff4767a313fb93330fe16ed8bd459cd10e246,Mismo contenido que el binario del compilador
+Anatomy Astra,Salida_Astra/Windows/AnatomyAstra.exe,"28/12/2026, 05:59:45",64f35b8c008a18767f60ccd6875acd127395beb2aae8c5c7c3ab983095fe5e4d,Lanzador de escritorio
+Ambos,Source/BodyDesign/Camina.h,"27/12/2026, 15:20:41",67e6f63201ba9703772b95854702e8ad482b0e49881b682e5c5906a67d78f8b4,Mismos bytes en los dos proyectos
+Ambos,Source/BodyDesign/CaminaPesos.h,"27/12/2026, 03:00:52",34da4e4456dd7808d04eeb92d6ff4f0e42d4df81c5e782fa70d466024f12efce,Mismos bytes en los dos proyectos
+Ambos,Source/BodyDesign/Combustible.h,"25/12/2026, 03:12:29",63e3c10a38341eb88bee0cc6ededa11dff6ec84c8a7f78011ce21c08117057bd,Mismos bytes en los dos proyectos
+Ambos,Source/BodyDesign/Esqueleto.h,"26/12/2026, 14:38:30",a4f5ce0167b1132ec25aa5a8aa321ec03cefb4213933bf2218d086f4df9c5672,Mismos bytes en los dos proyectos
+Ambos,Source/BodyDesign/Lesion.h,"26/12/2026, 13:23:36",54b6b6a90f891ae416f9ecd758931dd887f4e627ebb5867de93ee895170cbe0e,Mismos bytes en los dos proyectos
+Ambos,Source/BodyDesign/Metabolismo.h,"25/12/2026, 02:40:26",3f6f97e0efae1fffd1ec09c2d41cb633d34aa7fa020491712f99ab3428065fd7,Mismos bytes en los dos proyectos
+Ambos,Source/BodyDesign/Musculo.h,"27/12/2026, 15:16:51",e3b2d231b9fe3fa04693ab53001ce0ad8cb702fa94aefb1af3ee6318796d008f,Mismos bytes en los dos proyectos
+Ambos,Source/BodyDesign/Nervio.h,"25/12/2026, 02:29:28",ac09aa3c5e5341f34337603522aed7ff1790e25b366f688ea94c10e8a01b76c3,Mismos bytes en los dos proyectos
+Ambos,Source/BodyDesign/Sangre.h,"26/12/2026, 13:08:18",3bce0004174b2bf819186b1f5fcbbb4dc73dc8b1364a1550ecc4757b046400c3,Mismos bytes en los dos proyectos

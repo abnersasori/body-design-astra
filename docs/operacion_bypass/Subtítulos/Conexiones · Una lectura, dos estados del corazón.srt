@@ -1,0 +1,148 @@
+﻿1
+00:00:00,000 --> 00:00:08,991
+Vamos a comparar dos situaciones en el mismo cuerpo. En las dos, el sensor del puente va a mostrar casi el mismo número.
+
+2
+00:00:08,991 --> 00:00:19,605
+Seguimos a setenta y cinco latidos por minuto. Esta vez, al cambiar la fuerza de la contracción, el modelo calcula cómo responden las presiones y el caudal.
+
+3
+00:00:19,605 --> 00:00:29,189
+Abrimos un corte del corazón. Ubicá el ventrículo izquierdo. Mirá cómo se llena y cómo se vacía en parte al contraerse.
+
+4
+00:00:29,189 --> 00:00:38,155
+La diferencia entre esos dos volúmenes es lo que expulsa en un latido. Al principio salen unos sesenta y nueve mililitros.
+
+5
+00:00:38,155 --> 00:00:48,472
+Para saber qué fracción salió, dividimos lo expulsado entre lo que había justo antes de la contracción. Salió cerca del cincuenta y seis por ciento.
+
+6
+00:00:48,472 --> 00:00:56,539
+Ahora mirá el gasto cardíaco. En un minuto salen algo más de cinco litros hacia la circulación general.
+
+7
+00:00:56,539 --> 00:01:06,738
+Acercamos la vista a la sonda del puente. Acá pasan unos treinta y cinco mililitros por minuto. Estamos midiendo una sola rama.
+
+8
+00:01:06,738 --> 00:01:16,049
+Guardamos este latido de referencia. A partir de ahora, en ámbar vas a ver cuánto se aparta cada resultado de su valor de partida.
+
+9
+00:01:16,049 --> 00:01:24,636
+Regresemos al ventrículo izquierdo. Vamos a reducir su capacidad para contraerse, sin cambiar el ritmo del corazón.
+
+10
+00:01:24,636 --> 00:01:32,908
+Fijate en la fracción de eyección. Ahora sale alrededor del treinta y siete por ciento de lo que había en la cavidad.
+
+11
+00:01:32,908 --> 00:01:42,100
+Para saber cuánto sale en realidad, miramos también los mililitros. En este nuevo estado se expulsan unos sesenta por latido.
+
+12
+00:01:42,100 --> 00:01:47,952
+A la misma frecuencia, el gasto cardíaco bajó a cuatro litros y medio por minuto.
+
+13
+00:01:47,952 --> 00:01:58,294
+Cada litro de sangre transporta la misma cantidad de oxígeno que antes. Al circular menos litros por minuto, también baja la entrega de oxígeno.
+
+14
+00:01:58,294 --> 00:02:07,860
+Es el oxígeno que la circulación pone a disposición del cuerpo. Para saber cuánto consume un órgano necesitaríamos otros datos.
+
+15
+00:02:07,860 --> 00:02:17,036
+Seguimos las venas del pulmón hasta la aurícula izquierda. Con la contracción más débil, la presión media de esa aurícula aumentó.
+
+16
+00:02:17,036 --> 00:02:25,678
+En la arteria pulmonar ocurre algo interesante. La presión de salida es mayor, pero también ha disminuido el caudal.
+
+17
+00:02:25,678 --> 00:02:35,189
+Esos efectos se compensan en parte. La presión media de la arteria pulmonar solo aumentó unas décimas de milímetro de mercurio.
+
+18
+00:02:35,189 --> 00:02:45,230
+Bajamos hasta el riñón. Buscá la arteria roja y la vena azul. Vamos a restar la presión de salida de la presión de entrada.
+
+19
+00:02:45,230 --> 00:02:54,205
+Las dos presiones bajaron. La de entrada cayó más. Por eso quedó una diferencia menor entre ambos lados.
+
+20
+00:02:54,205 --> 00:03:01,992
+Ese número orienta sobre la presión disponible. Por sí solo no nos dice cuánto está filtrando el riñón.
+
+21
+00:03:01,992 --> 00:03:11,359
+Volvemos a la unión de las dos arterias. El puente sigue teniendo el mismo calibre. Ahora le llega sangre a menor presión.
+
+22
+00:03:11,359 --> 00:03:19,914
+La lectura del sensor también bajó. Recordá ese resultado. Vamos a cambiar una segunda variable.
+
+23
+00:03:19,914 --> 00:03:29,848
+Imaginá que los vasos del cuerpo ofrecen más resistencia al paso de la sangre. ¿Qué pasará con la presión arterial y con el gasto?
+
+24
+00:03:29,848 --> 00:03:39,352
+En el modelo aumentamos esa resistencia un dieciocho por ciento. Dejamos al ventrículo con la misma dificultad para contraerse.
+
+25
+00:03:39,352 --> 00:03:50,251
+Mirá las dos filas. Subió la presión arterial media, pero al ventrículo le cuesta más expulsar sangre. En cada latido sale un poco menos.
+
+26
+00:03:50,251 --> 00:04:00,128
+Miremos ahora la sonda del puente. Vuelve a indicar unos treinta y cinco mililitros por minuto. Casi lo mismo que al empezar.
+
+27
+00:04:00,128 --> 00:04:10,184
+La lectura se parece a la inicial porque cambiaron las condiciones que impulsan la sangre por esa rama. El ventrículo sigue contrayéndose peor.
+
+28
+00:04:10,184 --> 00:04:19,049
+Si volvemos a ver el conjunto, el gasto es de cuatro coma veintiocho litros por minuto. Seguimos por debajo de la referencia.
+
+29
+00:04:19,049 --> 00:04:28,818
+El cuerpo recibe menos oxígeno por minuto. Una lectura muy parecida en el injerto puede acompañar dos situaciones generales distintas.
+
+30
+00:04:28,818 --> 00:04:37,677
+La diferencia de presión en el riñón también se acercó a la de partida. Cada indicador responde a una pregunta diferente.
+
+31
+00:04:37,677 --> 00:04:45,813
+Rebobinemos. Recuperamos la capacidad de contracción y la resistencia que tenía el sistema al comienzo.
+
+32
+00:04:45,813 --> 00:04:53,309
+Hagamos la prueba inversa. En el corte del injerto, reducimos a la mitad el radio de un tramo corto.
+
+33
+00:04:53,309 --> 00:05:01,675
+En la unión llega menos por el puente y más por la arteria original. La segunda vía compensa una parte de la caída.
+
+34
+00:05:01,675 --> 00:05:11,477
+El gasto del corazón se mantiene igual. Esto tiene una explicación importante. Programamos la conexión en un solo sentido.
+
+35
+00:05:11,477 --> 00:05:21,290
+En un corazón real, el riego del músculo puede influir en su capacidad para contraerse. Esa respuesta todavía queda fuera de este cálculo.
+
+36
+00:05:21,290 --> 00:05:29,250
+Restauramos el radio y volvemos al latido de referencia. Mirá cómo la lectura del injerto vuelve con él.
+
+37
+00:05:29,250 --> 00:05:40,500
+Ahora te toca a vos. Guardá la referencia, cambiá una sola variable y anticipá qué dato subirá y cuál bajará. Después, comprobalo en el mapa.
+
