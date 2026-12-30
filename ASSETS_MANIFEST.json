@@ -1,6 +1,117 @@
 {
   "repository": "abnersasori/body-design-astra",
   "private": false,
+  "category_hub": "https://github.com/abnersasori/mega-proyecto",
   "release_tag": "v1.0.0",
-  "packages": []
+  "chunked_files": [
+    {
+      "target_file": "Salida_Astra3/Windows/AnatomyAstra/Content/Paks/AnatomyAstra-Windows.pak",
+      "target_bytes": 2862234301,
+      "target_sha256": "d0fade7bb71e9d6e567eebecdb0204a32a55eb6065edda76ad0f5b4fc9f9f333",
+      "chunks": [
+        "Salida_Astra3/Windows/AnatomyAstra/Content/Paks/AnatomyAstra-Windows.pak.__chunk00",
+        "Salida_Astra3/Windows/AnatomyAstra/Content/Paks/AnatomyAstra-Windows.pak.__chunk01"
+      ]
+    }
+  ],
+  "packages": [
+    {
+      "zip_name": "body-design-astra-win64-app-part1.zip",
+      "zip_bytes": 1488978202,
+      "zip_sha256": "956a35da488e5dbc17a63398987589b567f571f598926de8eb826a018b8f9fc1",
+      "check_file": "Salida_Astra3/Windows/AnatomyAstra/Content/Paks/AnatomyAstra-Windows.pak.__chunk00",
+      "check_size": 1488977920
+    },
+    {
+      "zip_name": "body-design-astra-win64-app-part2.zip",
+      "zip_bytes": 1373256663,
+      "zip_sha256": "0b1f3ae82d7ec4c3f1d3b8753f816985f918ecc782d849075c20d883812bf018",
+      "check_file": "Salida_Astra3/Windows/AnatomyAstra/Content/Paks/AnatomyAstra-Windows.pak.__chunk01",
+      "check_size": 1373256381
+    },
+    {
+      "zip_name": "body-design-astra-win64-app-part3.zip",
+      "zip_bytes": 425635633,
+      "zip_sha256": "1a5a093c1d9f2d48af3fdcef6cfea696f519978ec1f58bc11f87165e0e40fb92",
+      "check_file": "Salida_Astra3/Windows/AnatomyAstra.exe",
+      "check_size": 278016
+    },
+    {
+      "zip_name": "body-design-astra-dependencias-coordinacion.zip",
+      "zip_bytes": 314385869,
+      "zip_sha256": "913beae942f638917e8fb0de4810c6d7903f8cb7974a1824e95809d8f3a22740",
+      "check_file": "Coordinacion/atlas.sqlite3",
+      "check_size": 18927616
+    },
+    {
+      "zip_name": "body-design-astra-unreal-content-part1.zip",
+      "zip_bytes": 595434330,
+      "zip_sha256": "2b7456a85c3a87a83d06c2ae6cc293dca38abd915f0dd06e28642b6fb09ae519",
+      "check_file": "Content/Datos/Astra/microtomografia.astra",
+      "check_size": 16944060
+    },
+    {
+      "zip_name": "body-design-astra-unreal-content-part2.zip",
+      "zip_bytes": 604019431,
+      "zip_sha256": "3e6426a1bee132bf9dc12087eb657bfa9468ebbdfd8d7cf7bb5479b860a45e9d",
+      "check_file": "Content/Datos/Astra/origenes/corazon_corte.bin",
+      "check_size": 35356448
+    },
+    {
+      "zip_name": "body-design-astra-unreal-content-part3.zip",
+      "zip_bytes": 533923264,
+      "zip_sha256": "1dcf32db1b4a3c0d01da2703eba239d523dbc5a1ce921cdead4630208d59588e",
+      "check_file": "Content/Datos/Astra/origenes/libro_corazon.pcm",
+      "check_size": 337431862
+    },
+    {
+      "zip_name": "body-design-astra-unreal-content-part4.zip",
+      "zip_bytes": 693694131,
+      "zip_sha256": "d41c9a251ba24dfcd5df254d4a0fd43593bff568ccd451012407c64d58fbc311",
+      "check_file": "Content/Datos/Astra/origenes/miocardio_160130.dat",
+      "check_size": 236930852
+    },
+    {
+      "zip_name": "body-design-astra-unreal-content-part5.zip",
+      "zip_bytes": 580083936,
+      "zip_sha256": "cee0f83243f8e7e1eabc523df359cbeb45230aad6764a28413077e77fdb436ee",
+      "check_file": "Content/Datos/Astra/origenes/sintesis_destinos.pcm",
+      "check_size": 230074906
+    },
+    {
+      "zip_name": "body-design-astra-unreal-content-part6.zip",
+      "zip_bytes": 297348675,
+      "zip_sha256": "67f8c3b5dd6dfd5ae861fdb6c1c34aa2c9e5d55bc1435d4b683f93fdbf3fcdde",
+      "check_file": "Binaries/Win64/AnatomyAstra-Win64-Shipping.exe",
+      "check_size": 200141824
+    },
+    {
+      "zip_name": "body-design-astra-unreal-content-part7.zip",
+      "zip_bytes": 674095691,
+      "zip_sha256": "e901e62ebea1698e4228434d8a7606d81cb76b25d1db55ff59d2d79959847d19",
+      "check_file": "Organos/externo/king_promedio/descarga/average.tar.gz",
+      "check_size": 58167648
+    },
+    {
+      "zip_name": "body-design-astra-unreal-content-part8.zip",
+      "zip_bytes": 109929214,
+      "zip_sha256": "a7cf1b5b9a30f73cc9555dc56c136ed22c20bd974a097bfb5ca7294b19e7eab3",
+      "check_file": "Caminar/caminando.mp4",
+      "check_size": 15190914
+    },
+    {
+      "zip_name": "body-design-astra-documentacion-guias.zip",
+      "zip_bytes": 320837651,
+      "zip_sha256": "bf7771f942bfe8b28493f09d1a7b4f0dadd57f659b569637778c61744a0c9229",
+      "check_file": "Documentacion/Corazon/Guia.pdf",
+      "check_size": 129725438
+    },
+    {
+      "zip_name": "body-design-astra-video-operacion-bypass.zip",
+      "zip_bytes": 978546317,
+      "zip_sha256": "a5e8b2d6a9681c2c42c3af03e92c1a97721afd1e1e0c0d47038708f0a87bd22a",
+      "check_file": "Videos/Bypass_Coronario/Operacion_Un_puente_para_el_corazon.mp4",
+      "check_size": 748498751
+    }
+  ]
 }
