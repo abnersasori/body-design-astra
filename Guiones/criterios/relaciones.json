@@ -1217,5 +1217,134 @@
         "Antes de reorganizar una biblioteca"
       ]
     ]
+  },
+  {
+    "tema": "Seguir un vaso desde el cuerpo hasta la unión sin que aparezca flotando.",
+    "caso": "¿El injerto es un tubo o una arteria que ya existía y cómo se redirige?",
+    "nodos": [
+      [
+        "Origen",
+        "accion-y-respuesta",
+        "Antes de ampliar una unión"
+      ],
+      [
+        "Trayecto",
+        "accion-y-respuesta",
+        "Al liberar una estructura"
+      ],
+      [
+        "Ejemplo",
+        "accion-y-respuesta",
+        "En la variante de bypass"
+      ],
+      [
+        "Prueba",
+        "accion-y-respuesta",
+        "Revisá sin voz tres momentos"
+      ]
+    ]
+  },
+  {
+    "tema": "Controlar los temporales de Codex y el espacio usado al renderizar.",
+    "caso": "¿Cómo trabajo sin llenar el disco de capturas y sin perder archivos útiles?",
+    "nodos": [
+      [
+        "Medición",
+        "accion-y-respuesta",
+        "Trabajá sin llenar el disco"
+      ],
+      [
+        "Recuperación",
+        "accion-y-respuesta",
+        "Conservá una versión recuperable"
+      ],
+      [
+        "Prevención",
+        "accion-y-respuesta",
+        "Reutilizá lo verificado"
+      ],
+      [
+        "Retoma",
+        "accion-y-respuesta",
+        "Al abrir la solución en Windows"
+      ],
+      [
+        "Inventario",
+        "accion-y-respuesta",
+        "Usá el comando audit de lectura"
+      ],
+      [
+        "Windows",
+        "accion-y-respuesta",
+        "En Windows medí con"
+      ],
+      [
+        "Protección",
+        "accion-y-respuesta",
+        "Retirá únicamente temporales propios"
+      ],
+      [
+        "Límite",
+        "accion-y-respuesta",
+        "Un barrido general de work"
+      ],
+      [
+        "Balance",
+        "accion-y-respuesta",
+        "Al terminar, informá qué se generó"
+      ]
+    ]
+  },
+  {
+    "tema": "Mostrar de dónde sale la arteria del bypass y qué la mantiene unida al paciente.",
+    "caso": "¿Por qué parece flotar el vaso que llega al corazón? Quiero seguir su recorrido por el tórax.",
+    "nodos": [
+      [
+        "Duda",
+        "accion-y-respuesta",
+        "Si el vaso parece"
+      ],
+      [
+        "Ancla",
+        "accion-y-respuesta",
+        "Antes de ampliar una unión"
+      ],
+      [
+        "Movimiento",
+        "accion-y-respuesta",
+        "Al liberar una estructura"
+      ],
+      [
+        "Anatomía",
+        "accion-y-respuesta",
+        "En la variante de bypass"
+      ]
+    ]
+  },
+  {
+    "tema": "Explicar por qué se suturan dos arterias que estaban separadas y qué queda abierto.",
+    "caso": "Al ver los dos conductos juntos no entiendo qué se está cosiendo en el puente coronario.",
+    "nodos": [
+      [
+        "Motivo",
+        "accion-y-respuesta",
+        "Antes de mostrar la sutura"
+      ],
+      [
+        "Continuidad",
+        "accion-y-respuesta",
+        "Las dos paredes"
+      ],
+      [
+        "Anatomía",
+        "accion-y-respuesta",
+        "En la variante de bypass"
+      ],
+      [
+        "Prueba",
+        "accion-y-respuesta",
+        "Revisá sin voz tres momentos"
+      ]
+    ]
   }
 ]

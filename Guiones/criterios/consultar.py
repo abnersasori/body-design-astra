@@ -92,7 +92,7 @@ def version(datos, fondo):
     documentos, red = datos
     archivos = {ruta: firma(txt) for ruta, txt in documentos.items()}
     archivos["relaciones.json"] = firma(red)
-    return {"formato": FORMATO, "revision": "9", "fuentes": fondo.cadena(archivos),
+    return {"formato": FORMATO, "revision": "11", "fuentes": fondo.cadena(archivos),
             "modelo": fondo.cadena(fondo.MODELOS["busqueda"]),
             "codificador": firma(leer(Path(fondo.__file__))),
             "vectores": "E5 int8 L2 384 coseno", "huella": fondo.huella(archivos)}

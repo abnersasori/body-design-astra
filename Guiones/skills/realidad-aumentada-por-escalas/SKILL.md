@@ -38,5 +38,7 @@ Usá [contratos y reloj](references/contratos-y-reloj.md) al tocar datos, relaci
 - Al enseñar una imagen instrumental, situá la sonda o la fuente en el modelo y seguí el plano hasta la imagen. Si los ritmos son distintos, mostrá las dos bases de tiempo y explicá el rasgo que permite comparar los instantes. Separá las marcas revisadas de las zonas orientativas.
 - Al recrear una operación, colocá a la persona junto a la mesa. Mostrá el equipo completo en 3D, su conexión, la maniobra, el contacto, el efecto interno y, después, el acercamiento a su propia pantalla activa. Seguí [la guía del quirófano](references/accion-y-respuesta.md#dentro-del-quirófano) y revisá la escena sin voz.
 - Publicá en Videos/chat gpt/Medicina, dentro de carpetas por órgano y procedimiento. Comprobá [la organización de la biblioteca](references/accion-y-respuesta.md#entrega-organizada-por-órgano-y-procedimiento), las referencias y las versiones.
+- Cuando algo se libera o cambia de lugar, [seguí la misma pieza desde su origen hasta su destino](references/accion-y-respuesta.md#continuidad-de-origen-a-destino).
+- Controlá [los temporales, el disco y la memoria de trabajo](references/accion-y-respuesta.md#disco-y-memoria-de-trabajo) durante la producción.
 - Para documentales, capturá las vistas nativas con voz clara, subtítulos legibles y tiempo suficiente para leer el hallazgo. Cortá esperas y cambios de interfaz. Conservá los movimientos que explican anatomía, orientación, tiempo y causalidad. En esta solución no uses Flow ni gastes créditos.
 

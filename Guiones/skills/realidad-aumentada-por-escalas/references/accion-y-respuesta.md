@@ -156,6 +156,44 @@ Cuando un órgano afecta a otro, clasificá la pieza completa por el sitio de la
 
 Antes de reorganizar una biblioteca, inventariá las versiones, los archivos relacionados, los vínculos, las listas, las rutas y las huellas. Conservá el registro de equivalencias y la posibilidad de volver atrás. Actualizá los destinos de referencias locales y comprobá que los vídeos se puedan abrir desde el índice final. Ubicá las ediciones superadas en Versiones anteriores del mismo procedimiento. Si existe una versión distinta con el mismo nombre, preservá ambas. No mezcles una grabación rechazada con la entrega recomendada.
 
+## Continuidad de origen a destino
+
+Antes de ampliar una unión, mostrá la pieza en su lugar de origen. ¿Es del cuerpo de la persona, un injerto libre o un dispositivo? Señalá lo que la sostiene y un vecino que vuelva a ser reconocible en el plano de detalle. Si una capa estorba, hacé un corte, identificá la vista y permití restituirla.
+
+Al liberar una estructura, seguí el mismo objeto durante la maniobra. Diferenciá las ramas de la pared, el extremo que puede moverse y el origen que se conserva. Anclá las marcas a la malla y mové el instrumento hasta el contacto. En el cambio de escala conservá al menos una referencia inequívoca y comprobá que el extremo se pueda seguir en ambos sentidos.
+
+En la variante de bypass con la mamaria izquierda in situ, empezá en la pared interna del tórax y seguí la arteria hasta la subclavia. Enseñá qué queda sujeto arriba y qué extremo se conduce hasta la coronaria. Ubicá la placa antes de mostrar el empalme más allá de ella. Abrí una ventana en el modelo para distinguir las dos entradas, el borde suturado y el tramo común. Indicá al alumno qué colores son ayudas de lectura y qué elementos proceden del atlas. Otras técnicas pueden tener orígenes y conexiones distintos.
+
+Revisá sin voz tres momentos ante el cambio de plano. Si no se reconoce la misma pieza antes, durante y después, corregí el modelo, la oclusión o la cámara. Revisá también a velocidad normal y al rebobinar. Comprobá que no haya un salto, una línea suelta, una rama sin soporte ni una herramienta atravesando otro órgano.
+
+Si el vaso parece suelto o suspendido en el aire al acercarse, volvé a su punto de partida. Seguí el trayecto de la arteria que forma el puente desde su nacimiento en el tórax hasta la zona del corazón que recibe la sangre. Dejá a la vista el origen mientras se mueve la punta. El alumno tiene que poder distinguir una arteria propia de un tubo del equipo.
+
+Antes de mostrar la sutura, detené el corte y explicá por qué se unen dos estructuras que estaban separadas. Una arteria llevaba sangre a la pared del pecho. La otra alimenta una región del corazón y tiene un estrechamiento. En este ejemplo, la unión permite que la sangre llegue a esa región por otro camino.
+
+Las dos paredes se unen por los bordes de la abertura. Mostrá el paso interior que debe quedar comunicado y la placa que permanece en el trayecto original. Alterná una vista de superficie y un corte del mismo empalme, conservando un punto en el borde y la dirección de la sangre. Al ocultar el corte debe quedar clara la diferencia entre una ventana didáctica y una herida.
+
+Fuentes del ejemplo en [MedlinePlus](https://medlineplus.gov/spanish/ency/article/002946.htm) y [Cleveland Clinic](https://my.clevelandclinic.org/health/body/23990-subclavian-artery).
+
+## Disco y memoria de trabajo
+
+Trabajá sin llenar el disco con pruebas de Codex. Antes de renderizar, ubicá el original, el resultado publicable y el espacio de ensayo de la ejecución. Anotá el espacio libre, el tamaño previsto y los archivos que vas a crear. Distinguí el espacio ocupado en disco de la RAM que usa un proceso en marcha.
+
+Conservá una versión recuperable fuera de work y scratch antes de los procesos costosos. El proyecto o su historial deben contener cada archivo indispensable, incluso las mallas, las voces, las imágenes autorizadas, la base vectorial y los parámetros que no se regeneran a partir del código. Si hay algo en preparación, registrá qué falta. Un listado de huellas sirve para verificar. Para recuperar hace falta el contenido o una receta ya probada con todos sus insumos. Probá la recuperación sin depender de la carpeta temporal.
+
+Reutilizá lo verificado por huella y renderizá únicamente los planos afectados cuando el resto se pueda conservar. Enviá los cuadros directamente al codificador. Elegí muestras pequeñas para revisar los puntos difíciles. Compartí datos inmutables solo si cada escritor evita modificarlos a través de un enlace. Si falta memoria, escaloná el cálculo, la compilación y la captura.
+
+Al abrir la solución en Windows leé primero AGENTS.md y SKILL.md. Revisá el destino y la carpeta de trabajo del .lnk, los inventarios de outputs y scripts y la versión recuperable de los recursos. Antes de cualquier tarea pesada y antes de cerrar, leé y aplicá limpieza-memoria-segura-windows en ~/.gemini/config/skills/limpieza-memoria-segura-windows/SKILL.md o en su copia sincronizada. No crees otra instalación, compilación completa ni entorno virtual para retomar el proyecto.
+
+Usá el comando audit de lectura al inicio y verify-shortcuts al cerrar. Exigí BAD_TARGET=0 y BAD_ICON=0 y contrastá el total con los enlaces que existen. No des por hecho que un cambio en el espacio disponible lo causó este proyecto. Conservá el historial de los asistentes, los textos, código, JSON y metadatos de trabajo de hasta 5 MB, las carpetas de entregas, el portafolio humano, CAD, Fusion 360 y pagefile.sys. Las fuentes, medios útiles y datos de la aplicación siguen protegidos aunque sean mayores.
+
+En Windows medí con GetCompressedFileSizeW y agrupá por volumen e identidad NTFS. Un enlace físico comparte los datos. Separá siempre OneDrive del almacenamiento local. Reutilizá el entorno de desarrollo y la compilación existentes. Evitá clonar el proyecto completo y acumular paquetes de ensayo. Para mallas de texto grandes comprobá la compresión NTFS en la carpeta de producción propia. Contrastá los destinos e iconos de los accesos directos al inicio y al cierre con verify-shortcuts en modo de lectura.
+
+Retirá únicamente temporales propios de esa ejecución que ya estén cerrados y sean reproducibles. Antes de hacerlo, verificá identidad, ruta y uso. Protegé código, modelos, fuentes, datos clínicos, sesiones, versiones, paquetes útiles, entregas, archivos de otros chats y cachés compartidas. Si hay dudas, conservá el archivo. El tamaño o la antigüedad por sí solos no justifican un borrado.
+
+Un barrido general de work puede confundir un binario irrepetible con un intermedio. Nunca lo apliques al chat activo. Conservá outputs, la biblioteca de Medicina, el historial y los destinos de los accesos directos. No vacíes la papelera ni cambies otros proyectos al hacer la higiene de una sesión. Para una limpieza amplia, primero revisá el informe en seco y respetá el alcance que autorice el usuario.
+
+Al terminar, informá qué se generó y qué temporales quedaron. Sumá una sola vez los archivos con la misma identidad física. Atribuí a tu trabajo solo el espacio que efectivamente recuperaste. Un cambio en el espacio libre del equipo puede venir de otra aplicación.
+
 ## Comprobación y fuentes
 
 - En la solución, revisá el contrato y las condiciones de prueba de la edición en `Documentacion/Operacion`. Usá los ficheros de datos y la prueba del ejecutable para identificar la funcionalidad realmente entregada.
