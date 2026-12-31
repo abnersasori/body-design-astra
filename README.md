@@ -1,6 +1,6 @@
 # Body Design ASTRA (`abnersasori/body-design-astra`)
 
-> **Repositorio Público** · Categoría: [**Mega Proyectos**](https://github.com/abnersasori/mega-proyecto) · Motor: **Unreal Engine 5.9 (C++17 / DirectX 12 / Shader Model 6)** + **Motor Semántico y GraphRAG Local (`Coordinacion/`)**
+> **Repositorio Público** · Ecosistema Público: [**Skills Hub (`abnersasori/skills-hub`)**](https://github.com/abnersasori/skills-hub) · [**Body Design Unreal (`abnersasori/body-design-unreal`)**](https://github.com/abnersasori/body-design-unreal) · Categoría: [**Mega Proyectos**](https://github.com/abnersasori/mega-proyecto) · Motor: **Unreal Engine 5.9 (C++17 / DirectX 12 / Shader Model 6)** + **Motor Semántico y GraphRAG Local (`Coordinacion/`)**
 
 **Body Design ASTRA** (*Anatomy Astra*) es una plataforma interactiva de simulación biomédica multiescala y cirugía guiada por grafos causales en tiempo real. A diferencia de los atlas anatómicos tradicionales —que separan la geometría macroscópica de la fisiología matemática, la patología, la farmacología molecular, la biología celular y la práctica quirúrgica—, **Body Design ASTRA** unifica todas estas ramas teóricas y experimentales **dentro de una sola ventana nativa en Unreal Engine 5.9**, sobre el mismo organismo, conservando la continuidad espacial, los contratos físicos y la trazabilidad científica desde el cuerpo completo hasta el átomo del sitio activo de una proteína.
 
@@ -12,7 +12,7 @@
 
 1. [**Filosofía de Diseño «Todo en 1» y Arquitectura Multiescala**](docs/FILOSOFIA_TODO_EN_1_Y_ARQUITECTURA.md): Cómo el software enlaza **Anatomía → Fisiología → Diagnóstico por Imagen → Patología → Farmacología → Biología Celular, Bioenergética y Síntesis de Proteínas** mediante navegación contextual (*Tesseracto*), acercamiento continuo tipo *Google Earth* con anclas espaciales, honestidad epistemológica y búsqueda vectorial GraphRAG 100% offline.
 2. [**Módulo de Operaciones Quirúrgicas y Grafo de Dependencias (Bypass Coronario)**](docs/MODULO_OPERACIONES_Y_GRAFO_BYPASS.md): Arquitectura completa del procedimiento **«Un puente para el corazón»** (bypass coronario *off-pump* de arteria torácica interna izquierda `LITA` a descendente anterior `DA` con corazón latiendo): **45 capítulos** (`26` etapas principales + `10` ramas clínicas/fisiológicas alternativas), animación 3D paso a paso del instrumental y la anastomosis, **grafo interactivo de 15 nodos causales (`Conexiones`)** y validación frente a cohortes clínicas publicadas (*Halfwerk*, *REQUEST*, *Gong*, *Vyas*).
-3. [**Skills de Autoría e Ingeniería para Agentes y Desarrolladores (`SKILL.md` / `GUIA_COMPLETA.md`)**](SKILL.md): Reglas operativas completas (`anatomy-astra` y `realidad-aumentada-por-escalas`) para que cualquier persona o modelo de IA pueda auditar, reconstruir, filmar documentales nativos o ampliar capítulos sin depender del historial de conversación original.
+3. [**Skills de Autoría e Ingeniería para Agentes y Desarrolladores (`SKILL.md` / `GUIA_COMPLETA.md`)**](SKILL.md): Reglas operativas completas (`anatomy-astra`, [`anatomy-astra-operaciones`](Guiones/skills/anatomy-astra-operaciones/SKILL.md) con grafo vectorial portátil E5 `384-D` de `3,492` vectores verificados por `SHA-256`, y [`realidad-aumentada-por-escalas`](Guiones/skills/realidad-aumentada-por-escalas/SKILL.md)) para que cualquier persona o modelo de IA pueda auditar, reconstruir, filmar documentales nativos o ampliar capítulos sin depender del historial de conversación original.
 
 ---
 
@@ -93,6 +93,7 @@ Sin necesidad de abrir el editor de Unreal, cualquier desarrollador o agente pue
 # 1. Comprobar integridad general de la distribución y sincronía de skills
 python -X utf8 -B Verificar.py --datos
 python -B Guiones/sincronizar_criterios.py
+python Guiones/skills/anatomy-astra-operaciones/scripts/consultar.py --verificar
 
 # 2. Consultar decisiones de diseño y el grafo médico con el motor Python + ONNX incluido
 & ".\Coordinacion\motor\python.exe" -I -B ".\Guiones\criterios\consultar.py" "¿Cómo se acopla el latido al caudal del injerto coronario?" --json
