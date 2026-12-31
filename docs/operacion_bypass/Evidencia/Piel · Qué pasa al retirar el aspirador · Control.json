@@ -1,0 +1,109 @@
+{
+ "archivo": "Piel · Qué pasa al retirar el aspirador.mp4",
+ "sha256": "c290ff19b15ca9b194163108af7ac454f507c9c1af1b595b70fe9679ebc37f78",
+ "bytes": 15600591,
+ "cuadros": 1907,
+ "fps": 24,
+ "segundos": 79.45833333333333,
+ "dimension": [
+  1920,
+  1080
+ ],
+ "origen": "Piel · Una herida, dos resultados.mp4",
+ "huella_origen": "30388c1eb2f321531dace8ef3697a5666ea7371997539f650a67524f51c0c69c",
+ "fuente_3D": "Anatomy Astra · Unreal · bypass piel, frases 18 a 21",
+ "unidades": "Gráficas de simulación en escalas relativas. Los cuadros de las pausas conservan el mismo estado.",
+ "intervalos": "Cuadros numerados desde cero. Los extremos derechos de los intervalos se excluyen.",
+ "pausas": [
+  [
+   767,
+   887
+  ],
+  [
+   1487,
+   1595
+  ]
+ ],
+ "coordenadas": "Cada pareja enlaza un fotograma de la fuente con un fotograma del ejercicio.",
+ "comparacion": [
+  [
+   0,
+   0
+  ],
+  [
+   54,
+   83
+  ],
+  [
+   90,
+   289
+  ],
+  [
+   151,
+   382
+  ],
+  [
+   268,
+   476
+  ],
+  [
+   311,
+   569
+  ],
+  [
+   312,
+   887
+  ],
+  [
+   387,
+   941
+  ],
+  [
+   696,
+   1241
+  ]
+ ],
+ "repeticion": [
+  [
+   82,
+   1241
+  ],
+  [
+   132,
+   1378
+  ],
+  [
+   180,
+   1487
+  ],
+  [
+   181,
+   1595
+  ],
+  [
+   201,
+   1672
+  ],
+  [
+   231,
+   1779
+  ],
+  [
+   268,
+   1907
+  ]
+ ],
+ "revelar_corte_en": 1595,
+ "menor_correlacion_audio": 0.9999111890792847,
+ "sha256_srt": "09c5c7ca358ad13225135bc082c8f8ac2c4786a1838c9c1cc970051ff6d6e5a3",
+ "interpretacion": "Comprobaciones técnicas del archivo. La comprensión de una persona requiere observar su respuesta.",
+ "cuadros_paralelos": 1241,
+ "error_entre_cursores_px": 1,
+ "desvio_reloj_px": 1.2069,
+ "cuadros_en_repeticion": 666,
+ "desvio_repeticion_px_de_origen": 0.7767,
+ "rotulos_sin_solucion": [
+  476,
+  499
+ ]
+}

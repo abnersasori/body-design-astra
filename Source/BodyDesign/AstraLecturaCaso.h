@@ -23,7 +23,7 @@ struct Lectura {
     bool Activa()const{return Paso>=0;}
     bool Grafica()const{return Activa()&&Gong&&!Foto;}
     bool Angio()const{return Activa()&&!Gong&&(Paso==1||Paso==2);}
-    bool HayDetalle()const{return Activa()&&(Gong||Angio());}
+    bool HayDetalle()const{return Activa()&&(Gong||Angio()||Paso==0);}
     int IdCurva()const{return Paso==1?2:Paso==2?1:Paso;}
     const Traza& Actual()const{return Registros[IdCurva()];}
     bool Resultado()const{return Paso>=2;}

@@ -1,0 +1,2356 @@
+{
+ "formato": 1,
+ "version": "astra-corazon-07",
+ "cantidad_con_grafos": 2211,
+ "grupos": {
+  "solucion": [
+   {
+    "ruta": "AGENTS.md",
+    "bytes": 9796,
+    "sha256": "48a8570ed132b07614e173562de1144fc232d81ee95ac2bd1aad061ab039e985"
+   },
+   {
+    "ruta": "AnatomyAstra.uproject",
+    "bytes": 460,
+    "sha256": "f03a41cb01bfac789ed4598f15e1433728717b6433c2ba3689816193aadf54cf"
+   },
+   {
+    "ruta": "CLAUDE.md",
+    "bytes": 7438,
+    "sha256": "efa7ae51852c2eb908008ab51454b5f8b4c0645f38a5098784b34fda411befea"
+   },
+   {
+    "ruta": "Content/Astra/M_AstraPared.uasset",
+    "bytes": 57281,
+    "sha256": "774c2ec355d26897116a7e9dc6c25ff958cacdd0278e7a4a338d562f90f9c85a"
+   },
+   {
+    "ruta": "Content/Datos/Astra/by_abdomen.pcm",
+    "bytes": 14503388,
+    "sha256": "9c817f9549748e284ba1b73571bd669bbfed23ac8aaa25cd8ca8fec6bcdb453b"
+   },
+   {
+    "ruta": "Content/Datos/Astra/by_aporte.pcm",
+    "bytes": 2442038,
+    "sha256": "f81ad3ecedd887f9e51aa9515ee1ce3c72639739ec0e4235d2a520f6a8eefc3e"
+   },
+   {
+    "ruta": "Content/Datos/Astra/by_balance.pcm",
+    "bytes": 1929376,
+    "sha256": "f9e3f5f4ae0c8f7144298d6e9165e7b2a56aa99ab91240b00d21bc4592e9343a"
+   },
+   {
+    "ruta": "Content/Datos/Astra/by_borde.pcm",
+    "bytes": 12213864,
+    "sha256": "dc5e49fc26857f3c35e0b14270dca58453838c2df626c9135ab068279d142c48"
+   },
+   {
+    "ruta": "Content/Datos/Astra/by_capa_media.pcm",
+    "bytes": 1907326,
+    "sha256": "7600ff490ff19bc2d4abe68946215cc96f79b5009717f1cd6c83b14c0c5e0111"
+   },
+   {
+    "ruta": "Content/Datos/Astra/by_cierre.pcm",
+    "bytes": 2087400,
+    "sha256": "049a0c8f167a016193cdbd466105ca38edfbd665ffaacc8dda55647e6cef1e80"
+   },
+   {
+    "ruta": "Content/Datos/Astra/by_competencia.pcm",
+    "bytes": 2607414,
+    "sha256": "b7b562cbd4731bff10d51ee19f567066d639f06cb59ed144d4b3b38c48b42b14"
+   },
+   {
+    "ruta": "Content/Datos/Astra/by_conducto.pcm",
+    "bytes": 1843014,
+    "sha256": "ed898fb340ffb5ecdbfe28bc9c5fc482a6508bc225ded7e157213bd30f867a34"
+   },
+   {
+    "ruta": "Content/Datos/Astra/by_control.pcm",
+    "bytes": 2361188,
+    "sha256": "f4fb489583232baffba532eebda498d6dc7c66fba5de3b35b8b602f5d02a3b66"
+   },
+   {
+    "ruta": "Content/Datos/Astra/by_cuerpo.pcm",
+    "bytes": 2190300,
+    "sha256": "b12d524382496afc5b25168d73b96033db6ba116786379984717a38aa7ababe3"
+   },
+   {
+    "ruta": "Content/Datos/Astra/by_distension.pcm",
+    "bytes": 1613326,
+    "sha256": "c5aeca5bc753c4a8108059ecc1efc29a06bfdc740bfde6a9244f705945c022a1"
+   },
+   {
+    "ruta": "Content/Datos/Astra/by_dos_vias.pcm",
+    "bytes": 1944076,
+    "sha256": "a9362e572e9dfb3c2bc00307b2d0862166310dabcc2f10f823544d007a33d8b9"
+   },
+   {
+    "ruta": "Content/Datos/Astra/by_ecoguia.pcm",
+    "bytes": 11620350,
+    "sha256": "b143a9547e9519f19a389917047ac589e0d9e7b52bab5ef96260a56df45a7d17"
+   },
+   {
+    "ruta": "Content/Datos/Astra/by_encuentro.pcm",
+    "bytes": 1912838,
+    "sha256": "aca65d6a39551d349a42328ceefc1da2f6741e4a4c53e25a178caf3c67818d69"
+   },
+   {
+    "ruta": "Content/Datos/Astra/by_espasmo.pcm",
+    "bytes": 2473276,
+    "sha256": "6c3db02e4ad8cb9b08fa937952abd6d0e4a8c476d2cc411628268f79bc0d231a"
+   },
+   {
+    "ruta": "Content/Datos/Astra/by_estabilizador.pcm",
+    "bytes": 1589438,
+    "sha256": "a3231089473044c54082fdea71f1cf0bd1d1431accf7eb914480fb913eae6806"
+   },
+   {
+    "ruta": "Content/Datos/Astra/by_esternon.pcm",
+    "bytes": 1631700,
+    "sha256": "c4c209ef4d4f4951e1f101d7f9f1e008befe53c022f958762a91c31a865890e2"
+   },
+   {
+    "ruta": "Content/Datos/Astra/by_externa.pcm",
+    "bytes": 2581688,
+    "sha256": "a46066e86d3612ff7a83a1d553a927c3886a6780fe5eac911a1652e0fcf307d1"
+   },
+   {
+    "ruta": "Content/Datos/Astra/by_heparina.pcm",
+    "bytes": 2807700,
+    "sha256": "70c33119bc5648384b7323c093fac1ad7f6a67f079da3c57f65ecbaa52c088d5"
+   },
+   {
+    "ruta": "Content/Datos/Astra/by_incision.pcm",
+    "bytes": 1565550,
+    "sha256": "de67080f2e2de2ab576fdf7a4f782b8d7f7a408c4abe97c7e8ceefda6ad046f9"
+   },
+   {
+    "ruta": "Content/Datos/Astra/by_inversion.pcm",
+    "bytes": 3311176,
+    "sha256": "56eee80fc6b49649344000f2e4a957e0b7860e8d2def8c29d067967b994d7c5f"
+   },
+   {
+    "ruta": "Content/Datos/Astra/by_laboratorio.pcm",
+    "bytes": 12432526,
+    "sha256": "590bca464e1f790c07384884916115b009ea5b3ccf2bcaa1daf83dee86203464"
+   },
+   {
+    "ruta": "Content/Datos/Astra/by_latido.pcm",
+    "bytes": 2864664,
+    "sha256": "f3e6d4c409cc6e5a029a6b70d4ba06349524df2f66308a7f9e21748be25c938b"
+   },
+   {
+    "ruta": "Content/Datos/Astra/by_lectura.pcm",
+    "bytes": 3401214,
+    "sha256": "c255180ea2737aa2b97d3dcbee9a93c7f7feecaab77547da7208cee2ce78e1cc"
+   },
+   {
+    "ruta": "Content/Datos/Astra/by_linea.pcm",
+    "bytes": 1852200,
+    "sha256": "d20ee68155320edc75f7dcf3e12146a74829fdb58c169efceb592d9899f66808"
+   },
+   {
+    "ruta": "Content/Datos/Astra/by_mamaria.pcm",
+    "bytes": 2269314,
+    "sha256": "fefe5dbc79eb711f22d0ac3272353b546aebe08ab164ad011753d10e071280b6"
+   },
+   {
+    "ruta": "Content/Datos/Astra/by_mediciones.pcm",
+    "bytes": 3123750,
+    "sha256": "d0049b3883473d6639dbabdd36ea3948089c86212ced2af676123d1e8fdf1afc"
+   },
+   {
+    "ruta": "Content/Datos/Astra/by_moleculas.pcm",
+    "bytes": 3206438,
+    "sha256": "19ce10e747453412ca53b19932174f7dacb7e645da6e9dd3333bed0fb50d70e1"
+   },
+   {
+    "ruta": "Content/Datos/Astra/by_nitrato.pcm",
+    "bytes": 2096588,
+    "sha256": "0380f23dc5722e469de88ba592637b41e64bed5cca1a8ae8ad277400f7966e3a"
+   },
+   {
+    "ruta": "Content/Datos/Astra/by_origen.pcm",
+    "bytes": 3120076,
+    "sha256": "48942b102c9ccfc36d698e3aec2a671886204a621fc69d3db7bfe55ab7f88664"
+   },
+   {
+    "ruta": "Content/Datos/Astra/by_pared.pcm",
+    "bytes": 13263076,
+    "sha256": "02993c06c6199f04703fc77bf5fc1438201e2e1e9b300882773b736c797609be"
+   },
+   {
+    "ruta": "Content/Datos/Astra/by_pericardio.pcm",
+    "bytes": 1830150,
+    "sha256": "6fed0700c9cb06e10db4aeec9c1474379d8b0a7c942fa2944ed451f7a3e6dc2e"
+   },
+   {
+    "ruta": "Content/Datos/Astra/by_piel.pcm",
+    "bytes": 13950300,
+    "sha256": "36f1cda0c3f1e64d2a7cb74da2638b0aa3c34969d23fa57e0a10c324261b58d7"
+   },
+   {
+    "ruta": "Content/Datos/Astra/by_plano.pcm",
+    "bytes": 2276664,
+    "sha256": "ccb8555ebc02a8b5e72e45a2b96a73a2ec316b4a96d0ae59d2b5ff4dc6936b16"
+   },
+   {
+    "ruta": "Content/Datos/Astra/by_preparacion.pcm",
+    "bytes": 2135176,
+    "sha256": "68f201ee18755b8e8a781eac1226fbb0a4f16a41621ec0d802fd02849e91129c"
+   },
+   {
+    "ruta": "Content/Datos/Astra/by_pulmon.pcm",
+    "bytes": 2603738,
+    "sha256": "f20a2d5952d94759e3963e7d03ce51ed393f911445c0a895e3f51e6f4273723e"
+   },
+   {
+    "ruta": "Content/Datos/Astra/by_quirofano.pcm",
+    "bytes": 41121414,
+    "sha256": "96ef717c20bb2f813f16c72ff27d30a305305af3382bd3b2ab237b7c480a9312"
+   },
+   {
+    "ruta": "Content/Datos/Astra/by_recuperacion.pcm",
+    "bytes": 2175600,
+    "sha256": "92e5a53b3fe366c3fc15a7e147d2a4f9aa7233ca6d7c9cab53854270cb441932"
+   },
+   {
+    "ruta": "Content/Datos/Astra/by_reevaluacion.pcm",
+    "bytes": 2686426,
+    "sha256": "0ca6904248d368b6c44ad3e6e8a780ae451f2f3d75f349e255ad4d11614e8428"
+   },
+   {
+    "ruta": "Content/Datos/Astra/by_registro.pcm",
+    "bytes": 2265638,
+    "sha256": "a0b7c74afb27bebf3e2906ff8ad64ea333c6957fbe1c93ad013514f0a0734f5c"
+   },
+   {
+    "ruta": "Content/Datos/Astra/by_relectura.pcm",
+    "bytes": 2710314,
+    "sha256": "211c60537986a18d0924b9522099c981976e6678267e7de568b1d8f5cbc73581"
+   },
+   {
+    "ruta": "Content/Datos/Astra/by_resistencia.pcm",
+    "bytes": 2513700,
+    "sha256": "4f0f991593719d81247a22aeed8488eac9e0c81c30305d2abef8c4b1fd88cdd7"
+   },
+   {
+    "ruta": "Content/Datos/Astra/by_rinon.pcm",
+    "bytes": 2787488,
+    "sha256": "a113b38044361b7939b1c4a3dcc1746838872cc40df91473702c96ea3798b16a"
+   },
+   {
+    "ruta": "Content/Datos/Astra/by_segmento.pcm",
+    "bytes": 2524726,
+    "sha256": "7bdc7ac8a20c7ff1243fcd011446cfada0fc112a28e5ad7b3a95d333baa2be1a"
+   },
+   {
+    "ruta": "Content/Datos/Astra/by_sensor.pcm",
+    "bytes": 2405288,
+    "sha256": "bd23512bfa3b67a80fbc205072c7a8f4e78b9dde2f343d37a18bec69a39d079c"
+   },
+   {
+    "ruta": "Content/Datos/Astra/by_separador.pcm",
+    "bytes": 1675800,
+    "sha256": "729f08d87916952617b90275dfd7a083c557e203d69d6514f72d6f214aed155f"
+   },
+   {
+    "ruta": "Content/Datos/Astra/by_sonda.pcm",
+    "bytes": 2418150,
+    "sha256": "10d07db9e6b3e86fdd6bf936b40c700afa330dfcc9ee7a80c23b6cf3665c7780"
+   },
+   {
+    "ruta": "Content/Datos/Astra/by_territorio.pcm",
+    "bytes": 2239914,
+    "sha256": "c34494a9b89b49bb2ed2a15ba17fa634840516566355f5fafd3c1b5812b6beb3"
+   },
+   {
+    "ruta": "Content/Datos/Astra/by_trayecto.pcm",
+    "bytes": 11592788,
+    "sha256": "946a0f86d21d97de414aebecfef7778120718fa99ce45de4b3c0848f6bd8f85c"
+   },
+   {
+    "ruta": "Content/Datos/Astra/by_union.pcm",
+    "bytes": 1929376,
+    "sha256": "a392750e9fe6196a7002142acd951b7060cca39e1306e08706430fbd0381462b"
+   },
+   {
+    "ruta": "Content/Datos/Astra/by_ventana.pcm",
+    "bytes": 2798514,
+    "sha256": "49a427cb1bb1d563713c1de019472c197475fe5e77e5dda9588189a5f32e57f7"
+   },
+   {
+    "ruta": "Content/Datos/Astra/by_via.pcm",
+    "bytes": 2087400,
+    "sha256": "38353ed9f886d87840b4415cc5606c4079ca611849f6871b6393b96dbfe972d1"
+   },
+   {
+    "ruta": "Content/Datos/Astra/by_vigilancia.pcm",
+    "bytes": 2120476,
+    "sha256": "83d52c88dada2a8f885c170b2fb968ea540047e4bb293f9efee638d9b5d8ffe3"
+   },
+   {
+    "ruta": "Content/Datos/Astra/by_vinculo.pcm",
+    "bytes": 15016050,
+    "sha256": "0ec63281751e5cfd8541b93e839d396bb2e5db5daf80dbeeadeffb0ea7028f0d"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/Eco00.jpg",
+    "bytes": 1453931,
+    "sha256": "ceff3993706e872d58c86feeeba7da437d92f58e698c73b5d00a185090ccbbc3"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/Eco01.jpg",
+    "bytes": 1440096,
+    "sha256": "2942967ff9592e88a932c3f09958a2d80b07eeddf10babd2ac4aa789571326ac"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/Eco02.jpg",
+    "bytes": 1453450,
+    "sha256": "beb3ce94fac158f824447a8ef8688eb006bb9c29dd499ad02f03893195fb5312"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/Eco03.jpg",
+    "bytes": 1293785,
+    "sha256": "8f08afffc23d0af78ab2d3b466e46a67a776d1f581ff51b998c7c7b0d5c5eb83"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/Ficha03_00.jpg",
+    "bytes": 102316,
+    "sha256": "624444e41fb2ce82aa16942806499331b0b96329cf6fe9218caab7a5e2afe66d"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/Ficha03_03.jpg",
+    "bytes": 105853,
+    "sha256": "79a105b1cf2db04b43dbed984f52a6140b91df060ffffcd2aeccb24596bcc368"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/Ficha04_05.jpg",
+    "bytes": 85768,
+    "sha256": "da18166f2c855d7d300c1ca0b3f6ee050d35a3ab056d1627a2161399ce5c7f12"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/Ficha04_06.jpg",
+    "bytes": 82671,
+    "sha256": "c86e227ccfc316b7777b996799a28f1336db14e723ccae2e9305d9ced9bfe85c"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/Ficha05_01.jpg",
+    "bytes": 86594,
+    "sha256": "7804ce37958d23c1ffb6a79edf142b5fba4b914ef60c18f90cecd29bbdc521f8"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/Ficha05_04.jpg",
+    "bytes": 95250,
+    "sha256": "6b47e0fa9b47cd1bc560858a7169958a69c33191eb777d938e9ac7f48951ded8"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/Ficha05_05.jpg",
+    "bytes": 95384,
+    "sha256": "708b1bb97ea7e710df2d203a201c0a7ae7b2100f586d3335979e3a65003a0510"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/Ficha05_06.jpg",
+    "bytes": 96373,
+    "sha256": "fe463be8d501db8e2352a3df12034d66c03e5155f1e678b4a47d093d85a8e9e5"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/Ficha06_00.jpg",
+    "bytes": 90025,
+    "sha256": "8a39d1712d4b27c28c0793467f1fc4513ae3a78664b166c5c965b7d66dda6889"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/Ficha06_01.jpg",
+    "bytes": 96228,
+    "sha256": "1c0a21dfc584d102bab0f26388dd5a45648d2f47789f516b4f04f983597f5b08"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/Ficha06_02.jpg",
+    "bytes": 92584,
+    "sha256": "24176d21c64e3c493c38065b7e0310d0ab6f506700cb3ab4412db58f545233e0"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/Ficha06_07.jpg",
+    "bytes": 95580,
+    "sha256": "e1191afb552dfdecde04c3e291b524b8f26af6624554ff928c42ad08351be933"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/Ficha14_02.jpg",
+    "bytes": 86311,
+    "sha256": "4f98b17d8c4b0fe309234d3da6c0869f1661fcd078ee007ad863af3fa3fd4294"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/Ficha14_03.jpg",
+    "bytes": 101247,
+    "sha256": "c267ef13c7a1bb32394fd7e736f84d58da8198e843a51277c41adf3916b2341d"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/Ficha14_04.jpg",
+    "bytes": 92717,
+    "sha256": "547a31edafcc2b59dea0ca425d03d6bc565eedbd63e34a2ad3c7ee725bb02772"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/Ficha14_05.jpg",
+    "bytes": 97874,
+    "sha256": "5c3590e4d9783ec7f172ca3cf7252661070eacec8bedd5288227e1277c63172d"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/Ficha14_06.jpg",
+    "bytes": 103359,
+    "sha256": "a3e06d2510787777b9b83ad3e3413c46408afbbde1ddf88356edd23cc63cfd08"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/Ficha14_07.jpg",
+    "bytes": 92823,
+    "sha256": "174f663036f5393adf427943550039bb27c4197babceb76895d28e038136dea5"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/Ficha32_01.jpg",
+    "bytes": 105713,
+    "sha256": "dcf2dac07f7ae9f6677a5a7da987cbf2516d7fe136ab2ce38121a50f3e9043ed"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/Ficha32_04.jpg",
+    "bytes": 106677,
+    "sha256": "f6198c373de06a6400e5dfbca6401f15138a5cf7ac1729eac1b2e33e8af7b140"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/Ficha32_06.jpg",
+    "bytes": 104626,
+    "sha256": "da1ea8577c62d7028835351547d930fdaabe03124a7d336bce2bf4d5cab55410"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/Ficha33_01.jpg",
+    "bytes": 96117,
+    "sha256": "d74fec32130bb778592769f1310a061de2526fddc83762a2f644794d1d92ef6b"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/Ficha33_04.jpg",
+    "bytes": 113857,
+    "sha256": "3d178dfe286e104d0a6a2da50d8c406bea149df1654dace3d66cb6fb431ae7a3"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/Ficha33_06.jpg",
+    "bytes": 111888,
+    "sha256": "1f3455598255a77095f0cde3d2144a0a339c523f3220125de8cf2ee1befbbcb8"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/Ficha34_02.jpg",
+    "bytes": 85771,
+    "sha256": "df14088b3638dfccc2fe177954823000b3f66a250b3f62fa31f5dff1181497f6"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/Ficha34_03.jpg",
+    "bytes": 86665,
+    "sha256": "16a2d3b75083071dfb0f9f0f5f9e55edfc620321f846dccb48541fe67eb3c3f4"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/Ficha34_04.jpg",
+    "bytes": 87517,
+    "sha256": "d79292fe69baab0e487dfc8ab59cee81284a7b6f1efc9f3a0081175a4018c2f0"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/Ficha34_06.jpg",
+    "bytes": 91403,
+    "sha256": "679c7d5f298aeec05bed5647c5abaf10aa25d7a149ba4c0ed36b74d6db18afa4"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/Ficha35_02.jpg",
+    "bytes": 92470,
+    "sha256": "0de81b569b76ce2967e302a1ac85ad841da75f49919d1301fb816de16fe1ddb7"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/Ficha35_03.jpg",
+    "bytes": 98122,
+    "sha256": "d096de6c8d826c8ee286ef09b14ab77fb3fceae1e3b20da3fb27737cb34035bb"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/Ficha35_04.jpg",
+    "bytes": 93195,
+    "sha256": "a84b1897c30d07732f671050bbc630006f3a34bd4494d87afcc8bec2c99b375c"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/Ficha35_05.jpg",
+    "bytes": 86000,
+    "sha256": "4fff1da47b1527cdab254a3151fc76c94ffd498b411b5d1b181fe18b6629b420"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/Ficha36_02.jpg",
+    "bytes": 89125,
+    "sha256": "a1b4f91e490828e5294ea8faeb9a89840680e75927aaf18aeb36f653e3b4e6ae"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/Ficha36_03.jpg",
+    "bytes": 86908,
+    "sha256": "38c8558f5bb8bd747bf5d2d927099289a48242bdc1eca9720eaf8f67d2bc4572"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/Ficha36_04.jpg",
+    "bytes": 88201,
+    "sha256": "d65a4839dc2db4f0e38882bcdc7aaee9766df4839d25f9faddfb9a71ee840ec4"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/Ficha40_01.jpg",
+    "bytes": 89995,
+    "sha256": "db2552469f92da927a93e86adf944cd226d03e6d77c6370bd7ee37ea54023daf"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/Ficha40_03.jpg",
+    "bytes": 97206,
+    "sha256": "52f05ceae485b3fe5d0e1cb8078f8d6b57a97f3b236950f65598d48a9b36e35e"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/Ficha40_05.jpg",
+    "bytes": 91714,
+    "sha256": "054a1e174d98bff5b47606e4ecfa3e26ff9edaf2660739d382f0624b36dbfa36"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/Ficha41_00.jpg",
+    "bytes": 90572,
+    "sha256": "b45c44edf3304f14f3fc49cde0d15744ac946d8d209d8cb4597960d9b5ed08e9"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/Ficha41_02.jpg",
+    "bytes": 88352,
+    "sha256": "6edd3490b91c56389f36f5bc7b7404c6d7eff7e5ac8fe31cece109ebb77a2422"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/Ficha41_04.jpg",
+    "bytes": 90618,
+    "sha256": "cf2b7c25cceac71056416fe548ca94d1fd2806cf9fc287f8403c656da2f90307"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/Pared43_Fig1.png",
+    "bytes": 875618,
+    "sha256": "da5733511c25c83ce1ab6cc8239ccadbddf01422e340b678f66027826c1bca97"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/Pared43_Fig2.png",
+    "bytes": 383264,
+    "sha256": "9c76cd8cab0c9ac1cf9e8c4e204c325fb448dacb338f8bf4cc85aff0cbb0f07d"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/Pared43_Fig5.png",
+    "bytes": 425200,
+    "sha256": "06dde260ea72c6d928403be09a620c20eda19a680bf1ccb680fafa955f9f8289"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/Pared43_Fig6.png",
+    "bytes": 158333,
+    "sha256": "4616d36a989ffc975f629a2a41dd343eefdf1fd80fdf1372efc9c4c92c30050d"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/PielCorte41.jpg",
+    "bytes": 170003,
+    "sha256": "439400ef43ad6b87650d7fe92a8e4fae1051436b900140cf051183a3cf1539fd"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/Plano.png",
+    "bytes": 299574,
+    "sha256": "0b0f1c39e7cd270f179f372beafa699a4122591b3e4e59ad1c8208d4c2f72567"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/Q31_Despues.jpg",
+    "bytes": 35285,
+    "sha256": "3f5082578cd080cc3609aaa74670e23782cd0f730f6ba6719223f82fbc22ca1b"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/Q31_Optica.jpg",
+    "bytes": 188368,
+    "sha256": "af0b4b4944b7d217d56a004171e2fe037df78d0b214297b4be8314e8c07613fb"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/Q31_Pa.jpg",
+    "bytes": 906335,
+    "sha256": "4cbbcf805291db949e4ff085ca3c7258b2823de21b2857ae684e6c91ff9a38a4"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/Q31_Sala.jpg",
+    "bytes": 89322,
+    "sha256": "f115839042976a092db5d61b8f2177504bbe984a49660750cd739ad865cd6502"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/Q31_Tc.jpg",
+    "bytes": 227944,
+    "sha256": "0f42987f7371952ecd5162b84c058de2e87f0413e8a2f7346ca36035ec208eac"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/Trayecto.jpg",
+    "bytes": 128969,
+    "sha256": "8b964ad742e3eac913731f92cb037adf067df3563cc234372023e1988a974c96"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/Vyas2.jpg",
+    "bytes": 81182,
+    "sha256": "a78960e607ff9ae30fcc5e113d91e6e63d3e222ff192171f6f95342425d8235c"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/Vyas3.jpg",
+    "bytes": 89903,
+    "sha256": "705f3ff736e6a800830f5fba5c2060f4ed43a7e86b3af915972a5b11c9c7576d"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/Vyas4.jpg",
+    "bytes": 91953,
+    "sha256": "0333e2878bd9bf35f04a1abda69852c3045ef2e2b7e982610b8ca438d75a6434"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/abdomen.json",
+    "bytes": 12826,
+    "sha256": "39a6eab3921a8cd001f3a8e8b54eb555c33307bee7744b94dd75cb46d0f19d53"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/anticoagulacion.json",
+    "bytes": 1463,
+    "sha256": "c567f94e1d5bcc5f9e7e54afab96fd8e249d90d67e52d73fc6296c38464fe8e9"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/antitrombina.bin",
+    "bytes": 4110028,
+    "sha256": "a2774a7e05d617b1ee2deb29c6bcfedfcc76b51727bfa34e5f17ff22919ad58a"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/apoyo43.bin",
+    "bytes": 505192,
+    "sha256": "60ef0dbc8105913543ffaa71286cc776fb24c6c6aeee73fd4e9a12e7dd13b2fa"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/borde.json",
+    "bytes": 17400,
+    "sha256": "3bcefc75134eb32ef2986a0521899da51cd75a918a2d489e7c5a1becdc52b5dc"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/caso_gong.json",
+    "bytes": 843,
+    "sha256": "ba4da982fcb9c1249e582571cfced776fae90b010f43ec71ce2e307f860329be"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/cuerpo_q.bin",
+    "bytes": 3280964,
+    "sha256": "8b67b6c68fe536fa98d6e8c268082744cad1ed47a47e9b803911c22811b38bb5"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/ecoguia.json",
+    "bytes": 10579,
+    "sha256": "a7a8911b9ca780c067e87b73c3c164e808f6a1c41141a99f240394055c4ac59b"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/efectos.json",
+    "bytes": 44331,
+    "sha256": "ccff32551d3071e6ead0294fc65aa2795d811121122f1e53d0eaca1ef485a1cd"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/figuras.json",
+    "bytes": 40070,
+    "sha256": "2f18251dd829b622cd3eca3feeaa9e0a14ad4c183cc0b08dd256fcc2f88dd4fd"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/gong_01.png",
+    "bytes": 499257,
+    "sha256": "1b9d9b5a9415568c8aed8a668b276cd509676b18d5fd2f132873ebf284b0dcd1"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/gong_02.png",
+    "bytes": 2886219,
+    "sha256": "093d9276184375b947eac4623018cded9e7bac12b7b04ab50b8e5c10eb6820d2"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/gong_04.png",
+    "bytes": 1810978,
+    "sha256": "a2f74744cad1f0b80055b3a90d24784d142e6bb636f7ec90d22ca5c68b9abe1c"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/guante_camara.bin",
+    "bytes": 754384,
+    "sha256": "1804b160a678be80961a69e730ba7cbf0f9a4711cc7eb01331c9daf58a5927a2"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/guante_fino.bin",
+    "bytes": 754540,
+    "sha256": "6fec3ff95462a5d049541d9394a248e3716e9c46920086880f8cb7da6d34cd1c"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/hormona_q.bin",
+    "bytes": 8690220,
+    "sha256": "22c0d220e9b9203223de9a4d9ded66a50f18af5d2f6ae7f87971bfbfb1b55e4c"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/laboratorio.json",
+    "bytes": 10028,
+    "sha256": "c7e03761c04361fbedbb87cff12b5e81f15e8602219ad4c7c2a5b56ce07edf8a"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/pared.json",
+    "bytes": 21144,
+    "sha256": "022156ff7fbaadc9933cc2908ba3265aa53d52b59f88ce5fb9819584eca3308b"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/pared_toracica.bin",
+    "bytes": 574734,
+    "sha256": "072da5e5bc7e2b2f84d5bdc5a7eb2ed7bb9a80ba4d93c2161ae5eba59eacc935"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/piel.json",
+    "bytes": 23465,
+    "sha256": "9af2ca72f83f1bb0fbe2bbfcf01c6c90d293ce96e0deea200f64760ae8fb1be2"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/preguntas41.json",
+    "bytes": 197380,
+    "sha256": "292b23c4b4ac1cae18e7b780a01e93bb8a5badec2915f2cd3cdd0f926de4827e"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/preguntas42.json",
+    "bytes": 210990,
+    "sha256": "e67e517bf148dd4d0d94b264a92ef1086711735dda9e3be530fd1dbb205a293b"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/preguntas43.json",
+    "bytes": 224903,
+    "sha256": "5e131506c8cc11a5a9bdee0b8f51d41eb729c04c44fcfd425bbf8eeaf15fc61f"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/procedencia.json",
+    "bytes": 8176,
+    "sha256": "b1c63159b8f1b0baf94b41064850e6b15ac6c70b0e6dce8a7eb64d767ff99a71"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/quirofano.json",
+    "bytes": 27955,
+    "sha256": "0f4344b2c6e5b891d00db814f6d2a07307c5b438c9f961590a9887062941cd07"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/quirofano_glosario.json",
+    "bytes": 34557,
+    "sha256": "238d1d7a1f9187f4a8235f3fee7b200d4742585426747cab1ce55173ab4253e6"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/quirofano_mapa.json",
+    "bytes": 78051,
+    "sha256": "ed83b3e7d06d599768dd6d00e86f0434901bdc6bd3af47cfb99ffc0bc64f8df3"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/recorrido.json",
+    "bytes": 111501,
+    "sha256": "066524ceec2a4f89b55691dc4f2a070272a7b37a484273d2a45c5e6c04d6c3b2"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/rxq.bin",
+    "bytes": 9923572,
+    "sha256": "c5ec3bf32107ca716b99ac2781342ab032aaba0b40fb60d757f52df9367886b5"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/toracoabdomen.bin",
+    "bytes": 12274424,
+    "sha256": "b94fd1e009163fd8055277f9cbb19fbbe24ebfde57e4bb89fa651481c0de2997"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/trayecto.json",
+    "bytes": 8037,
+    "sha256": "972584d4d359cb81df9af42f2f6f23ce72624f2a498627f0ecf0fba9de3eb489"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/trayecto_fuentes.json",
+    "bytes": 4728,
+    "sha256": "a40f64c9b102c11a5bf305816cd1d2b9025fbcaeff0e699f2f825cf6c8692b04"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/ttfm_lectura.json",
+    "bytes": 34140,
+    "sha256": "c6f3b632b7c37ead4dc8b7075b0cbdffad3e84558384fee9ac7f40252ac4bc7d"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/vinculo.json",
+    "bytes": 14349,
+    "sha256": "969b31786bfab9cc1cbe5b1907f690bcb747a3fd81c5b981fa8cef089d6cdfb4"
+   },
+   {
+    "ruta": "Content/Datos/Astra/origenes/canal_cox.bin",
+    "bytes": 5775218,
+    "sha256": "19c4fbd601ea46dfc46463e87af904e9e8b9ec4500fb59ed95f987b54dfeaed9"
+   },
+   {
+    "ruta": "Coordinacion/distribucion_cardio.json",
+    "bytes": 152349,
+    "sha256": "e5d41f64e05d40a712f63b4d6ecdc3d670c298bd064d1cf8a4898e0eaf4df15b"
+   },
+   {
+    "ruta": "Documentacion/Operacion/Astra32_comparar.png",
+    "bytes": 617178,
+    "sha256": "93b862bbbf5d535a6d4ff8e46ab93d6c1c995c337e092e3d12ebb1be169e532d"
+   },
+   {
+    "ruta": "Documentacion/Operacion/Astra32_continuar.md",
+    "bytes": 28054,
+    "sha256": "1ffd23efa7923653a0745e0c2a2f3c80462c84e04cc79b107e43061ca2048cf6"
+   },
+   {
+    "ruta": "Documentacion/Operacion/Astra32_inversion.png",
+    "bytes": 616240,
+    "sha256": "22fd214f48d7da535f219f4771efe65f2992d264f7ae346d896905a78663fca3"
+   },
+   {
+    "ruta": "Documentacion/Operacion/Astra32_pruebas.json",
+    "bytes": 128111,
+    "sha256": "5a73767263a02ddb3a1b630d0fae4470f440c9e62bcd9e0ecd313d6019f01104"
+   },
+   {
+    "ruta": "Documentacion/Operacion/Astra32_retorno.png",
+    "bytes": 619774,
+    "sha256": "702373337ca0f4dfc9a7d011f76e24713fa22284b19640be6a20f8949a5bf6db"
+   },
+   {
+    "ruta": "Documentacion/Operacion/Astra32_verificar.py",
+    "bytes": 7124,
+    "sha256": "b3ef1d0cd2cba9ada0c215feb521c35d3dde67dfd89196b7095d3f1acb344777"
+   },
+   {
+    "ruta": "Documentacion/Operacion/Astra41_conexiones.md",
+    "bytes": 28732,
+    "sha256": "701dd8f6483e30e43edbeb9a0b75982ef456ad00860b39856b2a613fd4a5a09e"
+   },
+   {
+    "ruta": "Documentacion/Operacion/Astra41_duda.png",
+    "bytes": 160911,
+    "sha256": "5bca9b2e1a32729d0e55e46a633c3e270844d3c185a0fe01932e1e120b6c02f2"
+   },
+   {
+    "ruta": "Documentacion/Operacion/Astra41_origen.png",
+    "bytes": 150196,
+    "sha256": "16bcfed21ffa098f50b51b7c82d9311ea71eeaf0bcdd588ecd86b1369690d6de"
+   },
+   {
+    "ruta": "Documentacion/Operacion/Astra41_preguntas.png",
+    "bytes": 173457,
+    "sha256": "a5e82a80c6f793e882bfd22608dbb179f993e0f2f1496f634ba18f8f4114e968"
+   },
+   {
+    "ruta": "Documentacion/Operacion/Astra42_enlace.md",
+    "bytes": 10616,
+    "sha256": "eb1c4c98c335692c0fbe3c293251d1cb17e49fa6298c7df6fc2c87b4c5d38427"
+   },
+   {
+    "ruta": "Documentacion/Operacion/Astra43_color.png",
+    "bytes": 170920,
+    "sha256": "a76389679c1386859dee9bb8dcccf5179a67963efd95630d0d2dad9b2500076f"
+   },
+   {
+    "ruta": "Documentacion/Operacion/Astra43_entrada.png",
+    "bytes": 2256680,
+    "sha256": "5685c1665c00810e8ff7f94b92263abdd9df40a21f01f889587d764504589923"
+   },
+   {
+    "ruta": "Documentacion/Operacion/Astra43_pared.md",
+    "bytes": 22261,
+    "sha256": "871e9791a9662b87ab7b23a6839f081e1bc4c87cb8b1e3d4fea791da8b8b6742"
+   },
+   {
+    "ruta": "Documentacion/Operacion/Astra43_pregunta.png",
+    "bytes": 370953,
+    "sha256": "7e24488ad092b4e9e9bf5c666063708303b45248721af8b799ea91da379f0983"
+   },
+   {
+    "ruta": "Documentacion/Operacion/Astra43_rama.png",
+    "bytes": 2599488,
+    "sha256": "306e2e46b4e0929aa24c2e348ea0214f3e26c3929e78634de0c357063d32ab58"
+   },
+   {
+    "ruta": "Documentacion/Operacion/Astra43_tejido.usf",
+    "bytes": 24082,
+    "sha256": "70cd0403f9da7d65139c15bbbd369b216d8d77da87c663c1e97cd42573ca0495"
+   },
+   {
+    "ruta": "Documentacion/Operacion/Versiones/astra-corazon-04/AnatomyAstra-04-desde-05.zst",
+    "bytes": 24837034,
+    "sha256": "eb4caf977626678901c3d5f7d495fb9c654c4185438b0f4f71765c86a0b46a47"
+   },
+   {
+    "ruta": "Documentacion/Operacion/Versiones/astra-corazon-05/AnatomyAstra-05-desde-06.zst",
+    "bytes": 24563824,
+    "sha256": "572103290f39715994050b544407adff42870babb65613717f6587d7d71e0b98"
+   },
+   {
+    "ruta": "Documentacion/Operacion/Versiones/astra-corazon-06/AnatomyAstra-06-desde-07.zst",
+    "bytes": 23508575,
+    "sha256": "b13ec9cf1c9c342c456986cd0e3f7f7b6055268aeba6430cb2a6062a665c2d81"
+   },
+   {
+    "ruta": "GUIA_COMPLETA.md",
+    "bytes": 63163,
+    "sha256": "a280774e0807c7a9ec83bcbc6d89a20e9428baa41c5b1143099dbf20ba6971fc"
+   },
+   {
+    "ruta": "Guiones/criterios/autor.sqlite3",
+    "bytes": 794624,
+    "sha256": "f055ad628973ad5e818392f7e3d1ec3ae9a234277ecbed9226a92e0f66881696"
+   },
+   {
+    "ruta": "Guiones/criterios/consultar.py",
+    "bytes": 16862,
+    "sha256": "ca3165a8279832abe80723babe7465374ac4c5ebd4d1e54f02f9dbad67f421ad"
+   },
+   {
+    "ruta": "Guiones/criterios/relaciones.json",
+    "bytes": 43696,
+    "sha256": "c3adc71e915dade3126acbf256c27f7f1b52a89bae5d95e06309bc6daba085c9"
+   },
+   {
+    "ruta": "Guiones/sincronizar_criterios.py",
+    "bytes": 4187,
+    "sha256": "6bc3f4c167c751ede82b616125ea760ee4f66c4e8e8042f11e4a3bf8c8ed5859"
+   },
+   {
+    "ruta": "Guiones/skills/anatomy-astra-operaciones/SKILL.md",
+    "bytes": 13512,
+    "sha256": "4c4761dedf1d49a57a5f1755573f1353edede2704326906c76d2dfb25d040cd4"
+   },
+   {
+    "ruta": "Guiones/skills/anatomy-astra-operaciones/agents/openai.yaml",
+    "bytes": 301,
+    "sha256": "819c4e70255461666e65fbc6b71a827721159b59aef765ed83ea0d040eed252a"
+   },
+   {
+    "ruta": "Guiones/skills/anatomy-astra-operaciones/assets/e5.json",
+    "bytes": 1441847,
+    "sha256": "f1c51295ab9226ba6bd64eb0fd4cd7929686d327708f0d89c526e8ddb62dfbfb"
+   },
+   {
+    "ruta": "Guiones/skills/anatomy-astra-operaciones/assets/e5_borde.json",
+    "bytes": 41097,
+    "sha256": "6464c50786be9d6b24cdb5b59b4e92f1f0776638d14fa3818b091e3a0392180e"
+   },
+   {
+    "ruta": "Guiones/skills/anatomy-astra-operaciones/assets/e5_pared.json",
+    "bytes": 59053,
+    "sha256": "874992693f60952f9ad28a6d863c95e809cbd64d18cfc5c588f06edce865132d"
+   },
+   {
+    "ruta": "Guiones/skills/anatomy-astra-operaciones/assets/huellas.json",
+    "bytes": 1247,
+    "sha256": "bb603645c023c7357b7df4f09ebc6038c0e0ad7e06cfce179b9773713480119b"
+   },
+   {
+    "ruta": "Guiones/skills/anatomy-astra-operaciones/references/borde.json",
+    "bytes": 71777,
+    "sha256": "6a05f0691e7cfcb2a56f54cbd3359994de6c78fe537dec3dc949548a420727bc"
+   },
+   {
+    "ruta": "Guiones/skills/anatomy-astra-operaciones/references/consulta.md",
+    "bytes": 32389,
+    "sha256": "6250bc770201e3303e5fac9e09c1e37b02bbba1a62dea9ab9fd5511d39efb545"
+   },
+   {
+    "ruta": "Guiones/skills/anatomy-astra-operaciones/references/coronaria.md",
+    "bytes": 7463,
+    "sha256": "571368f42a8f682e51340806a632de6d9746a33fe4538f7fd20d31954571f1d2"
+   },
+   {
+    "ruta": "Guiones/skills/anatomy-astra-operaciones/references/criterios.json",
+    "bytes": 220671,
+    "sha256": "ef2550ad944d2c51e5c38525cfa78f3be861ad77ab274b8aaf7587416a664b46"
+   },
+   {
+    "ruta": "Guiones/skills/anatomy-astra-operaciones/references/del-acto-al-detalle.md",
+    "bytes": 6497,
+    "sha256": "f93a80a929a8100d145d376dea0b536b4c071b6e8f2460f6ad29a1e7a35c94b9"
+   },
+   {
+    "ruta": "Guiones/skills/anatomy-astra-operaciones/references/grafo.json",
+    "bytes": 789450,
+    "sha256": "1be16e8a754f80efc6f986c1ca60c9fa786d2db7ab471c39a3d19df18aefe466"
+   },
+   {
+    "ruta": "Guiones/skills/anatomy-astra-operaciones/references/pared.json",
+    "bytes": 101929,
+    "sha256": "ce160411a56152668a20d53936f88d7b73707076dba8b977bb9068579de2812e"
+   },
+   {
+    "ruta": "Guiones/skills/anatomy-astra-operaciones/references/pasajes.json",
+    "bytes": 668927,
+    "sha256": "1df4803796d7390731d81c28a79b27e3acc03004c3800f5956009ccc17d25ae7"
+   },
+   {
+    "ruta": "Guiones/skills/anatomy-astra-operaciones/references/produccion.md",
+    "bytes": 8238,
+    "sha256": "981cbb6a4a8af3766f0d32a13f363d97b4abc13bdd0fca5616b642d0fe4ee751"
+   },
+   {
+    "ruta": "Guiones/skills/anatomy-astra-operaciones/references/vista-material-y-apoyo.md",
+    "bytes": 5281,
+    "sha256": "6b8476f3d5c484a31b5824193d72be5c75410b006a3691d8762ea7f6e992fc96"
+   },
+   {
+    "ruta": "Guiones/skills/anatomy-astra-operaciones/scripts/consultar.py",
+    "bytes": 64387,
+    "sha256": "fb1647c4d0207a6a4d1de523f3afe7c892f924b41afbdf3885d9d2b4367addff"
+   },
+   {
+    "ruta": "Guiones/skills/anatomy-astra/SKILL.md",
+    "bytes": 5990,
+    "sha256": "91c8ced56da1cb2889e1fbfb64ec219513678df9c9e4514292bd015f59c51a14"
+   },
+   {
+    "ruta": "Guiones/skills/anatomy-astra/agents/openai.yaml",
+    "bytes": 261,
+    "sha256": "1cc6317f4d44e3b440694c062350342da20d2a59796781b0e7ddf7827b5b542d"
+   },
+   {
+    "ruta": "Guiones/skills/anatomy-astra/references/arquitectura.md",
+    "bytes": 7253,
+    "sha256": "746338db1d1b47ecd5673d3fc0f8ee37362debd37f25e24875f7ee9141578e6f"
+   },
+   {
+    "ruta": "Guiones/skills/anatomy-astra/references/corazon.md",
+    "bytes": 6757,
+    "sha256": "391ab93cc4bf5a4370a476d50ff04d4b2658b0ef53fbaba5fbc8e9ce32b3a563"
+   },
+   {
+    "ruta": "Guiones/skills/anatomy-astra/references/documental.md",
+    "bytes": 7500,
+    "sha256": "fc20afcd4bf96aa0762aa6d46a761b7bd82541957d91dd1f48891cfb92cebf79"
+   },
+   {
+    "ruta": "Guiones/skills/anatomy-astra/references/escala.md",
+    "bytes": 6899,
+    "sha256": "59b59fedb05eb6698a818dd2a6fc833418e8f9c905a67dc9ffa42f3a8c364a2f"
+   },
+   {
+    "ruta": "Guiones/skills/anatomy-astra/references/ficha.md",
+    "bytes": 4317,
+    "sha256": "dc9456cbafd8c406c13c0461b63c2543a9f9db6552940e02280f46e3a0744a8e"
+   },
+   {
+    "ruta": "Guiones/skills/anatomy-astra/references/lectura.md",
+    "bytes": 7819,
+    "sha256": "0b739ef50e9f396183d82b3f3d76d9bbe76ccb5a82d4c6ba5c46473bd9e98f68"
+   },
+   {
+    "ruta": "Guiones/skills/anatomy-astra/references/modulos.md",
+    "bytes": 10668,
+    "sha256": "5f34a5a3c72c726cb8076ddcdd9955fe68229c72639a623ad92c41d414d4dadd"
+   },
+   {
+    "ruta": "Guiones/skills/anatomy-astra/references/recorridos.md",
+    "bytes": 6081,
+    "sha256": "047a624ed7fbeaa2c7c32ea286d59a5334263bf4a331d4ea0020ef348059abf3"
+   },
+   {
+    "ruta": "Guiones/skills/conexion-entre-sistemas-y-realidad-aumentada/SKILL.md",
+    "bytes": 10134,
+    "sha256": "b14c1c1e2a19c1c9a82a842d5df104cdef62260d4abbfeaef531de02c548859a"
+   },
+   {
+    "ruta": "Guiones/skills/conexion-entre-sistemas-y-realidad-aumentada/agents/openai.yaml",
+    "bytes": 333,
+    "sha256": "270dc96860b7bbfd08770b6b7662f05b6c7bfca40a851c5dc388b58afb539a6e"
+   },
+   {
+    "ruta": "Guiones/skills/conexion-entre-sistemas-y-realidad-aumentada/references/accion-y-respuesta.md",
+    "bytes": 31720,
+    "sha256": "7cfc3227225e41dee383ab0ed5b89be662b3a2d3697582ebf26745f79e7e84b1"
+   },
+   {
+    "ruta": "Guiones/skills/conexion-entre-sistemas-y-realidad-aumentada/references/contratos-y-reloj.md",
+    "bytes": 4466,
+    "sha256": "a9efad7128a9e61592414655dd65b4ab7e81b64b4a40e63f3ab741656cc005d2"
+   },
+   {
+    "ruta": "Guiones/skills/conexion-entre-sistemas-y-realidad-aumentada/references/del-acto-al-detalle.md",
+    "bytes": 4513,
+    "sha256": "cd0c0b89abd5aead2eed8d3bbdea453347b18aba7d06d7f54eb632c4b6872daa"
+   },
+   {
+    "ruta": "Guiones/skills/conexion-entre-sistemas-y-realidad-aumentada/references/direccion-de-la-escena.md",
+    "bytes": 3824,
+    "sha256": "7262a59bed9e988d0657e9c8384b78e0f90875cb553eff851e2a9d8f194193cb"
+   },
+   {
+    "ruta": "Guiones/skills/conexion-entre-sistemas-y-realidad-aumentada/references/paso-procedural.md",
+    "bytes": 4434,
+    "sha256": "0dfdb6160ac9fe56f65cc195d08becbbf629b6f0b3cf39369cc58550915c2c3d"
+   },
+   {
+    "ruta": "Guiones/skills/conexion-entre-sistemas-y-realidad-aumentada/references/pruebas-del-recorrido.md",
+    "bytes": 6145,
+    "sha256": "6bf16216d6d0d4fcb926fbbf72ad08a224780f46462476601754eb5f13a27364"
+   },
+   {
+    "ruta": "Guiones/skills/conexion-entre-sistemas-y-realidad-aumentada/references/vistas.json",
+    "bytes": 6623,
+    "sha256": "894f63e363c271b8a44716ab4a6220809da9e024d36294413b1c39214b9c9cbd"
+   },
+   {
+    "ruta": "Guiones/skills/conexion-entre-sistemas-y-realidad-aumentada/references/visualizacion.md",
+    "bytes": 4778,
+    "sha256": "3122a3d712279bcc3af03176ff266fae068d5f9f8205eb64210b1fff0059393a"
+   },
+   {
+    "ruta": "Guiones/skills/graph-rag-sistemas/SKILL.md",
+    "bytes": 7551,
+    "sha256": "26fea072ed57fffcad46765a4065bbe7b38c1d29d07f3abf1532f488a816c15b"
+   },
+   {
+    "ruta": "Guiones/skills/graph-rag-sistemas/agents/openai.yaml",
+    "bytes": 334,
+    "sha256": "5b4ed94ccb137d48b1924093ec566dbce7e9921fca6a330ac801db983f721af3"
+   },
+   {
+    "ruta": "Guiones/skills/graph-rag-sistemas/assets/preguntas.sqlite3",
+    "bytes": 32768,
+    "sha256": "3f69d32bfe062c6e3c3af927922d25eb60896605356073631030f5e2df1b9299"
+   },
+   {
+    "ruta": "Guiones/skills/graph-rag-sistemas/references/casos.json",
+    "bytes": 11855,
+    "sha256": "bcfd5b4f743cc88c6d4e9315a17a89f6602e02be91d24914b8c15d975f55b626"
+   },
+   {
+    "ruta": "Guiones/skills/graph-rag-sistemas/references/contrato.md",
+    "bytes": 7977,
+    "sha256": "5b27d21b2287bc97b5b5da9b79c3a021c20a5f29b4a22feca665319e206e08d4"
+   },
+   {
+    "ruta": "Guiones/skills/graph-rag-sistemas/references/vistas.json",
+    "bytes": 6623,
+    "sha256": "894f63e363c271b8a44716ab4a6220809da9e024d36294413b1c39214b9c9cbd"
+   },
+   {
+    "ruta": "Guiones/skills/graph-rag-sistemas/references/visualizacion.md",
+    "bytes": 4778,
+    "sha256": "3122a3d712279bcc3af03176ff266fae068d5f9f8205eb64210b1fff0059393a"
+   },
+   {
+    "ruta": "Guiones/skills/graph-rag-sistemas/scripts/inferir.py",
+    "bytes": 10295,
+    "sha256": "68547980172522bf9cc6102bf5400d25b3d4d647c481e77b90d90b1e43a97c84"
+   },
+   {
+    "ruta": "Guiones/skills/graph-rag-sistemas/scripts/recuperar.py",
+    "bytes": 8873,
+    "sha256": "ff889e83cdd6c7c9035cb678535bc07978c11fbe7daebf0a299a2db793e914d3"
+   },
+   {
+    "ruta": "Guiones/skills/realidad-aumentada-por-escalas/SKILL.md",
+    "bytes": 7814,
+    "sha256": "865341b7cc3dd1bdb96f78c0f9bae66a624ff4ea7dbcf2843ee63b78ded4bfaa"
+   },
+   {
+    "ruta": "Guiones/skills/realidad-aumentada-por-escalas/agents/openai.yaml",
+    "bytes": 322,
+    "sha256": "a5fd087cafaa2fc232762612858fefbf8936606cb4413b22522d5d33c300fbb8"
+   },
+   {
+    "ruta": "Guiones/skills/realidad-aumentada-por-escalas/references/accion-y-respuesta.md",
+    "bytes": 31720,
+    "sha256": "7cfc3227225e41dee383ab0ed5b89be662b3a2d3697582ebf26745f79e7e84b1"
+   },
+   {
+    "ruta": "Guiones/skills/realidad-aumentada-por-escalas/references/contratos-y-reloj.md",
+    "bytes": 4466,
+    "sha256": "a9efad7128a9e61592414655dd65b4ab7e81b64b4a40e63f3ab741656cc005d2"
+   },
+   {
+    "ruta": "Guiones/skills/realidad-aumentada-por-escalas/references/direccion-de-la-escena.md",
+    "bytes": 3824,
+    "sha256": "7262a59bed9e988d0657e9c8384b78e0f90875cb553eff851e2a9d8f194193cb"
+   },
+   {
+    "ruta": "Guiones/skills/realidad-aumentada-por-escalas/references/paso-procedural.md",
+    "bytes": 4434,
+    "sha256": "0dfdb6160ac9fe56f65cc195d08becbbf629b6f0b3cf39369cc58550915c2c3d"
+   },
+   {
+    "ruta": "Guiones/skills/realidad-aumentada-por-escalas/references/pruebas-del-recorrido.md",
+    "bytes": 6145,
+    "sha256": "6bf16216d6d0d4fcb926fbbf72ad08a224780f46462476601754eb5f13a27364"
+   },
+   {
+    "ruta": "Guiones/skills/realidad-aumentada-por-escalas/references/vista-del-gesto-al-detalle.md",
+    "bytes": 4513,
+    "sha256": "cd0c0b89abd5aead2eed8d3bbdea453347b18aba7d06d7f54eb632c4b6872daa"
+   },
+   {
+    "ruta": "Guiones/skills/realidad-aumentada-por-escalas/references/vista-material-y-apoyo.md",
+    "bytes": 5281,
+    "sha256": "6b8476f3d5c484a31b5824193d72be5c75410b006a3691d8762ea7f6e992fc96"
+   },
+   {
+    "ruta": "Guiones/skills/vista-del-principiante/SKILL.md",
+    "bytes": 7469,
+    "sha256": "0e01bfeb7be4f7a91d81c8a6b5a0c0973c471c0de27c6a9f887350ef605614d1"
+   },
+   {
+    "ruta": "Guiones/skills/vista-del-principiante/agents/openai.yaml",
+    "bytes": 351,
+    "sha256": "4f31d2eeb87f4b8db0e93ab8c650149d8a998e3a4454d2201977c822bcd3be09"
+   },
+   {
+    "ruta": "Guiones/skills/vista-del-principiante/references/del-acto-al-detalle.md",
+    "bytes": 4513,
+    "sha256": "cd0c0b89abd5aead2eed8d3bbdea453347b18aba7d06d7f54eb632c4b6872daa"
+   },
+   {
+    "ruta": "Guiones/skills/vista-del-principiante/references/ejemplos.md",
+    "bytes": 3954,
+    "sha256": "863e89b3a47860aa8465e63781d6efc4120bd9647af3d1c1ce2510b75300f8f8"
+   },
+   {
+    "ruta": "Guiones/skills/vista-del-principiante/references/prueba.md",
+    "bytes": 3324,
+    "sha256": "ed5f843f259cf9355f414db55a0bea1d1f883a45f3222d994b3f6165d99f032b"
+   },
+   {
+    "ruta": "Guiones/skills/vista-del-principiante/scripts/prueba.py",
+    "bytes": 5216,
+    "sha256": "238f241168384c9764f46980dc0bfa24e6595bd807f111f7768e529d9364fceb"
+   },
+   {
+    "ruta": "SKILL.md",
+    "bytes": 6222,
+    "sha256": "1e2c7ee623a8fffa015610555675a15577d371503ef98b2c445188638ca717ac"
+   },
+   {
+    "ruta": "Salida_Astra3/Windows/AnatomyAstra.exe",
+    "bytes": 278016,
+    "sha256": "64f35b8c008a18767f60ccd6875acd127395beb2aae8c5c7c3ab983095fe5e4d"
+   },
+   {
+    "ruta": "Salida_Astra3/Windows/AnatomyAstra/Binaries/Win64/AnatomyAstra-Win64-Shipping.exe",
+    "bytes": 202867712,
+    "sha256": "4c9b88ad3e7952f74a825542ca9818ce958c799cbc09a0771bd579401f40195d"
+   },
+   {
+    "ruta": "Salida_Astra3/Windows/AnatomyAstra/Content/Paks/AnatomyAstra-Windows.pak",
+    "bytes": 2862234301,
+    "sha256": "d0fade7bb71e9d6e567eebecdb0204a32a55eb6065edda76ad0f5b4fc9f9f333"
+   },
+   {
+    "ruta": "Salida_Astra3/Windows/AnatomyAstra/Content/Paks/AnatomyAstra-Windows.ucas",
+    "bytes": 307240992,
+    "sha256": "4b28c6674885903b3a7397af124919527d69e48116a263f5302ea7541847aa5f"
+   },
+   {
+    "ruta": "Salida_Astra3/Windows/AnatomyAstra/Content/Paks/AnatomyAstra-Windows.utoc",
+    "bytes": 284018,
+    "sha256": "5bb51d52b100e4094f4d0226e59bd9e57668fb83034c2ec411fcc02055806e3d"
+   },
+   {
+    "ruta": "Salida_Astra3/Windows/AnatomyAstra/Content/Paks/AnatomyAstra-Windows_32_P.pak",
+    "bytes": 189871442,
+    "sha256": "2ffce0fbc9221a3ca3abaf9185954b4cb5b43be8010166244c3848ba4f424119"
+   },
+   {
+    "ruta": "Salida_Astra3/Windows/AnatomyAstra/Content/Paks/AnatomyAstra-Windows_32_P.ucas",
+    "bytes": 64,
+    "sha256": "b8a9fdb1780774639e449ff16caba172df9712778bf2c02dbdf65921bd39a95d"
+   },
+   {
+    "ruta": "Salida_Astra3/Windows/AnatomyAstra/Content/Paks/AnatomyAstra-Windows_32_P.utoc",
+    "bytes": 240,
+    "sha256": "d4805c939366c12becb9cd67d7969c07327e4f6fbc663f2ade742fcd360edc40"
+   },
+   {
+    "ruta": "Salida_Astra3/Windows/AnatomyAstra/Content/Paks/AnatomyAstra-Windows_41_P.pak",
+    "bytes": 9951191,
+    "sha256": "d5e68e2930fd0ab3a92db039a9a91fb1c093ead4fe1b26171b18e37bbb0f6e3a"
+   },
+   {
+    "ruta": "Salida_Astra3/Windows/AnatomyAstra/Content/Paks/AnatomyAstra-Windows_41_P.ucas",
+    "bytes": 64,
+    "sha256": "cf0a06233d17918111ace94a938ce4887ec9492e49f86b174d7d441c981c8722"
+   },
+   {
+    "ruta": "Salida_Astra3/Windows/AnatomyAstra/Content/Paks/AnatomyAstra-Windows_41_P.utoc",
+    "bytes": 240,
+    "sha256": "3900cbb449cd49cb2b0060f30227f4d7076df1a294603de155ac515211e89bdb"
+   },
+   {
+    "ruta": "Salida_Astra3/Windows/AnatomyAstra/Content/Paks/AnatomyAstra-Windows_42_P.pak",
+    "bytes": 8358509,
+    "sha256": "a66d136c6bc4df672600ce3014aa877dd7ddad08ff6d0f4672f2d311a156c75b"
+   },
+   {
+    "ruta": "Salida_Astra3/Windows/AnatomyAstra/Content/Paks/AnatomyAstra-Windows_42_P.ucas",
+    "bytes": 64,
+    "sha256": "28d5834cb7bf2ae8e14e928fe8b654b757c7194a18b267407d45ad9a78b00214"
+   },
+   {
+    "ruta": "Salida_Astra3/Windows/AnatomyAstra/Content/Paks/AnatomyAstra-Windows_42_P.utoc",
+    "bytes": 240,
+    "sha256": "14745ec2c4fefeee92b7141d6d50657c7b470683856f1c99acedc10308a23cec"
+   },
+   {
+    "ruta": "Salida_Astra3/Windows/AnatomyAstra/Content/Paks/AnatomyAstra-Windows_43_P.pak",
+    "bytes": 11296840,
+    "sha256": "0df9013ae4a6684fe13b13cfd1b5cb39697322dace2521b281f295669bc1051d"
+   },
+   {
+    "ruta": "Salida_Astra3/Windows/AnatomyAstra/Content/Paks/AnatomyAstra-Windows_43_P.ucas",
+    "bytes": 165664,
+    "sha256": "858da1bc3e67a1ed410ba6648ae361b261c3d150f157daf3e36ee0327f7f521f"
+   },
+   {
+    "ruta": "Salida_Astra3/Windows/AnatomyAstra/Content/Paks/AnatomyAstra-Windows_43_P.utoc",
+    "bytes": 401,
+    "sha256": "be1e7f1ae77f9ca40c2585a92958783f20cdafba9703d0553d5b571be0364bea"
+   },
+   {
+    "ruta": "Salida_Astra3/Windows/AnatomyAstra/Content/Paks/global.ucas",
+    "bytes": 3862944,
+    "sha256": "b8e6b57aedb746f5d6faebe0ee9eda953f7bf45942766f967c30c3a2d288024b"
+   },
+   {
+    "ruta": "Salida_Astra3/Windows/AnatomyAstra/Content/Paks/global.utoc",
+    "bytes": 902,
+    "sha256": "3ff8eae6bd2034d476e0d97a9202470e84ef7e9c5dc6e127551e33ebd5697e44"
+   },
+   {
+    "ruta": "Salida_Astra3/Windows/AnatomyAstra/Coordinacion/distribucion_cardio.json",
+    "bytes": 152349,
+    "sha256": "e5d41f64e05d40a712f63b4d6ecdc3d670c298bd064d1cf8a4898e0eaf4df15b"
+   },
+   {
+    "ruta": "Source/BodyDesign/Astra.cpp",
+    "bytes": 8944,
+    "sha256": "e2f752c76c17020f1d17841cca731424b79329ce259da39bf9a8d3573f99a8ef"
+   },
+   {
+    "ruta": "Source/BodyDesign/AstraAbdomenRespira.cpp",
+    "bytes": 12007,
+    "sha256": "e4d9cb1732f3821f8c3408db6817ff2e9d0c1ecc1e2720a2649b6794c014301b"
+   },
+   {
+    "ruta": "Source/BodyDesign/AstraAbdomenRespira.h",
+    "bytes": 561,
+    "sha256": "a5e433bfadccc3f55262e0ca3ea4318f0496bc17013fa607a26a4b6f86f4fd54"
+   },
+   {
+    "ruta": "Source/BodyDesign/AstraAccesoTorax.cpp",
+    "bytes": 64234,
+    "sha256": "9179e8c5b8282e6e9052a7b491bc4c08166fb84c0f232082a3ab7c4afb412036"
+   },
+   {
+    "ruta": "Source/BodyDesign/AstraAccesoTorax.h",
+    "bytes": 1896,
+    "sha256": "cdc6d3ec70bcdd4e63493021fd4854acfbdd5f265beb574b5bf2d9d978631c30"
+   },
+   {
+    "ruta": "Source/BodyDesign/AstraAnatomiaQ.inl",
+    "bytes": 12943,
+    "sha256": "aa7378e6cb8bb929601fa0b179a60117085402be3e3a054e07f1d529cbd875a5"
+   },
+   {
+    "ruta": "Source/BodyDesign/AstraAntitrombina.cpp",
+    "bytes": 6500,
+    "sha256": "a8a4c46840ddcd915a4c150ad134ae29cac7caa975ac5acf390ab24a503ddc79"
+   },
+   {
+    "ruta": "Source/BodyDesign/AstraAntitrombina.h",
+    "bytes": 456,
+    "sha256": "0ed8093c70ffac88f2ef14de668b46e53776d7acad4e20f1889f8375f3a6467e"
+   },
+   {
+    "ruta": "Source/BodyDesign/AstraApoyoDatos.inl",
+    "bytes": 17402,
+    "sha256": "41c5df3e305da269b3f79ba0e6f24d8caba2b9282fae1335c567e3dc9370f9f4"
+   },
+   {
+    "ruta": "Source/BodyDesign/AstraAtlas.cpp",
+    "bytes": 20581,
+    "sha256": "e7999e91d5b886125faf791e97c683eadc4a421ae72892804ab6efa0d1b7e92e"
+   },
+   {
+    "ruta": "Source/BodyDesign/AstraAtlas.h",
+    "bytes": 6728,
+    "sha256": "af6ecffe52d58c4a903ccac194623d30f1301409e986165e6d99cceed715347f"
+   },
+   {
+    "ruta": "Source/BodyDesign/AstraAtlasPared.inl",
+    "bytes": 23290,
+    "sha256": "cbb21fb294573acd62f171cb5259953fb60ef784049ce4b831620ff62bec3b4d"
+   },
+   {
+    "ruta": "Source/BodyDesign/AstraAulaQ.inl",
+    "bytes": 36038,
+    "sha256": "c0a3405625631d579f81476fb67ea3ac46fc9c11733cde05a0f0007f64e9db9b"
+   },
+   {
+    "ruta": "Source/BodyDesign/AstraBarreraPiel.h",
+    "bytes": 5862,
+    "sha256": "05a2b8201e8d8e344c69834f17d97edf32daa9010c3a18e1e6679424c55789f4"
+   },
+   {
+    "ruta": "Source/BodyDesign/AstraBordeNativo.inl",
+    "bytes": 9279,
+    "sha256": "7a71e62c63674287ed38c2b53f29e8390408838b2fd3d9059eb5e8329c441411"
+   },
+   {
+    "ruta": "Source/BodyDesign/AstraCanalCOX.cpp",
+    "bytes": 8764,
+    "sha256": "b7c653be70a48d22f244b97bb0e14ae4e2f929babf836a82ea7a0c7d60ed2c2b"
+   },
+   {
+    "ruta": "Source/BodyDesign/AstraCanalCOX.h",
+    "bytes": 377,
+    "sha256": "905a79421f52324ab9b622c15df4f4a1475360edb470fbb2c15c4274b3599021"
+   },
+   {
+    "ruta": "Source/BodyDesign/AstraCaptura.cpp",
+    "bytes": 14608,
+    "sha256": "bee71aa4cb4ef7d1396ca4ed18d6295177cf3efd57e4e6fd38cb9ffe9dba1628"
+   },
+   {
+    "ruta": "Source/BodyDesign/AstraCasoCoronaria.inl",
+    "bytes": 30875,
+    "sha256": "d5acdbf4aac7654c100ab0069e0b9a6e50317f736c5127b6e417909326b2a317"
+   },
+   {
+    "ruta": "Source/BodyDesign/AstraCircuitoPuente.h",
+    "bytes": 18037,
+    "sha256": "ca0fc5278bd5214c747abe80fe9595d36d50516fe669ce528ac5ef8f8fe94c3a"
+   },
+   {
+    "ruta": "Source/BodyDesign/AstraClasePared.inl",
+    "bytes": 8808,
+    "sha256": "919820e1e53253f9455a474a793a1c7202fd362d5ced8cc14c22d24a47d88e43"
+   },
+   {
+    "ruta": "Source/BodyDesign/AstraClaseVinculo.h",
+    "bytes": 3485,
+    "sha256": "95e185a8c6b8236979639131c87ea5de60d3359a71ffa96afac7701404827bc8"
+   },
+   {
+    "ruta": "Source/BodyDesign/AstraCompararCaudal.h",
+    "bytes": 3821,
+    "sha256": "245c48578e7e9ecd94ef4a1d794d105ebae47f8f66f663ac3e8a25c2dd836467"
+   },
+   {
+    "ruta": "Source/BodyDesign/AstraConsultaCardio.cpp",
+    "bytes": 16060,
+    "sha256": "4a9360e3f243e4dd9fc29f3d94a077224cfc34f5a17c78097e6e83e1dc4915c9"
+   },
+   {
+    "ruta": "Source/BodyDesign/AstraConsultaCardio.h",
+    "bytes": 1505,
+    "sha256": "544d2cd83d2a0a6c80d6cc34fd8a0537f3d44be6de8cda876751555d4f3ab22b"
+   },
+   {
+    "ruta": "Source/BodyDesign/AstraControles.cpp",
+    "bytes": 12329,
+    "sha256": "f4bfdc0ca32429bf87fbaeef1cc58bf133496b5b0f17282798a58768b364b129"
+   },
+   {
+    "ruta": "Source/BodyDesign/AstraCoronariaFocal.cpp",
+    "bytes": 54238,
+    "sha256": "229e4344e2146ef716c08f772a02d4f7870bc6f14c35a610bcc2570546487379"
+   },
+   {
+    "ruta": "Source/BodyDesign/AstraCoronariaFocal.h",
+    "bytes": 2444,
+    "sha256": "afac9e7570b6df3332270990215e74ab525da0bf0602af8b9ddd83afd2ac3ded"
+   },
+   {
+    "ruta": "Source/BodyDesign/AstraCorteAbdomen.cpp",
+    "bytes": 59369,
+    "sha256": "717854bfb185c06fac11afce3cfab1e0b66413df4ee8aa96e5005c350ad2a26c"
+   },
+   {
+    "ruta": "Source/BodyDesign/AstraCorteAbdomen.h",
+    "bytes": 1608,
+    "sha256": "1732b68bde172e7dd23056d15756421d66f345680968ca90cfbf6b3ba7af8594"
+   },
+   {
+    "ruta": "Source/BodyDesign/AstraCorteLamina.inl",
+    "bytes": 5218,
+    "sha256": "16f4c371518930b20df93ccdf2820468d85813dc469fb2012f8987e5fd468f2f"
+   },
+   {
+    "ruta": "Source/BodyDesign/AstraCuadernoCardio.cpp",
+    "bytes": 13013,
+    "sha256": "bbdb9272940e4f94622147e4664c8f03bd08a6e27e754edbba9311f864c532a0"
+   },
+   {
+    "ruta": "Source/BodyDesign/AstraDibujo.h",
+    "bytes": 3644,
+    "sha256": "5353934148c0be3e0d06f40229b3ca1e31ea25ac689b6dd5649667b79c4af00a"
+   },
+   {
+    "ruta": "Source/BodyDesign/AstraDoblePiel.inl",
+    "bytes": 9937,
+    "sha256": "52796cc404879f40887324a97f996b2ceb164d3e82f4777e4bbda74ca0f1ca8a"
+   },
+   {
+    "ruta": "Source/BodyDesign/AstraEcoDocente.h",
+    "bytes": 3985,
+    "sha256": "0e95bb04e23a81ff63397b847c9c0b7550c4d27fb20a61a7055f92f35ea5e979"
+   },
+   {
+    "ruta": "Source/BodyDesign/AstraEnlaceFisiologico.h",
+    "bytes": 3641,
+    "sha256": "3cc98b9a40827a833d332d4225f22eb7a6f4b1cea627258c5facf6d86f5c8b05"
+   },
+   {
+    "ruta": "Source/BodyDesign/AstraEnsayoBorde.inl",
+    "bytes": 9430,
+    "sha256": "d72586e067ad9c6df1970121dd3c69d71ff581649c154eabae3a2253efc006cd"
+   },
+   {
+    "ruta": "Source/BodyDesign/AstraEnsayoCaso.inl",
+    "bytes": 7572,
+    "sha256": "d5ae17c1d538f986f758fc1ec6df51f8ad69441904d0ef40f2a7805273f773ce"
+   },
+   {
+    "ruta": "Source/BodyDesign/AstraEnsayoEco.inl",
+    "bytes": 3838,
+    "sha256": "3d398da84eda1e90ff29b36ed4fb71a1688bd2fede93c7f2ac2da775b10aea57"
+   },
+   {
+    "ruta": "Source/BodyDesign/AstraEnsayoEfectos.inl",
+    "bytes": 7836,
+    "sha256": "244e626ccc941626ee08ecdd2289c630fa36481398f765a961e0d7edb34c6947"
+   },
+   {
+    "ruta": "Source/BodyDesign/AstraEnsayoEstudio.inl",
+    "bytes": 4366,
+    "sha256": "8fac431405462ad56120f7f5b5e0f7fdb5b0160390c7f56bf1b4c08695573e82"
+   },
+   {
+    "ruta": "Source/BodyDesign/AstraEnsayoFiguras.inl",
+    "bytes": 4410,
+    "sha256": "f867b2ac3e7cb7739c7998c7bc0f28b0787173f5688d18ef21f84d65fc9a8359"
+   },
+   {
+    "ruta": "Source/BodyDesign/AstraEnsayoGuiaEco.inl",
+    "bytes": 5300,
+    "sha256": "b70cc7bd7ff10cd1fedb0a1373292b237cae13124b025b174f167722c5622845"
+   },
+   {
+    "ruta": "Source/BodyDesign/AstraEnsayoPared.inl",
+    "bytes": 6492,
+    "sha256": "b609b625dea292922813bd07c347701a905da01c41a8380d3eb3a9caa522c4af"
+   },
+   {
+    "ruta": "Source/BodyDesign/AstraEnsayoPiel.inl",
+    "bytes": 10600,
+    "sha256": "e729599b4e8a6c405d3231f5b938f070c00c0358b67f75a86ced0be7f8718d9a"
+   },
+   {
+    "ruta": "Source/BodyDesign/AstraEnsayoPrediccion.inl",
+    "bytes": 7474,
+    "sha256": "f526bb0c3a9ee9447c26ae9acaed568a59dc944dc1deb0b45c6a8db0ea89a29f"
+   },
+   {
+    "ruta": "Source/BodyDesign/AstraEnsayoQuirofano.inl",
+    "bytes": 7317,
+    "sha256": "74b62c272ba7ce34afd9b87ca2bea483728f6d18caac3697ded45636814f8b6e"
+   },
+   {
+    "ruta": "Source/BodyDesign/AstraEstudioCorazon.cpp",
+    "bytes": 25866,
+    "sha256": "3d10437e056b8870090ee2604bf9f8c8d353f6b909bd1f58895e2e3d34d60b6f"
+   },
+   {
+    "ruta": "Source/BodyDesign/AstraExplicarCifra.inl",
+    "bytes": 7017,
+    "sha256": "69d58f3692aa6f6955cce5937826c6b81042fb918ec6476ecf4e412418293c8f"
+   },
+   {
+    "ruta": "Source/BodyDesign/AstraFiloAmpliado.inl",
+    "bytes": 1899,
+    "sha256": "f6024e55eba763d55770be79fd963974746ee6d15da66ba8876d031b1428d44a"
+   },
+   {
+    "ruta": "Source/BodyDesign/AstraFotoPared.inl",
+    "bytes": 9606,
+    "sha256": "c40b73427e748c50588a6ccbdc9a720bc8d5339a7c66dc30dc7880373718909c"
+   },
+   {
+    "ruta": "Source/BodyDesign/AstraGeometriaQ.inl",
+    "bytes": 8059,
+    "sha256": "db9886f2e36db65ad429732a33c0cd4523aefe4279b024be57028dcfe5add443"
+   },
+   {
+    "ruta": "Source/BodyDesign/AstraGuiaEco.h",
+    "bytes": 3350,
+    "sha256": "e1a2557961045d5d0e310550ff64d27839a30d60b31a410336ad5169def57ac0"
+   },
+   {
+    "ruta": "Source/BodyDesign/AstraGuiaEco.inl",
+    "bytes": 16176,
+    "sha256": "9bf9d6a21a5b74b9723b47af0045a7a2b6a84e4f71be386bfa2f1307c8372b77"
+   },
+   {
+    "ruta": "Source/BodyDesign/AstraHormonaQ.inl",
+    "bytes": 13423,
+    "sha256": "029317abd7902511b41d3f9b0d2ab1f4af493e8bf4869f3a4ef8ffabe51d5682"
+   },
+   {
+    "ruta": "Source/BodyDesign/AstraInjerto.h",
+    "bytes": 2849,
+    "sha256": "35d7ee5eafac7af2c37b6cf1672f3c10b099c39b4a72b68804578d48666bf064"
+   },
+   {
+    "ruta": "Source/BodyDesign/AstraInjerto.inl",
+    "bytes": 116439,
+    "sha256": "656b3fcb45e76b9c6e95f303d78e89099d1119f47d80f4ebf291418352e7053f"
+   },
+   {
+    "ruta": "Source/BodyDesign/AstraInstantePiel.h",
+    "bytes": 4725,
+    "sha256": "c431e9d3956a89dca1fc955fd78e661ef9e784fc9d014660acc9f0e5275fca4b"
+   },
+   {
+    "ruta": "Source/BodyDesign/AstraInstrumentosQ.inl",
+    "bytes": 8242,
+    "sha256": "bdd985586d8ed77bfa019d5f890afd93dc015b9c71b9306ddcfb1f877380e674"
+   },
+   {
+    "ruta": "Source/BodyDesign/AstraIntercambioQ.inl",
+    "bytes": 23628,
+    "sha256": "f3790e4dde8e6f2383409ef97d9492179120719f4a6ff519bb0d17c41d6b1ff2"
+   },
+   {
+    "ruta": "Source/BodyDesign/AstraInterfaz.cpp",
+    "bytes": 16715,
+    "sha256": "7ff8e6dab4ebb5f4ee5b9a451715768f7623c757a6513f6411a73511465cd8c4"
+   },
+   {
+    "ruta": "Source/BodyDesign/AstraLectorClinico.cpp",
+    "bytes": 97366,
+    "sha256": "fa754f82318f9affe9d8964e63b590c7a64428b11c1598c80c187ef4507009d5"
+   },
+   {
+    "ruta": "Source/BodyDesign/AstraLectorClinico.h",
+    "bytes": 1252,
+    "sha256": "0d9f3d6e83b87530ebba8e7dd8d42410205dc788f4a0a0b58d064ed55843d5e7"
+   },
+   {
+    "ruta": "Source/BodyDesign/AstraLecturaACT.cpp",
+    "bytes": 5472,
+    "sha256": "b60fe1aa07b202bbb99f2a0b5ee3249a96f2a415b7d2ab3901c87c42dfa47ba5"
+   },
+   {
+    "ruta": "Source/BodyDesign/AstraLecturaCaso.h",
+    "bytes": 2860,
+    "sha256": "6646cd448ce16316b3e61f9d1332592c53db716387aea8ed8566b12f43337e84"
+   },
+   {
+    "ruta": "Source/BodyDesign/AstraMandoCorazon.cpp",
+    "bytes": 26492,
+    "sha256": "bd7be9a354813727ce278809ff695985b72d68763d1e5ec92458e0b2d4d7d87d"
+   },
+   {
+    "ruta": "Source/BodyDesign/AstraManoPiel.inl",
+    "bytes": 10327,
+    "sha256": "aa03c891e435d2ff413e00f7401e283869a32d13e94d29c4529077eadc63ffa8"
+   },
+   {
+    "ruta": "Source/BodyDesign/AstraMapaOperacion.cpp",
+    "bytes": 22845,
+    "sha256": "64f65d8080b24280e180599b133b5230a6fa556ff6898743943fb0ed7eeb1e1e"
+   },
+   {
+    "ruta": "Source/BodyDesign/AstraMedicionSangre.cpp",
+    "bytes": 17638,
+    "sha256": "947dee2ea476cd739827992b2e4f0af728157a48afb0cca7de83149aa0eaa73c"
+   },
+   {
+    "ruta": "Source/BodyDesign/AstraMedicionSangre.h",
+    "bytes": 427,
+    "sha256": "5d95dd91ef851c40055034f5cd7a96628a02351ebdef762b340d058ace309f04"
+   },
+   {
+    "ruta": "Source/BodyDesign/AstraMenisco.inl",
+    "bytes": 3347,
+    "sha256": "fe845770528b7682dcf0647d6fe2f865baf7f867a2ebca50e406cecd43877104"
+   },
+   {
+    "ruta": "Source/BodyDesign/AstraMesaQ.inl",
+    "bytes": 8376,
+    "sha256": "bbf6ab8999d1864ea3c888262cfe5d0896c0aacb860e18a9c8357e885f21fb98"
+   },
+   {
+    "ruta": "Source/BodyDesign/AstraMicroGuia.inl",
+    "bytes": 54522,
+    "sha256": "fe323304d3f2f9bc1a008aca221aaee6548d0262114c9f21e6274c0013149439"
+   },
+   {
+    "ruta": "Source/BodyDesign/AstraMicroscopio.cpp",
+    "bytes": 34949,
+    "sha256": "cbdd868820484ab0894bec7a344affe69c4b7b9357412dad81c32c60a580204a"
+   },
+   {
+    "ruta": "Source/BodyDesign/AstraMicroscopio.h",
+    "bytes": 1410,
+    "sha256": "507b48bfc7feb36d7f0874e66b796ccd1df31b7a5abe50d1d78657a9b5e562f3"
+   },
+   {
+    "ruta": "Source/BodyDesign/AstraMontajeQ.inl",
+    "bytes": 14057,
+    "sha256": "ca49650697d903cc2f61a27b01c86cb1fb7e3272c6afc2cd112427bfb5fbe6f8"
+   },
+   {
+    "ruta": "Source/BodyDesign/AstraMotor.cpp",
+    "bytes": 17530,
+    "sha256": "82d5dcc3785828ab9e28dee564d3aaaf6a83caf2d4614edeb0a0d96f8ed08912"
+   },
+   {
+    "ruta": "Source/BodyDesign/AstraOperacion.cpp",
+    "bytes": 59404,
+    "sha256": "7ece79429518639aee01d86d07b55da38bd048dcfb3c8d1419e33b8a7d967c2f"
+   },
+   {
+    "ruta": "Source/BodyDesign/AstraOperacion.h",
+    "bytes": 14216,
+    "sha256": "58b0ee9a3785a9e653c19a4aa034803d9e49c3700939c54672c9520f18981445"
+   },
+   {
+    "ruta": "Source/BodyDesign/AstraOperacionAbdomen.cpp",
+    "bytes": 36116,
+    "sha256": "c2e067beee96786c77e86ec0da041779a43dd956757922d8e052490d8d49c719"
+   },
+   {
+    "ruta": "Source/BodyDesign/AstraOperacionCaso.cpp",
+    "bytes": 21287,
+    "sha256": "1b48590fea9c7a7dbd684273cac6df6fb0100b27eab179237e984a978662276e"
+   },
+   {
+    "ruta": "Source/BodyDesign/AstraOperacionClinica.cpp",
+    "bytes": 19597,
+    "sha256": "43e428d604d654da7e2d95e5f61af18164bd839ad06b7164429887a69753dd79"
+   },
+   {
+    "ruta": "Source/BodyDesign/AstraOperacionEco.cpp",
+    "bytes": 14335,
+    "sha256": "f68652f5ee37f99783c93a87308b9ac094ddd0ebb918dbe46e8e4c472d550036"
+   },
+   {
+    "ruta": "Source/BodyDesign/AstraOperacionEfectos.cpp",
+    "bytes": 7940,
+    "sha256": "a6ecaf4110c8a7457f6b34aa03a1f2238b5797b6731c6c0dc52cfeb753d9562f"
+   },
+   {
+    "ruta": "Source/BodyDesign/AstraOperacionEnlace.cpp",
+    "bytes": 34325,
+    "sha256": "45441622f16771afd0850989ce1c50156821cd936886e7cd09ceef15804b29f3"
+   },
+   {
+    "ruta": "Source/BodyDesign/AstraOperacionEstudio.cpp",
+    "bytes": 14787,
+    "sha256": "03cc2ae15d16cb36f2bc7e45acecf2ec548176e8784868c072035fbcbdad4a99"
+   },
+   {
+    "ruta": "Source/BodyDesign/AstraOperacionFiguras.cpp",
+    "bytes": 12388,
+    "sha256": "aad8ade613b77dcd34befd97fe388d3a01461f03a5cf0cff24d4565b756078c4"
+   },
+   {
+    "ruta": "Source/BodyDesign/AstraOperacionFlujo.cpp",
+    "bytes": 20508,
+    "sha256": "53411f82980db4e8c5380d47a542789fc8126daab8291592f2f1d1fb16d1e237"
+   },
+   {
+    "ruta": "Source/BodyDesign/AstraOperacionInterfaz.cpp",
+    "bytes": 26895,
+    "sha256": "402d6a49617775c5880ef7b5898c715d5c4928277c273a945af8c392448b7d0d"
+   },
+   {
+    "ruta": "Source/BodyDesign/AstraOperacionPiel.cpp",
+    "bytes": 30049,
+    "sha256": "4c0388884e073049aa0a0e0f23e76bd0a9dbf8a64806ca0a130655bf0001c611"
+   },
+   {
+    "ruta": "Source/BodyDesign/AstraOperacionPractica.cpp",
+    "bytes": 10195,
+    "sha256": "8870dfdca6fcbbed598292e2375dbaa39b63bf9a7a61016ee3ba7653c2ad66b1"
+   },
+   {
+    "ruta": "Source/BodyDesign/AstraOperacionPrediccion.cpp",
+    "bytes": 15130,
+    "sha256": "0d2bff74c443f17508744bbe35ef5ee1c545d91178114344746467bc98687e6e"
+   },
+   {
+    "ruta": "Source/BodyDesign/AstraOperacionQuirurgica.cpp",
+    "bytes": 35098,
+    "sha256": "ba2ea41eeb4df88e0751169205d529f6ee79d3ec07ff06e1fccf423a3e14555f"
+   },
+   {
+    "ruta": "Source/BodyDesign/AstraOperacionTinta.h",
+    "bytes": 3504,
+    "sha256": "3d8c9507aa14fa390dd3365f19b93db934e60564e7096f6c84e9a0ace847ac90"
+   },
+   {
+    "ruta": "Source/BodyDesign/AstraOperacionTrayecto.cpp",
+    "bytes": 10087,
+    "sha256": "71b1478925f63351ae87923844415ae743fc3202d796f3e039d636ca865dc836"
+   },
+   {
+    "ruta": "Source/BodyDesign/AstraOperacionVista.cpp",
+    "bytes": 15912,
+    "sha256": "5bac83a58f19e44dcd530969d0987fe2bb1327034bf9e90ce78e60fd84f25627"
+   },
+   {
+    "ruta": "Source/BodyDesign/AstraOpticaQ.inl",
+    "bytes": 19734,
+    "sha256": "6973321e234090e2b6917dada3ad2ee9f8ee3e3299156581c5a4e282a9d14865"
+   },
+   {
+    "ruta": "Source/BodyDesign/AstraOrganosBypass.cpp",
+    "bytes": 11177,
+    "sha256": "7dffb5e21b2ee6ea124f54b3df2c011b8e92f3117cefe6fe0c4244ecaf5e98b7"
+   },
+   {
+    "ruta": "Source/BodyDesign/AstraOrganosBypass.h",
+    "bytes": 610,
+    "sha256": "ed052d23aa1f3a8f28853afc30c5e456945f29d6866fbead83f416b24a9aa2ac"
+   },
+   {
+    "ruta": "Source/BodyDesign/AstraOrganosEnRed.h",
+    "bytes": 2812,
+    "sha256": "7931df194cace6be5748dc531f5abd59f4aa54f06c6b987c892751e0037c5322"
+   },
+   {
+    "ruta": "Source/BodyDesign/AstraOrientarPiel.inl",
+    "bytes": 2988,
+    "sha256": "ca40a2d35afa17f04bef2bc7986fa442c052ea8a1e061685bd7c3b22de20b181"
+   },
+   {
+    "ruta": "Source/BodyDesign/AstraPanelCorazon.cpp",
+    "bytes": 49636,
+    "sha256": "15179bbdaabf43c890ee6a25a4e1c0e58cf9d552848d483409e7e9143f9cb602"
+   },
+   {
+    "ruta": "Source/BodyDesign/AstraPantalla.cpp",
+    "bytes": 20955,
+    "sha256": "1122e72f24b62875a4f6f89b135207ad641ad032efa5288097693d783ad8c4ee"
+   },
+   {
+    "ruta": "Source/BodyDesign/AstraParedVascular.h",
+    "bytes": 1551,
+    "sha256": "b577feacd5acd75b3d680e2982dba56f8a3af8a1c15455d187394d18ff37ef5b"
+   },
+   {
+    "ruta": "Source/BodyDesign/AstraPiel884.inl",
+    "bytes": 3873,
+    "sha256": "2dc3cab063a557525345db1553db9babf070175d92ea583d185998922ad65a69"
+   },
+   {
+    "ruta": "Source/BodyDesign/AstraPielCorte.inl",
+    "bytes": 34094,
+    "sha256": "5f3c8b631bf65d31b933d992ae5fcd87fdffd0f15f4b1017d579f85c3775c941"
+   },
+   {
+    "ruta": "Source/BodyDesign/AstraPielTapon.inl",
+    "bytes": 21388,
+    "sha256": "18aadbe33ee9f28c951bfc5cccf1d2729e593b0afee6e17154367b7dab85439a"
+   },
+   {
+    "ruta": "Source/BodyDesign/AstraPielTorax.inl",
+    "bytes": 21720,
+    "sha256": "a944feaf4aeba7a71a44e2ebda21f9d05c98ec9920415d94d2d17185090fbebb"
+   },
+   {
+    "ruta": "Source/BodyDesign/AstraPistaVisual.h",
+    "bytes": 19326,
+    "sha256": "b00642cedf137e9612db890142b2278074d8454a009e66bf45affd9ecc0ceb64"
+   },
+   {
+    "ruta": "Source/BodyDesign/AstraPrediccion.h",
+    "bytes": 3450,
+    "sha256": "defe677797c73daf4ea7791bd4341dc8eaba85adcd26d758e612358794fc8582"
+   },
+   {
+    "ruta": "Source/BodyDesign/AstraPreguntas.cpp",
+    "bytes": 27828,
+    "sha256": "18ba5c2538b06632bc526a91b179a57bd034add0fcaf744f333b73635bf13eb9"
+   },
+   {
+    "ruta": "Source/BodyDesign/AstraPreguntas.h",
+    "bytes": 1970,
+    "sha256": "7908a4f8cdc476a994f2fcf76074abf3a9e1e175fff70ea469f6c29f5ea89c3d"
+   },
+   {
+    "ruta": "Source/BodyDesign/AstraPresionAbdominal.h",
+    "bytes": 5884,
+    "sha256": "a37e8f0624a444ee37e5bd229662b2b777ea153a08b8fc235e3fdd6d8cb6e313"
+   },
+   {
+    "ruta": "Source/BodyDesign/AstraPuertoQ.inl",
+    "bytes": 12890,
+    "sha256": "624f8abc3a286fabc30d942d90548fc37e82f53b5d948af8b688d5ec6e806996"
+   },
+   {
+    "ruta": "Source/BodyDesign/AstraPulsoCalibrado.h",
+    "bytes": 5901,
+    "sha256": "b501381b8b79ab3c3bdc659fa3b67d5583240df8c21380e1dc02a47e3a151570"
+   },
+   {
+    "ruta": "Source/BodyDesign/AstraPuntoPiel.inl",
+    "bytes": 2341,
+    "sha256": "438dcda67e5b034f483bae7767d0d82df27978241ed5df2b532c782f25ca7755"
+   },
+   {
+    "ruta": "Source/BodyDesign/AstraQuirofano.cpp",
+    "bytes": 2092,
+    "sha256": "f86163de1aed2e0250ef501e3855d43c5b4c39bde662dd0e1d2d7c0400e49f59"
+   },
+   {
+    "ruta": "Source/BodyDesign/AstraQuirofano.h",
+    "bytes": 2275,
+    "sha256": "5a844acd2d9b234558f3c8f2f96e2e3abc8bc86bb88a5ac274f35e2fda41ce20"
+   },
+   {
+    "ruta": "Source/BodyDesign/AstraQuirurgicoDatos.h",
+    "bytes": 1373,
+    "sha256": "5080a006e2ee68102b3822aa3eed97a27c4d76137476ecd424a90952072c5a98"
+   },
+   {
+    "ruta": "Source/BodyDesign/AstraRecipiente.inl",
+    "bytes": 4675,
+    "sha256": "1720fc3bcfa9ac709ee3d654d4ccbb3721a7e33ca0ba03ee617080cc6c941978"
+   },
+   {
+    "ruta": "Source/BodyDesign/AstraRelacionesRed.h",
+    "bytes": 3442,
+    "sha256": "a9046dbfeacef803d48d07df63d76a8ddf4061814eb72c02f7a276dc82bbf92e"
+   },
+   {
+    "ruta": "Source/BodyDesign/AstraRelojPelicula.inl",
+    "bytes": 13135,
+    "sha256": "111ab2e924a4915437717438caa3627aaf04ac8ea5a97c75558307b507571c5a"
+   },
+   {
+    "ruta": "Source/BodyDesign/AstraRutasPractica.h",
+    "bytes": 1122,
+    "sha256": "32884fdc5db53f8f7badd225b290e79553f518f4086f1a6ed654b2f37dfc4545"
+   },
+   {
+    "ruta": "Source/BodyDesign/AstraRxQ.inl",
+    "bytes": 15797,
+    "sha256": "1692259b9a66e94025091c975920b6d2e578081b845e72b8e1df6d43145d5881"
+   },
+   {
+    "ruta": "Source/BodyDesign/AstraSeccionArco.inl",
+    "bytes": 2071,
+    "sha256": "bba40d976580db3a316f36fefe36328797c504cd2e8e5cf31e4c667f7aea0676"
+   },
+   {
+    "ruta": "Source/BodyDesign/AstraSenalesOperacion.h",
+    "bytes": 9131,
+    "sha256": "d272822874964624e8691e9510d732fdf64f220c17ac99a124279deed390204f"
+   },
+   {
+    "ruta": "Source/BodyDesign/AstraSensorACT.cpp",
+    "bytes": 8410,
+    "sha256": "09df9ea12d41e2b492cbdf1e969eca54adae48a86b4e4f9ef796e89b8ff62a0f"
+   },
+   {
+    "ruta": "Source/BodyDesign/AstraSensorACT.h",
+    "bytes": 1185,
+    "sha256": "89db61bd15eae198fc8370fdde18e5f230c032fdb5e9012afd61d859ce25d6b9"
+   },
+   {
+    "ruta": "Source/BodyDesign/AstraSoporteTorax.inl",
+    "bytes": 5578,
+    "sha256": "d988db44164b484da775f9d4ccc57464c938870e5097df83f59af745ff62acf9"
+   },
+   {
+    "ruta": "Source/BodyDesign/AstraTejidoGuiado.inl",
+    "bytes": 46431,
+    "sha256": "7da8a4d95fbeb01f7ff7e33536aec5804eba5a4560e3d9605f62a0491d960f88"
+   },
+   {
+    "ruta": "Source/BodyDesign/AstraTonoVascular.cpp",
+    "bytes": 96302,
+    "sha256": "f9bce3f180723d51265c8fb81860b9820e9d06f5fcb5b3d654441f8967547050"
+   },
+   {
+    "ruta": "Source/BodyDesign/AstraTonoVascular.h",
+    "bytes": 600,
+    "sha256": "40768ed8f6783a841a18c1efed1c5ccd63f728eb39cfcf60812552f20f09e137"
+   },
+   {
+    "ruta": "Source/BodyDesign/AstraTrayectoQ.inl",
+    "bytes": 27175,
+    "sha256": "9dcc44fbe1316c2ac4a685d8e11c57864b8c2c10adc44cffbd11ec4e79546170"
+   },
+   {
+    "ruta": "Source/BodyDesign/AstraVentilacionQ.inl",
+    "bytes": 33571,
+    "sha256": "c33b229320ea1c7c1b3e3fa1a8c939a9d1bc08ed1e3ae1cf73429d93bbbe114c"
+   },
+   {
+    "ruta": "Source/BodyDesign/AstraVerificacion.cpp",
+    "bytes": 120688,
+    "sha256": "59f54905d48a2d871ed0e4cc81def6d496154520058b0e5e6f272c25db55751c"
+   },
+   {
+    "ruta": "Source/BodyDesign/AstraViaETE.cpp",
+    "bytes": 31771,
+    "sha256": "1679197353757c3764b69e58cc010f9846d749714cb367c6be8f7b8e041ebe4d"
+   },
+   {
+    "ruta": "Source/BodyDesign/AstraViaETE.h",
+    "bytes": 406,
+    "sha256": "60a1308a58dbefdaaa0504641961c2e7fec2dda4c3395f03bd69b46cd2d0b1af"
+   },
+   {
+    "ruta": "Source/BodyDesign/AstraXenium.cpp",
+    "bytes": 35121,
+    "sha256": "66a2a55df272a08b6b27803bc101e33d5a85f58298cb0beccad7e933ebc16da9"
+   }
+  ],
+  "medicina": [
+   {
+    "ruta": "Colección/Realidad aumentada/Guías de producción/Anatomy Astra · Operaciones y contexto.zip",
+    "bytes": 1575837,
+    "sha256": "53de908d8d1d33ca17a4925d5149dfcd120abb073315ddc5ccda2699bf58ddae"
+   },
+   {
+    "ruta": "Colección/Realidad aumentada/Guías de producción/Versiones anteriores/Operaciones y contexto · coronaria 04.zip",
+    "bytes": 1232436,
+    "sha256": "4e3de1d39b6afc16142a6aa94c93780e161146b79fd5f9998a370fad732903bd"
+   },
+   {
+    "ruta": "Colección/Realidad aumentada/Guías de producción/Versiones anteriores/Operaciones y contexto · coronaria 05.zip",
+    "bytes": 1434028,
+    "sha256": "c5dc56aed29133276eacddd5412215b7b16ca38f4e298bce239767d9260d3ec4"
+   },
+   {
+    "ruta": "Colección/Realidad aumentada/Guías de producción/Versiones anteriores/Operaciones y contexto · coronaria 06.zip",
+    "bytes": 1495622,
+    "sha256": "c471724bd77f197abd18b2a63066c1b4689ee4d3eba53cdfcc9217b304d0e87a"
+   },
+   {
+    "ruta": "Colección/Índices y guías/Todos los videos actuales.m3u8",
+    "bytes": 4666,
+    "sha256": "aa03f4d34c849baeefad0c5c0e915052107d85ac102fa8a3f2c2b3f01babc473"
+   },
+   {
+    "ruta": "Colección/Índices y guías/Videos por órgano.md",
+    "bytes": 15446,
+    "sha256": "1a3fa6abf27158a470551f5105b5b08fcbcc4d4c6a205cb86ad181d2935a33c7"
+   },
+   {
+    "ruta": "Corazón/Bypass coronario/Bypass coronario · De la incisión al capilar.mp4",
+    "bytes": 183175895,
+    "sha256": "c25f4aa5944853d4f53225b49c92643677f2e632e2d118f785c27d5fb20a0ca3"
+   },
+   {
+    "ruta": "Corazón/Bypass coronario/Bypass coronario · Del tórax al corazón.mp4",
+    "bytes": 1106623015,
+    "sha256": "d8db08b3221167a7a765df1f4fc8dc795b88bea27fe207df544a280ffe97ca6b"
+   },
+   {
+    "ruta": "Corazón/Bypass coronario/Bypass coronario · Las arterias de la pared torácica.mp4",
+    "bytes": 201857891,
+    "sha256": "cfb3b5bf44e9d41e1dd8363637c89bb283423e89e0e9619cbf137ff8f2c13a0c"
+   },
+   {
+    "ruta": "Corazón/Bypass coronario/Evidencia/Bypass coronario · De la incisión al capilar · Control.json",
+    "bytes": 4611,
+    "sha256": "f2394f3c5a71407e079f046014afe086bc1abfec990eb6838041e41e31c98915"
+   },
+   {
+    "ruta": "Corazón/Bypass coronario/Evidencia/Bypass coronario · De la incisión al capilar · Escenas y tiempos.csv",
+    "bytes": 17987,
+    "sha256": "7706b4b06e0d28a1670cc4c015c0c40714f36ebe3b201174ddcad932ff9b412c"
+   },
+   {
+    "ruta": "Corazón/Bypass coronario/Evidencia/Bypass coronario · Del tórax al corazón · De la película a la clase.csv",
+    "bytes": 108982,
+    "sha256": "24dff43a2ee6adbb4b9d1f88a117a8d8cb5701a921a8bcf7741da7ca4d05cac8"
+   },
+   {
+    "ruta": "Corazón/Bypass coronario/Evidencia/Bypass coronario · Del tórax al corazón · Montaje.json",
+    "bytes": 21133,
+    "sha256": "688fe17168245ef7a5d92f8b52fbec7d72998b9ed1404346e132a2fb13df321d"
+   },
+   {
+    "ruta": "Corazón/Bypass coronario/Evidencia/Bypass coronario · El acercamiento durante la operación · Control.json",
+    "bytes": 2763,
+    "sha256": "d6379067e43b61439b6b02ecd6a8c27dc23a205452e2a9ebd4d5258b0b66ddfc"
+   },
+   {
+    "ruta": "Corazón/Bypass coronario/Evidencia/Bypass coronario · La incisión en dos escalas · Control.json",
+    "bytes": 2196,
+    "sha256": "708985d53c5bc9f9736f04b284dd777b421df15939c218f788be66ba72242607"
+   },
+   {
+    "ruta": "Corazón/Bypass coronario/Evidencia/Bypass coronario · Las arterias de la pared torácica · Control.json",
+    "bytes": 7905,
+    "sha256": "f3cf889682997f557ea6006273204272a236d5004e55d795902d967cd43665aa"
+   },
+   {
+    "ruta": "Corazón/Bypass coronario/Evidencia/Bypass coronario · Las arterias de la pared torácica · Escenas y tiempos.csv",
+    "bytes": 16246,
+    "sha256": "7622b0f073a5cf565e360464cd0d231b73ef46ec7915e8255116cc5bcd66e3f0"
+   },
+   {
+    "ruta": "Corazón/Bypass coronario/Evidencia/Operación · Bypass con la pared torácica · Tramos.json",
+    "bytes": 3768,
+    "sha256": "915367c82cfac187a29315bdde405a97679e476c518a4c370408fe057cd82174"
+   },
+   {
+    "ruta": "Corazón/Bypass coronario/Evidencia/Operación · De la pared del pecho al corazón · Control.json",
+    "bytes": 416,
+    "sha256": "65b71d634bebf9b2d1fdf11892caec4a39ad462420fbc17f29182b67b61972d6"
+   },
+   {
+    "ruta": "Corazón/Bypass coronario/Evidencia/Operación · De la pared del pecho al corazón · SHA256.txt",
+    "bytes": 676,
+    "sha256": "e6b18cfeed5bd13d03f11b9ebd386a41b92089f3cfdba6221e4f26b8f7710612"
+   },
+   {
+    "ruta": "Corazón/Bypass coronario/Evidencia/Operación · De la pared del pecho al corazón · Sincronía.csv",
+    "bytes": 8889,
+    "sha256": "846f0610f06711893195bc58b4eb6f9a5cc00d27cb8cf43a4140a7ac28910a46"
+   },
+   {
+    "ruta": "Corazón/Bypass coronario/Evidencia/Operación · Un puente para el corazón · Edición integrada · Control.json",
+    "bytes": 2855,
+    "sha256": "46c2325d3a5e266157099adcc4c5bf92bb2c6e25f679a30767a9f4432d06d939"
+   },
+   {
+    "ruta": "Corazón/Bypass coronario/Evidencia/Operación · Un puente para el corazón · Edición integrada · Escenas y tiempos.csv",
+    "bytes": 67139,
+    "sha256": "f6f722ba32525a52798e798c9af7e7908f73ce4cc7b72b06e9e212f22b721c86"
+   },
+   {
+    "ruta": "Corazón/Bypass coronario/Evidencia/Operación · Un puente para el corazón · Edición integrada · SHA256.txt",
+    "bytes": 915,
+    "sha256": "926a727519ac7055a070281138c00a2968a280768a01094948e5f4fba3ef2b65"
+   },
+   {
+    "ruta": "Corazón/Bypass coronario/Evidencia/Origen del injerto · Comparación del modelo.jpg",
+    "bytes": 412443,
+    "sha256": "91451a4f44f841f9aa90fde40539b2973825d90817d9312001974891e7064631"
+   },
+   {
+    "ruta": "Corazón/Bypass coronario/Evidencia/Piel y hemostasia · Por qué sangra al abrir el pecho · Control.json",
+    "bytes": 4155,
+    "sha256": "09fd259e0aa62329e7000aeac441e44855558ad8fe35c935e11cfa29328dd81c"
+   },
+   {
+    "ruta": "Corazón/Bypass coronario/Evidencia/Piel y hemostasia · Por qué sangra al abrir el pecho · Escenas y tiempos.csv",
+    "bytes": 15972,
+    "sha256": "59a3f1978ed957c127e9779c9d91e9bde2eed84983d50749281d79f74d23c6b0"
+   },
+   {
+    "ruta": "Corazón/Bypass coronario/Evidencia/Piel · Del modelo al microscopio.png",
+    "bytes": 1223737,
+    "sha256": "743aa4555b5436c07e7c052b4676ed9e0b92ae19f676e3724ef2d9998ee55d59"
+   },
+   {
+    "ruta": "Corazón/Bypass coronario/Evidencia/Piel · Qué pasa al retirar el aspirador · Control.json",
+    "bytes": 1761,
+    "sha256": "f05c811a454c5cc6e4b8e4b2dc33384c42682dc8a8cb2f17a4737e9986a3f077"
+   },
+   {
+    "ruta": "Corazón/Bypass coronario/Evidencia/Piel · Una herida, dos resultados · Control.json",
+    "bytes": 834,
+    "sha256": "5b03b9f7c1ff9f2424f8af893051e798a37c9a1739db6ffc87b17e6b1cc48eb5"
+   },
+   {
+    "ruta": "Corazón/Bypass coronario/Extractos/Bypass coronario · El acercamiento durante la operación.mp4",
+    "bytes": 33610022,
+    "sha256": "32ebbabd86eb4d9f969037ae6bfee1753bea323933a6400f1b105dd825c3c4af"
+   },
+   {
+    "ruta": "Corazón/Bypass coronario/Extractos/Bypass coronario · La incisión en dos escalas.mp4",
+    "bytes": 30567526,
+    "sha256": "ddf08cb8781e833e2c0d1835bb8f3e8a6ad3768fc7b8c2e3e2a332b2a32d3c55"
+   },
+   {
+    "ruta": "Corazón/Bypass coronario/Extractos/Piel · Qué pasa al retirar el aspirador.mp4",
+    "bytes": 15600591,
+    "sha256": "c290ff19b15ca9b194163108af7ac454f507c9c1af1b595b70fe9679ebc37f78"
+   },
+   {
+    "ruta": "Corazón/Bypass coronario/Extractos/Piel · Una herida, dos resultados.mp4",
+    "bytes": 8811595,
+    "sha256": "30388c1eb2f321531dace8ef3697a5666ea7371997539f650a67524f51c0c69c"
+   },
+   {
+    "ruta": "Corazón/Bypass coronario/Lecturas/Bypass coronario · De la incisión al capilar · Guía de lectura.md",
+    "bytes": 11492,
+    "sha256": "20be8ac967f2ca3c4fbc0d69ad0ce342b24bd8639757daa7443464cd7ef108ae"
+   },
+   {
+    "ruta": "Corazón/Bypass coronario/Lecturas/Bypass coronario · Del tórax al corazón · Guía de la operación.md",
+    "bytes": 8557,
+    "sha256": "0e9ab97194b41cb2af0e170888bacef37a50cc076eca2dc69010abb31c6227f0"
+   },
+   {
+    "ruta": "Corazón/Bypass coronario/Lecturas/Bypass coronario · Las arterias de la pared torácica · Guía de lectura.md",
+    "bytes": 12581,
+    "sha256": "d751cdb0fb7549196d9e7be81970ef06034fda4292535e59a0a7d37c2e35cbe8"
+   },
+   {
+    "ruta": "Corazón/Bypass coronario/Lecturas/Operación · De la pared del pecho al corazón · Guía de escenas.md",
+    "bytes": 7572,
+    "sha256": "1a3467aca8fd630a3e77072f3e38f7ee44f9e88e95e30b6f4d01ebcd4f9fb6cb"
+   },
+   {
+    "ruta": "Corazón/Bypass coronario/Lecturas/Operación · Un puente para el corazón · Capítulos.md",
+    "bytes": 39942,
+    "sha256": "d78d9039d47583969bf5454f39218fc1fef0e52ca3f2cf907bf9c0b3c5a2a6aa"
+   },
+   {
+    "ruta": "Corazón/Bypass coronario/Lecturas/Operación · Un puente para el corazón · Edición integrada · Guía de escenas.md",
+    "bytes": 30237,
+    "sha256": "d3186ed8d7061c96e26423b0956661f8e43e5ef5906c38eb02c7c22471240053"
+   },
+   {
+    "ruta": "Corazón/Bypass coronario/Lecturas/Operación · Un puente para el corazón · Edición integrada · Seis vistas.jpg",
+    "bytes": 807095,
+    "sha256": "a8a8adda105a123f5ecb7559aaf9510d77a66bba629bc2c127b1597554a96370"
+   },
+   {
+    "ruta": "Corazón/Bypass coronario/Lecturas/Piel y hemostasia · Por qué sangra al abrir el pecho · Guía de lectura.md",
+    "bytes": 11155,
+    "sha256": "a2427daa9ea59295857dab380020d4a3c4c743c760109c724805a8975e788ce7"
+   },
+   {
+    "ruta": "Corazón/Bypass coronario/Láminas/Dermis · Del modelo de Astra a la lámina humana.png",
+    "bytes": 1141977,
+    "sha256": "d64621ec27d7b460f2233886c9349bed615c6e34e138c5c84cc0c41350a8cef8"
+   },
+   {
+    "ruta": "Corazón/Bypass coronario/Láminas/Piel · A · La fuente continúa activa.png",
+    "bytes": 1389922,
+    "sha256": "bcd5c113a8fc5d220091c75f8103e852011663e1717fc4ad55d11621c146c656"
+   },
+   {
+    "ruta": "Corazón/Bypass coronario/Láminas/Piel · B · Tras el control local.png",
+    "bytes": 1426964,
+    "sha256": "d53692abd973c51dcc33122a66d38f9be57c2f751e268e6c9b75842561aa882f"
+   },
+   {
+    "ruta": "Corazón/Bypass coronario/Operación · Bypass con la incisión ampliada · VLC.m3u8",
+    "bytes": 559,
+    "sha256": "1fedadd9677142711c5d15c1c75aef16e0de2486ab46649baed38dfe8b5b39d3"
+   },
+   {
+    "ruta": "Corazón/Bypass coronario/Operación · Bypass con la pared torácica · VLC.m3u8",
+    "bytes": 1941,
+    "sha256": "6c5f0c2e046dd7a5b5d38158638e866d938614c375597ec6a9507dcdf672076b"
+   },
+   {
+    "ruta": "Corazón/Bypass coronario/Operación · De la pared del pecho al corazón.mp4",
+    "bytes": 158199168,
+    "sha256": "b05b10a21900af3833e36df2628ce34e97ab8e311b00afe73e909bfb5311ea8a"
+   },
+   {
+    "ruta": "Corazón/Bypass coronario/Operación · Un puente para el corazón · Edición integrada.mp4",
+    "bytes": 870213196,
+    "sha256": "c7128f2d9aa65fd284b8d69da41e321a6fa9bfcd2cb187cf17b4b868814b7616"
+   },
+   {
+    "ruta": "Corazón/Bypass coronario/Operación · Un puente para el corazón.mp4",
+    "bytes": 748498751,
+    "sha256": "fcc12479c23e69191aff3ddc3f5b192cf3d0169bb0fd6f20ea67c718fffbbbae"
+   },
+   {
+    "ruta": "Corazón/Bypass coronario/Piel y hemostasia · Por qué sangra al abrir el pecho.mp4",
+    "bytes": 134334700,
+    "sha256": "632761dd59c2820a558996d230639f45c02ebeca0a94c1d7c4df51d823de912f"
+   },
+   {
+    "ruta": "Corazón/Bypass coronario/Reproducir en orden.m3u8",
+    "bytes": 289,
+    "sha256": "c6ae7d5c44e78273f6186d2a344945bb51fad5de88c2800408f7ce94e4d7ffbd"
+   },
+   {
+    "ruta": "Corazón/Bypass coronario/SHA256.txt",
+    "bytes": 2404,
+    "sha256": "4408e7ae0c529c49b3c9afa0e4053b3feee6c6899e19c495c4d2d5eacc08342b"
+   },
+   {
+    "ruta": "Corazón/Bypass coronario/Subtítulos/Bypass coronario · De la incisión al capilar.srt",
+    "bytes": 6096,
+    "sha256": "4e597a43e91b13d96f2b0ceffe9dfdfe46834bdba6ee762d498e4f90c7f0f425"
+   },
+   {
+    "ruta": "Corazón/Bypass coronario/Subtítulos/Bypass coronario · Del tórax al corazón.srt",
+    "bytes": 52198,
+    "sha256": "f5bdf889023c2b15222d1c16f2e4fa715809c464f086e6e52c4bb407365e2e3a"
+   },
+   {
+    "ruta": "Corazón/Bypass coronario/Subtítulos/Bypass coronario · El acercamiento durante la operación.srt",
+    "bytes": 872,
+    "sha256": "639f7120d3676810f73d5f3ba1a903a1622d3e50575d9f7b3dbdea8e5978099c"
+   },
+   {
+    "ruta": "Corazón/Bypass coronario/Subtítulos/Bypass coronario · La incisión en dos escalas.srt",
+    "bytes": 736,
+    "sha256": "2e14b6a8a47f85ebf94911469e2f7e9f349e6a27c981d96d0105acb325917e47"
+   },
+   {
+    "ruta": "Corazón/Bypass coronario/Subtítulos/Bypass coronario · Las arterias de la pared torácica.srt",
+    "bytes": 6490,
+    "sha256": "4fedb14422fac1e7a32f258e29c4180ec0507b519de4aa2a99502e9803e88a01"
+   },
+   {
+    "ruta": "Corazón/Bypass coronario/Subtítulos/Operación · De la pared del pecho al corazón.srt",
+    "bytes": 4482,
+    "sha256": "bb3c4bf5fd75f9cedbd9f3b8e282f80e236e1a7e4d8aea3706af03874ae93eea"
+   },
+   {
+    "ruta": "Corazón/Bypass coronario/Subtítulos/Operación · Un puente para el corazón · Edición integrada.srt",
+    "bytes": 46272,
+    "sha256": "daff70055a4bed0486cc514c01b420279f9e5ad3e7ed3d2696db0b864a3cc9ac"
+   },
+   {
+    "ruta": "Corazón/Bypass coronario/Subtítulos/Piel y hemostasia · Por qué sangra al abrir el pecho.srt",
+    "bytes": 6936,
+    "sha256": "785f14d50017717f3862aeb8c7bda425f11a6e7c00621c6fe544cfefaec706c6"
+   },
+   {
+    "ruta": "Corazón/Bypass coronario/Subtítulos/Piel · Qué pasa al retirar el aspirador.srt",
+    "bytes": 1557,
+    "sha256": "09c5c7ca358ad13225135bc082c8f8ac2c4786a1838c9c1cc970051ff6d6e5a3"
+   },
+   {
+    "ruta": "Corazón/Bypass coronario/Subtítulos/Piel · Una herida, dos resultados.srt",
+    "bytes": 580,
+    "sha256": "4aa71c2b51a4aa294674e4bd0855be4b082d2550a1c675f7fa76d5bfbb173095"
+   },
+   {
+    "ruta": "Estómago/Gastrectomía en manga por laparoscopia/Evidencia/Operación · Manga gástrica, del abdomen al pulmón · Control.json",
+    "bytes": 424,
+    "sha256": "c527c4e56839ab4e114678d3d232b188b128e58679beb0baaf196fc4bd0dc467"
+   },
+   {
+    "ruta": "Estómago/Gastrectomía en manga por laparoscopia/Evidencia/Operación · Manga gástrica, del abdomen al pulmón · SHA256.txt",
+    "bytes": 854,
+    "sha256": "95a63069492a6cf72b4eda88d73bfd7d097bec2372a7f940b4694dbf7db36dd8"
+   },
+   {
+    "ruta": "Estómago/Gastrectomía en manga por laparoscopia/Evidencia/Operación · Manga gástrica, del abdomen al pulmón · Sincronía.csv",
+    "bytes": 31500,
+    "sha256": "48c38c70d5f614c4da2fbffedf4f092ea77925b0f6577ee527fba93e3374f716"
+   },
+   {
+    "ruta": "Estómago/Gastrectomía en manga por laparoscopia/Lecturas/Operación · Manga gástrica, del abdomen al pulmón · Guía de escenas.md",
+    "bytes": 55647,
+    "sha256": "179f22faaff31da5c3a7cb597ff7a86e63570dac3dd0cfa63c67c5c68e45c0b7"
+   },
+   {
+    "ruta": "Estómago/Gastrectomía en manga por laparoscopia/Lecturas/Operación · Manga gástrica, del abdomen al pulmón · Seis vistas.jpg",
+    "bytes": 740750,
+    "sha256": "a336e375f744ba4e12ba77c554457abc9fc0bb767ec4ff1f97872246185333c0"
+   },
+   {
+    "ruta": "Estómago/Gastrectomía en manga por laparoscopia/Operación · Manga gástrica, del abdomen al pulmón.mp4",
+    "bytes": 352971941,
+    "sha256": "dc7b598aee3761b83763df572b860404ccdb279a4255d7586d32f0bc5309561c"
+   },
+   {
+    "ruta": "Estómago/Gastrectomía en manga por laparoscopia/Subtítulos/Operación · Manga gástrica, del abdomen al pulmón.srt",
+    "bytes": 15924,
+    "sha256": "bc4af7a0d0a1b43a1d8ba7aaa079f5578cd7ed2650a7fcc8b849c4ce4e8590dc"
+   }
+  ]
+ }
+}

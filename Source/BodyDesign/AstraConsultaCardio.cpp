@@ -107,6 +107,11 @@ static bool LeerResultado(const FDoc& j,FAstraResultadoCardio& r){
     if(j->HasField(TEXT("frase_operacion"))){
         if(r.Origen!=TEXT("bypass")||!Entero(j,TEXT("frase_operacion"),r.FraseOperacion)||r.FraseOperacion<0
           ||r.FraseOperacion>=1024||!Cadena(j,TEXT("texto_operacion"),r.TextoRelato,1600))return false;
+        // La cita adicional no reemplaza la locución. El atlas coteja el documento local antes de ofrecer el acceso.
+        FString pie,accion;
+        if(Cadena(j,TEXT("leyenda_operacion"),pie,1500)&&Cadena(j,TEXT("acceso_operacion"),accion,16)){
+            r.LeyendaOperacion=MoveTemp(pie);r.AccesoOperacion=MoveTemp(accion);
+        }
     }
     if(j->HasField(TEXT("frase_local"))){
         if(r.Origen!=TEXT("cardio")||!Entero(j,TEXT("plano"),r.Plano)||r.Plano!=1000+r.Orden||
@@ -237,7 +242,9 @@ bool FAstraConsultaCardio::Enviar(const FString& Pregunta,const FString& Context
     }
     const FString argumentos=FString::Printf(TEXT("-I -B -X utf8 \"%s\" --entrada \"%s\" --salida \"%s\""),*lector,*origen,*destino);
     t.Inicio=FPlatformTime::Seconds();
-    t.Proceso=FPlatformProcess::CreateProc(*motor,*argumentos,false,true,true,nullptr,-1,*base,nullptr,nullptr);
+    // Es una consulta interactiva. El lector local limita ONNX a un hilo.
+    // La prioridad normal evita que otras tareas de fondo bloqueen una pregunta.
+    t.Proceso=FPlatformProcess::CreateProc(*motor,*argumentos,false,true,true,nullptr,0,*base,nullptr,nullptr);
     if(!t.Proceso.IsValid()){
         Fallo(TEXT("No se pudo iniciar el lector de la aplicación."));return false;
     }

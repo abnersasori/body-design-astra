@@ -1,0 +1,32 @@
+1
+00:00:00,000 --> 00:00:03,011
+Mirá la misma herida dos veces.
+
+2
+00:00:03,011 --> 00:00:06,105
+En ambos lados se retira la sangre.
+
+3
+00:00:07,000 --> 00:00:10,086
+A la derecha también se controla la fuente.
+
+4
+00:00:10,086 --> 00:00:13,905
+¿Qué pasará cuando se retiren los instrumentos?
+
+5
+00:00:14,500 --> 00:00:16,516
+Seguí la línea roja.
+
+6
+00:00:16,516 --> 00:00:20,183
+Indica cuánta sangre sigue saliendo del vaso.
+
+7
+00:00:21,167 --> 00:00:24,076
+A la izquierda vuelve a juntarse sangre.
+
+8
+00:00:24,076 --> 00:00:27,801
+A la derecha, la salida se ha reducido.
+

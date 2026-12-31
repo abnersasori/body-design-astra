@@ -46,7 +46,7 @@ bool Cargar(Lectura& estado){
 }
 
 bool OP::HabilitaCaso()const{
-    return Enlace<0&&Panel.IsEmpty()&&!Portada()&&MomentoVuelta<0.&&(GrupoEstudio()||N().Panel.StartsWith(TEXT("gong"))||N().Panel.StartsWith(TEXT("vyas"))||N().Modelo==TEXT("tono"));
+    return Enlace<0&&(Panel.IsEmpty()||EfectosActivos())&&!Portada()&&MomentoVuelta<0.&&(EsEco()||GrupoEstudio()||N().Panel.StartsWith(TEXT("gong"))||N().Panel.StartsWith(TEXT("vyas"))||N().Modelo==TEXT("tono"));
 }
 void OP::CentrarCaso(A& a){
     a.Giro=a.Elevacion=0.;Acercar=a.Zoom=1.;a.Arrastre=false;Pieza=Parte=-1;Foco=0.;NombreParte.Reset();
@@ -57,8 +57,9 @@ bool OP::MandoDeCaso(A& a,const FString& cmd,double posicion){
         if(cmd!=TEXT("op.estudio.abrir")||!HabilitaCaso()||a.Grabador.IsValid())return true;
         const bool gong=N().Panel.StartsWith(TEXT("gong"));
         if(gong)AstraLecturaCaso::Cargar(visor);
-        AntesDeLeer=Guardar(a);
+        AntesDeLeer=Guardar(a);Panel.Reset();
         a.PararVoz();a.Pausa=true;Estado.Reset();CentrarCaso(a);
+        if(EsEco()){visor.Empezar(false,0);IniciarEco();return true;}
         if(GrupoEstudio()){
             visor.Empezar(false,0);
             Estudio.Empezar(Es(TEXT("externa")));return true;
@@ -74,16 +75,17 @@ bool OP::MandoDeCaso(A& a,const FString& cmd,double posicion){
        cmd.StartsWith(TEXT("op.pieza."))||cmd==TEXT("zoom+")||cmd==TEXT("zoom-"))return false;
     if(cmd==TEXT("op.estudio.salir")||cmd==TEXT("op.estudio.red")||cmd==TEXT("op.volver")||cmd==TEXT("atras")){
         const bool practica=cmd==TEXT("op.estudio.red");
-        const bool vaso=visor.Angio();
+        const bool vaso=visor.Angio(),eco=EsEco();
         const Registro anterior=AntesDeLeer;visor.Paso=-1;visor.Foto=false;
         Restaurar(a,anterior);
         if(practica){
             IniciarRed(a);Recalcular(Variables{});Comparacion=Alterado=Vivo;
-            FaltaRegistro=SenalAntes=false;Seleccionar(a,vaso?1:5);
+            FaltaRegistro=SenalAntes=false;Seleccionar(a,eco?2:vaso?1:5);
             NotaRed=TEXT("Ejemplo independiente. Los valores de este laboratorio proceden del circuito didáctico.");
         }
         return true;
     }
+    if(EsEco())return MandoEco(a,cmd,posicion);
     if(GrupoEstudio())return AccionEstudio(a,cmd,posicion);
     if(cmd==TEXT("op.estudio.copiar")){
         const TCHAR* url=visor.Gong?TEXT("https://doi.org/10.3389/fcvm.2026.1766112"):TEXT("https://doi.org/10.7759/cureus.7045");
@@ -245,14 +247,16 @@ void OP::ImagenDeCaso(P& p,double x,double y,double w,double h){
     }
     const bool dia=r.Paso==3;
     Franja(p,x,y,w,TEXT("ECG DE LAS PRIMERAS DOS HORAS"),TEXT("Figura 2    ·    Registro inicial"),azul);
-    const auto caja=Cuadro(p,TEXT("Vyas2.jpg"),x,top,w,hh);
-    const double ww=caja.Right-caja.Left,aa=caja.Bottom-caja.Top;
-    Marco(p,caja.Left+.493*ww,caja.Top+.151*aa,.244*ww,.316*aa,0x007E84);
-    Marco(p,caja.Left+.741*ww,caja.Top+.009*aa,.252*ww,.132*aa,0x007E84);
-    p.Txt(x,top+hh+7.,TEXT("Vyas, Khan y Singh    ·    CC BY    /    Recuadros añadidos en V2, V3 y V4"),11.8,gris,false,w,1);
+    const Ventana zona=Ventana{}.Acercar(.613,.235,.39,dia?0.:r.Lupa);
+    const auto caja=Cuadro(p,TEXT("Vyas2.jpg"),x,top,w,hh,-1,zona.x,zona.y,zona.b,zona.d);
+    if(!dia){
+        const V2 a=zona.Pantalla(caja,.493,.167),b=zona.Pantalla(caja,.737,.314);
+        Marco(p,a.X,a.Y,b.X-a.X,b.Y-a.Y,0x007E84);
+    }
+    p.Txt(x,top+hh+7.,dia?TEXT("Vyas, Khan y Singh   ·   CC BY 4.0   /   Imagen de las primeras dos horas"):TEXT("Vyas, Khan y Singh   ·   CC BY 4.0   /   Recuadro añadido en V2"),11.8,gris,false,w,1);
     Ficha(p,x,y+h-147.,w,147.,dia?TEXT("DÍA SIGUIENTE    /    SEGÚN EL INFORME, SIN OTRA IMAGEN"):TEXT("ANTES DE VER LOS VASOS"),
         dia?TEXT("Volvió el dolor y persistían alteraciones del segmento ST en V2, V3 y V4. El registro de arriba es anterior. El equipo realizó otro bypass con vena safena. El paciente recibió el alta nueve días después de la segunda cirugía."):
-        TEXT("El electrocardiograma muestra señales eléctricas vistas desde distintas orientaciones. Localizá V2 y V3 en la tercera columna y V4 en la cuarta. Para buscar una explicación en el injerto, los médicos usaron angiografía."),dia?ambar:azul,14.5);
+        TEXT("Las tres filas de arriba tienen cuatro derivaciones cada una. Cada derivación muestra una perspectiva eléctrica. Buscá V2 en la tercera columna de la segunda fila. Con D la podés ampliar. La angiografía muestra el interior del injerto."),dia?ambar:azul,14.5);
 }
 
 

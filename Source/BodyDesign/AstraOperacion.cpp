@@ -1,5 +1,7 @@
 #include "AstraOperacion.h"
+#include "AstraPreguntas.h"
 #include "AstraClaseVinculo.h"
+#include "AstraRelojPelicula.inl"
 #include "AstraSensorACT.h"
 #include "AstraPantalla.h"
 #include "AstraEstudioCorazon.h"
@@ -46,6 +48,11 @@ bool OP::Cargar(A& a){
         q.Id=leer(TEXT("id"));q.Nombre=leer(TEXT("titulo"));q.Modelo=leer(TEXT("modelo"));q.Grupo=leer(TEXT("etapa"));q.Panel=leer(TEXT("panel"));
         q.Pregunta=leer(TEXT("pregunta"));q.Entrada=leer(TEXT("entrada"));q.Instrumento=leer(TEXT("instrumento"));
         q.Resultado=leer(TEXT("resultado"));q.Limite=leer(TEXT("limite"));q.Consulta=leer(TEXT("vinculo"));
+        // La ficha histórica se refiere al dibujo sin ramos. Este modelo ya los muestra.
+        if(q.Id==TEXT("incision")&&q.Modelo==TEXT("torax")&&q.Limite.Contains(TEXT("omite sangre")))
+            q.Limite=TEXT("El detalle ilustra el sangrado de la piel. El tamaño de la gota y el tiempo de apertura son didácticos. La incisión del hueso corresponde a otro paso.");
+        if(q.Id==TEXT("mamaria")&&q.Modelo==TEXT("torax")&&q.Limite.Contains(TEXT("omitiendo las ramas")))
+            q.Limite=TEXT("Las ramas laterales y los cierres son ejemplos de la reconstrucción. El número y el trayecto de las ramas varían de una persona a otra.");
         q.Padre=leer(TEXT("origen"));q.Antes=leer(TEXT("anterior"));q.Despues=leer(TEXT("siguiente"));q.Caso=leer(TEXT("caso"));q.Rama=leer(TEXT("rama"));
         q.Seccion=entero(TEXT("grupo"));q.Orden=entero(TEXT("orden"));q.Fase=entero(TEXT("fase"));q.Local=entero(TEXT("local"));q.Total=entero(TEXT("total"));
         if(q.Id.IsEmpty()||q.Orden!=o.Pasos.Num()-2||o.PorID.Contains(q.Id))return false;
@@ -144,7 +151,37 @@ bool OP::Cargar(A& a){
            num!=o.TextoAbdominal.Num()||t.Duracion<=t.Inicio.Last()||t.Inicio[0]!=0.)return false;
         capitulos.Add(MoveTemp(t));
     }
+    if(auto lectura=AstraDatos::Leer(TEXT("operacion/ecoguia.json"))){
+        // El curso orienta la mirada sobre las mismas imágenes de ETE y conserva el lugar de regreso.
+        FAstraTexto t;
+        t.Id=TEXT("by_ecoguia");t.Titulo=lectura->GetStringField(TEXT("titulo"));t.Bajada=TEXT("Del esófago al movimiento de la mitral");
+        t.Grupo=TEXT("Operación");t.Seccion=TEXT("bypass");t.Duracion=lectura->GetNumberField(TEXT("duracion"));
+        for(const auto& v:lectura->GetArrayField(TEXT("frases")))t.Frases.Add(v->AsString());
+        for(const auto& v:lectura->GetArrayField(TEXT("inicio"))){
+            const double q=v->AsNumber();
+            if(!FMath::IsFinite(q)||q<0.||(!t.Inicio.IsEmpty()&&q<=t.Inicio.Last()))return false;
+            t.Inicio.Add(q);
+        }
+        for(const auto& v:lectura->GetArrayField(TEXT("fichas"))){
+            const auto& datos=v->AsArray();
+            if(datos.Num()!=2)return false;
+            o.TitulosEco.Add(datos[0]->AsString());o.NotasEco.Add(datos[1]->AsString());
+        }
+        const auto& planos=lectura->GetArrayField(TEXT("focos"));
+        const int32 num=t.Frases.Num();
+        if(num!=AstraGuiaEco::Total||num!=t.Inicio.Num()||num!=o.TitulosEco.Num()||num!=planos.Num()||
+           t.Inicio[0]!=0.||!FMath::IsFinite(t.Duracion)||t.Duracion<=t.Inicio.Last())return false;
+        for(int32 i=0;i<num;++i)if(planos[i]->AsNumber()!=AstraGuiaEco::Plano(i))return false;
+        capitulos.Add(MoveTemp(t));
+    }
+    if(!o.CargarTrayecto(capitulos))UE_LOG(LogTemp,Warning,TEXT("No se pudo abrir la ampliación del injerto."));
+    if(!o.CargarQuirofano(capitulos))UE_LOG(LogTemp,Warning,TEXT("Faltan la guía de quirófano o sus enlaces."));
+    if(!o.CargarPiel(capitulos))UE_LOG(LogTemp,Warning,TEXT("Falta la lección de piel y hemostasia."));
+    if(!o.CargarPared(capitulos))UE_LOG(LogTemp,Warning,TEXT("Sin lección de pared anterior."));
+    if(!o.CargarBorde(capitulos))UE_LOG(LogTemp,Warning,TEXT("No se pudo cargar el enlace de la incisión."));
     for(auto& t:capitulos){a.Indice.Add(t.Id,a.Capitulos.Num());a.Capitulos.Add(MoveTemp(t));}
+    o.CargarFiguras(a);
+    if(!o.CargarEfectos(a))UE_LOG(LogTemp,Warning,TEXT("El índice local de efectos no coincide con el recorrido. Se conserva la ficha básica."));
     a.Operacion=MoveTemp(nueva);
     return true;
 }
@@ -156,10 +193,72 @@ bool OP::Abrir(A& a,const FString& orden){
     FString k=AstraNormaliza(orden);
     if(k==TEXT("inicio")||k==TEXT("portada"))k=TEXT("inicio");
     else if(k==TEXT("bypass")||k==TEXT("operacion")||k==TEXT("cirugia coronaria"))k=TEXT("cuerpo");
+    else if(k==TEXT("manga gastrica")||k==TEXT("gastrectomia")||k==TEXT("obesidad")||k==TEXT("cirugia gastrica"))k=TEXT("quirofano");
+    else if(k==TEXT("mamaria interna")||k==TEXT("origen del puente")||k==TEXT("puente coronario"))k=TEXT("trayecto");
+    else if(k==TEXT("piel toracica")||k==TEXT("piel y hemostasia")||k==TEXT("sangrado del esternon"))k=TEXT("piel");
+    else if(k==TEXT("trayecto")||k.StartsWith(TEXT("trayecto "))){}
+    else if(k==TEXT("quirofano")||k.StartsWith(TEXT("quirofano "))){}
     else if(k.StartsWith(TEXT("bypass ")))k=k.Mid(7).TrimStartAndEnd();
     else if(k.StartsWith(TEXT("operacion ")))k=k.Mid(10).TrimStartAndEnd();
     else return false;
     if(!Cargar(a))return false;
+    if(AstraPeliculaCoronaria::PareceMarca(k)){
+        const auto* entrada=AstraPeliculaCoronaria::Leer(k);
+        if(!entrada)return false;
+        const FString idPelicula(entrada->Escena);
+        if(idPelicula==TEXT("trayecto"))return a.Operacion->IniciarTrayecto(a,entrada->Frase);
+        const int32* ix=a.Operacion->PorID.Find(idPelicula);
+        if(!ix||!a.Operacion->Pasos.IsValidIndex(*ix))return false;
+        const int32 numCap=a.Operacion->Pasos[*ix].Indice;
+        if(!a.Capitulos.IsValidIndex(numCap)||!a.Capitulos[numCap].Inicio.IsValidIndex(entrada->Frase))return false;
+        a.Operacion->Cambiar(a,idPelicula,a.Capitulos[numCap].Inicio[entrada->Frase]);
+        return true;
+    }
+    if(k==TEXT("pared"))return a.Operacion->IniciarPared(a);
+    if(k.StartsWith(TEXT("pared "))){
+        const FString n=k.Mid(6).TrimStartAndEnd();
+        if(n.IsEmpty()||n.Len()>2||!n.IsNumeric())return false;
+        const int32 i=FCString::Atoi(*n);
+        return i>0&&FString::FromInt(i)==n&&a.Operacion->IniciarPared(a,i-1);
+    }
+    if(k==TEXT("borde"))return a.Operacion->IniciarPiel(a,0,true);
+    if(k.StartsWith(TEXT("borde "))){
+        const FString num=k.Mid(6).TrimStartAndEnd();
+        if(num.IsEmpty()||num.Len()>2||!num.IsNumeric())return false;
+        const int32 v=FCString::Atoi(*num);
+        return v>0&&FString::FromInt(v)==num&&a.Operacion->IniciarPiel(a,v-1,true);
+    }
+    if(k==TEXT("piel"))return a.Operacion->IniciarPiel(a);
+    if(k.StartsWith(TEXT("piel "))){
+        const FString num=k.Mid(5).TrimStartAndEnd();
+        if(num.IsEmpty()||num.Len()>2||!num.IsNumeric())return false;
+        const int32 v=FCString::Atoi(*num);
+        return v>0&&FString::FromInt(v)==num&&a.Operacion->IniciarPiel(a,v-1);
+    }
+    if(k==TEXT("trayecto"))return a.Operacion->IniciarTrayecto(a);
+    if(k.StartsWith(TEXT("trayecto "))){
+        const FString num=k.Mid(9).TrimStartAndEnd();
+        if(num.IsEmpty()||num.Len()>2||!num.IsNumeric())return false;
+        const int32 v=FCString::Atoi(*num);
+        return v>0&&FString::FromInt(v)==num&&a.Operacion->IniciarTrayecto(a,v-1);
+    }
+    if(k==TEXT("quirofano"))return a.Operacion->IniciarQuirofano(a);
+    if(k.StartsWith(TEXT("quirofano "))){
+        const FString num=k.Mid(10).TrimStartAndEnd();
+        if(num.IsEmpty()||num.Len()>2)return false;
+        for(const auto d:num)if(!FChar::IsDigit(d))return false;
+        const int32 v=FCString::Atoi(*num);
+        return v>0&&a.Operacion->IniciarQuirofano(a,v-1);
+    }
+    if(k==TEXT("ecoguia"))return a.Operacion->IniciarGuiaEco(a);
+    if(k.StartsWith(TEXT("ecoguia "))){
+        // Las frases son 1 a 27 para el lector y 0 a 26 dentro del contrato.
+        const FString s=k.Mid(8).TrimStartAndEnd();
+        if(s.IsEmpty()||s.Len()>2)return false;
+        for(const auto c:s)if(!FChar::IsDigit(c))return false;
+        const int32 numero=FCString::Atoi(*s);
+        return numero>=1&&numero<=AstraGuiaEco::Total&&a.Operacion->IniciarGuiaEco(a,numero-1);
+    }
     if(k==TEXT("practica")||k.StartsWith(TEXT("practica "))){
         const FString digito=k==TEXT("practica")?FString(TEXT("1")):k.Mid(9).TrimStartAndEnd();
         if(digito.Len()!=1||!digito.IsNumeric())return false;
@@ -172,6 +271,29 @@ bool OP::Abrir(A& a,const FString& orden){
     a.Operacion->Cambiar(a,k);
     return true;
 }
+// Recorre la misma tabla que usa la aplicación. Ninguna apertura ni sonido durante la comprobación.
+bool AstraEnsayoIndicePelicula(const FAstraAtlas& atlas){
+    if(!atlas.Operacion)return false;
+    const auto& prueba=*atlas.Operacion;
+    int32 n=0;
+    for(const auto& fila:AstraPeliculaCoronaria::Indice){
+        const int32 ms=fila.Milisegundos;
+        const int32 parte=(ms+500)/1000;
+        const FString tiempoExacto=FString::Printf(TEXT("%02d:%02d.%03d"),ms/60000,(ms/1000)%60,ms%1000);
+        const FString segundos=FString::Printf(TEXT("%02d:%02d"),parte/60,parte%60);
+        if(AstraPeliculaCoronaria::Leer(tiempoExacto)!=&fila||AstraPeliculaCoronaria::Leer(segundos)!=&fila)return false;
+        const FString id(fila.Escena);
+        const int32* ind=atlas.Indice.Find(TEXT("by_")+id);
+        if(!ind||!atlas.Capitulos.IsValidIndex(*ind)||!atlas.Capitulos[*ind].Inicio.IsValidIndex(fila.Frase))return false;
+        if(id==TEXT("trayecto")){if(!prueba.OrigenVaso.IsValidIndex(fila.Frase))return false;}
+        else{
+            const int32* paso=prueba.PorID.Find(id);
+            if(!paso||!prueba.Pasos.IsValidIndex(*paso)||prueba.Pasos[*paso].Indice!=*ind)return false;
+        }
+        ++n;
+    }
+    return n==332;
+}
 void OP::MaterialNormal(A& a){
     if(a.Malla.IsValid()&&Previo.IsValid()){
         a.Malla->SetMaterial(0,Previo.Get());Previo.Reset();
@@ -183,12 +305,23 @@ void OP::Preparar(A& a){
     Enlace=-1;NotasRed=false;VueltaRed=-1.;CifraFija=CifraBajoCursor=-1;
     Prediccion={};DesdePrediccion={};Meseta={};Lector.Paso=-1;Lector.Foto=false;
     Visitando=false;PruebaManual=false;MantenerEncuadre=false;CorteRed=false;
+    RetornoEco=MemoriaEco{};
+    SeguimosIncision=false;DetalleYaVisto=false;
+    ClaseBorde=a.Cap().Id==TEXT("by_borde");VuelveAPiel=false;DesdePiel=Registro{};
+    ClasePared=a.Cap().Id==TEXT("by_pared");MarcasPared=true;
+    ClasePiel=ClasePared||ClaseBorde||a.Cap().Id==TEXT("by_piel");PruebaPiel=false;CorrePiel=false;VueltaPiel=Registro{};
+    ClaseT=a.Cap().Id==TEXT("by_trayecto");
+    if(!ClaseT)VueltaT=Registro{};
+    ClaseQ=a.Cap().Id==TEXT("by_quirofano");
+    if(a.Cap().Id!=TEXT("by_abdomen"))Q.Inicia();
+    ClaseEco=a.Cap().Id==TEXT("by_ecoguia");
     ClaseAbdomen=a.Cap().Id==TEXT("by_abdomen");
     if(ClaseAbdomen)Abdomen=AstraPresionAbdominal::Mesa{};
     else DesdeSala=RegresoExperimento{};
     ClaseLatido=a.Cap().Id==TEXT("by_vinculo");Demostracion=ClaseAbdomen||ClaseLatido||a.Cap().Id==TEXT("by_laboratorio");
-    Actual=Demostracion?PorID.FindRef(TEXT("lectura")):PorID.FindRef(a.Cap().Id.Mid(3));
+    Actual=ClaseEco?PorID.FindRef(TEXT("latido")):(Demostracion||ClaseQ||ClaseT||ClasePiel)?PorID.FindRef(TEXT("lectura")):PorID.FindRef(a.Cap().Id.Mid(3));
     Pieza=Parte=-1;Foco=0.;Acercar=1.;Anterior=U=Local=Reloj=Pulso=Evaluacion=0.;PausaMenu=false;EnRetorno=false;
+    ConsultaExterna=false;TiempoVideo=-1.;
     Panel.Reset();Estado.Reset();Texto.Reset();MomentoVuelta=-1.;Visible=0;Trayecto.Reset();Oculto=false;
     Viaje=FVector::ZeroVector;AntesDeVolver=FVector::ZeroVector;
     NombreParte.Reset();FaltaRegistro=false;
@@ -201,7 +334,17 @@ void OP::Preparar(A& a){
     if(a.Malla.IsValid()){
         auto* m=a.Malla.Get();
         if(!Previo.IsValid())Previo.Reset(m->GetMaterial(0));
-        if(!Material.IsValid())Material.Reset(LoadObject<UMaterialInterface>(nullptr,TEXT("/Game/Astra/M_AstraFoco.M_AstraFoco")));
+        // La clase 181-192 viaja en el vértice y sólo tiene significado en esta familia de vistas.
+        const FString& seccion=a.Cap().Id;
+        const bool paredMaterial=seccion==TEXT("by_pared")||seccion==TEXT("by_esternon")||seccion==TEXT("by_separador")||
+            seccion==TEXT("by_trayecto")||seccion==TEXT("by_mamaria")||seccion==TEXT("by_conducto")||
+            seccion==TEXT("by_piel")||seccion==TEXT("by_borde");
+        const FName deseado=paredMaterial?FName(TEXT("M_AstraPared")):FName(TEXT("M_AstraFoco"));
+        if(!Material.IsValid()||Material.Get()->GetFName()!=deseado){
+            UMaterialInterface* perfilPared=paredMaterial?LoadObject<UMaterialInterface>(nullptr,TEXT("/Game/Astra/M_AstraPared.M_AstraPared")):nullptr;
+            if(!perfilPared)perfilPared=LoadObject<UMaterialInterface>(nullptr,TEXT("/Game/Astra/M_AstraFoco.M_AstraFoco"));
+            Material.Reset(perfilPared);
+        }
         if(Material.IsValid())m->SetMaterial(0,Material.Get());
         m->SetWorldTransform(FTransform::Identity);m->SetVisibility(true);
     }
@@ -210,6 +353,9 @@ void OP::Preparar(A& a){
         Variables inicial;inicial.Acoplar=ClaseLatido;Recalcular(inicial);Comparacion=Alterado=Vivo;
         RelojRed=0.;Seleccionar(a,ClaseLatido?2:0);
     }
+    if(ClasePiel){Frase=INDEX_NONE;ActualizarPiel(a,0.);}
+    if(ClaseQ||ClaseT){Frase=INDEX_NONE;ActualizarQuirofano(a,0.);}
+    if(ClaseEco){Lector.Empezar(false,0);ActualizarGuiaEco(a);}
     if(Portada()){Auto=true;Pila.Reset();Regreso=Registro{};Visitando=false;}
 }
 void OP::Cambiar(A& a,const FString& k,double instante){
@@ -222,9 +368,9 @@ void OP::Cambiar(A& a,const FString& k,double instante){
 OP::Registro OP::Guardar(A& a)const{
     Registro r;
     r.Id=N().Id;r.Tiempo=a.Tiempo;r.Pausa=Panel.IsEmpty()?a.Pausa:PausaMenu;r.Giro=a.Giro;r.Elev=a.Elevacion;r.Zoom=a.Zoom;
-    r.Reloj=Reloj;r.U=U;r.Manual=Manual;r.Fijo=Fijo;r.Mandos=Ajuste;r.Viaje=Viaje;r.Parte=Parte;
+    r.Reloj=Reloj;r.U=U;r.TiempoVideo=TiempoVideo;r.Manual=Manual;r.Fijo=Fijo;r.Mandos=Ajuste;r.Viaje=Viaje;r.Parte=Parte;
     r.NombrePieza=NombreParte;r.FaltaRegistro=FaltaRegistro;
-    r.Organo=LibreSistema;r.Pieza=Pieza;r.Posicion=FocoCM;r.Comparar=Comparar;r.Traza=Guardada;
+    r.VerEfectos=EfectosActivos();r.Organo=LibreSistema;r.Pieza=Pieza;r.Posicion=FocoCM;r.Comparar=Comparar;r.Traza=Guardada;
     return r;
 }
 void OP::Restaurar(A& a,const Registro& r){
@@ -235,15 +381,23 @@ void OP::Restaurar(A& a,const Registro& r){
         while(cap.Inicio.IsValidIndex(int32(Local)+1)&&a.Tiempo>=cap.Inicio[int32(Local)+1])Local+=1.;
     }
     a.Pausa=r.Pausa;a.Giro=r.Giro;a.Elevacion=r.Elev;a.Zoom=r.Zoom;
-    Reloj=r.Reloj;U=r.U;Manual=r.Manual;Fijo=r.Fijo;Ajuste=r.Mandos;Viaje=r.Viaje;Parte=r.Parte;
+    Reloj=r.Reloj;U=r.U;TiempoVideo=r.TiempoVideo;Manual=r.Manual;Fijo=r.Fijo;Ajuste=r.Mandos;Viaje=r.Viaje;Parte=r.Parte;
     FaltaRegistro=r.FaltaRegistro;NombreParte=r.NombrePieza;Acercar=a.Zoom;
     LibreSistema=r.Organo;Pieza=r.Pieza;FocoCM=r.Posicion;Foco=Pieza>=0?1.:0.;Comparar=r.Comparar;
     if(Manual){Rastro=true;Serie=AstraCircuitoPuente::Resolver(Ajuste);Guardada=r.Traza;Traza=AstraCircuitoPuente::Resolver(Guardada);}
+    if(r.VerEfectos&&Efectos.Contains(r.Id)){
+        Panel=TEXT("efectos");PausaMenu=r.Pausa;a.Pausa=true;
+    }
     a.IniciarVoz();
 }
 void OP::Derivar(A& a,const FString& cmd,int32 frase){
     if(cmd.StartsWith(TEXT("bypass "))){
         const FString destino=cmd.Mid(7);
+        if(destino==TEXT("pared")){IniciarPared(a,FMath::Max(0,frase));return;}
+        if(destino==TEXT("borde")||destino==TEXT("piel")){IniciarPiel(a,FMath::Max(0,frase),destino==TEXT("borde"));return;}
+        if(destino==TEXT("trayecto")){IniciarTrayecto(a,FMath::Max(0,frase));return;}
+        if(destino==TEXT("quirofano")){IniciarQuirofano(a,FMath::Max(0,frase));return;}
+        if(destino==TEXT("ecoguia")){IniciarGuiaEco(a,frase);return;}
         if(destino==TEXT("laboratorio")||destino==TEXT("vinculo")||destino==TEXT("abdomen")){
             const int32* guia=a.Indice.Find(TEXT("by_")+destino);if(!guia)return;
             const auto& leccion=a.Capitulos[*guia];
@@ -285,7 +439,7 @@ void OP::Menu(A& a,const FString& panel){
     Panel=abrir?panel:FString();
     if(Panel.IsEmpty()&&a.Pausa&&!PausaMenu&&!Portada())a.CambiarPausa();
     Estado.Reset();
-    if(Panel==TEXT("buscar"))Visible=0;
+    if(Panel==TEXT("buscar")){Visible=0;Propuesta=false;FAstraPreguntas::Abrir(*this,a);}
 }
 bool OP::Grafica()const{return Caso>0||Es(TEXT("lectura"))||Es(TEXT("registro"))||Es(TEXT("dos_vias"));}
 bool OP::EsSistema()const{return Es(TEXT("aporte"))||Es(TEXT("pulmon"))||Es(TEXT("rinon"));}
@@ -308,7 +462,10 @@ void OP::Ajustar(A& a,const FString& variable,double valor){
     if(variable==TEXT("normal"))LibreSistema=0.;
     if(variable==TEXT("menor"))LibreSistema=1.;
     if(variable==TEXT("fase")){Fijo=true;Reloj=FMath::Lerp(0.,.799999,z);}
-    if(variable==TEXT("video")){Fijo=true;Reloj=FMath::Lerp(0.,5.439999,z);}
+    if(variable==TEXT("video")){
+        // Mover la secuencia publicada nunca debe asignar una fase al ventrículo 3D.
+        Fijo=true;TiempoVideo=FMath::RoundToInt(z*(AstraEcoDocente::N-1))/AstraEcoDocente::Hz;
+    }
     Serie=AstraCircuitoPuente::Resolver(Ajuste);
 }
 void OP::Retroceder(A& a){
@@ -324,17 +481,32 @@ bool OP::Orden(A& a,const FString& c,double f){
     auto& o=*a.Operacion;
     if(o.Visitando&&c==TEXT("op.retorno")){o.Regresar(a);return true;}
     if(!Activa(a))return false;
-    if((o.Lector.Activa()||c.StartsWith(TEXT("op.estudio.")))&&o.MandoDeCaso(a,c,f))return true;
+    if(c==TEXT("op.buscar")){o.Menu(a,TEXT("buscar"));return true;}
+    if(c==TEXT("op.cerrar")&&o.Panel==TEXT("buscar")){o.Menu(a,TEXT(""));return true;}
+    if(FAstraPreguntas::Mandar(o,a,c))return true;
+    if(c==TEXT("op.quirofano"))return o.IniciarQuirofano(a);
+    if(c==TEXT("op.trayecto"))return o.IniciarTrayecto(a);
+    if(c==TEXT("op.pared"))return o.IniciarPared(a);
+    if(c==TEXT("op.borde"))return o.IniciarPiel(a,0,true);
+    if(c==TEXT("op.piel"))return o.IniciarPiel(a);
+    if(o.ClasePiel&&o.MandarPiel(a,c,f))return true;
+    if(o.ClaseT&&o.MandarTrayecto(a,c,f))return true;
+    if(o.ClaseQ&&o.MandarQuirofano(a,c,f))return true;
+    if(o.ClaseEco&&o.Panel!=TEXT("buscar")&&o.Panel!=TEXT("figuras")&&c!=TEXT("op.inicio")&&c!=TEXT("op.centrar")&&c!=TEXT("op.rotulos")&&c!=TEXT("op.rotar")&&c!=TEXT("zoom+")&&c!=TEXT("zoom-"))
+        return o.MandarGuiaEco(a,c,f);
+    if(o.EcoAbierta()&&!o.ClaseEco&&c==TEXT("op.eco.guia"))return o.IniciarGuiaEco(a);
+    if(o.Panel!=TEXT("buscar")&&o.Panel!=TEXT("figuras")&&(o.Lector.Activa()||c.StartsWith(TEXT("op.estudio.")))&&o.MandoDeCaso(a,c,f))return true;
+    if((o.Panel==TEXT("figuras")||c.StartsWith(TEXT("op.fig.")))&&o.MandarFigura(a,c))return true;
     if(c==TEXT("op.red")&&!o.Portada()){o.IniciarRed(a);return true;}
     // Inicio sale de cualquier experimento. Esc conserva el retorno anidado.
     if(c==TEXT("op.inicio")){o.Cambiar(a,TEXT("inicio"));return true;}
-    if(o.Enlace>=0&&o.ClaseAbdomen&&o.PreguntarEnAbdomen(a,c))return true;
-    if(o.Enlace>=0&&!o.Demostracion&&!o.ClaseAbdomen&&o.MandarPrediccion(a,c,f))return true;
-    if(o.Enlace>=0&&OrdenRed(a,c,f))return true;
+    if(o.Panel!=TEXT("buscar")&&o.Enlace>=0&&o.ClaseAbdomen&&o.PreguntarEnAbdomen(a,c))return true;
+    if(o.Panel!=TEXT("buscar")&&o.Enlace>=0&&!o.Demostracion&&!o.ClaseAbdomen&&o.MandarPrediccion(a,c,f))return true;
+    if(o.Panel!=TEXT("buscar")&&o.Enlace>=0&&OrdenRed(a,c,f))return true;
+    if((o.EfectosActivos()||c==TEXT("op.efectos"))&&o.OrdenEfectos(a,c))return true;
     if(c==TEXT("atras")||c==TEXT("op.volver")||c==TEXT("op.retorno")){o.Regresar(a);return true;}
     if(c==TEXT("op.iniciar")){o.Cambiar(a,TEXT("cuerpo"));return true;}
     if(c==TEXT("op.cuerpo")){a.Salir=true;return true;}
-    if(c==TEXT("op.buscar")){o.Menu(a,TEXT("buscar"));return true;}
     if(c==TEXT("op.cerrar")){o.Menu(a,TEXT(""));return true;}
     if(c==TEXT("op.mapa")){o.GrupoMapa=-1;o.Menu(a,TEXT("mapa"));return true;}
     if(c.StartsWith(TEXT("op.grupo."))){o.GrupoMapa=FMath::Clamp(FCString::Atoi(*c.Mid(9)),0,5);return true;}
@@ -365,9 +537,29 @@ bool OP::Orden(A& a,const FString& c,double f){
     }
     if(c==TEXT("op.enviar")||c==TEXT("op.propuesta")){
         o.Propuesta=c==TEXT("op.propuesta");o.Visible=0;
+        if(!o.Propuesta){
+            const FString consulta=AstraNormaliza(o.Texto);
+            const bool prefijo=consulta.StartsWith(TEXT("bypass "));
+            const FString marca=prefijo?consulta.Mid(7).TrimStartAndEnd():consulta;
+            if(AstraPeliculaCoronaria::PareceMarca(marca)){
+                if(Abrir(a,TEXT("bypass ")+marca))o.Texto.Reset();
+                else o.Estado=TEXT("Usá un minuto y un segundo del bypass, entre 00:00 y 41:52. Por ejemplo, 11:47.");
+                return true;
+            }
+            // Las rutas exactas del índice se abren como tales. Una pregunta
+            // libre y la consulta de duplicados continúan usando el motor E5.
+            if(prefijo&&!marca.StartsWith(TEXT("ecoguia "))&&Abrir(a,consulta)){o.Texto.Reset();return true;}
+        }
+        if(!o.Propuesta&&o.Texto.TrimStartAndEnd().StartsWith(TEXT("bypass ecoguia "))){
+            const FString ruta=o.Texto.TrimStartAndEnd();
+            if(!Abrir(a,ruta))o.Estado=TEXT("Para esta guía, elegí una frase del 1 al 27.");
+            return true;
+        }
         if(!o.Busca.Ocupada()){
             if(o.Texto.TrimStartAndEnd().IsEmpty())o.Estado=TEXT("Escribí una pregunta o la idea que querés incorporar.");
-            else{const bool bien=o.Busca.Enviar(o.Texto.TrimStartAndEnd(),FString(),6,o.Propuesta);
+            else{
+                const FString vista=!o.Propuesta&&!o.Portada()&&a.Cap().Id.StartsWith(TEXT("by_")) ? TEXT("bypass ")+a.Cap().Id.Mid(3)+TEXT("#")+FString::FromInt(o.FraseObservable()) : FString();
+                const bool bien=o.Busca.Enviar(o.Texto.TrimStartAndEnd(),vista,6,o.Propuesta);
                 o.Estado=bien?TEXT("Buscando en el índice local..."):o.Busca.Error;}
         }return true;
     }
@@ -386,7 +578,7 @@ bool OP::Orden(A& a,const FString& c,double f){
         const int32 i=FCString::Atoi(*c.Mid(11));
         if(o.Busca.Resultados.IsValidIndex(i)){const auto r=o.Busca.Resultados[i];o.Derivar(a,r.Comando,r.FraseOperacion);}return true;
     }
-    if(!o.Panel.IsEmpty())return true;
+    if(!o.Panel.IsEmpty()&&!(o.EfectosActivos()&&(c==TEXT("op.centrar")||c==TEXT("op.rotulos")||c.StartsWith(TEXT("op.pieza."))||c==TEXT("zoom+")||c==TEXT("zoom-"))))return true;
     if(o.Portada())return true;
     if(c==TEXT("op.sig")){
         const FString prox=o.N().Despues;if(!prox.IsEmpty())o.Cambiar(a,prox);
@@ -405,7 +597,7 @@ bool OP::Orden(A& a,const FString& c,double f){
     else if(c==TEXT("op.rebobinar"))o.Retroceder(a);
     else if(c==TEXT("op.senal")){o.ModoManual(a);o.FaltaRegistro=!o.FaltaRegistro;}
     else if(c==TEXT("op.mando"))o.ModoManual(a);
-    else if(c==TEXT("op.reanudar")){o.Manual=false;o.Fijo=false;o.LibreSistema=-1.;o.Comparar=false;a.Pausa=false;a.IniciarVoz();}
+    else if(c==TEXT("op.reanudar")){o.Manual=false;o.Fijo=false;o.TiempoVideo=-1.;o.LibreSistema=-1.;o.Comparar=false;a.Pausa=false;a.IniciarVoz();}
     else if(c==TEXT("op.pausaModelo")){o.ModoManual(a);o.Fijo=!o.Fijo;}
     else if(c==TEXT("op.comparar")){o.Comparar=!o.Comparar;}
     else if(c==TEXT("op.memoria")){o.ModoManual(a);o.Guardada=o.Ajuste;o.Traza=o.Serie;o.Comparar=true;o.Estado=TEXT("Comparación guardada para esta vista");}
@@ -430,7 +622,7 @@ bool OP::Orden(A& a,const FString& c,double f){
             }
         }
     }else if(c==TEXT("op.tiempo")){
-        o.Manual=o.Fijo=o.Comparar=false;o.LibreSistema=-1.;o.MomentoVuelta=-1.;o.Pieza=o.Parte=-1;
+        o.Manual=o.Fijo=o.Comparar=false;o.TiempoVideo=-1.;o.LibreSistema=-1.;o.MomentoVuelta=-1.;o.Pieza=o.Parte=-1;
         a.MoverTiempo(FMath::Clamp(f,0.,1.)*a.Cap().Duracion);
     }else if(c.StartsWith(TEXT("op.var."))){o.Ajustar(a,c.Mid(7),f);}
     else if(c.StartsWith(TEXT("op.caso."))){
@@ -460,13 +652,49 @@ bool OP::Tecla(A& a,FKey k,bool ctrl){
     if(o.Visitando&&(k==EKeys::F2||k==EKeys::Escape)){o.Regresar(a);return true;}
     if(!Activa(a))return false;
     auto c=[&](const TCHAR* nombre){return Orden(a,nombre,.5);};
+    if(FAstraPreguntas::Tecla(o,a,k,ctrl))return true;
+    if(k==EKeys::F4&&o.Panel.IsEmpty()&&(o.ClaseEco||o.Demostracion))return c(TEXT("op.buscar"));
+    if(k==EKeys::V&&o.Panel.IsEmpty()&&o.PanelPared())
+        return c(o.ClasePared?TEXT("op.p.volver"):TEXT("op.pared"));
+    if(k==EKeys::B&&o.Panel.IsEmpty()&&!o.FichasBorde.IsEmpty()&&(o.TienePiel()||o.Portada()||(o.ClasePiel&&!o.PruebaPiel&&!o.ClasePared))){
+        return c(o.ClaseBorde?TEXT("op.p.volver"):TEXT("op.borde"));
+    }
+    if(o.ClasePiel&&o.TeclaPiel(a,k))return true;
+    if(k==EKeys::H&&o.Panel.IsEmpty()&&(o.TienePiel()||o.Portada()))return c(TEXT("op.piel"));
+    if(o.ClaseT&&o.TeclaTrayecto(a,k))return true;
+    if(k==EKeys::T&&o.Panel.IsEmpty()&&o.TieneTrayecto())return c(TEXT("op.trayecto"));
+    if(o.ClaseQ&&o.TeclaQuirofano(a,k))return true;
+    if(k==EKeys::Q&&(o.Portada()||o.ClaseAbdomen)&&o.Panel.IsEmpty()&&!o.Abdomen.Fuentes&&!o.Meseta.Activa())return c(TEXT("op.quirofano"));
+    if(o.ClaseEco){
+        if(k==EKeys::Home)return c(TEXT("op.inicio"));
+        if(k==EKeys::Escape||k==EKeys::C)return c(TEXT("op.guia.salir"));
+        if(k==EKeys::SpaceBar)return c(TEXT("op.guia.pausa"));
+        if(k==EKeys::Left)return c(TEXT("op.guia.atras"));
+        if(k==EKeys::Right)return c(TEXT("op.guia.siguiente"));
+        if(k==EKeys::R)return c(TEXT("op.guia.repetir"));
+        if(k==EKeys::G)return c(TEXT("op.guia.explorar"));
+        if(k==EKeys::N)return c(TEXT("op.rotulos"));
+        return true;
+    }
     if(o.Lector.Activa()){
+        if(o.EsEco()){
+            if(k==EKeys::G)return c(TEXT("op.eco.guia"));
+            if(k==EKeys::One||k==EKeys::NumPadOne)return c(TEXT("op.eco.0"));
+            if(k==EKeys::Two||k==EKeys::NumPadTwo)return c(TEXT("op.eco.1"));
+            if(k==EKeys::Three||k==EKeys::NumPadThree)return c(TEXT("op.eco.2"));
+            if(k==EKeys::A)return c(TEXT("op.eco.a"));
+            if(k==EKeys::B)return c(TEXT("op.eco.b"));
+            if(k==EKeys::D)return c(TEXT("op.estudio.detalle"));
+            if(k==EKeys::Up)return c(TEXT("op.eco.mas"));
+            if(k==EKeys::Down)return c(TEXT("op.eco.menos"));
+        }
         if(o.GrupoEstudio()){
             if(k==EKeys::One||k==EKeys::NumPadOne)return c(TEXT("op.estudio.variante.0"));
             if(k==EKeys::Two||k==EKeys::NumPadTwo)return c(TEXT("op.estudio.variante.1"));
             if(k==EKeys::Three||k==EKeys::NumPadThree)return c(TEXT("op.estudio.variante.2"));
             if(k==EKeys::D)return c(TEXT("op.estudio.detalle"));
         }
+        if(k==EKeys::D&&o.Lector.HayDetalle())return c(TEXT("op.estudio.detalle"));
         if(k==EKeys::C||k==EKeys::Escape)return c(TEXT("op.estudio.salir"));
         if(k==EKeys::Home)return c(TEXT("op.inicio"));
         if(k==EKeys::Right)return c(TEXT("op.estudio.siguiente"));
@@ -475,6 +703,16 @@ bool OP::Tecla(A& a,FKey k,bool ctrl){
         if(k==EKeys::SpaceBar)return c(TEXT("op.estudio.pausa"));
         if(k==EKeys::N)return c(TEXT("op.rotulos"));
         if(k==EKeys::F5)return c(TEXT("op.estudio.red"));
+        return true;
+    }
+    if(o.Panel==TEXT("figuras")){
+        if(k==EKeys::Escape||k==EKeys::F4)return c(TEXT("op.fig.atras"));
+        if(k==EKeys::Left)return c(TEXT("op.fig.anterior"));
+        if(k==EKeys::Right)return c(TEXT("op.fig.siguiente"));
+        if(k==EKeys::Up)return c(TEXT("op.fig.arriba"));
+        if(k==EKeys::Down)return c(TEXT("op.fig.abajo"));
+        if(k==EKeys::C)return c(TEXT("op.fig.estudiar"));
+        if(k==EKeys::Enter)return c(TEXT("op.fig.voz"));
         return true;
     }
     if(k==EKeys::C&&o.HabilitaCaso())return c(TEXT("op.estudio.abrir"));
@@ -519,6 +757,16 @@ bool OP::Tecla(A& a,FKey k,bool ctrl){
         if(k==EKeys::V&&ctrl){FString v;FPlatformApplicationMisc::ClipboardPaste(v);o.Texto=v.TrimStartAndEnd().Left(195);}
         return true;
     }
+    if(k==EKeys::E&&o.Panel.IsEmpty()&&!o.Portada())return c(TEXT("op.efectos"));
+    if(o.EfectosActivos()){
+        if(k==EKeys::E)return c(TEXT("op.efectos"));
+        if(k==EKeys::Enter)return c(TEXT("op.relacion"));
+        if(k==EKeys::F5)return c(TEXT("op.red"));
+        if(k==EKeys::F8)return c(TEXT("op.probarEfecto"));
+        if(k==EKeys::N)return c(TEXT("op.rotulos"));
+        if(k==EKeys::F3)return c(TEXT("op.anatomia"));
+        if(k==EKeys::F2)return c(TEXT("op.fisio"));
+    }
     if(k==EKeys::Tab)return c(TEXT("op.mapa"));
     if(!o.Panel.IsEmpty())return true;
     if(o.Portada()){
@@ -540,19 +788,20 @@ bool OP::Tecla(A& a,FKey k,bool ctrl){
 bool OP::Letra(A& a,TCHAR c){
     if(!Activa(a))return false;
     auto& o=*a.Operacion;
-    if(o.Panel==TEXT("buscar")&&c>=32&&o.Texto.Len()<195)o.Texto.AppendChar(c);
+    if(o.Panel==TEXT("buscar")&&FAstraPreguntas::Editando(o)&&c>=32&&o.Texto.Len()<195)o.Texto.AppendChar(c);
     return true;
 }
 bool OP::Rueda(A& a,double paso,FVector2D cursor){
     if(!Activa(a))return false;
-    if(a.Operacion->Panel.IsEmpty()&&cursor.X<a.Operacion->PW)Orden(a,paso>0.?TEXT("zoom+"):TEXT("zoom-"),.5);
+    if(a.Operacion->Panel==TEXT("figuras")&&paso!=0.)return Orden(a,paso>0.?TEXT("op.fig.anterior"):TEXT("op.fig.siguiente"),.5);
+    if((a.Operacion->Panel.IsEmpty()||a.Operacion->EfectosActivos())&&cursor.X<a.Operacion->PW)Orden(a,paso>0.?TEXT("zoom+"):TEXT("zoom-"),.5);
     return true;
 }
 void OP::Arrastrar(A& a,const FString& uso,double f,FVector2D d){
     if(!Activa(a))return;
     auto& o=*a.Operacion;
-    if(uso==TEXT("op.tiempo")||uso.StartsWith(TEXT("op.var.")))Orden(a,uso,f);
-    else if(!o.NotasRed&&o.Panel.IsEmpty()&&uso==TEXT("op.rotar")&&!o.Portada()){
+    if(uso==TEXT("op.tiempo")||uso==TEXT("op.q.t")||uso==TEXT("op.t.t")||uso==TEXT("op.p.t")||uso==TEXT("op.p.nivel")||uso.StartsWith(TEXT("op.var.")))Orden(a,uso,f);
+    else if(!o.NotasRed&&(o.Panel.IsEmpty()||o.EfectosActivos())&&uso==TEXT("op.rotar")&&!o.Portada()){
         a.Giro+=d.X*.19;a.Elevacion=FMath::Clamp(a.Elevacion-d.Y*.17,-70.,70.);
     }
 }
@@ -571,6 +820,11 @@ static FVector Recorrido(const OP::Medida& serie,double t){
     for(int i=0;i<k;i++)z+=(Vector(serie.P[i])+Vector(serie.P[i+1]))*(.5*h);
     z+=(Vector(serie.P[k])+Vector(serie.En(resto)))*(.5*(resto-k*h));
     return z;
+}
+FVector DesplazamientoBase(double t){
+    // Un mismo reloj para la ampliación y para el panel cuantitativo del paso 19.
+    static const auto serie=AstraCircuitoPuente::Resolver();
+    return Recorrido(serie,t);
 }
 static OP::Control Interpolar(int32 caso,double u){
     const auto& v=AstraCircuitoPuente::Casos[caso];
@@ -591,6 +845,8 @@ void OP::Calcular(A& a,double dt){
     if(GrupoEstudio()&&Enlace<0)SincronizarEstudio(a.Tiempo);
     U=N().Marcas.Num()?FMath::Lerp(N().Marcas[Frase],N().Marcas[Frase+1],u):FMath::Clamp(a.Tiempo/cap.Duracion,0.,1.);
     if(Es(TEXT("pericardio")))U=Local/FMath::Max(1,cap.Frases.Num());
+    // El cambio del modelo acompaña la comparación angiográfica. No es una medida del diámetro del paciente.
+    if(Es(TEXT("nitrato")))U=Local<1.?.2*Local:Local<2.8?.2+.49*(Local-1.)/1.8:.69+.31*FMath::Clamp((Local-2.8)/3.2,0.,1.);
     EnRetorno=false;Evaluacion=0.;
     if(Manual||MomentoVuelta>=0.)Rastro=true;
     else if(Rastro){
@@ -600,6 +856,7 @@ void OP::Calcular(A& a,double dt){
     if(Manual){
         if(!Fijo&&Panel.IsEmpty()&&MomentoVuelta<0.){
             const double r0=Reloj;Reloj+=dt;
+            if(TiempoVideo>=0.)TiempoVideo=AstraEcoDocente::Vuelta(TiempoVideo+dt,AstraEcoDocente::Duracion);
             Viaje+=Recorrido(Serie,Reloj)-Recorrido(Serie,r0);
         }
         if(EsSistema())EstadoOrgano=FMath::Clamp(LibreSistema,0.,1.);
@@ -674,6 +931,33 @@ void OP::Calcular(A& a,double dt){
     Anterior=Reloj;Pulso=Reloj-.8*FMath::FloorToDouble(Reloj/.8);
     a.E.Id=cap.Id;a.E.T=Reloj;a.E.U=U;a.E.Frase=Frase;a.E.Fase=u;
 }
+// Al terminar la segunda frase el bisturí ha pasado por la marca y los
+// bordes aún no se separaron. El plano 4 de la lección parte de ese estado.
+// Solo el cruce en reproducción activa dispara la inserción. Un salto o una
+// pausa no desplazan al alumno, ni se cambia el reloj de la edición anterior.
+bool OP::EntrarDesdeLaGota(A& a,double anterior){
+    if(!Auto||DetalleYaVisto||ClasePiel||!EsPasoBorde()||EnLecturaRelacionada()||
+        !a.Cap().Inicio.IsValidIndex(2)||!FichasBorde.IsValidIndex(3))return false;
+    const double enlace=a.Cap().Inicio[2];
+    if(anterior>=enlace||a.Tiempo<enlace)return false;
+    // Conservar el tiempo sin redondear al fotograma del vídeo. Si en el
+    // futuro se editan las marcas de la locución, conservar su coordenada.
+    const double inicio=N().Marcas.IsValidIndex(2)?N().Marcas[2]:enlace/a.Cap().Duracion;
+    if(!IniciarPiel(a,3,true))return false;
+    VueltaPiel.U=inicio;
+    SeguimosIncision=true;
+    VueltaPiel.Tiempo=enlace;
+    return true;
+}
+bool OP::ContinuarTrasLaGota(A& a){
+    if(!SeguimosIncision||!Auto||!ClaseBorde||PruebaPiel||VueltaPiel.Id!=TEXT("incision"))return false;
+    const int32* desde=PorID.Find(VueltaPiel.Id);
+    if(!desde||!Pasos.IsValidIndex(*desde))return false;
+    const FString siguiente=Pasos[*desde].Despues;
+    if(siguiente.IsEmpty()||!PorID.Contains(siguiente))return false;
+    Cambiar(a,siguiente);
+    return true;
+}
 void OP::Actualizar(A& a,double dt){
     a.Frame++;
     if(a.Frame>=2)a.IgnorarEsc=false;
@@ -681,8 +965,9 @@ void OP::Actualizar(A& a,double dt){
     if(Busca.Actualizar()){Visible=0;Estado=Busca.Error.IsEmpty()?Busca.Aviso:Busca.Error;}
     dt=FMath::Clamp(dt,0.,.18);
     const bool cine=a.Grabador.IsValid();
-    if(Lector.Activa()&&!cine){
-        if(GrupoEstudio()){Estudio.Tick(dt);Lector.Reloj=Estudio.Reloj();}
+    if(Lector.Activa()&&!cine&&!ClaseEco){
+        if(EsEco()){Eco.Tick(dt);Lector.Reloj=Eco.Vista.Atlas;}
+        else if(GrupoEstudio()){Estudio.Tick(dt);Lector.Reloj=Estudio.Reloj();}
         else Lector.Tick(dt);
         a.E.Inicia();a.A->Rapidez=0.;
         a.E.Id=a.Cap().Id;a.E.T=Lector.Reloj;a.E.U=U;a.E.Frase=Frase;a.E.Fase=0.;
@@ -694,7 +979,7 @@ void OP::Actualizar(A& a,double dt){
         MomentoVuelta=FMath::Min(1.,MomentoVuelta+dt/1.15);
         if(!Manual)a.Tiempo=Desde*(1.-FMath::SmoothStep(0.,1.,MomentoVuelta));
         if(MomentoVuelta>=1.){
-            MomentoVuelta=-1.;FaltaRegistro=false;Fijo=false;Reloj=0.;Viaje=FVector::ZeroVector;Ajuste=AstraCircuitoPuente::Casos[0];Serie=Base;
+            MomentoVuelta=-1.;FaltaRegistro=false;Fijo=false;TiempoVideo=-1.;Reloj=0.;Viaje=FVector::ZeroVector;Ajuste=AstraCircuitoPuente::Casos[0];Serie=Base;
             if(Manual){LibreSistema=0.;EstadoOrgano=0.;Comparar=true;Oculto=false;Estado=TEXT("Referencia restaurada");}
             else{a.Pausa=false;a.Tiempo=0.;a.IniciarVoz();}
         }
@@ -711,14 +996,25 @@ void OP::Actualizar(A& a,double dt){
                 if(a.Tiempo+avance>leido+.38)avance=FMath::Max(0.,leido+.38-a.Tiempo);
             }
         }else a.RelojSonoro=-1.;
+        const double antesDelAvance=a.Tiempo;
         a.Tiempo+=avance;
-        if(a.Tiempo>=a.Cap().Duracion){
-            if(!Demostracion&&Auto&&!N().Despues.IsEmpty()){const FString prox=N().Despues;Cambiar(a,prox);}
+        // La grabación de capítulos y el control paso a paso conservan sus tiempos.
+        if(!EntrarDesdeLaGota(a,antesDelAvance)&&a.Tiempo>=a.Cap().Duracion){
+            if(ContinuarTrasLaGota(a)){ /* El nuevo capítulo ya tiene su propia voz. */ }
+            else if(!Demostracion&&!ClaseEco&&!ClaseQ&&!ClaseT&&!ClasePiel&&Auto&&!EnLecturaRelacionada()&&!N().Despues.IsEmpty()){const FString prox=N().Despues;Cambiar(a,prox);}
             else{a.Tiempo=a.Cap().Duracion-.02;a.Pausa=true;a.PararVoz();}
         }
     }
     a.A->Rapidez=0.;
     a.E.Inicia();
+    if(ClasePiel){ActualizarPiel(a,dt);Geometria(a);return;}
+    if(ClaseQ||ClaseT){ActualizarQuirofano(a,dt);Geometria(a);return;}
+    if(ClaseEco){
+        ActualizarGuiaEco(a);
+        const double ka=cine?1.:1.-FMath::Exp(-10.*dt);
+        Acercar+=(a.Zoom-Acercar)*ka;
+        Geometria(a);return;
+    }
     if(Enlace>=0){
         if(ClaseAbdomen)ProcesarAbdomen(a,cine?0.:dt);
         else if(Demostracion)Practica(a);

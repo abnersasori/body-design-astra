@@ -1,0 +1,109 @@
+{
+ "huellas": {
+  "video": "ed34c546e6f6acf424ac4e446afce7b4bfa905270a2098948853f7a2675b6e40",
+  "audio": "fd7354da4f875ccecd08023625014931603da758cf0f14adceed7a1b7ac7b8d8"
+ },
+ "cuadros": {
+  "v": 60298,
+  "a": 58886,
+  "recodificados": 1352,
+  "originales_sin_recodificar": 58946,
+  "aac_copiados": 47182,
+  "aac_editados": 11704
+ },
+ "origen": "fcc12479c23e69191aff3ddc3f5b192cf3d0169bb0fd6f20ea67c718fffbbbae",
+ "ampliacion": "b05b10a21900af3833e36df2628ce34e97ab8e311b00afe73e909bfb5311ea8a",
+ "resultado": "c7128f2d9aa65fd284b8d69da41e321a6fa9bfcd2cb187cf17b4b868814b7616",
+ "bytes": 870213196,
+ "capitulos": 45,
+ "marcas": 271,
+ "frases": 332,
+ "reemplazos": [
+  {
+   "orden": 13,
+   "capitulo": "De la subclavia al corazón",
+   "rodaje": "rodaje32R",
+   "desde": 0,
+   "hasta_excluido": 457,
+   "fotogramas": 457,
+   "frases": 3,
+   "menor_similitud_ocr": 1.0,
+   "cuadros_oscuros": 0,
+   "cuadros_sin_texto": 0,
+   "estatica_maxima": 40,
+   "archivo": "4090bed6e0084cdb46b1f5eef1c15fd3de9d9bc8f15cd183295ca4541556f609"
+  },
+  {
+   "orden": 16,
+   "capitulo": "El encuentro de los dos vasos",
+   "rodaje": "rodaje32R",
+   "desde": 569,
+   "hasta_excluido": 691,
+   "fotogramas": 122,
+   "frases": 1,
+   "menor_similitud_ocr": 1.0,
+   "cuadros_oscuros": 0,
+   "cuadros_sin_texto": 0,
+   "estatica_maxima": 0,
+   "archivo": "0aa87b6e3bdd43fb313b85a23eda4bc3e10c3b182b0799dc63e0c225fb4832f5"
+  },
+  {
+   "orden": 17,
+   "capitulo": "Dos luces comunicadas",
+   "rodaje": "rodaje32R",
+   "desde": 306,
+   "hasta_excluido": 504,
+   "fotogramas": 198,
+   "frases": 1,
+   "menor_similitud_ocr": 1.0,
+   "cuadros_oscuros": 0,
+   "cuadros_sin_texto": 0,
+   "estatica_maxima": 0,
+   "archivo": "6bfb562f49e2e1d059d675a74d274727cf987f918578ed49bbecc50f3728e3d5"
+  },
+  {
+   "orden": 18,
+   "capitulo": "Dos caminos hacia un territorio",
+   "rodaje": "rodaje32",
+   "desde": 0,
+   "hasta_excluido": 1058,
+   "fotogramas": 1058,
+   "frases": 7,
+   "menor_similitud_ocr": 1.0,
+   "cuadros_oscuros": 0,
+   "cuadros_sin_texto": 0,
+   "estatica_maxima": 12,
+   "archivo": "e6527733f9f4b932f17a20fb003867e6cd93a62c12cce3fa6a634bf5725a27e9"
+  }
+ ],
+ "titulo": "Operación · Un puente para el corazón · Edición integrada",
+ "duracion": "00:41:52.417",
+ "fotogramas_por_segundo": 24,
+ "dimensiones": [
+  1920,
+  1080
+ ],
+ "voz": {
+  "frases": 332,
+  "Hz": 24000,
+  "pico": 0.848379,
+  "correlacion_minima": 0.9997747
+ },
+ "lectura": {
+  "frases": 332,
+  "parecido_minimo": 1.0,
+  "desfase_mayor": 0,
+  "oscuros": 0,
+  "sin_texto": 0,
+  "quietud_maxima": 249,
+  "alertas": 0
+ },
+ "imagen": {
+  "fotogramas_identicos": 58946,
+  "fotogramas_comparados": 1352,
+  "fronteras": 10,
+  "PSNR_Y_muestreado": 50.83,
+  "PSNR_Y_minimo": 48.29,
+  "menor_en": 20126
+ }
+}

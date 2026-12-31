@@ -164,7 +164,7 @@ void OP::MostrarEstudio(P& p){
     p.Caja(0.,abajo,An,Al-abajo,tinta);
     p.Caja(0.,abajo,An,1.,surco);
     LecturaDelPulso::Explicar(p,e,22.,abajo+9.,PW-47.);
-    const TCHAR* quien[]={TEXT("50 personas   ·   Primer registro de la descendente anterior"),TEXT("Las mismas 50 personas   ·   Segundo registro"),TEXT("212 injertos   ·   193 con fracción diastólica")};
+    const TCHAR* quien[]={TEXT("50 personas   ·   14 recibieron un injerto secuencial"),TEXT("Las mismas 50 personas   ·   Segundo registro"),TEXT("212 injertos simples   ·   193 con fracción diastólica")};
     const TCHAR* detalle[]={TEXT("El aporte nativo se detuvo antes de la unión. En esta fase del modelo toda la sangre llega por el injerto."),
         TEXT("Dos vías alimentan la misma zona. La diferencia entre las medianas del grupo no dice cuánto cambió cada persona."),
         TEXT("Cambia el grupo de referencia. Mantenemos abierta la vía nativa del modelo y conservamos el cálculo anterior.")};

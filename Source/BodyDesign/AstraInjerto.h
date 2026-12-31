@@ -27,6 +27,14 @@ namespace AstraInjerto
 
     // El módulo de tórax aporta la mamaria PROXIMAL hasta este punto.
     FVector SalidaAlta();
+    // U recorre en orden el arco completo, desde la subclavia (0) al
+    // extremo del puente (1). Libre = 0 unido, Libre = 1 aún separado.
+    // Pulso es la contracción instantánea entre 0 y 1. Radio en cm.
+    FVector RecorridoMamaria(double Pulso,double Libre,double U,double& Radio);
+    void MuestrearMamaria(double Pulso,double Libre,TConstArrayView<double> U,TArray<FVector>& Puntos,TArray<double>& Radios);
+    // El mismo corazón y raíz de la aorta antes de que llegue la torácica.
+    void AntesDeConectar(FAstraDibujo& E,double Segundos);
+    FVector PuntoDA(double Segundos,double S,double Radio=.07);
     void EnTorax(FAstraDibujo& E,double Segundos,bool ConPuente,double Pulso=-1.,bool RamasAltas=false);
 
     // 0 cara emisora, 1 AI, 2 mitral, 3 VI, 4 AD, 5 VD.
@@ -34,4 +42,7 @@ namespace AstraInjerto
     void PlanoETE(FAstraDibujo& E,double Segundos);
     // 10 y 11 usan fase volumétrica normalizada. 0 fin de diástole, 1 fin de sístole.
     double ContraccionETE(double Segundos);
+    struct DatoDeCiclo{double PAuricula,PVentriculo,Volumen,QMitral,QAorta,Apertura;};
+    DatoDeCiclo DatosETE(double Segundos);
+    double PresionAortaETE(double Segundos);
 }

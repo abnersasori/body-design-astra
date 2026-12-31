@@ -41,6 +41,7 @@ void OP::Instrumentos(P& p,double x,double y,double w,double h){
     using namespace TintaPuente;
     const bool cine=Cine(p);const double abajo=y+h;
     const bool via=Es(TEXT("via")),avance=Es(TEXT("sonda")),fallo=Es(TEXT("ventana")),antes=avance?U<.905:fallo&&Frase<6;
+    if(!cine&&EsEco()&&HabilitaCaso())p.Boton(x+w-172.,y+2.,172.,40.,TEXT("Leer el eco    C"),TEXT("op.estudio.abrir"),true,12.5);
     if(via){
         Cabecera(p,x,y,w,TEXT("ECOCARDIOGRAFÍA TRANSESOFÁGICA   /   ETE"),TEXT("Dos conductos detrás de la boca"));
         const double mh=h-220.;
@@ -79,8 +80,8 @@ void OP::Instrumentos(P& p,double x,double y,double w,double h){
         p.Caja(x,y+68.,w,h1,0x010306);
         const auto r=Cuadro(p,TEXT("Plano.png"),x,y+68.,w,h1);
         const int i=Parte>=0?Parte:Frase<4?0:Frase==4?1:Frase==5?2:3;
-        const TCHAR* nombres[]={TEXT("Transductor"),TEXT("Aurícula izquierda"),TEXT("Mitral"),TEXT("Ventrículo izquierdo")};
-        const double xx[]={.465,.467,.538,.611},yy[]={.048,.253,.488,.645};
+        const TCHAR* nombres[]={TEXT("Origen del haz"),TEXT("Aurícula izquierda"),TEXT("Mitral"),TEXT("Ventrículo izquierdo")};
+        const double xx[]={.467,.467,.538,.611},yy[]={.041,.253,.488,.645};
         const double u0=r.Left+(r.Right-r.Left)*xx[i],v0=r.Top+(r.Bottom-r.Top)*yy[i];
         if(i==0&&Frase>=2){
             const double s=Frase==2?FMath::Fmod(Local*4.,1.):1.-FMath::Fmod(Local*4.,1.);
@@ -139,7 +140,8 @@ void OP::Instrumentos(P& p,double x,double y,double w,double h){
         return;
     }
     Cabecera(p,x,y,w,TEXT("ETE   /   VIDEO PUBLICADO"),TEXT("Cuatro cavidades en movimiento"));
-    const int cuadro=FMath::Clamp(int(FMath::Fmod(Reloj,5.44)*25.),0,135);
+    const double relojEco=Manual&&TiempoVideo>=0.?TiempoVideo:Reloj;
+    const int cuadro=FMath::Clamp(int(AstraEcoDocente::Vuelta(relojEco,5.44)*25.+1.e-7),0,135);
     const double ht=FMath::Min(h-242.,w*420./768.);
     p.Caja(x,y+68.,w,ht,0x000000);
     Cuadro(p,TEXT(""),x,y+68.,w,ht,cuadro);
@@ -223,20 +225,23 @@ void OP::Placas(P& p,double x,double y,double w,double h){
         return;
     }
     const bool ecg=Es(TEXT("reevaluacion")),despues=Es(TEXT("nitrato"))&&Local>=1.;
-    Cabecera(p,x,y,tituloW,TEXT("VYAS Y COLS.   /   CASO INDEPENDIENTE"),ecg?TEXT("La evolución después de la angiografía"):despues?TEXT("Tras la nitroglicerina"):TEXT("Un tramo de menor calibre"),ambar);
+    Cabecera(p,x,y,tituloW,TEXT("VYAS Y COLS.   /   CASO INDEPENDIENTE"),ecg?(Frase<2?TEXT("Antes de la angiografía"):TEXT("Evolución según el informe")):despues?TEXT("Tras la nitroglicerina"):TEXT("Un tramo de menor calibre"),ambar);
     const double hh=h-238.;
     p.Caja(x,y+66.,w,hh,0x03090D);
     const bool ambos=despues&&Frase>=3&&Frase<=4;
     if(ecg){
-        const auto caja=Cuadro(p,TEXT("Vyas2.jpg"),x,y+66.,w,hh);
-        if(Frase==1||Frase==2){
+        // Solo se publicó el ECG temprano. V2 ocupa la tercera columna de la segunda fila.
+        const double k=Frase==1?FMath::SmoothStep(1.08,1.31,Local)*(1.-FMath::SmoothStep(1.8,2.,Local)):0.;
+        const double tam=1.-.61*k,u0=FMath::Clamp(.613-.5*tam,0.,1.-tam),v0=FMath::Clamp(.235-.5*tam,0.,1.-tam);
+        const auto caja=Cuadro(p,TEXT("Vyas2.jpg"),x,y+66.,w,hh,-1,u0,v0,u0+tam,v0+tam);
+        if(Frase==1){
             const double ancho=caja.Right-caja.Left,alt=caja.Bottom-caja.Top;
             auto recuadro=[&](double l,double t,double b,double alto){
                 const double x0=caja.Left+ancho*l,xf=x0+b*ancho,y0=caja.Top+t*alt,yf=y0+alto*alt;
                 p.Linea2(x0,y0,xf,y0,0x007F88,1.65);p.Linea2(x0,yf,xf,yf,0x007F88,1.65);
                 p.Linea2(x0,y0,x0,yf,0x007F88,1.65);p.Linea2(xf,y0,xf,yf,0x007F88,1.65);
             };
-            recuadro(.493,.151,.244,.316);recuadro(.741,.009,.252,.132);
+            recuadro((.493-u0)/tam,(.167-v0)/tam,.244/tam,.147/tam);
         }
     }else if(ambos){
         const double ancho=(w-9.)*.5;
@@ -259,12 +264,13 @@ void OP::Placas(P& p,double x,double y,double w,double h){
         }
     }
     const double yc=abajo-164.;
-    p.Txt(x,yc,ecg?TEXT("ECG inicial    /    Fig. 2    ·    Referencias en V2, V3 y V4    ·    CC BY 4.0"):
+    p.Txt(x,yc,ecg?(Frase==1?TEXT("V2   ·   Segunda fila, tercera columna   /   Fig. 2   ·   CC BY 4.0"):
+        Frase<2?TEXT("ECG de las primeras dos horas   /   Fig. 2   ·   CC BY 4.0"):TEXT("Se conserva el ECG inicial   /   Fig. 2   ·   CC BY 4.0")):
         ambos?TEXT("Fig. 3 y 4   ·   Distinta proyección   /   CC BY 4.0"):despues?TEXT("Fig. 4    /    Recorte y guía de lectura    ·    CC BY 4.0"):TEXT("Fig. 3    /    Recorte y guía de lectura    ·    CC BY 4.0"),11.2,gris,false,w,1);
     if(ecg){
         p.Caja(x,abajo-122.,w,122.,pizarra);
-        const TCHAR* fases[]={TEXT("Primeras horas"),TEXT("Día siguiente"),TEXT("Seguimiento")};
-        const TCHAR* efectos[]={TEXT("Cambios en el ECG"),TEXT("Volvió la angina"),TEXT("Nueva cirugía y alta")};
+        const TCHAR* fases[]={TEXT("Primeras dos horas"),TEXT("Día siguiente"),TEXT("Seguimiento")};
+        const TCHAR* efectos[]={TEXT("Cambios en el ECG"),Frase<2?TEXT("Volvió la angina"):TEXT("Dolor y ST alterado"),TEXT("Nueva cirugía y alta")};
         const int ahora=Frase<2?0:Frase<4?1:2;
         for(int i=0;i<3;i++){
             const double xa=x+14.+i*w/3.;

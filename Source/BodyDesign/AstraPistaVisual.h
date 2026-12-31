@@ -102,13 +102,13 @@ namespace AstraPistaVisual
         {
             switch (frase)
             {
-                case 0: return {0, TEXT("Tomá el arco rojo de arriba a tu izquierda como referencia en esta vista interna.")};
+                case 0: return {0, TEXT("Ubicá el esternón en el centro. A tu izquierda está el lado izquierdo de la persona.")};
                 case 1: return {1, TEXT("Ubicá el vaso fino entre el esternón y los arcos de las costillas.")};
-                case 2: return {0, TEXT("Seguí la curva roja superior hasta el punto donde nace el vaso más delgado.")};
-                case 3: return {1, TEXT("Compará el trayecto vertical de la mamaria con los arcos grises que cruza.")};
-                case 4: return {2, TEXT("Mirá el tejido rojo entre los arcos, donde se distribuyen las ramas de la pared.")};
-                case 5: return {0, TEXT("Seguí la mamaria hacia arriba y recordá el arco rojo del que nace.")};
-                case 6: return {1, TEXT("Buscá el extremo delgado a la altura de la punta inferior del esternón.")};
+                case 2: return {0, TEXT("Bajo la clavícula, seguí la subclavia hasta el nacimiento de la mamaria.")};
+                case 3: return {1, TEXT("Seguí la mamaria junto al esternón. Las ramas pequeñas van hacia la pared.")};
+                case 4: return {2, TEXT("Mirá los dos cierres sobre la rama lateral. La mamaria sigue entera a su derecha.")};
+                case 5: return {0, TEXT("Ubicá la punta libre y el resto que queda en la pared. Seguí el vaso hacia arriba.")};
+                case 6: return {1, TEXT("Compará la unión fija bajo la clavícula con la punta que ahora se puede mover.")};
             }
         }
         else if (id == TEXT("pericardio"))
@@ -127,12 +127,12 @@ namespace AstraPistaVisual
         {
             switch (frase)
             {
-                case 0: return {0, TEXT("Ubicá el punto verde donde el vaso fino nace de la curva roja superior.")};
+                case 0: return {0, TEXT("El aro dorado marca el origen de la mamaria en la subclavia. Este punto queda fijo.")};
                 case 1: return {0, TEXT("Distinguí la arteria gruesa del vaso más fino que sale de ella.")};
-                case 2: return {1, TEXT("Seguí la línea anaranjada que cruza por delante del vaso rojo.")};
-                case 3: return {1, TEXT("Mantené la vista en el conducto fino mientras la cámara baja hacia el corazón.")};
-                case 4: return {1, TEXT("Mirá cómo se curva el injerto al pasar por delante del vaso violeta.")};
-                case 5: return {2, TEXT("Compará el extremo libre del injerto con la marca de la coronaria distal.")};
+                case 2: return {1, TEXT("Desde el origen fijo, bajá por la mamaria hasta la punta marcada en turquesa.")};
+                case 3: return {1, TEXT("Seguí la punta turquesa durante el giro hacia la coronaria. Arriba persiste la conexión.")};
+                case 4: return {1, TEXT("Recorré la curva completa desde la subclavia hasta la punta próxima a la coronaria.")};
+                case 5: return {2, TEXT("Ubicá la estrechez. Más abajo se acerca la punta de la mamaria al lado de la coronaria.")};
             }
         }
         else if (id == TEXT("heparina"))

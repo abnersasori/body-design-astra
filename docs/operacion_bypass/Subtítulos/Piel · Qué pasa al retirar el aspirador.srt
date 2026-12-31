@@ -1,0 +1,72 @@
+1
+00:00:00,000 --> 00:00:03,458
+Mirá la misma herida en dos ensayos.
+
+2
+00:00:03,458 --> 00:00:07,250
+El área rosa muestra cuánta sangre hay en la herida.
+
+3
+00:00:07,250 --> 00:00:12,042
+La línea roja indica qué tan rápido sale sangre del vaso.
+
+4
+00:00:12,042 --> 00:00:15,917
+En los dos ensayos, el aspirador retira sangre.
+
+5
+00:00:15,917 --> 00:00:19,833
+A la derecha, otro instrumento presiona la piel.
+
+6
+00:00:19,833 --> 00:00:23,708
+Ahora los dos cortes parecen casi vacíos.
+
+7
+00:00:23,708 --> 00:00:28,875
+Cuando se retiren los instrumentos, ¿en cuál se juntará más sangre?
+
+8
+00:00:28,875 --> 00:00:31,958
+¿Qué parte del gráfico te da la pista?
+
+9
+00:00:31,958 --> 00:00:36,958
+Elegí A o B. Señalá qué te hizo decidir.
+
+10
+00:00:36,958 --> 00:00:40,625
+Mirá cómo vuelve a llenarse el de la izquierda.
+
+11
+00:00:40,625 --> 00:00:45,792
+La línea roja seguía alta. El vaso seguía sangrando.
+
+12
+00:00:45,792 --> 00:00:51,083
+A la derecha, la presión redujo la salida de sangre en este modelo.
+
+13
+00:00:51,708 --> 00:00:57,417
+Volvamos unos segundos atrás. Mirá solo la gráfica de la izquierda.
+
+14
+00:00:57,417 --> 00:01:01,958
+Si la línea roja sigue alta, ¿por qué baja el área rosa?
+
+15
+00:01:01,958 --> 00:01:06,458
+¿Qué podría explicar la diferencia?
+
+16
+00:01:06,458 --> 00:01:09,667
+Fijate en la punta del aspirador.
+
+17
+00:01:09,667 --> 00:01:14,125
+Retira sangre más rápido de lo que entra por el vaso.
+
+18
+00:01:14,125 --> 00:01:19,458
+Por eso la herida puede vaciarse, aunque el vaso siga sangrando.
+

@@ -1,0 +1,124 @@
+{
+ "pantalla": "Anatomy Astra",
+ "lista": "Operación · Bypass con la pared torácica · VLC.m3u8",
+ "sha256": "6c5f0c2e046dd7a5b5d38158638e866d938614c375597ec6a9507dcdf672076b",
+ "partes": [
+  {
+   "desde": "00:00:00.000",
+   "archivo": "Operación · Un puente para el corazón · Edición integrada.mp4",
+   "inicio": 0,
+   "fin_sin_incluir": 12728,
+   "titulo": "Del paciente a la pared del pecho",
+   "cuadros": 12728
+  },
+  {
+   "desde": "00:08:50.333",
+   "archivo": "Extractos/Bypass coronario · El acercamiento durante la operación.mp4",
+   "inicio": 0,
+   "fin_sin_incluir": 1017,
+   "titulo": "El paso de la hoja y el acercamiento",
+   "cuadros": 1017
+  },
+  {
+   "desde": "00:09:32.708",
+   "archivo": "Bypass coronario · De la incisión al capilar.mp4",
+   "inicio": 1465,
+   "fin_sin_incluir": 6647,
+   "titulo": "Del micrótomo al origen de la gota",
+   "cuadros": 5182
+  },
+  {
+   "desde": "00:13:08.625",
+   "archivo": "Bypass coronario · Las arterias de la pared torácica.mp4",
+   "inicio": 0,
+   "fin_sin_incluir": 5963,
+   "titulo": "El esternón, sus vasos y el origen de la mamaria",
+   "cuadros": 5963
+  },
+  {
+   "desde": "00:17:17.083",
+   "archivo": "Operación · Un puente para el corazón · Edición integrada.mp4",
+   "inicio": 18889,
+   "fin_sin_incluir": 19885,
+   "titulo": "El pericardio y la superficie del corazón",
+   "cuadros": 996
+  },
+  {
+   "desde": "00:17:58.583",
+   "archivo": "Bypass coronario · Las arterias de la pared torácica.mp4",
+   "inicio": 5963,
+   "fin_sin_incluir": 6608,
+   "titulo": "La mamaria llega a la coronaria",
+   "cuadros": 645
+  },
+  {
+   "desde": "00:18:25.458",
+   "archivo": "Operación · Un puente para el corazón · Edición integrada.mp4",
+   "inicio": 21264,
+   "fin_sin_incluir": 24097,
+   "titulo": "Del control de la coagulación al lugar de la unión",
+   "cuadros": 2833
+  },
+  {
+   "desde": "00:20:23.500",
+   "archivo": "Operación · Un puente para el corazón · Edición integrada.mp4",
+   "inicio": 24645,
+   "fin_sin_incluir": 24786,
+   "titulo": "El portaagujas",
+   "cuadros": 141
+  },
+  {
+   "desde": "00:20:29.375",
+   "archivo": "Bypass coronario · Las arterias de la pared torácica.mp4",
+   "inicio": 6608,
+   "fin_sin_incluir": 6885,
+   "titulo": "El hilo y el paso interior",
+   "cuadros": 277
+  },
+  {
+   "desde": "00:20:40.917",
+   "archivo": "Operación · Un puente para el corazón · Edición integrada.mp4",
+   "inicio": 25048,
+   "fin_sin_incluir": 26450,
+   "titulo": "La pared y las dos corrientes de sangre",
+   "cuadros": 1402
+  },
+  {
+   "desde": "00:21:39.333",
+   "archivo": "Bypass coronario · Las arterias de la pared torácica.mp4",
+   "inicio": 6885,
+   "fin_sin_incluir": 7218,
+   "titulo": "La ruta nueva y la arteria de origen",
+   "cuadros": 333
+  },
+  {
+   "desde": "00:21:53.208",
+   "archivo": "Operación · Un puente para el corazón · Edición integrada.mp4",
+   "inicio": 26767,
+   "fin_sin_incluir": 60298,
+   "titulo": "Del control del flujo a la recuperación",
+   "cuadros": 33531
+  }
+ ],
+ "duracion": "00:45:10.333",
+ "fps": 24,
+ "medios": {
+  "Operación · Un puente para el corazón · Edición integrada.mp4": {
+   "cuadros": 60298,
+   "bytes": 870213196
+  },
+  "Extractos/Bypass coronario · El acercamiento durante la operación.mp4": {
+   "cuadros": 1017,
+   "bytes": 33610022
+  },
+  "Bypass coronario · De la incisión al capilar.mp4": {
+   "cuadros": 6647,
+   "bytes": 183175895
+  },
+  "Bypass coronario · Las arterias de la pared torácica.mp4": {
+   "cuadros": 7218,
+   "bytes": 201857891
+  }
+ },
+ "prueba": "Se leyeron los tiempos del guion y se decodificaron ambos límites de cada tramo con FFmpeg. La lista conserva los cortes como instrucciones de VLC. La precisión del salto depende del reproductor."
+}

@@ -14,7 +14,10 @@
 
 void ACirculacion::OrdenAstra(const FString& Cmd)
 {
-    if(Cmd==TEXT("conexiones abdomen")||Cmd==TEXT("laboratorio abdomen")||Cmd==TEXT("cirugia gastrica")||Cmd==TEXT("cirugía gástrica")){AbreAtlas(TEXT("bypass abdomen"));return;}
+    if(Cmd==TEXT("conexiones abdomen")||Cmd==TEXT("laboratorio abdomen")){AbreAtlas(TEXT("bypass abdomen"));return;}
+    if(Cmd==TEXT("piel torácica")||Cmd==TEXT("piel toracica")||Cmd==TEXT("piel y hemostasia")){AbreAtlas(TEXT("bypass piel"));return;}
+    if(Cmd==TEXT("mamaria interna")||Cmd==TEXT("origen del puente")||Cmd==TEXT("trayecto")||Cmd==TEXT("puente coronario")){AbreAtlas(TEXT("bypass trayecto"));return;}
+    if(Cmd==TEXT("cirugía gástrica")||Cmd==TEXT("cirugia gastrica")||Cmd==TEXT("quirofano")||Cmd==TEXT("quirófano")||Cmd==TEXT("manga gastrica")||Cmd==TEXT("manga gástrica")||Cmd==TEXT("obesidad")||Cmd==TEXT("gastrectomia")||Cmd==TEXT("gastrectomía")){AbreAtlas(TEXT("bypass quirofano"));return;}
     if(Cmd==TEXT("latido vinculado")||Cmd==TEXT("conexiones latido")){AbreAtlas(TEXT("bypass vinculo"));return;}
     if(Cmd==TEXT("conexiones")||Cmd==TEXT("laboratorio")||Cmd==TEXT("laboratorio de conexiones")){AbreAtlas(TEXT("bypass laboratorio"));return;}
     if(Cmd==TEXT("inicio")||Cmd==TEXT("operacion")||Cmd==TEXT("operación")||Cmd.StartsWith(TEXT("bypass"))){AbreAtlas(Cmd);return;}

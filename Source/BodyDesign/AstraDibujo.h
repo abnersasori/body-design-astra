@@ -12,8 +12,16 @@ struct FAstraPiel {
     TArray<FVector> V,N;
     TArray<int32> I;
     TArray<FColor> C;
+    // Opcional. En un tramo móvil de pared mantener las coordenadas
+    // de muestreo en reposo, incluso al desplazar el resto de la escena.
+    TArray<FVector> MapaLocal;
+    void MarcarReposo(int32 inicio,const TArray<FVector>& base){
+        if(inicio<0||inicio+base.Num()>V.Num()||inicio<MapaLocal.Num())return;
+        if(inicio>MapaLocal.Num())MapaLocal.Append(V.GetData()+MapaLocal.Num(),inicio-MapaLocal.Num());
+        MapaLocal.Append(base);
+    }
     int32 Anterior=-1;uint32 Suma=0;
-    void Inicia(){V.Reset(); N.Reset(); I.Reset(); C.Reset();}
+    void Inicia(){V.Reset(); N.Reset(); I.Reset(); C.Reset(); MapaLocal.Reset();}
     void Vertice(FVector P,FVector Normal,FColor Color){V.Add(P);N.Add(Normal);C.Add(Color);}
     void Cara(int32 A,int32 B,int32 K){I.Add(A);I.Add(K);I.Add(B);}
     void Subir(UProceduralMeshComponent* M,int32 Id){
@@ -32,6 +40,11 @@ struct FAstraPiel {
 };
 struct FAstraDibujo final:FAstraEscena
 {
+#if WITH_EDITOR
+    // Estado ya alcanzado en el plano previo de un montaje. Se reasigna incluso en tomas sin enlace.
+    enum class ERetoma : uint8 { Ninguna, SuturaCompleta, LuzAbierta };
+    ERetoma Retoma=ERetoma::Ninguna;
+#endif
     FAstraPiel Piel[2];
     int32 Capa=0;
     TFunction<void(const FString&,FVector,double,uint32)> TC;

@@ -13,21 +13,28 @@
 #include "Misc/CommandLine.h"
 #include "UnrealClient.h"
 #include "HAL/PlatformProcess.h"
+#if WITH_EDITOR
+#include "AssetCompilingManager.h"
+#endif
 
 #if !UE_BUILD_SHIPPING
 struct FAstraGrabador {
-    struct FPlano {FString Key,Panel,Nombre,Taller,Paseo; double Frac=0,Fin=0,Muestra=0;bool Pelicula=false,Limpio=false;};
+    struct FPlano {FString Key,Panel,Nombre,Taller,Paseo,Narracion,Marcas,EstadoPrevio; double Frac=0,Fin=0,Muestra=0;bool Pelicula=false,Limpio=false;};
     TArray<FPlano> Planos;int32 Actual=-1,Espera=14,Cuadro=0,Total=0,FPS=24;
+    int32 CuadroDeEnlace=INDEX_NONE;
     bool Ocupado=false,Fin=false; FString Carpeta,Ffmpeg;
     void *Entrada=nullptr,*Salida=nullptr;FProcHandle Proceso;
     FDelegateHandle Evento;
-    void FinToma(){
+    bool FinToma(){
         if(Salida){
             FPlatformProcess::ClosePipe(nullptr,Salida);
-            FPlatformProcess::WaitForProc(Proceso);int32 R=0;FPlatformProcess::GetProcReturnCode(Proceso,&R);
+            if(!Proceso.IsValid()){FPlatformProcess::ClosePipe(Entrada,nullptr);Salida=Entrada=nullptr;return false;}
+            FPlatformProcess::WaitForProc(Proceso);int32 R=-1;FPlatformProcess::GetProcReturnCode(Proceso,&R);
             FPlatformProcess::ClosePipe(Entrada,nullptr);FPlatformProcess::CloseProc(Proceso);
             UE_LOG(LogTemp,Display,TEXT("ASTRA CIERRE %d fotogramas, ffmpeg %d"),Cuadro,R);Salida=Entrada=nullptr;
+            return R==0;
         }
+        return true;
     }
     ~FAstraGrabador(){FinToma();}
 };
@@ -60,6 +67,21 @@ void FAstraAtlas::IniciarPrueba(){
         if(Q.Key.StartsWith(TEXT("by_")))FAstraOperacion::Cargar(*this);
         Q.Paseo=AstraDatos::Cadena(Z,TEXT("paseo"));
         Q.Nombre=AstraDatos::Cadena(Z,TEXT("nombre"),Q.Key);
+        Q.EstadoPrevio=AstraDatos::Cadena(Z,TEXT("estado_previo"));
+        if(!Q.EstadoPrevio.IsEmpty()){
+            bool valido=false;
+#if WITH_EDITOR
+            valido=(Q.Key==TEXT("by_encuentro")&&Q.EstadoPrevio==TEXT("sutura_completa"))||
+                   (Q.Key==TEXT("by_union")&&Q.EstadoPrevio==TEXT("luz_abierta"))||
+                   (Q.Key==TEXT("by_incision")&&Q.EstadoPrevio==TEXT("seguir_incision"));
+#endif
+            if(!valido){
+                UE_LOG(LogTemp,Error,TEXT("ASTRA Estado anterior incompatible con %s"),*Q.Key);
+                B.Fin=true;FPlatformMisc::RequestExit(false);return;
+            }
+        }
+        Q.Narracion=AstraDatos::Cadena(Z,TEXT("narracion"));
+        Q.Marcas=AstraDatos::Cadena(Z,TEXT("marcas"));
         Q.Taller=AstraDatos::Cadena(Z,TEXT("taller"));if(Q.Taller.Len())Q.Key=AstraDatos::Cadena(Z,TEXT("base"),Q.Key);Z->TryGetNumberField(TEXT("muestra"),Q.Muestra);
         Q.Frac=Z->GetNumberField(TEXT("f"));Q.Pelicula=Z->GetBoolField(TEXT("video"));
         Q.Limpio=Z->GetBoolField(TEXT("cine"));Z->TryGetNumberField(TEXT("fin"),Q.Fin);
@@ -73,7 +95,11 @@ void FAstraAtlas::Ensayar(double Dt){
     auto& B=*Grabador;
     if(B.Ocupado||B.Fin)return;
     if(B.Actual<0||B.Cuadro>=B.Total){
-        B.FinToma();++B.Actual;
+        if(!B.FinToma()){
+            UE_LOG(LogTemp,Error,TEXT("ASTRA El codificador no completó la toma %d"),B.Actual);
+            B.Fin=true;FPlatformMisc::RequestExit(false);return;
+        }
+        ++B.Actual;
         if(B.Actual>=B.Planos.Num()){
             B.Fin=true;
             FFileHelper::SaveStringToFile(TEXT("OK"),*(B.Carpeta/TEXT("terminado.txt")));
@@ -87,6 +113,12 @@ void FAstraAtlas::Ensayar(double Dt){
             B.Total=0;return;
         }
         Ver(Indice[Q.Key]);VistaLimpia=Q.Limpio;
+        B.CuadroDeEnlace=INDEX_NONE;
+#if WITH_EDITOR
+        E.Retoma=Q.EstadoPrevio==TEXT("sutura_completa")?FAstraDibujo::ERetoma::SuturaCompleta:
+            Q.EstadoPrevio==TEXT("luz_abierta")?FAstraDibujo::ERetoma::LuzAbierta:FAstraDibujo::ERetoma::Ninguna;
+        if(!Q.EstadoPrevio.IsEmpty())UE_LOG(LogTemp,Display,TEXT("ASTRA RETOMA %s %s"),*Q.Nombre,*Q.EstadoPrevio);
+#endif
         if(Q.Panel.StartsWith(TEXT("consulta="))){Consulta=Q.Panel.Mid(9);Tocar(TEXT("buscar"));}
         else if(Q.Panel.Len()){
             TArray<FString> Acciones;Q.Panel.ParseIntoArray(Acciones,TEXT("|"));
@@ -109,10 +141,40 @@ void FAstraAtlas::Ensayar(double Dt){
         UE_LOG(LogTemp,Error,TEXT("ASTRA Guía no disponible %s"),*Toma.Paseo);
         B.Total=0;return;
     }
+#if WITH_EDITOR
+    // Solo en un lote de captura. El primer material puede tardar más que
+    // los cuadros de precalentamiento cuando el atlas se abre con caché fría.
+    if(B.Actual==0&&B.Espera==4)FAssetCompilingManager::Get().FinishAllCompilation();
+#endif
     if(B.Espera>0){B.Espera--;return;}
-    Tiempo=Cap().Duracion*Toma.Frac;
-    if(Toma.Taller.Len())AstraTaller::Paso(*this,0.,Toma.Muestra+double(B.Cuadro)/B.FPS);
-    else Tiempo+=double(B.Cuadro)/B.FPS;
+    if(Toma.EstadoPrevio==TEXT("seguir_incision")){
+        // Usar el mismo evento de la operación. El corte se sitúa en el primer
+        // fotograma que lo alcanza y la pista continúa en la frase de la gota.
+        auto invalidar=[&](){
+            UE_LOG(LogTemp,Error,TEXT("ASTRA Enlace de incisión inválido en %d"),B.Cuadro);
+            B.Fin=true;FPlatformMisc::RequestExit(false);
+        };
+        if(!Operacion||Toma.Frac!=0.||!Toma.Pelicula||Toma.Taller.Len()||Toma.Paseo.Len()||B.FPS<=0){invalidar();return;}
+        if(B.CuadroDeEnlace==INDEX_NONE){
+            if(Cap().Id!=TEXT("by_incision")||!Cap().Inicio.IsValidIndex(2)){invalidar();return;}
+            Operacion->Auto=true;
+            Tiempo=double(B.Cuadro)/B.FPS;
+            if(Tiempo>=Cap().Inicio[2]){
+                if(!Operacion->EntrarDesdeLaGota(*this,Tiempo-1./B.FPS)){invalidar();return;}
+                B.CuadroDeEnlace=B.Cuadro;VistaLimpia=Toma.Limpio;
+                UE_LOG(LogTemp,Display,TEXT("ASTRA ENLACE INCISION cuadro=%d t=%.6f"),B.Cuadro,Tiempo);
+            }
+        }
+        if(B.CuadroDeEnlace!=INDEX_NONE){
+            if(!Operacion->SeguimosIncision||Cap().Id!=TEXT("by_borde")||!Cap().Inicio.IsValidIndex(3)){invalidar();return;}
+            Tiempo=Cap().Inicio[3]+double(B.Cuadro-B.CuadroDeEnlace)/B.FPS;
+            if(Tiempo>=Cap().Duracion){invalidar();return;}
+        }
+    }else{
+        Tiempo=Cap().Duracion*Toma.Frac;
+        if(Toma.Taller.Len())AstraTaller::Paso(*this,0.,Toma.Muestra+double(B.Cuadro)/B.FPS);
+        else Tiempo+=double(B.Cuadro)/B.FPS;
+    }
     B.Ocupado=true;FScreenshotRequest::RequestScreenshot(true);
 }
 void FAstraAtlas::Capturar(int32 W,int32 H,const TArray<FColor>& Pix){
@@ -120,9 +182,33 @@ void FAstraAtlas::Capturar(int32 W,int32 H,const TArray<FColor>& Pix){
     auto& B=*Grabador;auto& Q=B.Planos[B.Actual];
     if(Q.Pelicula){
         if(!B.Salida){
-            FPlatformProcess::CreatePipe(B.Entrada,B.Salida,true);
-            const FString Args=FString::Printf(TEXT("-y -hide_banner -loglevel error -f rawvideo -pix_fmt bgra -s %dx%d -r %d -i - -threads 3 -c:v libx264 -preset veryfast -crf 16 -pix_fmt yuv420p -movflags +faststart \"%s/%s.mp4\""),W,H,B.FPS,*B.Carpeta,*Q.Nombre);
-            B.Proceso=FPlatformProcess::CreateProc(*B.Ffmpeg,*Args,false,true,true,nullptr,0,nullptr,nullptr,B.Entrada);
+            // Sonido monofónico de 24 kHz y capítulos en la misma pasada. El
+            // editor emite imágenes a la tubería sin guardar fotogramas sueltos.
+            FString mezcla;
+            const bool conVoz=!Q.Narracion.IsEmpty()||!Q.Marcas.IsEmpty();
+            if(conVoz){
+                const auto valida=[](const FString& ruta,const TCHAR* sufijo){
+                    return !FPaths::IsRelative(ruta)&&ruta.EndsWith(sufijo)&&!ruta.Contains(TEXT("\""))
+                        &&!ruta.Contains(TEXT("\n"))&&!ruta.Contains(TEXT("\r"))&&FPaths::FileExists(ruta);
+                };
+                if(B.FPS!=24||!valida(Q.Narracion,TEXT(".s16le"))||!valida(Q.Marcas,TEXT(".ffmetadata"))
+                    ||IFileManager::Get().FileSize(*Q.Narracion)!=int64(B.Total)*2000){
+                    UE_LOG(LogTemp,Error,TEXT("ASTRA La voz o los capítulos no corresponden a %s"),*Q.Nombre);
+                    B.Fin=true;FPlatformMisc::RequestExit(false);return;
+                }
+                mezcla=FString::Printf(TEXT("-f s16le -ar 24000 -ac 1 -i \"%s\" -f ffmetadata -i \"%s\" ")
+                    TEXT("-map 0:v:0 -map 1:a:0 -map_metadata 2 -map_chapters 2 ")
+                    TEXT("-c:a aac -b:a 112k -threads:a 1 -ar 24000 -ac 1 -metadata:s:a:0 language=spa -metadata:s:v:0 language=spa ")
+                    TEXT("-video_track_timescale 24000 -movie_timescale 24000 "),*Q.Narracion,*Q.Marcas);
+            }
+            // A 24 fps, la base MP4 predeterminada redondea el último cuadro en las tomas sin voz.
+            if(!conVoz&&B.FPS==24)mezcla=TEXT("-video_track_timescale 24000 -movie_timescale 24000 ");
+            if(!FPlatformProcess::CreatePipe(B.Entrada,B.Salida,true)){
+                UE_LOG(LogTemp,Error,TEXT("ASTRA No se pudo abrir la tubería de vídeo"));
+                B.Fin=true;FPlatformMisc::RequestExit(false);return;
+            }
+            const FString Args=FString::Printf(TEXT("%s -hide_banner -loglevel error -f rawvideo -pix_fmt bgra -s %dx%d -r %d -i - %s-threads:v 3 -c:v libx264 -preset veryfast -crf 16 -pix_fmt yuv420p -movflags +faststart \"%s/%s.mp4\""),conVoz?TEXT("-n"):TEXT("-y"),W,H,B.FPS,*mezcla,*B.Carpeta,*Q.Nombre);
+            B.Proceso=FPlatformProcess::CreateProc(*B.Ffmpeg,*Args,false,true,true,nullptr,-1,nullptr,nullptr,B.Entrada);
             if(!B.Proceso.IsValid()){UE_LOG(LogTemp,Error,TEXT("ASTRA ffmpeg inválido"));B.Fin=true;FPlatformMisc::RequestExit(false);return;}
         }
         const uint8* D=reinterpret_cast<const uint8*>(Pix.GetData());int32 k=0,N=Pix.Num()*4;
@@ -154,8 +240,19 @@ void FAstraAtlas::FinalizarCaptura(){
     }
 }
 #else
-void FAstraAtlas::IniciarPrueba(){}
+// El ejecutable de escritorio no incluye el codificador ni lee planes externos.
+// Esta señal reproduce la cámara de cine durante la comprobación local de la pared.
+// El banco de pruebas elige las vistas, el reloj y los nombres de archivo.
+struct FAstraGrabador {};
+void FAstraAtlas::IniciarPrueba(){
+    const auto* cli=FCommandLine::Get();
+    if(FParse::Param(cli,TEXT("PuenteMuestrasPared"))&&FParse::Param(cli,TEXT("AstraPruebaPuente"))
+        &&FParse::Param(cli,TEXT("AstraPruebaLocal"))&&FParse::Param(cli,TEXT("RenderOffscreen"))
+        &&FParse::Param(cli,TEXT("DeterministicAudio"))&&FParse::Param(cli,TEXT("unattended"))){
+        Grabador=MakeShared<FAstraGrabador>();
+    }
+}
 void FAstraAtlas::Ensayar(double Dt){}
 void FAstraAtlas::Capturar(int32 W,int32 H,const TArray<FColor>& Pix){}
-void FAstraAtlas::FinalizarCaptura(){}
+void FAstraAtlas::FinalizarCaptura(){Grabador.Reset();}
 #endif

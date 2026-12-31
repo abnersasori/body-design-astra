@@ -31,10 +31,10 @@
     },
     {
       "zip_name": "body-design-astra-win64-app-part3.zip",
-      "zip_bytes": 425635633,
-      "zip_sha256": "1a5a093c1d9f2d48af3fdcef6cfea696f519978ec1f58bc11f87165e0e40fb92",
-      "check_file": "Salida_Astra3/Windows/AnatomyAstra.exe",
-      "check_size": 278016
+      "zip_bytes": 644942291,
+      "zip_sha256": "13a3747369df9b4154585d61ec01162c3bbc474caace468566a4113418425858",
+      "check_file": "Salida_Astra3/Windows/AnatomyAstra/Content/Paks/AnatomyAstra-Windows_43_P.pak",
+      "check_size": 11296840
     },
     {
       "zip_name": "body-design-astra-dependencias-coordinacion.zip",
@@ -112,6 +112,27 @@
       "zip_sha256": "a5e8b2d6a9681c2c42c3af03e92c1a97721afd1e1e0c0d47038708f0a87bd22a",
       "check_file": "Videos/Bypass_Coronario/Operacion_Un_puente_para_el_corazon.mp4",
       "check_size": 748498751
+    },
+    {
+      "zip_name": "body-design-astra-dependencias-update-20261231.zip",
+      "zip_bytes": 102433052,
+      "zip_sha256": "9a3594c49d4448361feab4ae4ee2119523f4514ec0bdad749d5b27c9ab25b61a",
+      "check_file": "Coordinacion/CardioGrafo/pared.sqlite3",
+      "check_size": 966656
+    },
+    {
+      "zip_name": "body-design-astra-video-del-torax-al-corazon.zip",
+      "zip_bytes": 1106623243,
+      "zip_sha256": "264c2c5640cc55b850202ea965d52c34225da23efd98d7033dd05cb97b0891d3",
+      "check_file": "Videos/Bypass_Coronario/Bypass_coronario_Del_torax_al_corazon.mp4",
+      "check_size": 1106623015
+    },
+    {
+      "zip_name": "body-design-astra-videos-piel-incision-pared.zip",
+      "zip_bytes": 865336259,
+      "zip_sha256": "156390cb0f0416eef83dba0ee9b7654fabcb1dd7b48372cd74a2cab894590b09",
+      "check_file": "Videos/Bypass_Coronario/Extractos/Injerto coronario · Desde 10-41 hasta la unión y el flujo.mp4",
+      "check_size": 250895938
     }
   ]
 }

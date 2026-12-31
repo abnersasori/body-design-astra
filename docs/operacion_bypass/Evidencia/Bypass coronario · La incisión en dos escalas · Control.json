@@ -1,0 +1,93 @@
+{
+ "titulo": "Bypass coronario · La incisión en dos escalas",
+ "archivo": "Extractos/Bypass coronario · La incisión en dos escalas.mp4",
+ "bytes": 30567526,
+ "sha256": "ddf08cb8781e833e2c0d1835bb8f3e8a6ad3768fc7b8c2e3e2a332b2a32d3c55",
+ "fuente": "Vista nativa de Anatomy Astra en Unreal Engine. Captura directa, sin montaje de imágenes externas.",
+ "modelo": "Piel sobre el esternón. Vasos y hemostasia ilustrativos. El laboratorio es una comparación independiente.",
+ "escena": "by_incision",
+ "cuadros": 852,
+ "segundos": 35.5,
+ "dimensiones": [
+  1920,
+  1080
+ ],
+ "fps": 24,
+ "capitulos": [
+  {
+   "segundos": 0.0,
+   "titulo": "El instrumento"
+  },
+  {
+   "segundos": 5.644625,
+   "titulo": "El paso de la hoja"
+  },
+  {
+   "segundos": 11.111666666666666,
+   "titulo": "Los bordes de la piel"
+  },
+  {
+   "segundos": 19.810166666666667,
+   "titulo": "El vaso lesionado"
+  },
+  {
+   "segundos": 27.74170833333333,
+   "titulo": "El esternón"
+  }
+ ],
+ "audio": "a6c8c9c483e0d698d75dfc029f0b635be20183784c39d1fb4a1fc1cc27b2dba6",
+ "menor_correlacion_voz": 0.99992,
+ "correlacion_por_frase": [
+  0.99992,
+  0.999939,
+  0.999952,
+  0.999923,
+  0.999945
+ ],
+ "frecuencia": 24000,
+ "subtitulos": 8,
+ "sha256_srt": "2e14b6a8a47f85ebf94911469e2f7e9f349e6a27c981d96d0105acb325917e47",
+ "escenas": "7706b4b06e0d28a1670cc4c015c0c40714f36ebe3b201174ddcad932ff9b412c",
+ "movimiento": [
+  {
+   "frase": 1,
+   "variacion_media": 0.7928,
+   "con_cambio": 130,
+   "intervalos": 134
+  },
+  {
+   "frase": 2,
+   "variacion_media": 1.1241,
+   "con_cambio": 131,
+   "intervalos": 131
+  },
+  {
+   "frase": 3,
+   "variacion_media": 0.7167,
+   "con_cambio": 201,
+   "intervalos": 207
+  },
+  {
+   "frase": 4,
+   "variacion_media": 0.6278,
+   "con_cambio": 132,
+   "intervalos": 190
+  },
+  {
+   "frase": 5,
+   "variacion_media": 0.9996,
+   "con_cambio": 185,
+   "intervalos": 185
+  }
+ ],
+ "guion": "066524ceec2a4f89b55691dc4f2a070272a7b37a484273d2a45c5e6c04d6c3b2",
+ "editor": "ce22dc5873a74d75ddd6ad42a73d1b23b12bfabea84ba587c250d9f0e6098232",
+ "edicion": "06",
+ "enlace": {
+  "paso": "incision",
+  "entrada": "bypass incision",
+  "detalle": "bypass borde",
+  "inicio_ms": 530333,
+  "pregunta_ms": 550144
+ }
+}

@@ -7,6 +7,7 @@
 #include "AstraLibroFocal.h"
 #include "AstraAccesoTorax.h"
 #include "AstraViaETE.h"
+#include "AstraCorazonCorte.h"
 #include "AstraInjerto.h"
 #include "AstraOrganosBypass.h"
 #include "AstraTonoVascular.h"
@@ -74,8 +75,55 @@ void OP::Geometria(A& a){
     PX=PW*.5;PY=PH*.5+(portada?43.:cine?69.:92.);
     FVector centro(0.,0.,2.);
     double alto=202.,giro=-90.,eleva=0.;
-    if(Lector.Activa()){
-        if(GrupoEstudio()){
+    if(ClasePiel){
+        PW=An*.586;PX=PW*.5;
+        GeometriaPiel(e,centro,alto,giro,eleva);
+    }else if(ClaseT){
+        PW=An;PX=.5*PW;
+        AstraQuirofano::Trayecto(e,Frase,U,Reloj,centro,alto,giro,eleva);
+    }else if(ClaseQ){
+        PW=An*(AstraQuirofano::Foto(Frase)?.574:AstraQuirofano::Datos(Frase)?.595:1.);
+        PX=.5*PW;
+        Q.Vista.Inicia();
+        AstraQuirofano::Construir(e,Frase,U,Reloj,centro,alto,giro,eleva,Q.Vista);
+    }else if(Lector.Activa()){
+        if(EsEco()){
+            const auto& v=Eco.Vista;
+            if(v.Plano==0)AstraViaETE::Construir(e,v.Encuadre>=0.?0:1,v.Encuadre>=0.?v.Encuadre:v.Recorrido,v.Atlas,centro,alto,giro,eleva);
+            else if(v.Plano==2&&v.SalidaVI>=0.){
+                // La lectura cambia al corte anatómico de la misma malla que se usa en Fisiología.
+                // El reloj sigue el circuito del atlas, nunca los tiempos del estudio de Jan.
+                using C=FAstraCorazonCorte;
+                if(!RaizAortica)RaizAortica=MakeShared<C>();
+                auto& corte=*RaizAortica;
+                const double s=v.SalidaVI;
+                const bool detalle=s>.698;
+                const double foco=FMath::SmoothStep(.38,.985,s);
+                const auto anillo=C::Centro(7);
+                const auto vent=C::PuntoAnatomico(1939);
+                const auto junto=FMath::Lerp(C::Centro(2),anillo,.28);
+                centro=FMath::Lerp(junto,anillo,FMath::SmoothStep(0.,.88,s));
+                giro=FMath::Lerp(C::Giro(2),C::Giro(7),foco);
+                eleva=FMath::Lerp(C::Elevacion(2),C::Elevacion(7),foco);
+                alto=FMath::Lerp(16.25,4.9,FMath::SmoothStep(.0,.997,s));
+                corte.Construir(e,v.Atlas,detalle?7:1,false,true,false,!detalle);
+                if(!detalle){
+                    e.Rotulos.Reset();
+                    e.Rotulo(corte.RotuloReal(1943,C::PuntoAnatomico(1943)),TEXT("Válvula aórtica"),-1,1.15,0xFFCA86);
+                    if(s<.43){
+                        e.Rotulo(corte.RotuloReal(1937,C::PuntoAnatomico(1937)),TEXT("Mitral"),1,.39,0xFFCA86);
+                        e.Rotulo(corte.RotuloReal(1939,vent),TEXT("Ventrículo izquierdo"),1,-1.46,0x76E3CF);
+                    }
+                }
+            }
+            else{
+                AstraInjerto::Construir(e,v.Plano==1?6:10,v.Plano==1?v.Recorrido:.62,v.Atlas,centro,alto,giro,eleva);
+                if(Eco.Lupa>.0001){
+                    centro=FMath::Lerp(centro,AstraInjerto::ReferenciaETE(v.Parte,v.Atlas),.64*Eco.Lupa);
+                    alto*=1.-.36*Eco.Lupa;
+                }
+            }
+        }else if(GrupoEstudio()){
             const auto avance=Estudio.Viaje();
             AstraInjerto::Caudal(e,Estudio.Sonda?4:3,.49,Estudio.RelojModelo(),avance.Injerto,avance.Nativa,avance.Distal,centro,alto,giro,eleva,AstraCircuitoPuente::Contraccion(Estudio.RelojModelo()));
         }else if(Lector.Gong){
@@ -135,6 +183,17 @@ void OP::Geometria(A& a){
         centro=FMath::Lerp(FMath::Lerp(centro,torax,z1),hasta,z2);
         alto=202.*FMath::Pow(36./202.,z1)*FMath::Pow((campo*1.128)/36.,z2);
         giro=FMath::Lerp(-90.,rotacion,z2);eleva=z2*ang;
+    }else if(Es(TEXT("mamaria"))||Es(TEXT("conducto"))){
+        // Se conserva el audio de las dos escenas originales. El movimiento lo gobierna
+        // la frase pronunciada, para que el cierre y la liberación tengan su propio tiempo.
+        static constexpr double p0[]={4.,4.78,6.,7.,8.,12.37,12.61};
+        static constexpr double p1[]={4.78,6.,7.,8.,11.97,12.61,12.9999};
+        static constexpr double d0[]={13.,13.45,13.76,14.,14.82,15.};
+        static constexpr double d1[]={13.45,13.76,14.,14.82,15.,15.9999};
+        const bool pared=Es(TEXT("mamaria"));
+        const int j=FMath::Clamp(Frase,0,pared?6:5);
+        const double z=FMath::Lerp(pared?p0[j]:d0[j],pared?p1[j]:d1[j],FMath::Clamp(Local-j,0.,1.));
+        AstraQuirofano::Trayecto(e,int(z),z-int(z),Reloj,centro,alto,giro,eleva);
     }else if(paso.Modelo==TEXT("torax")){
         AstraAccesoTorax::Construir(e,paso.Fase,U,Reloj,centro,alto,giro,eleva);
     }else if(paso.Modelo==TEXT("via")){
@@ -171,12 +230,12 @@ void OP::Geometria(A& a){
         }
     }
     if(Enlace<0&&Es(TEXT("territorio")))alto*=1.+.128*(1.-FMath::SmoothStep(.10,.48,U));
-    if(Enlace<0&&Es(TEXT("plano"))){
-        const int indice=Parte>=0?Parte:Frase<4?0:Frase==4?1:Frase==5?2:3;
+    if(Enlace<0&&(EcoAbierta()?Eco.Vista.Plano==1:Es(TEXT("plano")))){
+        const int indice=EcoAbierta()?Eco.Vista.Parte:Parte>=0?Parte:Frase<4?0:Frase==4?1:Frase==5?2:3;
         if(indice>=2){
             for(auto& r:e.Rotulos)if(r.Texto==TEXT("Aurícula izquierda")){
                 r.Texto=indice==2?TEXT("Válvula mitral"):TEXT("Ventrículo izquierdo");
-                r.Ancla=AstraInjerto::ReferenciaETE(indice,Reloj);r.Color=0xFFCA86;
+                r.Ancla=AstraInjerto::ReferenciaETE(indice,EcoAbierta()?Eco.Vista.Atlas:Reloj);r.Color=0xFFCA86;
             }
         }
     }
@@ -194,8 +253,15 @@ void OP::Geometria(A& a){
     const double distancia=focal*AltoCM/PH;
     const FVector ojo=centro-(frente+der*((PX-.5*An)/focal)+arr*((.5*Al-PY)/focal))*distancia;
     const double esc=e.Organos.IsEmpty()&&!portada&&!Es(TEXT("cuerpo"))&&AltoCM<18.?31./AltoCM:1.;
+    if(DobleBorde())InsertarBorde(e,ojo,frente,der,arr,focal,distancia);
+    else if(PanelPared()&&!FotoPared())InsertarPared(e,ojo,frente,der,arr,focal,distancia);
     auto* mesh=a.Malla.Get();
-    FAstraLibroFocal::Transferir(e.Piel[0],mesh,Material.IsValid(),centro,centro,esc,AltoCM,0);
+    // La cámara no arrastra el patrón del tejido durante el zoom.
+    const bool pared=ClasePared||(ClasePiel&&!ClaseBorde&&!PruebaPiel&&(Frase==1||Frase==2||Frase>=21))||
+        (ClaseT&&Frase>=4&&Frase<=15)||Es(TEXT("mamaria"))||Es(TEXT("conducto"))||Es(TEXT("esternon"))||Es(TEXT("separador"));
+    const FVector origenTextura=pared?FVector(0.,7.,46.):centro;
+    const auto* reposoPared=e.Piel[0].MapaLocal.IsEmpty()?nullptr:&e.Piel[0].MapaLocal;
+    FAstraLibroFocal::Transferir(e.Piel[0],mesh,Material.IsValid(),origenTextura,centro,esc,AltoCM,0,reposoPared);
     FAstraLibroFocal::Transferir(e.Piel[1],mesh,false,centro,centro,esc,AltoCM,1);
     mesh->SetVisibility(!e.Piel[0].V.IsEmpty()||!e.Piel[1].V.IsEmpty());
     a.Cam->SetActorLocationAndRotation(esc==1.?ojo:(ojo-centro)*esc,rot);
@@ -206,8 +272,14 @@ void OP::Geometria(A& a){
     };
     Anclas.Reset();
     for(const auto& r:e.Rotulos)Anclas.Add(proyectar(r.Ancla));
-    if(Enlace<0&&paso.Modelo==TEXT("injerto")&&(paso.Fase==6||paso.Fase==7||paso.Fase==10||paso.Fase==11))
-        for(int i=0;i<=5;i++)Anclas.Add(proyectar(AstraInjerto::ReferenciaETE(i,Reloj)));
+    if(ClasePiel)return;
+    if(ClaseQ){
+        for(const auto& r:Q.Vista.Nombres)Q.Vista.Imagen.Add(proyectar(r.Punto));
+        for(const auto& r:Q.Vista.Puntos)Q.Vista.Imagen.Add(proyectar(r));
+        return;
+    }
+    if(Enlace<0&&(EcoAbierta()?(Eco.Vista.Plano!=0&&Eco.Vista.SalidaVI<0.):paso.Modelo==TEXT("injerto")&&(paso.Fase==6||paso.Fase==7||paso.Fase==10||paso.Fase==11)))
+        for(int i=0;i<=5;i++)Anclas.Add(proyectar(AstraInjerto::ReferenciaETE(i,EcoAbierta()?Eco.Vista.Atlas:Reloj)));
     if(portada)Anclas.Add(proyectar(FVector(2.55,10.,44.6)));
 }
 

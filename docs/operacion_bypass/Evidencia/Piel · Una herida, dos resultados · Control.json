@@ -1,0 +1,28 @@
+{
+ "nombre": "Piel · Una herida, dos resultados.mp4",
+ "titulo": "Piel · Una herida, dos resultados",
+ "origen": "Grabación de Unreal desde las vistas del ensayo A y B de Piel y hemostasia. Se alinearon por fracción de ensayo en cada mitad.",
+ "archivo_original": "632761dd59c2820a558996d230639f45c02ebeca0a94c1d7c4df51d823de912f",
+ "frases_A": [
+  18,
+  19
+ ],
+ "frases_B": [
+  20,
+  21
+ ],
+ "ancho": 1920,
+ "alto": 1080,
+ "cuadros": 696,
+ "fps": 24,
+ "segundos": 29.0,
+ "sha256": "30388c1eb2f321531dace8ef3697a5666ea7371997539f650a67524f51c0c69c",
+ "bytes": 8811595,
+ "sha256_srt": "4aa71c2b51a4aa294674e4bd0855be4b082d2550a1c675f7fa76d5bfbb173095",
+ "cuadros_con_ambos_cursores": 696,
+ "trazo_util_px": 480,
+ "delta_px_p99": 1.0,
+ "delta_px_max": 1,
+ "error_reloj_px_max": 1.207,
+ "menor_correlacion_voz": 0.9999203085899353
+}

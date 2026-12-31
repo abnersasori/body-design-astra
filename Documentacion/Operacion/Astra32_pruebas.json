@@ -1,0 +1,5064 @@
+{
+ "version": "astra-corazon-07",
+ "geometria": {
+  "referencia": "BodyParts3D · CC BY 4.0",
+  "sha256": "072da5e5bc7e2b2f84d5bdc5a7eb2ed7bb9a80ba4d93c2161ae5eba59eacc935",
+  "bytes": 574734,
+  "grupos": 47,
+  "caras": 46315,
+  "maximo_de_cuantizacion_cm": 0.004295,
+  "limite": "El error al codificar posiciones del atlas no estima la precisión clínica de la reconstrucción."
+ },
+ "consulta": {
+  "preguntas_de_observacion": 122,
+  "marcas_de_piel": 26,
+  "preguntas_de_aula": 205,
+  "vistas_de_aula": 588,
+  "vecinos_por_vista": 16,
+  "puntos_de_lectura": 43,
+  "preguntas_de_video": 82,
+  "capitulos_integrados": 45,
+  "instantes": 332,
+  "modelo": "intfloat/multilingual-e5-small",
+  "vectores": 3635,
+  "dimensiones": 384,
+  "escenas": 52,
+  "frases": 587,
+  "entidades": 1329,
+  "relaciones": 3337,
+  "destinos_docentes": 221,
+  "citas": 384,
+  "temas": 52,
+  "escenas_con_criterios": 52,
+  "frases_con_criterios_propios": 130,
+  "bases": {
+   "operacion": "9d3a6f5c611246014dfb8271dc4d33f0c8ad574547ec7d16ae554c9e9a4cf6be",
+   "criterios": "ac849be081db14d9a0cf02d99cbe8155cdce04a653721d8b255cf67d54920936",
+   "piel": "3049488321dce2e5915424e5902675bea4558401f10e9b44d8689a1c9b3199ae"
+  },
+  "zip_sha256": "c5dc56aed29133276eacddd5412215b7b16ca38f4e298bce239767d9260d3ec4",
+  "vectores_adicionales_de_preguntas": 409
+ },
+ "videos": {
+  "quirofano": {
+   "titulo": "Operación · Manga gástrica, del abdomen al pulmón",
+   "sha256": "dc7b598aee3761b83763df572b860404ccdb279a4255d7586d32f0bc5309561c",
+   "fuente": "Grabación directa desde Unreal",
+   "cuadros": 22379,
+   "audio": "e6390d5a1ba745f123eee24afb39a574a8276353b276b900f0401719723227b4",
+   "frases": 81,
+   "capitulos": 13,
+   "vacios": 0,
+   "error_maximo_cuadros": 0,
+   "menor_correlacion_voz": 0.999282
+  },
+  "trayecto": {
+   "titulo": "Operación · De la pared del pecho al corazón",
+   "sha256": "b05b10a21900af3833e36df2628ce34e97ab8e311b00afe73e909bfb5311ea8a",
+   "fuente": "Grabación directa desde Unreal",
+   "cuadros": 6309,
+   "audio": "822b4fb3b2a99f6fa1ce65cb7afaebbe85e827cbf137fbd0f8e53bca53e75c52",
+   "frases": 23,
+   "capitulos": 6,
+   "vacios": 0,
+   "error_maximo_cuadros": 0,
+   "menor_correlacion_voz": 0.999907
+  },
+  "integrada": {
+   "titulo": "Operación · Un puente para el corazón · Edición integrada",
+   "origen": "fcc12479c23e69191aff3ddc3f5b192cf3d0169bb0fd6f20ea67c718fffbbbae",
+   "ampliacion": "b05b10a21900af3833e36df2628ce34e97ab8e311b00afe73e909bfb5311ea8a",
+   "resultado": "c7128f2d9aa65fd284b8d69da41e321a6fa9bfcd2cb187cf17b4b868814b7616",
+   "capitulos": 45,
+   "duracion": "00:41:52.417",
+   "fotogramas_por_segundo": 24,
+   "dimensiones": [
+    1920,
+    1080
+   ],
+   "voz": {
+    "frases": 332,
+    "Hz": 24000,
+    "pico": 0.848379,
+    "correlacion_minima": 0.9997747
+   },
+   "lectura": {
+    "frases": 332,
+    "parecido_minimo": 1.0,
+    "desfase_mayor": 0,
+    "oscuros": 0,
+    "sin_texto": 0,
+    "quietud_maxima": 249,
+    "alertas": 0
+   },
+   "imagen": {
+    "fotogramas_identicos": 58946,
+    "fotogramas_comparados": 1352,
+    "fronteras": 10,
+    "PSNR_Y_muestreado": 50.83,
+    "PSNR_Y_minimo": 48.29,
+    "menor_en": 20126
+   },
+   "cuadros": 60298,
+   "indice_sha256": "f6f722ba32525a52798e798c9af7e7908f73ce4cc7b72b06e9e212f22b721c86",
+   "referencia": "Las similitudes de voz y de lectura comprueban continuidad de los archivos. No evalúan su exactitud médica.",
+   "cierre_ffmpeg": {
+    "frecuencia": 24000,
+    "muestras_de_reproduccion": 60298000,
+    "muestras_de_ultima_trama": 784,
+    "relleno_fuera_de_edicion": 240,
+    "comparadas": 298000,
+    "leidas": 298240,
+    "correlacion": 0.9999993,
+    "pico_pausa_final": 0.0
+   }
+  },
+  "piel": {
+   "titulo": "Piel y hemostasia · ¿Por qué sangra al abrir el pecho?",
+   "archivo": "Piel y hemostasia · Por qué sangra al abrir el pecho.mp4",
+   "bytes": 134334700,
+   "sha256": "632761dd59c2820a558996d230639f45c02ebeca0a94c1d7c4df51d823de912f",
+   "fuente": "Captura de la clase de Unreal Engine. Audio y capítulos en la misma pasada.",
+   "resolucion": [
+    1920,
+    1080
+   ],
+   "cuadros": 7592,
+   "fps": 24,
+   "duracion": 316.3333333333333,
+   "frases": 26,
+   "capitulos": 6,
+   "cortes": [
+    "00:00.000",
+    "00:33.583",
+    "01:50.292",
+    "02:37.708",
+    "03:15.042",
+    "04:16.125"
+   ],
+   "audio": "fc9978d230d11b025c88d1fdb0ac1b03e38e12c13fa7a8c315bfa4b11c1775f6",
+   "menor_correlacion_voz": 0.999842,
+   "correlacion_por_frase": [
+    0.999842,
+    0.999926,
+    0.99994,
+    0.999913,
+    0.999935,
+    0.99993,
+    0.999929,
+    0.999917,
+    0.999924,
+    0.999935,
+    0.999925,
+    0.999927,
+    0.999944,
+    0.999934,
+    0.999942,
+    0.999934,
+    0.99994,
+    0.999944,
+    0.99993,
+    0.999925,
+    0.999941,
+    0.999933,
+    0.999925,
+    0.999933,
+    0.999924,
+    0.999936
+   ],
+   "frecuencia": 24000,
+   "subtitulos": 80,
+   "sha256_srt": "785f14d50017717f3862aeb8c7bda425f11a6e7c00621c6fe544cfefaec706c6",
+   "vacios": 0,
+   "control": "Decodificación de todos los cuadros. Variación entre instantes en el área del modelo a 128 × 72 y comparación punto a punto de la voz decodificada contra la fuente de cada frase. La variación no verifica por sí sola la exactitud de una representación.",
+   "imagen": [
+    {
+     "frase": 1,
+     "variacion_media": 0.5483,
+     "con_cambio": 236,
+     "intervalos": 238
+    },
+    {
+     "frase": 2,
+     "variacion_media": 0.2027,
+     "con_cambio": 191,
+     "intervalos": 264
+    },
+    {
+     "frase": 3,
+     "variacion_media": 0.2322,
+     "con_cambio": 250,
+     "intervalos": 301
+    },
+    {
+     "frase": 4,
+     "variacion_media": 0.999,
+     "con_cambio": 263,
+     "intervalos": 288
+    },
+    {
+     "frase": 5,
+     "variacion_media": 1.4554,
+     "con_cambio": 308,
+     "intervalos": 308
+    },
+    {
+     "frase": 6,
+     "variacion_media": 0.9811,
+     "con_cambio": 312,
+     "intervalos": 312
+    },
+    {
+     "frase": 7,
+     "variacion_media": 2.9275,
+     "con_cambio": 296,
+     "intervalos": 302
+    },
+    {
+     "frase": 8,
+     "variacion_media": 1.5233,
+     "con_cambio": 225,
+     "intervalos": 319
+    },
+    {
+     "frase": 9,
+     "variacion_media": 0.0376,
+     "con_cambio": 85,
+     "intervalos": 306
+    },
+    {
+     "frase": 10,
+     "variacion_media": 0.1185,
+     "con_cambio": 260,
+     "intervalos": 260
+    },
+    {
+     "frase": 11,
+     "variacion_media": 0.8993,
+     "con_cambio": 277,
+     "intervalos": 277
+    },
+    {
+     "frase": 12,
+     "variacion_media": 0.9292,
+     "con_cambio": 287,
+     "intervalos": 287
+    },
+    {
+     "frase": 13,
+     "variacion_media": 0.3731,
+     "con_cambio": 310,
+     "intervalos": 310
+    },
+    {
+     "frase": 14,
+     "variacion_media": 1.0373,
+     "con_cambio": 307,
+     "intervalos": 307
+    },
+    {
+     "frase": 15,
+     "variacion_media": 1.7594,
+     "con_cambio": 278,
+     "intervalos": 278
+    },
+    {
+     "frase": 16,
+     "variacion_media": 1.3505,
+     "con_cambio": 308,
+     "intervalos": 308
+    },
+    {
+     "frase": 17,
+     "variacion_media": 0.5992,
+     "con_cambio": 285,
+     "intervalos": 285
+    },
+    {
+     "frase": 18,
+     "variacion_media": 0.1242,
+     "con_cambio": 303,
+     "intervalos": 303
+    },
+    {
+     "frase": 19,
+     "variacion_media": 0.0947,
+     "con_cambio": 289,
+     "intervalos": 289
+    },
+    {
+     "frase": 20,
+     "variacion_media": 0.317,
+     "con_cambio": 292,
+     "intervalos": 292
+    },
+    {
+     "frase": 21,
+     "variacion_media": 0.1619,
+     "con_cambio": 87,
+     "intervalos": 292
+    },
+    {
+     "frase": 22,
+     "variacion_media": 0.902,
+     "con_cambio": 273,
+     "intervalos": 292
+    },
+    {
+     "frase": 23,
+     "variacion_media": 0.0649,
+     "con_cambio": 158,
+     "intervalos": 233
+    },
+    {
+     "frase": 24,
+     "variacion_media": 0.5172,
+     "con_cambio": 267,
+     "intervalos": 323
+    },
+    {
+     "frase": 25,
+     "variacion_media": 0.1961,
+     "con_cambio": 273,
+     "intervalos": 274
+    },
+    {
+     "frase": 26,
+     "variacion_media": 0.1416,
+     "con_cambio": 254,
+     "intervalos": 318
+    }
+   ],
+   "escenas": "59a3f1978ed957c127e9779c9d91e9bde2eed84983d50749281d79f74d23c6b0",
+   "histologia": "743aa4555b5436c07e7c052b4676ed9e0b92ae19f676e3724ef2d9998ee55d59"
+  },
+  "comparacion_piel": {
+   "nombre": "Piel · Una herida, dos resultados.mp4",
+   "titulo": "Piel · Una herida, dos resultados",
+   "origen": "Grabación de Unreal desde las vistas del ensayo A y B de Piel y hemostasia. Se alinearon por fracción de ensayo en cada mitad.",
+   "archivo_original": "632761dd59c2820a558996d230639f45c02ebeca0a94c1d7c4df51d823de912f",
+   "frases_A": [
+    18,
+    19
+   ],
+   "frases_B": [
+    20,
+    21
+   ],
+   "ancho": 1920,
+   "alto": 1080,
+   "cuadros": 696,
+   "fps": 24,
+   "segundos": 29.0,
+   "sha256": "30388c1eb2f321531dace8ef3697a5666ea7371997539f650a67524f51c0c69c",
+   "bytes": 8811595,
+   "sha256_srt": "4aa71c2b51a4aa294674e4bd0855be4b082d2550a1c675f7fa76d5bfbb173095",
+   "cuadros_con_ambos_cursores": 696,
+   "trazo_util_px": 480,
+   "delta_px_p99": 1.0,
+   "delta_px_max": 1,
+   "error_reloj_px_max": 1.207,
+   "menor_correlacion_voz": 0.9999203085899353
+  },
+  "practica_piel": {
+   "archivo": "Piel · Qué pasa al retirar el aspirador.mp4",
+   "sha256": "c290ff19b15ca9b194163108af7ac454f507c9c1af1b595b70fe9679ebc37f78",
+   "bytes": 15600591,
+   "cuadros": 1907,
+   "fps": 24,
+   "segundos": 79.45833333333333,
+   "dimension": [
+    1920,
+    1080
+   ],
+   "origen": "Piel · Una herida, dos resultados.mp4",
+   "huella_origen": "30388c1eb2f321531dace8ef3697a5666ea7371997539f650a67524f51c0c69c",
+   "fuente_3D": "Anatomy Astra · Unreal · bypass piel, frases 18 a 21",
+   "unidades": "Gráficas de simulación en escalas relativas. Los cuadros de las pausas conservan el mismo estado.",
+   "intervalos": "Cuadros numerados desde cero. Los extremos derechos de los intervalos se excluyen.",
+   "pausas": [
+    [
+     767,
+     887
+    ],
+    [
+     1487,
+     1595
+    ]
+   ],
+   "coordenadas": "Cada pareja enlaza un fotograma de la fuente con un fotograma del ejercicio.",
+   "comparacion": [
+    [
+     0,
+     0
+    ],
+    [
+     54,
+     83
+    ],
+    [
+     90,
+     289
+    ],
+    [
+     151,
+     382
+    ],
+    [
+     268,
+     476
+    ],
+    [
+     311,
+     569
+    ],
+    [
+     312,
+     887
+    ],
+    [
+     387,
+     941
+    ],
+    [
+     696,
+     1241
+    ]
+   ],
+   "repeticion": [
+    [
+     82,
+     1241
+    ],
+    [
+     132,
+     1378
+    ],
+    [
+     180,
+     1487
+    ],
+    [
+     181,
+     1595
+    ],
+    [
+     201,
+     1672
+    ],
+    [
+     231,
+     1779
+    ],
+    [
+     268,
+     1907
+    ]
+   ],
+   "revelar_corte_en": 1595,
+   "menor_correlacion_audio": 0.9999111890792847,
+   "sha256_srt": "09c5c7ca358ad13225135bc082c8f8ac2c4786a1838c9c1cc970051ff6d6e5a3",
+   "interpretacion": "Comprobaciones técnicas del archivo. La comprensión de una persona requiere observar su respuesta.",
+   "cuadros_paralelos": 1241,
+   "error_entre_cursores_px": 1,
+   "desvio_reloj_px": 1.2069,
+   "cuadros_en_repeticion": 666,
+   "desvio_repeticion_px_de_origen": 0.7767,
+   "rotulos_sin_solucion": [
+    476,
+    499
+   ]
+  }
+ },
+ "reserva": {
+  "consultas": 52,
+  "sha256": "8a7d0dddbfe46de1d44abb4e7a3552bffe58cd3c4d71fdbca6898d4d18fa0580",
+  "detalle": "13c66349bab1620ce779cac07f2ee986e00879ebaf99a42915783815a61ca3ff",
+  "total": {
+   "anterior": {
+    "total": 52,
+    "escena": {
+     "n": 44,
+     "primeros_1": 4,
+     "primeros_3": 4,
+     "primeros_6": 4
+    },
+    "frase": {
+     "n": 44,
+     "primeros_1": 2,
+     "primeros_3": 2,
+     "primeros_6": 2
+    },
+    "tema": {
+     "n": 38,
+     "primeros_1": 0,
+     "primeros_3": 0,
+     "primeros_6": 0
+    },
+    "enlace": {
+     "n": 38,
+     "primeros_1": 0,
+     "primeros_3": 0,
+     "primeros_6": 0
+    },
+    "tema_o_enlace": {
+     "n": 38,
+     "primeros_1": 0,
+     "primeros_3": 0,
+     "primeros_6": 0
+    },
+    "incompatible": {
+     "n": 0,
+     "primeros_1": 0,
+     "primeros_3": 0,
+     "primeros_6": 0
+    },
+    "incompatible_firme": {
+     "n": 0,
+     "primeros_1": 0,
+     "primeros_3": 0,
+     "primeros_6": 0
+    },
+    "enlace_incompatible": {
+     "n": 0,
+     "primeros_1": 0,
+     "primeros_3": 0,
+     "primeros_6": 0
+    },
+    "sugerencia": {
+     "n": 8,
+     "primeros_1": 0,
+     "primeros_3": 0,
+     "primeros_6": 0
+    },
+    "afirmacion": {
+     "n": 8,
+     "primeros_1": 0,
+     "primeros_3": 0,
+     "primeros_6": 0
+    },
+    "propuesta": {
+     "n": 8,
+     "primeros_1": 0,
+     "primeros_3": 0,
+     "primeros_6": 0
+    },
+    "mismos_lotes": 52,
+    "preserva_firmes": 52,
+    "conserva_primero": 52,
+    "misma_lista": 52,
+    "mismo_estado": 52,
+    "preflight": {
+     "n": 0,
+     "estados": {},
+     "con_criterio": 0,
+     "segun_criterio": 0
+    }
+   },
+   "rutas": {
+    "total": 52,
+    "escena": {
+     "n": 44,
+     "primeros_1": 5,
+     "primeros_3": 18,
+     "primeros_6": 19
+    },
+    "frase": {
+     "n": 44,
+     "primeros_1": 3,
+     "primeros_3": 12,
+     "primeros_6": 13
+    },
+    "tema": {
+     "n": 38,
+     "primeros_1": 3,
+     "primeros_3": 10,
+     "primeros_6": 11
+    },
+    "enlace": {
+     "n": 38,
+     "primeros_1": 3,
+     "primeros_3": 6,
+     "primeros_6": 7
+    },
+    "tema_o_enlace": {
+     "n": 38,
+     "primeros_1": 5,
+     "primeros_3": 13,
+     "primeros_6": 14
+    },
+    "incompatible": {
+     "n": 0,
+     "primeros_1": 0,
+     "primeros_3": 0,
+     "primeros_6": 0
+    },
+    "incompatible_firme": {
+     "n": 0,
+     "primeros_1": 0,
+     "primeros_3": 0,
+     "primeros_6": 0
+    },
+    "enlace_incompatible": {
+     "n": 0,
+     "primeros_1": 0,
+     "primeros_3": 0,
+     "primeros_6": 0
+    },
+    "sugerencia": {
+     "n": 8,
+     "primeros_1": 0,
+     "primeros_3": 0,
+     "primeros_6": 0
+    },
+    "afirmacion": {
+     "n": 8,
+     "primeros_1": 0,
+     "primeros_3": 0,
+     "primeros_6": 0
+    },
+    "propuesta": {
+     "n": 8,
+     "primeros_1": 0,
+     "primeros_3": 0,
+     "primeros_6": 0
+    },
+    "mismos_lotes": 52,
+    "preserva_firmes": 52,
+    "conserva_primero": 52,
+    "misma_lista": 36,
+    "mismo_estado": 52,
+    "preflight": {
+     "n": 0,
+     "estados": {},
+     "con_criterio": 0,
+     "segun_criterio": 0
+    }
+   },
+   "origen": {
+    "total": 52,
+    "escena": {
+     "n": 44,
+     "primeros_1": 5,
+     "primeros_3": 23,
+     "primeros_6": 24
+    },
+    "frase": {
+     "n": 44,
+     "primeros_1": 3,
+     "primeros_3": 16,
+     "primeros_6": 17
+    },
+    "tema": {
+     "n": 38,
+     "primeros_1": 3,
+     "primeros_3": 12,
+     "primeros_6": 13
+    },
+    "enlace": {
+     "n": 38,
+     "primeros_1": 3,
+     "primeros_3": 8,
+     "primeros_6": 9
+    },
+    "tema_o_enlace": {
+     "n": 38,
+     "primeros_1": 5,
+     "primeros_3": 15,
+     "primeros_6": 16
+    },
+    "incompatible": {
+     "n": 0,
+     "primeros_1": 0,
+     "primeros_3": 0,
+     "primeros_6": 0
+    },
+    "incompatible_firme": {
+     "n": 0,
+     "primeros_1": 0,
+     "primeros_3": 0,
+     "primeros_6": 0
+    },
+    "enlace_incompatible": {
+     "n": 0,
+     "primeros_1": 0,
+     "primeros_3": 0,
+     "primeros_6": 0
+    },
+    "sugerencia": {
+     "n": 8,
+     "primeros_1": 0,
+     "primeros_3": 0,
+     "primeros_6": 0
+    },
+    "afirmacion": {
+     "n": 8,
+     "primeros_1": 0,
+     "primeros_3": 0,
+     "primeros_6": 0
+    },
+    "propuesta": {
+     "n": 8,
+     "primeros_1": 0,
+     "primeros_3": 0,
+     "primeros_6": 0
+    },
+    "mismos_lotes": 52,
+    "preserva_firmes": 52,
+    "conserva_primero": 52,
+    "misma_lista": 30,
+    "mismo_estado": 52,
+    "preflight": {
+     "n": 0,
+     "estados": {},
+     "con_criterio": 0,
+     "segun_criterio": 0
+    }
+   }
+  },
+  "version_de_la_prueba": "astra-corazon-03"
+ },
+ "reserva_portatil": {
+  "zip": "b74e4ebabb39e03d15a23119eeab98232464d14991ea789f91c8d79b13b5a427",
+  "lote": "2354e14393b564769c2442b3055d02e9608b5f50a88b1f39f85e567ff497f52c",
+  "metodo": "--ambito operacion, sin filtro de escena. Hasta seis candidatos por coseno. Sin umbral de rechazo.",
+  "total": 52,
+  "escena": {
+   "n": 44,
+   "primeros_1": 33,
+   "primeros_3": 37,
+   "primeros_6": 40
+  },
+  "frase": {
+   "n": 44,
+   "primeros_1": 22,
+   "primeros_3": 29,
+   "primeros_6": 33
+  },
+  "controles_sin_destino": 8,
+  "version_de_la_prueba": "astra-corazon-03"
+ },
+ "operacion_video": {
+  "previa36": {
+   "distribucion": "bb22eea828f35165c175ca5297d9e0a3d5f0bb1b9470e1a1b5060ca40ef6d66d",
+   "solicitud": "2d65925515294ae0a7223c7e96a880ad703f4f2c45c71fc489bbf3d40329a1e8",
+   "respuesta": "2b64111c98260ddecfb4d3c53edd31eb3c8ad5b58217573b61a2782fe61d7092",
+   "busqueda_real": "video: ¿De dónde sale la arteria que sirve de puente y qué extremo queda unido a la subclavia?",
+   "resultado": "11:47  ·  De la pared del pecho al corazón",
+   "ms": 3502.8,
+   "reloj": 332,
+   "consultas_publicas": 26,
+   "presentes": 13,
+   "posiciones_1_3_6": {
+    "escena": [
+     13,
+     13,
+     13
+    ],
+    "frase": [
+     9,
+     9,
+     9
+    ]
+   },
+   "sin_escena_en_esta_pelicula": 13,
+   "alcance": "Pruebas de desarrollo. Similitud aproximada. Devuelve candidatos también fuera del tema.",
+   "aula": "30f06c78e2716b07936e58e0973313fa4b7157f93a0d248f18004b3785fb3340"
+  },
+  "app36": {
+   "distribucion": "bb22eea828f35165c175ca5297d9e0a3d5f0bb1b9470e1a1b5060ca40ef6d66d",
+   "solicitud": "bafe5d472eb67cfdc5dcb3b274e66b392137b3d911d0cc785d9a4f978e52e0b2",
+   "respuesta": "734dc0cf53a68af3cc62ce68d46b285ebafa47848205c2f26e5e9d91bb4ec3e3",
+   "busqueda_real": "video: ¿De dónde sale la arteria que sirve de puente y qué extremo queda unido a la subclavia?",
+   "resultado": "11:47  ·  De la pared del pecho al corazón",
+   "ms": 4769.1,
+   "reloj": 332,
+   "consultas_publicas": 26,
+   "presentes": 13,
+   "posiciones_1_3_6": {
+    "escena": [
+     13,
+     13,
+     13
+    ],
+    "frase": [
+     9,
+     9,
+     9
+    ]
+   },
+   "sin_escena_en_esta_pelicula": 13,
+   "alcance": "Pruebas de desarrollo. Similitud aproximada. Devuelve candidatos también fuera del tema.",
+   "aula": "30f06c78e2716b07936e58e0973313fa4b7157f93a0d248f18004b3785fb3340"
+  },
+  "carga_en_segundo_plano": {
+   "ms": 125019.2,
+   "contexto": "Petición de prueba con el motor del proyecto iniciado con prioridad inferior a la normal durante otra compilación. Se excedió el límite de 120 s. Antes del ajuste de lector36.py, bajo_consumo() reducía la prioridad incluso al atender F4. La versión final conserva la prioridad del llamador en peticiones con identificador y sigue usando un hilo para inferencia."
+  },
+  "version_de_la_prueba": "astra-corazon-03"
+ },
+ "curvas_rebobinado": {
+  "detalle": {
+   "inversion": {
+    "archivo": "Astra32_inversion.png",
+    "sha256": "22fd214f48d7da535f219f4771efe65f2992d264f7ae346d896905a78663fca3",
+    "ordenadas": [
+     [
+      299.0,
+      252.0
+     ],
+     [
+      348.0,
+      300.0
+     ]
+    ]
+   },
+   "retorno": {
+    "archivo": "Astra32_retorno.png",
+    "sha256": "702373337ca0f4dfc9a7d011f76e24713fa22284b19640be6a20f8949a5bf6db",
+    "ordenadas": [
+     [
+      269.0,
+      299.0
+     ],
+     [
+      321,
+      348.0
+     ]
+    ]
+   },
+   "comparar": {
+    "archivo": "Astra32_comparar.png",
+    "sha256": "93b862bbbf5d535a6d4ff8e46ab93d6c1c995c337e092e3d12ebb1be169e532d",
+    "ordenadas": [
+     [
+      252.0,
+      299.0
+     ],
+     [
+      300.0,
+      348.0
+     ]
+    ]
+   }
+  },
+  "eje_cero": 306,
+  "ancho": 1366,
+  "alto": 768,
+  "metodo": "Medianas verticales de píxeles turquesa y ámbar, en ese orden, para dos franjas horizontales de la gráfica con x de 834 a 901 y de 1090 a 1121. Se acepta una diferencia de hasta dos píxeles entre la curva inicial y su traza guardada."
+ },
+ "pruebas_nativas": {
+  "Nativa34": {
+   "lector_ms": [
+    11155.3,
+    43085.4,
+    2536.4,
+    2578.5
+   ],
+   "correctas": 1793,
+   "fallos": 0,
+   "sha256": "1d5145aee46482578a4422eede698a90cadf4fa0bd81144c9f285e1668a2a835"
+  },
+  "Final34": {
+   "lector_ms": [
+    1411.4,
+    19095.7,
+    1357.6,
+    3270.5
+   ],
+   "correctas": 1793,
+   "fallos": 0,
+   "sha256": "737e699139ce0ecc796d4df2c6dca98c536435cd36497443cf8eab109fb187e9"
+  },
+  "Lanzador34": {
+   "lector_ms": [
+    1239.9,
+    11352.9,
+    1141.2,
+    1011.7
+   ],
+   "correctas": 1793,
+   "fallos": 0,
+   "sha256": "913a9514a85ac12d977890ea9679f50d1b03349c99633b5d5d442f17807a373d"
+  },
+  "Lanzador36": {
+   "lector_ms": [
+    2361.5,
+    16336.8,
+    1879.4,
+    1476.0
+   ],
+   "correctas": 1793,
+   "fallos": 0,
+   "sha256": "5dfd3603e49834671de9ab61ec66e4158a1ce462898e8c8a7808a6313cee4a8d"
+  },
+  "Lanzador37": {
+   "lector_ms": [
+    2812.1,
+    18895.7,
+    1879.6,
+    1986.3
+   ],
+   "correctas": 1793,
+   "fallos": 0,
+   "sha256": "c38839a7df75c8689b3bff6a2d86dddbe10a625d94be9744bc1533e2241c0184"
+  },
+  "Lanzador38": {
+   "lector_ms": [
+    870.6,
+    8377.8,
+    991.9,
+    909.7
+   ],
+   "correctas": 1793,
+   "fallos": 0,
+   "sha256": "42c363070c5845099cbd481fcc8740b76b7a07da078b3b93e8a55c94d31ec5d0"
+  },
+  "Piel41F": {
+   "lector_ms": [
+    5470.5,
+    15566.0,
+    1410.7,
+    1427.6,
+    14033.3
+   ],
+   "correctas": 1882,
+   "fallos": 0,
+   "sha256": "45edf79427b7f910ead2200727c34fe1c8ebd9af98e94fa24fae28b41f28204e"
+  },
+  "Lanzador41": {
+   "lector_ms": [
+    6965.2,
+    20049.9,
+    2975.4,
+    1968.4,
+    16817.1
+   ],
+   "correctas": 1882,
+   "fallos": 0,
+   "sha256": "31236c01269c0c1f9f0c0f91bd2570dc769937bbcbec7d7126c6bb7831982d3f"
+  },
+  "Borde42A": {
+   "lector_ms": [
+    3595.5,
+    14286.6,
+    1853.7,
+    1825.6,
+    12177.2
+   ],
+   "correctas": 1945,
+   "fallos": 0,
+   "sha256": "96ef6bbb179a776eb311de81405e81574d751f7eb561587716cc1ed92ca70529"
+  },
+  "Borde42D": {
+   "lector_ms": [
+    3733.6,
+    14852.6,
+    1292.3,
+    1257.1,
+    11216.8,
+    11940.1
+   ],
+   "correctas": 1965,
+   "fallos": 0,
+   "sha256": "1ef06559097ccf1a46e3899c536901bce6137495b904fe9fa74a924eb956ff09",
+   "continuidad": {
+    "distancia_normalizada": 0.000127564,
+    "altura_relativa": 0.99999863
+   }
+  },
+  "Lanzador42": {
+   "lector_ms": [
+    3463.4,
+    13276.3,
+    1198.0,
+    1248.6,
+    10544.3,
+    12357.3
+   ],
+   "correctas": 1965,
+   "fallos": 0,
+   "sha256": "af560d828e1878c11fd8cd3ce4959f329358ca857de5a35042d18e44c5efac34",
+   "continuidad": {
+    "distancia_normalizada": 0.000127564,
+    "altura_relativa": 0.99999863
+   }
+  },
+  "Pared43T": {
+   "tipo": "Pared43T",
+   "correctas": 2035,
+   "sha256": "21118b3f20e3da8571050a24e3475b2cf5461d7811a3619dad89d334b2e7446a",
+   "fallos": 0,
+   "pared": 68,
+   "lector_ms": [
+    5869.8,
+    15787.4,
+    1572.3,
+    1494.0,
+    13576.6,
+    12277.9,
+    12151.2
+   ],
+   "estado_lector": [
+    "destino_exacto",
+    "material_relacionado",
+    "destino_exacto",
+    "material_relacionado",
+    "sin_coincidencia_firme",
+    "sin_coincidencia_firme",
+    "material_relacionado"
+   ],
+   "continuidad": {
+    "distancia_normalizada": 0.000127564,
+    "altura_relativa": 0.99999863
+   }
+  },
+  "Lanzador43B": {
+   "tipo": "Lanzador43B",
+   "correctas": 2035,
+   "sha256": "93f1de56cdd9efb244ea31e5332316aeb91c0622fee83c80228358558b4e270d",
+   "fallos": 0,
+   "pared": 68,
+   "lector_ms": [
+    14734.0,
+    25469.9,
+    2942.0,
+    2047.5,
+    18405.4,
+    25318.4,
+    20968.3
+   ],
+   "estado_lector": [
+    "destino_exacto",
+    "material_relacionado",
+    "destino_exacto",
+    "material_relacionado",
+    "sin_coincidencia_firme",
+    "sin_coincidencia_firme",
+    "material_relacionado"
+   ],
+   "continuidad": {
+    "distancia_normalizada": 0.000127627,
+    "altura_relativa": 0.99999863
+   }
+  }
+ },
+ "repeticion_35": {
+  "sha256": "e47ee4596784c40f362ecabd7323d26e86e793bc707cc695f1d4fdbfbc99636f",
+  "fallos": [
+   "FALLO  Al rebobinar persiste la traza anterior"
+  ],
+  "comprobacion": "El fotograma 132 evalúa a la vez el fin de la animación, el retorno de la presión de referencia, el estado de comparación y los dos caudales. La siguiente prueba captura las vistas durante y después del retorno."
+ },
+ "ejecutable": "4c9b88ad3e7952f74a825542ca9818ce958c799cbc09a0771bd579401f40195d",
+ "paquete": {
+  "pak": "2ffce0fbc9221a3ca3abaf9185954b4cb5b43be8010166244c3848ba4f424119",
+  "montaje": "../../../AnatomyAstra/Content/Datos/Astra/",
+  "comprobados": 134,
+  "almacenados": 189775999,
+  "originales": 274632060,
+  "metodo": "SHA-256 individual de cada archivo descomprimido en memoria contra el de las fuentes de la versión probada",
+  "io_store": {
+   "id": "ccbf055c6c098406",
+   "paquete": "2ffce0fbc9221a3ca3abaf9185954b4cb5b43be8010166244c3848ba4f424119",
+   "componentes": {
+    "AnatomyAstra-Windows_32_P.utoc": {
+     "bytes": 240,
+     "sha256": "d4805c939366c12becb9cd67d7969c07327e4f6fbc663f2ade742fcd360edc40"
+    },
+    "AnatomyAstra-Windows_32_P.ucas": {
+     "bytes": 64,
+     "sha256": "b8a9fdb1780774639e449ff16caba172df9712778bf2c02dbdf65921bd39a95d"
+    }
+   }
+  },
+  "prueba_sin_indice": "Final32 no pudo cargar Operación. Final33 usa el mismo ejecutable y el mismo .pak con su .utoc y .ucas generados por UnrealPak.",
+  "prueba_temporizada": "Final33 llegó a la pantalla de consulta, pero consumió el límite en fotogramas. A partir de Nativa34 se cronometran las cuatro respuestas reales por separado, con el mismo límite de 120 s del visor y el lector interactivo a prioridad normal."
+ },
+ "arranque": "Salida_Astra3/Windows/AnatomyAstra.exe",
+ "versiones": [
+  "astra-operacion-previa-01",
+  "astra-operacion-instalada-02",
+  "astra-corazon-03",
+  "astra-corazon-04",
+  "astra-corazon-05",
+  "astra-corazon-06",
+  "astra-corazon-07"
+ ],
+ "lectura_del_injerto": {
+  "version": "astra-corazon-04",
+  "archivos": {
+   "CardioGrafo/preguntas_pelicula.json": "6b9a3967005613aa372ab4cf27024452289534aa00e8cd92a8c8bc5c8cac8e5c",
+   "CardioGrafo/buscar.py": "56e28255772feaa3ab464d165dbacada1f31a2147f49672c0c6f0589a3030c15",
+   "distribucion_cardio.json": "f043825675f9eb48b6e30ebdd91ebd4a60352ceaf56abebce8f1ac8141a569c4"
+  },
+  "integracion": {
+   "directas": 12,
+   "propuestas": 1,
+   "preguntas_con_modelos": 4,
+   "registro": "24c3b855527325f8163295ed59b83a4776aa33fbfe78dc8634899b122fbbeb28",
+   "escenas_activas": [
+    "dos_vias",
+    "trayecto"
+   ]
+  },
+  "peticion_en_equipo": {
+   "ms": 5653.4,
+   "pico_mib": 532.4,
+   "pregunta": "video: ¿El de la izquierda ya era parte del cuerpo o es un tubo que le metieron?",
+   "titulo": "10:41  ·  ¿Vaso propio o tubo añadido?",
+   "aviso": "Sugerencia · Revisá la frase.    11:47 Origen    /    12:55 Punta libre    /    14:21 Ruta    /    17:13 Por dentro",
+   "voz": "Mirá la unión en forma de ye. El brazo que llega por la izquierda parece venir de la nada. Es una arteria de esta misma persona. Vamos a seguirla hasta su origen."
+  },
+  "rutas": [
+   [
+    "01:05",
+    "El obstáculo dentro de la coronaria",
+    3
+   ],
+   [
+    "10:41",
+    "¿De dónde salió el vaso de la izquierda?",
+    1
+   ],
+   [
+    "14:02",
+    "El extremo que sigue unido al cuerpo",
+    1
+   ],
+   [
+    "16:54",
+    "El hilo en el borde de la unión",
+    5
+   ],
+   [
+    "17:32",
+    "Cómo se comunican por dentro",
+    5
+   ],
+   [
+    "18:54",
+    "Lo que aporta cada camino",
+    7
+   ]
+  ],
+  "skill": {
+   "sha": "4e3de1d39b6afc16142a6aa94c93780e161146b79fd5f9998a370fad732903bd",
+   "archivos": 11,
+   "casos": [
+    {
+     "minuto": "10:41",
+     "comando": "bypass trayecto 1",
+     "enlaces": [
+      {
+       "marca": "11:47",
+       "titulo": "Origen",
+       "frase": 7,
+       "abrir": "bypass trayecto 7"
+      },
+      {
+       "marca": "12:55",
+       "titulo": "Punta libre",
+       "frase": 13,
+       "abrir": "bypass trayecto 13"
+      },
+      {
+       "marca": "14:21",
+       "titulo": "Ruta",
+       "frase": 15,
+       "abrir": "bypass trayecto 15"
+      },
+      {
+       "marca": "17:13",
+       "titulo": "Por dentro",
+       "frase": 19,
+       "abrir": "bypass trayecto 19"
+      }
+     ]
+    },
+    {
+     "minuto": "11:47",
+     "comando": "bypass trayecto 7",
+     "enlaces": [
+      {
+       "marca": "10:41",
+       "titulo": "La Y",
+       "frase": 1,
+       "abrir": "bypass trayecto 1"
+      },
+      {
+       "marca": "11:25",
+       "titulo": "Pared",
+       "frase": 5,
+       "abrir": "bypass trayecto 5"
+      },
+      {
+       "marca": "12:00",
+       "titulo": "Función previa",
+       "frase": 8,
+       "abrir": "bypass trayecto 8"
+      },
+      {
+       "marca": "12:55",
+       "titulo": "Punta libre",
+       "frase": 13,
+       "abrir": "bypass trayecto 13"
+      }
+     ]
+    }
+   ],
+   "busqueda_sin_prefijo": "bypass trayecto 6"
+  },
+  "compartir": {
+   "archivos": 11,
+   "contenidos_identicos": true,
+   "video": "Edición integrada",
+   "prueba": "Apertura de tarjetas y contenido del paquete en memoria."
+  },
+  "consultas_desarrollo": {
+   "trayecto": {
+    "n": 13,
+    "escenas": 13,
+    "frases": 13,
+    "tres": 13,
+    "primeras_tres_escenas": 13,
+    "sugerencias": 13,
+    "contexto": 12,
+    "apoyo_correcto": 12
+   },
+   "otras": {
+    "n": 0,
+    "escenas": 0,
+    "frases": 0,
+    "tres": 0,
+    "primeras_tres_escenas": 0,
+    "sugerencias": 0,
+    "contexto": 0,
+    "apoyo_correcto": 0
+   },
+   "control": {
+    "n": 13,
+    "escenas": 0,
+    "frases": 0,
+    "tres": 0,
+    "primeras_tres_escenas": 0,
+    "sugerencias": 4,
+    "contexto": 0,
+    "apoyo_correcto": 0
+   }
+  },
+  "comparacion_independiente": {
+   "anterior": {
+    "lector": "cdba84fa48c6c413b332d895e903928c7e986cd7fcca6d3cca1f24345d6ffa11",
+    "prueba": "da39a2998a49f3db1d2f1b1a8bdb5e10fc992df10132808e6aabc04501c41fe6",
+    "resumen": {
+     "trayecto": {
+      "n": 20,
+      "escenas": 13,
+      "frases": 3,
+      "tres": 5,
+      "primeras_tres_escenas": 17,
+      "sugerencias": 20,
+      "contexto": 0,
+      "apoyo_correcto": 0
+     },
+     "otras": {
+      "n": 10,
+      "escenas": 4,
+      "frases": 3,
+      "tres": 4,
+      "primeras_tres_escenas": 8,
+      "sugerencias": 10,
+      "contexto": 0,
+      "apoyo_correcto": 0
+     },
+     "control": {
+      "n": 6,
+      "escenas": 0,
+      "frases": 0,
+      "tres": 0,
+      "primeras_tres_escenas": 0,
+      "sugerencias": 6,
+      "contexto": 0,
+      "apoyo_correcto": 0
+     }
+    },
+    "metodo": "El lector 03 ordenaba por la máxima similitud de coseno disponible para cada escena de la película."
+   },
+   "nueva": {
+    "cierre": "606493fddff24a4f281f0edc5b4076bab2b17aa54b38520b137641202508e26e",
+    "prueba": "da39a2998a49f3db1d2f1b1a8bdb5e10fc992df10132808e6aabc04501c41fe6",
+    "resumen": {
+     "trayecto": {
+      "n": 20,
+      "escenas": 13,
+      "frases": 7,
+      "tres": 7,
+      "primeras_tres_escenas": 15,
+      "sugerencias": 16,
+      "contexto": 13,
+      "apoyo_correcto": 7
+     },
+     "otras": {
+      "n": 10,
+      "escenas": 4,
+      "frases": 3,
+      "tres": 3,
+      "primeras_tres_escenas": 5,
+      "sugerencias": 7,
+      "contexto": 0,
+      "apoyo_correcto": 0
+     },
+     "control": {
+      "n": 6,
+      "escenas": 0,
+      "frases": 0,
+      "tres": 0,
+      "primeras_tres_escenas": 0,
+      "sugerencias": 2,
+      "contexto": 0,
+      "apoyo_correcto": 0
+     }
+    },
+    "metodo": "Una respuesta por escena, hasta seis sugerencias revisables. Solo se cuentan frases presentes en la edición integrada y asociadas por la revisión independiente."
+   }
+  },
+  "metodo": "El orden por significado del modo video conserva las funciones medidas en la prueba reservada. La selección manual de seis momentos y la presentación en la consulta general se verifican por separado. Una sugerencia requiere comprobar el pasaje y su procedencia."
+ },
+ "diferencia_de_retorno": {
+  "ruta": "Documentacion/Operacion/Versiones/astra-corazon-06/AnatomyAstra-06-desde-07.zst",
+  "sha256": "b13ec9cf1c9c342c456986cd0e3f7f7b6055268aeba6430cb2a6062a665c2d81",
+  "base": "4c9b88ad3e7952f74a825542ca9818ce958c799cbc09a0771bd579401f40195d",
+  "recuperada": "6d51750fb1a53cb50b00a1c85c8a3599acd96679dfc6653cdeae635105926534"
+ },
+ "paquete_piel": {
+  "id": "57e6f6e311383c85",
+  "paquete": "d5e68e2930fd0ab3a92db039a9a91fb1c093ead4fe1b26171b18e37bbb0f6e3a",
+  "componentes": {
+   "AnatomyAstra-Windows_41_P.utoc": {
+    "bytes": 240,
+    "sha256": "3900cbb449cd49cb2b0060f30227f4d7076df1a294603de155ac515211e89bdb"
+   },
+   "AnatomyAstra-Windows_41_P.ucas": {
+    "bytes": 64,
+    "sha256": "cf0a06233d17918111ace94a938ce4887ec9492e49f86b174d7d441c981c8722"
+   }
+  },
+  "fuentes": {
+   "Content/Datos/Astra/by_piel.pcm": "36f1cda0c3f1e64d2a7cb74da2638b0aa3c34969d23fa57e0a10c324261b58d7",
+   "Content/Datos/Astra/operacion/piel.json": "9af2ca72f83f1bb0fbe2bbfcf01c6c90d293ce96e0deea200f64760ae8fb1be2",
+   "Content/Datos/Astra/operacion/PielCorte41.jpg": "439400ef43ad6b87650d7fe92a8e4fae1051436b900140cf051183a3cf1539fd",
+   "Content/Datos/Astra/operacion/preguntas41.json": "292b23c4b4ac1cae18e7b780a01e93bb8a5badec2915f2cd3cdd0f926de4827e"
+  }
+ },
+ "integridad_de_recorridos": {
+  "zip": "c5dc56aed29133276eacddd5412215b7b16ca38f4e298bce239767d9260d3ec4",
+  "interfaz": "fa32d55da5e6f92e60276c93c13de1fe609d3681373ad1f04f568f83cbd35934",
+  "indice": "3049488321dce2e5915424e5902675bea4558401f10e9b44d8689a1c9b3199ae",
+  "voces": 587,
+  "vistas": 588,
+  "posiciones": 9408,
+  "visibles_al_abrir": 2352,
+  "vinculos_de_frase": 221,
+  "origenes_de_frase": 157,
+  "rutas_sin_fuente": [],
+  "limites_contrastados": 716,
+  "fuera_de_rango": 2,
+  "topologia": {
+   "vistas": 588,
+   "pares": 345744,
+   "pares_distintos_con_ruta": 79777,
+   "ya_presentes": 588,
+   "sin_ruta_visible": 265379,
+   "por_longitud": {
+    "0": 588,
+    "1": 2349,
+    "2": 4428,
+    "3": 6316,
+    "4": 7269,
+    "5": 7521,
+    "6": 6824,
+    "7": 6994,
+    "8": 6520,
+    "9": 5207,
+    "10": 4363,
+    "11": 3630,
+    "12": 3187,
+    "13": 2727,
+    "14": 2380,
+    "15": 2336,
+    "16": 1881,
+    "17": 1503,
+    "18": 1121,
+    "19": 900,
+    "20": 563,
+    "21": 435,
+    "22": 343,
+    "23": 266,
+    "24": 216,
+    "25": 174,
+    "26": 147,
+    "27": 114,
+    "28": 56,
+    "29": 7
+   },
+   "tarjetas_distintas": 201,
+   "preguntas": 205,
+   "por_texto_exacto": 205,
+   "con_avance_del_relato": 382,
+   "entre_las_cuatro_no_aparecen": [
+    "cuerpo/1",
+    "linea/1",
+    "preparacion/1",
+    "recuperacion/1"
+   ],
+   "una_tarjeta_vuelve_a_la_misma_frase": [
+    "latido/1",
+    "rinon/1",
+    "sonda/1"
+   ],
+   "entrada_invalida_rechazada": 10,
+   "ejemplos": [
+    {
+     "titulo": "Del hueso al origen del injerto",
+     "puntos": [
+      "09:10.144",
+      "trayecto/6"
+     ],
+     "filas": [
+      4,
+      3,
+      2
+     ],
+     "texto": [
+      {
+       "pregunta": "¿Cómo puede sangrar el hueso del esternón?",
+       "destino": "piel/22",
+       "fila": 4
+      },
+      {
+       "pregunta": "¿Qué arterias pasan a cada lado del esternón?",
+       "destino": "piel/3",
+       "fila": 3
+      },
+      {
+       "pregunta": "¿La mamaria ya estaba ahí o se añadió un tubo?",
+       "destino": "trayecto/6",
+       "fila": 2
+      }
+     ]
+    },
+    {
+     "titulo": "De la primera gota a la comprobación del efecto de la heparina",
+     "puntos": [
+      "incision/4",
+      "piel/11",
+      "piel/15",
+      "piel/16",
+      "heparina/1"
+     ],
+     "filas": [
+      2,
+      3,
+      1,
+      1
+     ],
+     "texto": [
+      {
+       "pregunta": "¿De dónde sale la primera gota de sangre al cortar la piel?",
+       "destino": "piel/11",
+       "fila": 2
+      },
+      {
+       "pregunta": "¿Cómo se adhieren las plaquetas al vaso dañado?",
+       "destino": "piel/15",
+       "fila": 3
+      },
+      {
+       "pregunta": "¿Cómo refuerza la fibrina el tapón de plaquetas?",
+       "destino": "piel/16",
+       "fila": 1
+      },
+      {
+       "pregunta": "¿Cómo se comprueba el efecto de la heparina?",
+       "destino": "heparina/1",
+       "fila": 1
+      }
+     ]
+    },
+    {
+     "titulo": "De la aspiración a volver a mirar la herida",
+     "puntos": [
+      "09:10.144",
+      "piel/18",
+      "piel@03:40",
+      "piel/20",
+      "piel/21"
+     ],
+     "filas": [
+      3,
+      1,
+      1,
+      1
+     ],
+     "texto": [
+      {
+       "pregunta": "¿Por qué puede parecer limpia una herida que sigue sangrando?",
+       "destino": "piel/18",
+       "fila": 3
+      },
+      {
+       "pregunta": "¿Por qué vuelve a llenarse la herida al retirar el aspirador?",
+       "destino": "piel/19",
+       "fila": 1
+      },
+      {
+       "pregunta": "¿En qué se diferencian aspirar la sangre y controlar su origen?",
+       "destino": "piel/20",
+       "fila": 1
+      },
+      {
+       "pregunta": "¿Cómo sé si la salida disminuyó cuando se apartan los instrumentos?",
+       "destino": "piel/21",
+       "fila": 1
+      }
+     ]
+    }
+   ],
+   "alcance": "Búsqueda de una ruta mínima en las cuatro tarjetas iniciales por frase, con el texto vacío. No mide la calidad pedagógica ni cuenta el avance por la narración."
+  }
+ },
+ "inferencia": {
+  "archivos": {
+   "Guiones/skills/graph-rag-sistemas/agents/openai.yaml": "5b4ed94ccb137d48b1924093ec566dbce7e9921fca6a330ac801db983f721af3",
+   "Guiones/skills/graph-rag-sistemas/assets/preguntas.sqlite3": "3f69d32bfe062c6e3c3af927922d25eb60896605356073631030f5e2df1b9299",
+   "Guiones/skills/graph-rag-sistemas/references/casos.json": "bcfd5b4f743cc88c6d4e9315a17a89f6602e02be91d24914b8c15d975f55b626",
+   "Guiones/skills/graph-rag-sistemas/references/contrato.md": "5b27d21b2287bc97b5b5da9b79c3a021c20a5f29b4a22feca665319e206e08d4",
+   "Guiones/skills/graph-rag-sistemas/references/vistas.json": "894f63e363c271b8a44716ab4a6220809da9e024d36294413b1c39214b9c9cbd",
+   "Guiones/skills/graph-rag-sistemas/references/visualizacion.md": "3122a3d712279bcc3af03176ff266fae068d5f9f8205eb64210b1fff0059393a",
+   "Guiones/skills/graph-rag-sistemas/scripts/inferir.py": "68547980172522bf9cc6102bf5400d25b3d4d647c481e77b90d90b1e43a97c84",
+   "Guiones/skills/graph-rag-sistemas/scripts/recuperar.py": "ff889e83cdd6c7c9035cb678535bc07978c11fbe7daebf0a299a2db793e914d3",
+   "Guiones/skills/graph-rag-sistemas/SKILL.md": "26fea072ed57fffcad46765a4065bbe7b38c1d29d07f3abf1532f488a816c15b",
+   "Guiones/skills/conexion-entre-sistemas-y-realidad-aumentada/agents/openai.yaml": "270dc96860b7bbfd08770b6b7662f05b6c7bfca40a851c5dc388b58afb539a6e",
+   "Guiones/skills/conexion-entre-sistemas-y-realidad-aumentada/references/accion-y-respuesta.md": "7cfc3227225e41dee383ab0ed5b89be662b3a2d3697582ebf26745f79e7e84b1",
+   "Guiones/skills/conexion-entre-sistemas-y-realidad-aumentada/references/contratos-y-reloj.md": "a9efad7128a9e61592414655dd65b4ab7e81b64b4a40e63f3ab741656cc005d2",
+   "Guiones/skills/conexion-entre-sistemas-y-realidad-aumentada/references/direccion-de-la-escena.md": "7262a59bed9e988d0657e9c8384b78e0f90875cb553eff851e2a9d8f194193cb",
+   "Guiones/skills/conexion-entre-sistemas-y-realidad-aumentada/references/paso-procedural.md": "0dfdb6160ac9fe56f65cc195d08becbbf629b6f0b3cf39369cc58550915c2c3d",
+   "Guiones/skills/conexion-entre-sistemas-y-realidad-aumentada/references/pruebas-del-recorrido.md": "6bf16216d6d0d4fcb926fbbf72ad08a224780f46462476601754eb5f13a27364",
+   "Guiones/skills/conexion-entre-sistemas-y-realidad-aumentada/references/vistas.json": "894f63e363c271b8a44716ab4a6220809da9e024d36294413b1c39214b9c9cbd",
+   "Guiones/skills/conexion-entre-sistemas-y-realidad-aumentada/references/visualizacion.md": "3122a3d712279bcc3af03176ff266fae068d5f9f8205eb64210b1fff0059393a",
+   "Guiones/skills/conexion-entre-sistemas-y-realidad-aumentada/SKILL.md": "b14c1c1e2a19c1c9a82a842d5df104cdef62260d4abbfeaef531de02c548859a",
+   "Guiones/skills/vista-del-principiante/agents/openai.yaml": "4f31d2eeb87f4b8db0e93ab8c650149d8a998e3a4454d2201977c822bcd3be09",
+   "Guiones/skills/vista-del-principiante/references/ejemplos.md": "863e89b3a47860aa8465e63781d6efc4120bd9647af3d1c1ce2510b75300f8f8",
+   "Guiones/skills/vista-del-principiante/references/prueba.md": "ed5f843f259cf9355f414db55a0bea1d1f883a45f3222d994b3f6165d99f032b",
+   "Guiones/skills/vista-del-principiante/scripts/prueba.py": "238f241168384c9764f46980dc0bfa24e6595bd807f111f7768e529d9364fceb",
+   "Guiones/skills/vista-del-principiante/SKILL.md": "0e01bfeb7be4f7a91d81c8a6b5a0c0973c471c0de27c6a9f887350ef605614d1",
+   "Guiones/skills/vista-del-principiante/references/del-acto-al-detalle.md": "cd0c0b89abd5aead2eed8d3bbdea453347b18aba7d06d7f54eb632c4b6872daa",
+   "Guiones/skills/conexion-entre-sistemas-y-realidad-aumentada/references/del-acto-al-detalle.md": "cd0c0b89abd5aead2eed8d3bbdea453347b18aba7d06d7f54eb632c4b6872daa"
+  },
+  "zip": "2273ba95550bd95a93bf08ff40fbfde489c6eeb5d21626e693c1e9cba4f14cf6"
+ },
+ "mismo_instante": {
+  "operacion": {
+   "comando": "bypass sonda",
+   "numero": 5,
+   "voz": "Vemos el trayecto dentro del esófago. La orientación cambia a medida que nos acercamos al tórax."
+  },
+  "piel": {
+   "comando": "bypass piel 19",
+   "numero": 19,
+   "voz": "Al retirarse el aspirador, el surco vuelve a llenarse. La línea roja seguía alta porque el vaso continuaba abierto. Ese cambio nos obliga a buscar la fuente."
+  },
+  "consulta_sin_contexto": {
+   "pregunta": "¿Cómo se ve el catéter en el esófago?",
+   "resultados": [
+    [
+     "corazon abdomen_4",
+     0,
+     0.82438,
+     -4.24256
+    ],
+    [
+     "bypass sonda",
+     5,
+     0.83984,
+     -3.66341
+    ],
+    [
+     "corazon miocardio_a",
+     0,
+     0.8183,
+     -4.70261
+    ],
+    [
+     "corazon electrodos",
+     0,
+     0.81583,
+     -4.61554
+    ],
+    [
+     "corazon clinica_5",
+     0,
+     0.84632,
+     -4.21704
+    ],
+    [
+     "corazon pared_sana",
+     0,
+     0.82608,
+     -3.74749
+    ]
+   ],
+   "ms": 17955.4
+  }
+ },
+ "lectura_piel": {
+  "version": "astra-corazon-05",
+  "lector_activo": "Lanzador41",
+  "lector_de_editor": "Piel41F anterior al ajuste de búsqueda",
+  "control_de_rutas": {
+   "inicial": {
+    "preguntas": 20,
+    "primera": 5,
+    "tres": 6,
+    "control": 4,
+    "sin_sugerencia": 4,
+    "primera_escena": 8,
+    "archivo": "lectura-inicial.json",
+    "sha256": "638bd3d84d198beb7db075ea1f100abe67f75f475d03c5af177c485960f06d40",
+    "programa": "6ac2523e5e9acbb88042d647b717d579c7c679fb765f5110f9053f6ab905f571"
+   },
+   "ajuste1": {
+    "preguntas": 20,
+    "primera": 19,
+    "tres": 19,
+    "control": 4,
+    "sin_sugerencia": 4,
+    "primera_escena": 19,
+    "archivo": "lectura-ajuste1.json",
+    "sha256": "7a3ddf029a41e8bc66807df0e5e07da288b0f5dd2305ef36e8b867afe557d4b6",
+    "programa": "6ac2523e5e9acbb88042d647b717d579c7c679fb765f5110f9053f6ab905f571"
+   },
+   "ajuste2": {
+    "preguntas": 20,
+    "primera": 20,
+    "tres": 20,
+    "control": 4,
+    "sin_sugerencia": 4,
+    "primera_escena": 20,
+    "archivo": "lectura-ajuste2.json",
+    "sha256": "a114cf9f42294744d1c4dde85cda6e118854f6de7d494ff485072a8f6f875fa9",
+    "programa": "6ac2523e5e9acbb88042d647b717d579c7c679fb765f5110f9053f6ab905f571"
+   },
+   "reserva": {
+    "preguntas": 18,
+    "primera": 11,
+    "tres": 14,
+    "control": 4,
+    "sin_sugerencia": 4,
+    "primera_escena": 14,
+    "archivo": "lectura-reserva.json",
+    "sha256": "1b03fac924810cd61ed9475a025accd4a05f12f295f75197579caaf80cc4adc9",
+    "programa": "6ac2523e5e9acbb88042d647b717d579c7c679fb765f5110f9053f6ab905f571",
+    "lote": "81936a71e4f20e3d357c8f6fd00b8790eff3e18051f1f57a041ffce7d4ed0d8d"
+   },
+   "recorrido": {
+    "preguntas": 18,
+    "primera": 18,
+    "tres": 18,
+    "control": 4,
+    "sin_sugerencia": 4,
+    "primera_escena": 18,
+    "archivo": "lectura-recorrido.json",
+    "sha256": "100c69fcce3ac78869cddc82963848d2f4d774bce36800737e32bd807a2b709c",
+    "programa": "6ac2523e5e9acbb88042d647b717d579c7c679fb765f5110f9053f6ab905f571",
+    "lote": "81936a71e4f20e3d357c8f6fd00b8790eff3e18051f1f57a041ffce7d4ed0d8d"
+   },
+   "ajuste3": {
+    "preguntas": 20,
+    "primera": 20,
+    "tres": 20,
+    "control": 4,
+    "sin_sugerencia": 4,
+    "primera_escena": 20,
+    "archivo": "lectura-ajuste3.json",
+    "sha256": "96677ed22f03fd0f0767b2a3fb7b70ffdb1d69cd69aa2de7a2bd8e47fc941369",
+    "programa": "6ac2523e5e9acbb88042d647b717d579c7c679fb765f5110f9053f6ab905f571",
+    "lote": "6ac2523e5e9acbb88042d647b717d579c7c679fb765f5110f9053f6ab905f571"
+   },
+   "nueva": {
+    "preguntas": 24,
+    "primera": 15,
+    "tres": 17,
+    "control": 6,
+    "sin_sugerencia": 6,
+    "primera_escena": 18,
+    "archivo": "lectura-nueva.json",
+    "sha256": "8de5d2c4e1c89f3979bed3930ca6157b151a5a7f2a130bca8a1e4dbca970d5c0",
+    "programa": "6ac2523e5e9acbb88042d647b717d579c7c679fb765f5110f9053f6ab905f571",
+    "lote": "d104ce701d647ad637b0afea908b9fff2af0c34d2118bf789ab06b2b1cb53427"
+   },
+   "base4": {
+    "preguntas": 20,
+    "primera": 20,
+    "tres": 20,
+    "control": 4,
+    "sin_sugerencia": 4,
+    "primera_escena": 20,
+    "archivo": "lectura-base4.json",
+    "sha256": "940bdbe98cbd665f1010c4ff49f9fc2b0b69316af85037766bf0c42b93690029",
+    "programa": "6ac2523e5e9acbb88042d647b717d579c7c679fb765f5110f9053f6ab905f571",
+    "lote": "6ac2523e5e9acbb88042d647b717d579c7c679fb765f5110f9053f6ab905f571"
+   },
+   "pasada1": {
+    "preguntas": 18,
+    "primera": 18,
+    "tres": 18,
+    "control": 4,
+    "sin_sugerencia": 4,
+    "primera_escena": 18,
+    "archivo": "lectura-pasada1.json",
+    "sha256": "8e15c233f3e2b74c0a5e4886f0d260118f97d7ae283466bf4f89b351bb9a945d",
+    "programa": "6ac2523e5e9acbb88042d647b717d579c7c679fb765f5110f9053f6ab905f571",
+    "lote": "81936a71e4f20e3d357c8f6fd00b8790eff3e18051f1f57a041ffce7d4ed0d8d"
+   },
+   "pasada2": {
+    "preguntas": 24,
+    "primera": 15,
+    "tres": 17,
+    "control": 6,
+    "sin_sugerencia": 6,
+    "primera_escena": 18,
+    "archivo": "lectura-pasada2.json",
+    "sha256": "840286fa1c657f36031872935e712c61cd43ebeac9e4e2d95edb2ecd0597f996",
+    "programa": "6ac2523e5e9acbb88042d647b717d579c7c679fb765f5110f9053f6ab905f571",
+    "lote": "d104ce701d647ad637b0afea908b9fff2af0c34d2118bf789ab06b2b1cb53427"
+   },
+   "ciega": {
+    "preguntas": 24,
+    "primera": 16,
+    "tres": 16,
+    "control": 6,
+    "sin_sugerencia": 5,
+    "primera_escena": 18,
+    "archivo": "lectura-ciega.json",
+    "sha256": "8b10f1b1378f83d422124f4778b19de686ebdb94bc2b0d3f2f9d786b3040b542",
+    "programa": "6ac2523e5e9acbb88042d647b717d579c7c679fb765f5110f9053f6ab905f571",
+    "lote": "8176535f7c901b7b5c52bda6eb3bd6f89218eb55915796e319665bdb18d7aad2"
+   }
+  },
+  "contexto": "792fb8e6fb5524558e630924bdc5f6bec004e90125cd75e06af1d7acfd04f18a",
+  "criterios": "35c4b5551226c55a77a834f1095fe2bd9ceebfd36a860c324ace8f2f93a550a7",
+  "rutas": "5f1fbc18fdd320cbccb6b9c7921f2fb447974231f6dfe579c2b14e8628583474",
+  "modelo": "7aba39b39def8509120e5752e38db0ef7233d7fd1ef57b838e53a03db6b2e42c",
+  "prueba_de_balance": "4d37fadaf72af23832638e713028800a0a67658507622f4e9c26acee3d5099af",
+  "resultado_de_balance": "a20e35d355a6c90b097ceae6c3380b80e1ab848f101651dd934dafa275de52b1",
+  "alcance": "Consultas sintéticas, con contexto de escena y de frase. Los casos de ajuste se usaron para el desarrollo. Tras estudiar dos grupos de preguntas, se congeló el lector antes de ejecutar el tercer lote reservado. El acierto mide destino, no aprendizaje ni validez clínica."
+ },
+ "retorno_05_a_04": {
+  "ruta": "Documentacion/Operacion/Versiones/astra-corazon-04/AnatomyAstra-04-desde-05.zst",
+  "sha256": "eb4caf977626678901c3d5f7d495fb9c654c4185438b0f4f71765c86a0b46a47",
+  "base": "b3a662d3abca9c9f0a5b474c47f2d80a83749dcd5b135d2945d730a097c079f9",
+  "recuperada": "bca6ee264b2cd77f8987bd36102f3348eb9dacfa40f9a82768c179468b345c26"
+ },
+ "paquete_borde": {
+  "id": "9cb773a4a84821c3",
+  "paquete": "a66d136c6bc4df672600ce3014aa877dd7ddad08ff6d0f4672f2d311a156c75b",
+  "componentes": {
+   "AnatomyAstra-Windows_42_P.utoc": {
+    "bytes": 240,
+    "sha256": "14745ec2c4fefeee92b7141d6d50657c7b470683856f1c99acedc10308a23cec"
+   },
+   "AnatomyAstra-Windows_42_P.ucas": {
+    "bytes": 64,
+    "sha256": "28d5834cb7bf2ae8e14e928fe8b654b757c7194a18b267407d45ad9a78b00214"
+   }
+  },
+  "fuentes": {
+   "Content/Datos/Astra/by_borde.pcm": "dc5e49fc26857f3c35e0b14270dca58453838c2df626c9135ab068279d142c48",
+   "Content/Datos/Astra/operacion/borde.json": "3bcefc75134eb32ef2986a0521899da51cd75a918a2d489e7c5a1becdc52b5dc",
+   "Content/Datos/Astra/operacion/preguntas42.json": "e67e517bf148dd4d0d94b264a92ef1086711735dda9e3be530fd1dbb205a293b"
+  }
+ },
+ "enlace_incision": {
+  "version": "astra-corazon-06",
+  "lector_activo": "Lanzador42",
+  "lector_de_editor": "Borde42D",
+  "lector_preliminar": "Borde42A",
+  "indice": {
+   "modelo": "intfloat/multilingual-e5-small",
+   "revision": "614241f622f53c4eeff9890bdc4f31cfecc418b3",
+   "dimension": 384,
+   "planos": 25,
+   "aristas": 125,
+   "entradas": 25,
+   "vectores": 125,
+   "firma": "4f8f53b22d802fc7de1540b904dc456f5ca7781516a68c76a110a023a5884848",
+   "preguntas": 230,
+   "contextos": 613,
+   "indice_anterior": "fa32d55da5e6f92e60276c93c13de1fe609d3681373ad1f04f568f83cbd35934",
+   "e5": "6109c9944070cf5ff76ba95afd35742ada8f0687618c15e1bad8b3054f6db9a5",
+   "sha256": "54d794ef825bb91e40d95304fd90b724fd03147e4929b2f4dc78469e9e0f6d67",
+   "bytes": 774144,
+   "banco_json": "e67e517bf148dd4d0d94b264a92ef1086711735dda9e3be530fd1dbb205a293b"
+  },
+  "controles_de_reloj": {
+   "nativa": "111ab2e924a4915437717438caa3627aaf04ac8ea5a97c75558307b507571c5a",
+   "grafica": "eccd5ffc0d7eaac24fdf13895b1c12c99bb4bdbd98802e9cffcbe14839d606a1",
+   "portatil": "a9c27f7c4c63f3ffa83699bd7ff7eeb4bc3fdb590abf398f0b3f1ecca7d09eb9",
+   "entradas": 332,
+   "instantes_exactos": 663,
+   "rotulos": 2513,
+   "intervalos_de_clases": 51,
+   "duracion_ms": 2512417,
+   "punto_de_clase": {
+    "origen": "incision",
+    "inicio": 530333,
+    "al_cruzar": 11112,
+    "ampliacion": "borde",
+    "frase_contada_desde_uno": 4,
+    "a_los": 29792,
+    "siguiente": "esternon"
+   }
+  },
+  "clips": {
+   "incision": {
+    "titulo": "Bypass coronario · La incisión en dos escalas",
+    "archivo": "Extractos/Bypass coronario · La incisión en dos escalas.mp4",
+    "bytes": 30567526,
+    "sha256": "ddf08cb8781e833e2c0d1835bb8f3e8a6ad3768fc7b8c2e3e2a332b2a32d3c55",
+    "fuente": "Vista nativa de Anatomy Astra en Unreal Engine. Captura directa, sin montaje de imágenes externas.",
+    "modelo": "Piel sobre el esternón. Vasos y hemostasia ilustrativos. El laboratorio es una comparación independiente.",
+    "escena": "by_incision",
+    "cuadros": 852,
+    "segundos": 35.5,
+    "dimensiones": [
+     1920,
+     1080
+    ],
+    "fps": 24,
+    "capitulos": [
+     {
+      "segundos": 0.0,
+      "titulo": "El instrumento"
+     },
+     {
+      "segundos": 5.644625,
+      "titulo": "El paso de la hoja"
+     },
+     {
+      "segundos": 11.111666666666666,
+      "titulo": "Los bordes de la piel"
+     },
+     {
+      "segundos": 19.810166666666667,
+      "titulo": "El vaso lesionado"
+     },
+     {
+      "segundos": 27.74170833333333,
+      "titulo": "El esternón"
+     }
+    ],
+    "audio": "a6c8c9c483e0d698d75dfc029f0b635be20183784c39d1fb4a1fc1cc27b2dba6",
+    "menor_correlacion_voz": 0.99992,
+    "correlacion_por_frase": [
+     0.99992,
+     0.999939,
+     0.999952,
+     0.999923,
+     0.999945
+    ],
+    "frecuencia": 24000,
+    "subtitulos": 8,
+    "sha256_srt": "2e14b6a8a47f85ebf94911469e2f7e9f349e6a27c981d96d0105acb325917e47",
+    "escenas": "7706b4b06e0d28a1670cc4c015c0c40714f36ebe3b201174ddcad932ff9b412c",
+    "movimiento": [
+     {
+      "frase": 1,
+      "variacion_media": 0.7928,
+      "con_cambio": 130,
+      "intervalos": 134
+     },
+     {
+      "frase": 2,
+      "variacion_media": 1.1241,
+      "con_cambio": 131,
+      "intervalos": 131
+     },
+     {
+      "frase": 3,
+      "variacion_media": 0.7167,
+      "con_cambio": 201,
+      "intervalos": 207
+     },
+     {
+      "frase": 4,
+      "variacion_media": 0.6278,
+      "con_cambio": 132,
+      "intervalos": 190
+     },
+     {
+      "frase": 5,
+      "variacion_media": 0.9996,
+      "con_cambio": 185,
+      "intervalos": 185
+     }
+    ],
+    "guion": "066524ceec2a4f89b55691dc4f2a070272a7b37a484273d2a45c5e6c04d6c3b2",
+    "editor": "ce22dc5873a74d75ddd6ad42a73d1b23b12bfabea84ba587c250d9f0e6098232",
+    "edicion": "06",
+    "enlace": {
+     "paso": "incision",
+     "entrada": "bypass incision",
+     "detalle": "bypass borde",
+     "inicio_ms": 530333,
+     "pregunta_ms": 550144
+    }
+   },
+   "enlace": {
+    "titulo": "Bypass coronario · El acercamiento durante la operación",
+    "archivo": "Extractos/Bypass coronario · El acercamiento durante la operación.mp4",
+    "bytes": 33610022,
+    "sha256": "32ebbabd86eb4d9f969037ae6bfee1753bea323933a6400f1b105dd825c3c4af",
+    "fuente": "Vista nativa de Anatomy Astra en Unreal Engine. Captura directa, sin montaje de imágenes externas.",
+    "modelo": "Perfil anatómico ilustrativo de la piel sobre el esternón. No se extrae tejido durante la simulación. La línea transversal muestra el plano de observación.",
+    "escena": "by_incision → by_borde",
+    "cuadros": 1017,
+    "segundos": 42.375,
+    "dimensiones": [
+     1920,
+     1080
+    ],
+    "fps": 24,
+    "capitulos": [
+     {
+      "segundos": 0.0,
+      "titulo": "El bisturí y la marca"
+     },
+     {
+      "segundos": 11.125,
+      "titulo": "La misma gota"
+     },
+     {
+      "segundos": 21.541666666666668,
+      "titulo": "El plano de observación"
+     },
+     {
+      "segundos": 32.25,
+      "titulo": "De frente a perfil"
+     }
+    ],
+    "audio": "b094da87e7a242a321bd4e2e4ae2399b2370f6a0c4e2b08561bd2ef4251e9dab",
+    "menor_correlacion_voz": 0.999916,
+    "correlacion_por_frase": [
+     0.99992,
+     0.999939,
+     0.999943,
+     0.999916,
+     0.999933
+    ],
+    "frecuencia": 24000,
+    "subtitulos": 10,
+    "sha256_srt": "639f7120d3676810f73d5f3ba1a903a1622d3e50575d9f7b3dbdea8e5978099c",
+    "escenas": "7706b4b06e0d28a1670cc4c015c0c40714f36ebe3b201174ddcad932ff9b412c",
+    "movimiento": [
+     {
+      "frase": 1,
+      "variacion_media": 0.7926,
+      "con_cambio": 130,
+      "intervalos": 134
+     },
+     {
+      "frase": 2,
+      "variacion_media": 1.1245,
+      "con_cambio": 131,
+      "intervalos": 131
+     },
+     {
+      "frase": 3,
+      "variacion_media": 0.5044,
+      "con_cambio": 249,
+      "intervalos": 249
+     },
+     {
+      "frase": 4,
+      "variacion_media": 0.8618,
+      "con_cambio": 256,
+      "intervalos": 256
+     },
+     {
+      "frase": 5,
+      "variacion_media": 1.8834,
+      "con_cambio": 224,
+      "intervalos": 242
+     }
+    ],
+    "guion": "945209925607f0b4393ddb5c0e0f8f7750777fe97b4427c4500052eb18f412ff",
+    "editor": "9f5efc409886e12d4c053245be60aa3fa58f14b0668c32a243786a2016e74545",
+    "edicion": "06",
+    "enlace": {
+     "paso": "incision",
+     "entrada": "bypass incision",
+     "detalle": "bypass borde",
+     "inicio_ms": 530333,
+     "pregunta_ms": 550144
+    },
+    "toma": "ZoomCampo42A",
+    "navega_en_tiempo_real": true,
+    "grabacion": "Paso fijo de 24 fotogramas por segundo desde la operación. Entra por el mismo evento de la primera gota que usa el reproductor interactivo.",
+    "instante_de_cambio": 11.111666666666666,
+    "entrada_frames": 267,
+    "origen_frames": 715,
+    "hasta_frames": 1465,
+    "vista": "Frases 1 y 2 de incisión. Frases 4 a 6 del acercamiento. Continúa con el micrótomo, a los 61,04 segundos del capítulo detallado.",
+    "registro": "49c875eaa889b7dd5ba63e83a51bd01bbde9239dfc3acc20876bc19b78cc6461"
+   },
+   "borde": {
+    "titulo": "Bypass coronario · De la incisión al capilar",
+    "archivo": "Bypass coronario · De la incisión al capilar.mp4",
+    "bytes": 183175895,
+    "sha256": "c25f4aa5944853d4f53225b49c92643677f2e632e2d118f785c27d5fb20a0ca3",
+    "fuente": "Vista nativa de Anatomy Astra en Unreal Engine. Captura directa, sin montaje de imágenes externas.",
+    "modelo": "Piel sobre el esternón. Vasos y hemostasia ilustrativos. El laboratorio es una comparación independiente.",
+    "escena": "by_borde",
+    "cuadros": 6647,
+    "segundos": 276.9583333333333,
+    "dimensiones": [
+     1920,
+     1080
+    ],
+    "fps": 24,
+    "capitulos": [
+     {
+      "segundos": 0.0,
+      "titulo": "El punto de la incisión"
+     },
+     {
+      "segundos": 40.208333333333336,
+      "titulo": "El borde que se amplía"
+     },
+     {
+      "segundos": 73.83333333333333,
+      "titulo": "Cómo leer la muestra humana"
+     },
+     {
+      "segundos": 120.16666666666667,
+      "titulo": "El paso de la hoja en dos escalas"
+     },
+     {
+      "segundos": 164.54166666666666,
+      "titulo": "Qué hace el aspirador"
+     },
+     {
+      "segundos": 220.58333333333334,
+      "titulo": "Plaquetas y fibrina"
+     },
+     {
+      "segundos": 251.79166666666666,
+      "titulo": "De vuelta al esternón"
+     }
+    ],
+    "audio": "81c8c0389566d2cf20c108fe3b2812d5f5d5e13948d7384746d417c843aeb30c",
+    "menor_correlacion_voz": 0.999872,
+    "correlacion_por_frase": [
+     0.999909,
+     0.999938,
+     0.999936,
+     0.999942,
+     0.999921,
+     0.999927,
+     0.999924,
+     0.999937,
+     0.999926,
+     0.999934,
+     0.999926,
+     0.999937,
+     0.999943,
+     0.999928,
+     0.999919,
+     0.999872,
+     0.999919,
+     0.99992,
+     0.999934,
+     0.999931,
+     0.999898,
+     0.999911,
+     0.999918,
+     0.999934,
+     0.999936
+    ],
+    "frecuencia": 24000,
+    "subtitulos": 73,
+    "sha256_srt": "4e597a43e91b13d96f2b0ceffe9dfdfe46834bdba6ee762d498e4f90c7f0f425",
+    "escenas": "7706b4b06e0d28a1670cc4c015c0c40714f36ebe3b201174ddcad932ff9b412c",
+    "movimiento": [
+     {
+      "frase": 1,
+      "variacion_media": 0.0749,
+      "con_cambio": 223,
+      "intervalos": 272
+     },
+     {
+      "frase": 2,
+      "variacion_media": 0.5071,
+      "con_cambio": 206,
+      "intervalos": 208
+     },
+     {
+      "frase": 3,
+      "variacion_media": 0.9455,
+      "con_cambio": 232,
+      "intervalos": 232
+     },
+     {
+      "frase": 4,
+      "variacion_media": 0.3253,
+      "con_cambio": 249,
+      "intervalos": 249
+     },
+     {
+      "frase": 5,
+      "variacion_media": 0.8622,
+      "con_cambio": 256,
+      "intervalos": 256
+     },
+     {
+      "frase": 6,
+      "variacion_media": 1.8833,
+      "con_cambio": 227,
+      "intervalos": 242
+     },
+     {
+      "frase": 7,
+      "variacion_media": 1.9848,
+      "con_cambio": 279,
+      "intervalos": 306
+     },
+     {
+      "frase": 8,
+      "variacion_media": 1.8494,
+      "con_cambio": 268,
+      "intervalos": 299
+     },
+     {
+      "frase": 9,
+      "variacion_media": 2.0262,
+      "con_cambio": 274,
+      "intervalos": 281
+     },
+     {
+      "frase": 10,
+      "variacion_media": 0.8475,
+      "con_cambio": 241,
+      "intervalos": 283
+     },
+     {
+      "frase": 11,
+      "variacion_media": 3.0742,
+      "con_cambio": 242,
+      "intervalos": 245
+     },
+     {
+      "frase": 12,
+      "variacion_media": 0.6345,
+      "con_cambio": 304,
+      "intervalos": 304
+     },
+     {
+      "frase": 13,
+      "variacion_media": 0.1042,
+      "con_cambio": 257,
+      "intervalos": 257
+     },
+     {
+      "frase": 14,
+      "variacion_media": 1.0905,
+      "con_cambio": 256,
+      "intervalos": 256
+     },
+     {
+      "frase": 15,
+      "variacion_media": 1.4608,
+      "con_cambio": 244,
+      "intervalos": 244
+     },
+     {
+      "frase": 16,
+      "variacion_media": 0.1175,
+      "con_cambio": 261,
+      "intervalos": 280
+     },
+     {
+      "frase": 17,
+      "variacion_media": 0.1002,
+      "con_cambio": 266,
+      "intervalos": 266
+     },
+     {
+      "frase": 18,
+      "variacion_media": 0.1667,
+      "con_cambio": 132,
+      "intervalos": 249
+     },
+     {
+      "frase": 19,
+      "variacion_media": 0.3494,
+      "con_cambio": 266,
+      "intervalos": 266
+     },
+     {
+      "frase": 20,
+      "variacion_media": 0.1697,
+      "con_cambio": 92,
+      "intervalos": 279
+     },
+     {
+      "frase": 21,
+      "variacion_media": 1.1858,
+      "con_cambio": 213,
+      "intervalos": 213
+     },
+     {
+      "frase": 22,
+      "variacion_media": 1.8283,
+      "con_cambio": 256,
+      "intervalos": 256
+     },
+     {
+      "frase": 23,
+      "variacion_media": 1.3754,
+      "con_cambio": 277,
+      "intervalos": 277
+     },
+     {
+      "frase": 24,
+      "variacion_media": 1.419,
+      "con_cambio": 257,
+      "intervalos": 276
+     },
+     {
+      "frase": 25,
+      "variacion_media": 0.1113,
+      "con_cambio": 276,
+      "intervalos": 326
+     }
+    ],
+    "guion": "3bcefc75134eb32ef2986a0521899da51cd75a918a2d489e7c5a1becdc52b5dc",
+    "editor": "ce22dc5873a74d75ddd6ad42a73d1b23b12bfabea84ba587c250d9f0e6098232",
+    "edicion": "06",
+    "enlace": {
+     "paso": "incision",
+     "entrada": "bypass incision",
+     "detalle": "bypass borde",
+     "inicio_ms": 530333,
+     "pregunta_ms": 550144
+    }
+   }
+  },
+  "camara": {
+   "resolucion": [
+    960,
+    540
+   ],
+   "muestras": [
+    {
+     "clip": "enlace",
+     "cuadro": 264,
+     "centro": [
+      254.5,
+      277.0
+     ],
+     "radio": 29.0,
+     "pixels": 584,
+     "circularidad": 0.9007
+    },
+    {
+     "clip": "enlace",
+     "cuadro": 265,
+     "centro": [
+      254.5,
+      276.5
+     ],
+     "radio": 29.23,
+     "pixels": 587,
+     "circularidad": 0.8825
+    },
+    {
+     "clip": "enlace",
+     "cuadro": 266,
+     "centro": [
+      254.5,
+      276.5
+     ],
+     "radio": 29.33,
+     "pixels": 585,
+     "circularidad": 0.8786
+    },
+    {
+     "clip": "enlace",
+     "cuadro": 267,
+     "centro": [
+      254.5,
+      276.5
+     ],
+     "radio": 29.52,
+     "pixels": 592,
+     "circularidad": 0.8818
+    },
+    {
+     "clip": "enlace",
+     "cuadro": 268,
+     "centro": [
+      254.5,
+      276.5
+     ],
+     "radio": 29.61,
+     "pixels": 597,
+     "circularidad": 0.8727
+    },
+    {
+     "clip": "enlace",
+     "cuadro": 269,
+     "centro": [
+      254.5,
+      276.5
+     ],
+     "radio": 29.71,
+     "pixels": 593,
+     "circularidad": 0.8651
+    },
+    {
+     "clip": "enlace",
+     "cuadro": 270,
+     "centro": [
+      254.5,
+      276.5
+     ],
+     "radio": 29.71,
+     "pixels": 603,
+     "circularidad": 0.8673
+    },
+    {
+     "clip": "enlace",
+     "cuadro": 271,
+     "centro": [
+      254.5,
+      276.5
+     ],
+     "radio": 29.79,
+     "pixels": 600,
+     "circularidad": 0.8517
+    },
+    {
+     "clip": "enlace",
+     "cuadro": 272,
+     "centro": [
+      255.0,
+      277.0
+     ],
+     "radio": 29.83,
+     "pixels": 612,
+     "circularidad": 0.8611
+    },
+    {
+     "clip": "enlace",
+     "cuadro": 273,
+     "centro": [
+      255.5,
+      277.0
+     ],
+     "radio": 30.1,
+     "pixels": 616,
+     "circularidad": 0.862
+    },
+    {
+     "clip": "enlace",
+     "cuadro": 274,
+     "centro": [
+      257.0,
+      277.0
+     ],
+     "radio": 30.23,
+     "pixels": 620,
+     "circularidad": 0.8823
+    },
+    {
+     "clip": "enlace",
+     "cuadro": 275,
+     "centro": [
+      257.5,
+      277.5
+     ],
+     "radio": 30.37,
+     "pixels": 610,
+     "circularidad": 0.8852
+    },
+    {
+     "clip": "enlace",
+     "cuadro": 276,
+     "centro": [
+      257.5,
+      277.5
+     ],
+     "radio": 30.54,
+     "pixels": 616,
+     "circularidad": 0.8653
+    },
+    {
+     "clip": "enlace",
+     "cuadro": 277,
+     "centro": [
+      258.5,
+      277.5
+     ],
+     "radio": 30.7,
+     "pixels": 625,
+     "circularidad": 0.8608
+    },
+    {
+     "clip": "enlace",
+     "cuadro": 278,
+     "centro": [
+      259.5,
+      278.0
+     ],
+     "radio": 30.84,
+     "pixels": 635,
+     "circularidad": 0.8598
+    },
+    {
+     "clip": "enlace",
+     "cuadro": 279,
+     "centro": [
+      260.5,
+      278.0
+     ],
+     "radio": 31.06,
+     "pixels": 648,
+     "circularidad": 0.8565
+    },
+    {
+     "clip": "enlace",
+     "cuadro": 280,
+     "centro": [
+      260.5,
+      279.0
+     ],
+     "radio": 31.21,
+     "pixels": 639,
+     "circularidad": 0.8654
+    },
+    {
+     "clip": "enlace",
+     "cuadro": 281,
+     "centro": [
+      260.5,
+      279.5
+     ],
+     "radio": 31.54,
+     "pixels": 639,
+     "circularidad": 0.8529
+    },
+    {
+     "clip": "enlace",
+     "cuadro": 282,
+     "centro": [
+      262.5,
+      279.5
+     ],
+     "radio": 31.76,
+     "pixels": 666,
+     "circularidad": 0.8679
+    },
+    {
+     "clip": "enlace",
+     "cuadro": 283,
+     "centro": [
+      263.5,
+      280.5
+     ],
+     "radio": 31.98,
+     "pixels": 647,
+     "circularidad": 0.8949
+    },
+    {
+     "clip": "enlace",
+     "cuadro": 284,
+     "centro": [
+      263.5,
+      280.5
+     ],
+     "radio": 32.41,
+     "pixels": 680,
+     "circularidad": 0.85
+    },
+    {
+     "clip": "enlace",
+     "cuadro": 285,
+     "centro": [
+      264.5,
+      281.5
+     ],
+     "radio": 32.6,
+     "pixels": 664,
+     "circularidad": 0.8795
+    },
+    {
+     "clip": "enlace",
+     "cuadro": 286,
+     "centro": [
+      265.5,
+      281.5
+     ],
+     "radio": 32.96,
+     "pixels": 706,
+     "circularidad": 0.8654
+    },
+    {
+     "clip": "enlace",
+     "cuadro": 287,
+     "centro": [
+      266.5,
+      282.0
+     ],
+     "radio": 33.2,
+     "pixels": 699,
+     "circularidad": 0.8741
+    },
+    {
+     "clip": "enlace",
+     "cuadro": 288,
+     "centro": [
+      267.5,
+      282.5
+     ],
+     "radio": 33.59,
+     "pixels": 718,
+     "circularidad": 0.8719
+    },
+    {
+     "clip": "enlace",
+     "cuadro": 289,
+     "centro": [
+      267.5,
+      283.0
+     ],
+     "radio": 34.08,
+     "pixels": 723,
+     "circularidad": 0.852
+    },
+    {
+     "clip": "enlace",
+     "cuadro": 290,
+     "centro": [
+      269.5,
+      283.5
+     ],
+     "radio": 34.21,
+     "pixels": 765,
+     "circularidad": 0.8588
+    },
+    {
+     "clip": "enlace",
+     "cuadro": 291,
+     "centro": [
+      269.5,
+      284.0
+     ],
+     "radio": 34.64,
+     "pixels": 739,
+     "circularidad": 0.8728
+    },
+    {
+     "clip": "enlace",
+     "cuadro": 292,
+     "centro": [
+      270.5,
+      284.5
+     ],
+     "radio": 34.94,
+     "pixels": 763,
+     "circularidad": 0.8794
+    },
+    {
+     "clip": "enlace",
+     "cuadro": 293,
+     "centro": [
+      270.5,
+      284.5
+     ],
+     "radio": 35.42,
+     "pixels": 771,
+     "circularidad": 0.8379
+    },
+    {
+     "clip": "enlace",
+     "cuadro": 294,
+     "centro": [
+      271.5,
+      285.0
+     ],
+     "radio": 35.65,
+     "pixels": 795,
+     "circularidad": 0.8528
+    },
+    {
+     "clip": "enlace",
+     "cuadro": 295,
+     "centro": [
+      271.5,
+      285.5
+     ],
+     "radio": 36.01,
+     "pixels": 800,
+     "circularidad": 0.8538
+    },
+    {
+     "clip": "enlace",
+     "cuadro": 296,
+     "centro": [
+      271.5,
+      286.0
+     ],
+     "radio": 36.28,
+     "pixels": 802,
+     "circularidad": 0.8441
+    },
+    {
+     "clip": "enlace",
+     "cuadro": 297,
+     "centro": [
+      272.5,
+      286.0
+     ],
+     "radio": 36.46,
+     "pixels": 810,
+     "circularidad": 0.8481
+    },
+    {
+     "clip": "enlace",
+     "cuadro": 298,
+     "centro": [
+      272.5,
+      286.5
+     ],
+     "radio": 36.69,
+     "pixels": 828,
+     "circularidad": 0.8623
+    },
+    {
+     "clip": "enlace",
+     "cuadro": 299,
+     "centro": [
+      272.5,
+      286.5
+     ],
+     "radio": 36.91,
+     "pixels": 843,
+     "circularidad": 0.8327
+    },
+    {
+     "clip": "enlace",
+     "cuadro": 300,
+     "centro": [
+      272.5,
+      286.5
+     ],
+     "radio": 36.91,
+     "pixels": 848,
+     "circularidad": 0.8373
+    },
+    {
+     "clip": "enlace",
+     "cuadro": 301,
+     "centro": [
+      272.5,
+      287.0
+     ],
+     "radio": 36.91,
+     "pixels": 854,
+     "circularidad": 0.8571
+    },
+    {
+     "clip": "enlace",
+     "cuadro": 302,
+     "centro": [
+      272.5,
+      287.0
+     ],
+     "radio": 36.96,
+     "pixels": 856,
+     "circularidad": 0.8551
+    },
+    {
+     "clip": "enlace",
+     "cuadro": 303,
+     "centro": [
+      272.5,
+      287.0
+     ],
+     "radio": 36.99,
+     "pixels": 858,
+     "circularidad": 0.8555
+    },
+    {
+     "clip": "enlace",
+     "cuadro": 304,
+     "centro": [
+      272.5,
+      287.0
+     ],
+     "radio": 36.99,
+     "pixels": 863,
+     "circularidad": 0.8563
+    },
+    {
+     "clip": "enlace",
+     "cuadro": 305,
+     "centro": [
+      272.5,
+      287.0
+     ],
+     "radio": 37.12,
+     "pixels": 868,
+     "circularidad": 0.8525
+    },
+    {
+     "clip": "enlace",
+     "cuadro": 306,
+     "centro": [
+      272.5,
+      287.0
+     ],
+     "radio": 37.12,
+     "pixels": 879,
+     "circularidad": 0.8532
+    }
+   ],
+   "sha256": "32ebbabd86eb4d9f969037ae6bfee1753bea323933a6400f1b105dd825c3c4af",
+   "cuadros_contiguos": [
+    266,
+    267
+   ],
+   "distancia_de_corte_px": 0.0,
+   "cambio_sobre_ancho_pct": 0.0,
+   "cambio_radio_px": 0.19,
+   "mayor_desplazamiento_px": 2.062,
+   "recorrido_proyectado_px": 20.839,
+   "audio": {
+    "salida": -90.3,
+    "entrada": -90.3,
+    "salir": 0,
+    "entrar": 0
+   },
+   "anterior_px": 21.691,
+   "detalle": "Máscara turquesa sobre el tórax. Medición de una señal gráfica a 960 × 540. Los archivos se entregan a 1920 × 1080. La variación de posición es una distancia en pantalla. Los valores de audio son RMS de 30 ms en dBFS."
+  },
+  "prueba_inicial": {
+   "origen": "Revisión independiente sin acceso al guion. Selección de destinos por el autor antes de consultar.",
+   "lector": "b7bbc41ceb8e34d9b40be3ca11dc5207bf0bf15dbbb39d78adea34441206af0f",
+   "extension": "e1c0c7c30a536dc63e6be86142859ae57420e0a223fc2f24f5f3d16566cb231f",
+   "base": "54d794ef825bb91e40d95304fd90b724fd03147e4929b2f4dc78469e9e0f6d67",
+   "ensayo": "f7038dd618f018c3f51aedf1cb19e1c34deac24b561d1f8ff73c33ae0d624b9e",
+   "dentro": 5,
+   "primera": 4,
+   "fuera": 6
+  },
+  "segunda_lectura": {
+   "origen": "Segunda lectura, mismas preguntas, más seis búsquedas de otros temas desde el microscopio. Los puntos de orientación no son aciertos semánticos.",
+   "lector": "eccd5ffc0d7eaac24fdf13895b1c12c99bb4bdbd98802e9cffcbe14839d606a1",
+   "extension": "95e8605394452e33f7e9b28d9b4eb1ddacdf83d283a26a8a302a1b7a3db27cbc",
+   "base": "54d794ef825bb91e40d95304fd90b724fd03147e4929b2f4dc78469e9e0f6d67",
+   "ensayo": "53f5acd490ddd3078d10fbaae14b85ccad0c999811cd4184e2f2d5ef743761c9",
+   "anterior": "70278a911f6f6d958d0f022e7fc81c26833e336e7365714d51c4891c2922c7fd",
+   "recuperadas": 6,
+   "orientadas": 9,
+   "primera": 13,
+   "fuera": 12
+  },
+  "repeticion": "revisionTransfer42D",
+  "entrada_exacta": 25,
+  "primera_en_desarrollo": 9,
+  "otras_areas": 3,
+  "consulta_de_autor": {
+   "pregunta": "Quiero recrear el aparato que prepara la lámina delgada de piel para verlo al microscopio",
+   "contexto": "",
+   "esperados": [
+    6
+   ],
+   "modo": "preflight",
+   "estado": "revisar_posible_duplicado",
+   "ms": 8416.0,
+   "lugar": 2,
+   "resultados": [
+    [
+     "red p_micro@6",
+     null,
+     "relacionado",
+     0.88171,
+     -1.71783
+    ],
+    [
+     "bypass borde",
+     6,
+     "revisar",
+     0.87858,
+     -2.11626
+    ],
+    [
+     "corazon mitral",
+     null,
+     "revisar",
+     0.87343,
+     -4.91654
+    ]
+   ]
+  },
+  "portatil": {
+   "huella": "a9c27f7c4c63f3ffa83699bd7ff7eeb4bc3fdb590abf398f0b3f1ecca7d09eb9",
+   "inventario": {
+    "marcas_de_borde": 25,
+    "vectores_de_borde": 125,
+    "aristas_de_borde": 125,
+    "entradas_a_borde": 25,
+    "vectores_de_base": 3659,
+    "fichas": 182,
+    "revision_de_aula": "4f8f53b22d802fc7de1540b904dc456f5ca7781516a68c76a110a023a5884848",
+    "preguntas_de_observacion": 122,
+    "marcas_de_piel": 26,
+    "preguntas_de_aula": 230,
+    "vistas_de_aula": 613,
+    "vecinos_por_vista": [
+     16,
+     17
+    ],
+    "puntos_de_lectura": 43,
+    "preguntas_de_video": 82,
+    "capitulos_integrados": 45,
+    "instantes": 332,
+    "modelo": "intfloat/multilingual-e5-small",
+    "vectores": 3784,
+    "dimensiones": 384,
+    "escenas": 53,
+    "frases": 612,
+    "entidades": 1355,
+    "relaciones": 3462,
+    "destinos_docentes": 346,
+    "citas": 400,
+    "temas": 56,
+    "escenas_con_criterios": 53,
+    "frases_con_criterios_propios": 155
+   },
+   "camino": {
+    "estado": "conectado",
+    "origen": {
+     "punto": "incision/4",
+     "abrir": "bypass 09:10.144",
+     "frase_al_abrir": 4,
+     "avanzar_hasta": 4,
+     "medio": {
+      "clase": "Edición integrada",
+      "desde": "09:10.144",
+      "capitulo": "Del borde de la piel al hueso"
+     }
+    },
+    "destino": {
+     "punto": "borde/12",
+     "abrir": "bypass borde 12",
+     "frase_al_abrir": 12,
+     "avanzar_hasta": 12,
+     "medio": {
+      "clase": "De la incisión al capilar",
+      "version": "1.0",
+      "edicion": "Clase independiente de la película integrada",
+      "desde": "02:00.167",
+      "hasta": "02:12.875"
+     }
+    },
+    "acceso_por_texto": {
+     "modo": "comando_directo",
+     "pegar_en_f4": "bypass borde 12",
+     "fila": 1,
+     "se_abre": "borde/12",
+     "voz_de_llegada": "Repetimos el paso de la hoja en cámara lenta. A la derecha, el pecho. A la izquierda, el punto del círculo visto de perfil. Por ahora el vaso sigue entero.",
+     "uso": "Escribí el comando en F4 y confirmá que la frase coincide."
+    },
+    "uso": "Pausá en cada vista y abrí F4 con el campo vacío. Contá las filas desde arriba y tocá Ver en 3D. Confirmá que coincide la pregunta.",
+    "alcance": "El orden minimiza pulsaciones de Ver en 3D entre los puntos indicados. Es una ruta de estudio. Una conexión no prueba una relación de causa y efecto.",
+    "revision": "4f8f53b22d802fc7de1540b904dc456f5ca7781516a68c76a110a023a5884848",
+    "pasos": [
+     {
+      "desde": "incision/4",
+      "fila": 2,
+      "hasta": "borde/12",
+      "pregunta": "¿Dónde puedo ver el paso del bisturí y el capilar al mismo tiempo?",
+      "que_observar": "Observá la punta en la superficie y el capilar por debajo. La repetición usa el mismo punto.",
+      "voz": "Repetimos el paso de la hoja en cámara lenta. A la derecha, el pecho. A la izquierda, el punto del círculo visto de perfil. Por ahora el vaso sigue entero.",
+      "relacion": "enlace",
+      "medio": {
+       "clase": "De la incisión al capilar",
+       "version": "1.0",
+       "edicion": "Clase independiente de la película integrada",
+       "desde": "02:00.167",
+       "hasta": "02:12.875"
+      },
+      "fuentes": [
+       "https://pmc.ncbi.nlm.nih.gov/articles/PMC7787005/"
+      ],
+      "limite": "Vista anatómica simulada. Las imágenes de laboratorio tienen otra procedencia."
+     }
+    ],
+    "saltos": 1
+   },
+   "libres": [
+    {
+     "pregunta": "¿Qué aparato permite sacar cortes muy finos de piel y ponerlos en un portaobjetos?",
+     "frases": [
+      6,
+      7,
+      5,
+      10
+     ],
+     "coseno": [
+      0.84333,
+      0.84206,
+      0.83656,
+      0.83464
+     ]
+    },
+    {
+     "pregunta": "¿Cómo puedo reconocer la capa externa en la foto microscópica de piel humana?",
+     "frases": [
+      8,
+      6,
+      10,
+      7
+     ],
+     "coseno": [
+      0.90055,
+      0.86777,
+      0.86232,
+      0.86014
+     ]
+    },
+    {
+     "pregunta": "¿A dónde va la sangre aspirada que desaparece de la herida?",
+     "frases": [
+      17,
+      16,
+      19,
+      21
+     ],
+     "coseno": [
+      0.88788,
+      0.8823,
+      0.8778,
+      0.87549
+     ]
+    },
+    {
+     "pregunta": "¿En qué parte se ve cómo se forma el tapón de plaquetas?",
+     "frases": [
+      22,
+      23,
+      21,
+      8
+     ],
+     "coseno": [
+      0.91409,
+      0.88629,
+      0.84488,
+      0.84446
+     ]
+    }
+   ],
+   "muestra": [
+    {
+     "nombre": "Linares-Gonzalez y cols. · Life 2021, 11, 1033. Fig. 1a. Histología, Universidad de Granada. CC BY 4.0",
+     "url": "https://doi.org/10.3390/life11101033"
+    }
+   ],
+   "equipo": [
+    {
+     "nombre": "Consenso de cirugía torácica · Visibilidad del campo y control de la fuente. Otra intervención",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6989967/"
+    },
+    {
+     "nombre": "Recipiente de aspiración · Ohio Medical",
+     "url": "https://ohiomedical.com/wp-content/uploads/Principles-of-Vacuum-Clinical-Application-in-the-Hospital-Environment-SOT645.pdf#page=19"
+    }
+   ],
+   "detalle": "Inferencia E5 real, restringida al capítulo. Valores de similitud, sin validación clínica."
+  },
+  "autor_portatil": {
+   "paquete": "c471724bd77f197abd18b2a63066c1b4689ee4d3eba53cdfcc9217b304d0e87a",
+   "primera_entrega": "ad96001b9f89f4be081b2616deb59f3e970ef77f45e8cf9b47a2e943c10d7c87",
+   "citas": 400,
+   "conservadas": 384,
+   "caminos": 625,
+   "control": {
+    "marcas_de_borde": 25,
+    "vectores_de_borde": 125,
+    "aristas_de_borde": 125,
+    "entradas_a_borde": 25,
+    "vectores_de_base": 3659,
+    "fichas": 182,
+    "revision_de_aula": "4f8f53b22d802fc7de1540b904dc456f5ca7781516a68c76a110a023a5884848",
+    "preguntas_de_observacion": 122,
+    "marcas_de_piel": 26,
+    "preguntas_de_aula": 230,
+    "vistas_de_aula": 613,
+    "vecinos_por_vista": [
+     16,
+     17
+    ],
+    "puntos_de_lectura": 43,
+    "preguntas_de_video": 82,
+    "capitulos_integrados": 45,
+    "instantes": 332,
+    "modelo": "intfloat/multilingual-e5-small",
+    "vectores": 3784,
+    "dimensiones": 384,
+    "escenas": 53,
+    "frases": 612,
+    "entidades": 1355,
+    "relaciones": 3462,
+    "destinos_docentes": 346,
+    "citas": 400,
+    "temas": 56,
+    "escenas_con_criterios": 53,
+    "frases_con_criterios_propios": 155
+   }
+  },
+  "criterios_de_autor": {
+   "documentos": 16,
+   "citas": 400,
+   "temas": 56,
+   "vectores": 517,
+   "huella": "1a4d9694eff67ca5c7d18c5599a31a7137ceb360f35d736b188acce73690b8c9"
+  },
+  "alcance": "Las ubicaciones de la pantalla, las búsquedas por similitud y los enlaces exactos se contabilizan por separado. No se ha medido aprendizaje en alumnos.",
+  "logica": "Muestras del frente 113756 intactas y 393136 abiertas. Pares A/B 20002. Error del reloj 5.551e-16. Inicio asa 0.16520, rama 0.29430",
+  "entregas": {
+   "Inference Engineering · Del gesto al detalle.zip": "2273ba95550bd95a93bf08ff40fbfde489c6eeb5d21626e693c1e9cba4f14cf6",
+   "Anatomy Astra · Operaciones · 06.zip": "ad96001b9f89f4be081b2616deb59f3e970ef77f45e8cf9b47a2e943c10d7c87"
+  },
+  "transferencia_previa": {
+   "origen": "Segundo lote de otro lector sin acceso al código, al guion ni a las consultas previas. No se midió comprensión clínica.",
+   "lector": "eccd5ffc0d7eaac24fdf13895b1c12c99bb4bdbd98802e9cffcbe14839d606a1",
+   "extension": "d37dd8b6549ec12e50fb2c4cb9faec3a6847ac9b554a30c021f41bc384c382be",
+   "base": "54d794ef825bb91e40d95304fd90b724fd03147e4929b2f4dc78469e9e0f6d67",
+   "ensayo": "b14f5beb39284ea6f5e61571c7170ee06092a51465955ac794d5dcade1dd9a79",
+   "recuperadas": 7,
+   "orientadas": 5,
+   "primera": 9,
+   "fuera": 3,
+   "cobertura_parcial": 7
+  },
+  "transferencia_intermedia": {
+   "origen": "Segundo lote de otro lector sin acceso al código, al guion ni a las consultas previas. No se midió comprensión clínica.",
+   "lector": "eccd5ffc0d7eaac24fdf13895b1c12c99bb4bdbd98802e9cffcbe14839d606a1",
+   "extension": "e3a0ab79fcf5ada295882b9420c6b7829fb867b2de80174a96b436c4aa7fa008",
+   "base": "54d794ef825bb91e40d95304fd90b724fd03147e4929b2f4dc78469e9e0f6d67",
+   "ensayo": "ea15ac0b1e3080d9b7165e0d6d4d45aa539dd889103998729441678122eb1878",
+   "recuperadas": 7,
+   "orientadas": 6,
+   "primera": 10,
+   "fuera": 3,
+   "cobertura_parcial": 7
+  },
+  "transferencia": {
+   "origen": "Segundo lote de otro lector sin acceso al código, al guion ni a las consultas previas. No se midió comprensión clínica.",
+   "lector": "eccd5ffc0d7eaac24fdf13895b1c12c99bb4bdbd98802e9cffcbe14839d606a1",
+   "extension": "95e8605394452e33f7e9b28d9b4eb1ddacdf83d283a26a8a302a1b7a3db27cbc",
+   "base": "54d794ef825bb91e40d95304fd90b724fd03147e4929b2f4dc78469e9e0f6d67",
+   "ensayo": "015066a694f4cd70675d912a1fbfb4a7d587a65eec741347e5e89de1caa7fb61",
+   "recuperadas": 7,
+   "orientadas": 6,
+   "primera": 10,
+   "fuera": 5,
+   "cobertura_parcial": 7
+  }
+ },
+ "retorno_06_a_05": {
+  "ruta": "Documentacion/Operacion/Versiones/astra-corazon-05/AnatomyAstra-05-desde-06.zst",
+  "sha256": "572103290f39715994050b544407adff42870babb65613717f6587d7d71e0b98",
+  "base": "6d51750fb1a53cb50b00a1c85c8a3599acd96679dfc6653cdeae635105926534",
+  "recuperada": "b3a662d3abca9c9f0a5b474c47f2d80a83749dcd5b135d2945d730a097c079f9"
+ },
+ "paquete_pared": {
+  "id": "f7e02740a631929b",
+  "paquete": "0df9013ae4a6684fe13b13cfd1b5cb39697322dace2521b281f295669bc1051d",
+  "componentes": {
+   "AnatomyAstra-Windows_43_P.utoc": {
+    "bytes": 401,
+    "sha256": "be1e7f1ae77f9ca40c2585a92958783f20cdafba9703d0553d5b571be0364bea"
+   },
+   "AnatomyAstra-Windows_43_P.ucas": {
+    "bytes": 165664,
+    "sha256": "858da1bc3e67a1ed410ba6648ae361b261c3d150f157daf3e36ee0327f7f521f"
+   }
+  },
+  "material": {
+   "uasset": "774c2ec355d26897116a7e9dc6c25ff958cacdd0278e7a4a338d562f90f9c85a",
+   "bytes": 57281,
+   "original": "ac8b550aa27cf9576dffee89364976722f36d7c13228be1300c9502e592aa71c",
+   "codigo": "70cd0403f9da7d65139c15bbbd369b216d8d77da87c663c1e97cd42573ca0495",
+   "fascia": "dd9d635a40f6f67d635cb30aa4add338fb1b3b222cc9a235894255012448895e",
+   "campo": "dcaf916d073bb026683a57807e2f7bbce6d89df4a2aafef59e345cd130a9d158",
+   "version": "F"
+  },
+  "fuentes": {
+   "Content/Datos/Astra/by_pared.pcm": "02993c06c6199f04703fc77bf5fc1438201e2e1e9b300882773b736c797609be",
+   "Content/Datos/Astra/operacion/pared.json": "022156ff7fbaadc9933cc2908ba3265aa53d52b59f88ce5fb9819584eca3308b",
+   "Content/Datos/Astra/operacion/preguntas43.json": "5e131506c8cc11a5a9bdee0b8f51d41eb729c04c44fcfd425bbf8eeaf15fc61f",
+   "Content/Datos/Astra/operacion/apoyo43.bin": "60ef0dbc8105913543ffaa71286cc776fb24c6c6aeee73fd4e9a12e7dd13b2fa",
+   "Content/Datos/Astra/operacion/Pared43_Fig1.png": "da5733511c25c83ce1ab6cc8239ccadbddf01422e340b678f66027826c1bca97",
+   "Content/Datos/Astra/operacion/Pared43_Fig2.png": "9c76cd8cab0c9ac1cf9e8c4e204c325fb448dacb338f8bf4cc85aff0cbb0f07d",
+   "Content/Datos/Astra/operacion/Pared43_Fig5.png": "06dde260ea72c6d928403be09a620c20eda19a680bf1ccb680fafa955f9f8289",
+   "Content/Datos/Astra/operacion/Pared43_Fig6.png": "4616d36a989ffc975f629a2a41dd343eefdf1fd80fdf1372efc9c4c92c30050d"
+  }
+ },
+ "la_pared": {
+  "ramas_video": [
+   {
+    "archivo": "cfb3b5bf44e9d41e1dd8363637c89bb283423e89e0e9619cbf137ff8f2c13a0c",
+    "comprobacion": {
+     "cuadro": 1793,
+     "huella": "aac67a305a13b80c5a802c5cba258189c2671ae82efd189edc0dce61252b2000",
+     "pruebas": {
+      "14": {
+       "componentes": 1,
+       "conectada": true,
+       "separacion_px": {
+        "entrada": 0.0,
+        "sube": 0.0,
+        "baja": 0.0
+       },
+       "areas": {
+        "entrada": 2299,
+        "sube": 2299,
+        "baja": 2299
+       }
+      },
+      "21": {
+       "componentes": 1,
+       "conectada": true,
+       "separacion_px": {
+        "entrada": 0.0,
+        "sube": 0.0,
+        "baja": 0.0
+       },
+       "areas": {
+        "entrada": 2133,
+        "sube": 2133,
+        "baja": 2133
+       }
+      },
+      "28": {
+       "componentes": 1,
+       "conectada": true,
+       "separacion_px": {
+        "entrada": 0.0,
+        "sube": 0.0,
+        "baja": 0.0
+       },
+       "areas": {
+        "entrada": 1938,
+        "sube": 1938,
+        "baja": 1938
+       }
+      },
+      "35": {
+       "componentes": 1,
+       "conectada": true,
+       "separacion_px": {
+        "entrada": 0.0,
+        "sube": 0.0,
+        "baja": 0.0
+       },
+       "areas": {
+        "entrada": 1768,
+        "sube": 1768,
+        "baja": 1768
+       }
+      },
+      "43": {
+       "componentes": 1,
+       "conectada": true,
+       "separacion_px": {
+        "entrada": 0.0,
+        "sube": 0.0,
+        "baja": 0.0
+       },
+       "areas": {
+        "entrada": 1564,
+        "sube": 1564,
+        "baja": 1564
+       }
+      }
+     }
+    }
+   },
+   {
+    "archivo": "d8db08b3221167a7a765df1f4fc8dc795b88bea27fe207df544a280ffe97ca6b",
+    "comprobacion": {
+     "cuadro": 20720,
+     "huella": "aac67a305a13b80c5a802c5cba258189c2671ae82efd189edc0dce61252b2000",
+     "pruebas": {
+      "14": {
+       "componentes": 1,
+       "conectada": true,
+       "separacion_px": {
+        "entrada": 0.0,
+        "sube": 0.0,
+        "baja": 0.0
+       },
+       "areas": {
+        "entrada": 2299,
+        "sube": 2299,
+        "baja": 2299
+       }
+      },
+      "21": {
+       "componentes": 1,
+       "conectada": true,
+       "separacion_px": {
+        "entrada": 0.0,
+        "sube": 0.0,
+        "baja": 0.0
+       },
+       "areas": {
+        "entrada": 2133,
+        "sube": 2133,
+        "baja": 2133
+       }
+      },
+      "28": {
+       "componentes": 1,
+       "conectada": true,
+       "separacion_px": {
+        "entrada": 0.0,
+        "sube": 0.0,
+        "baja": 0.0
+       },
+       "areas": {
+        "entrada": 1938,
+        "sube": 1938,
+        "baja": 1938
+       }
+      },
+      "35": {
+       "componentes": 1,
+       "conectada": true,
+       "separacion_px": {
+        "entrada": 0.0,
+        "sube": 0.0,
+        "baja": 0.0
+       },
+       "areas": {
+        "entrada": 1768,
+        "sube": 1768,
+        "baja": 1768
+       }
+      },
+      "43": {
+       "componentes": 1,
+       "conectada": true,
+       "separacion_px": {
+        "entrada": 0.0,
+        "sube": 0.0,
+        "baja": 0.0
+       },
+       "areas": {
+        "entrada": 1564,
+        "sube": 1564,
+        "baja": 1564
+       }
+      }
+     }
+    }
+   }
+  ],
+  "vision_rama": {
+   "antes": {
+    "huella": "18ccfffbcb77c838c63a25801da8db6c0169eda64f6004b9226ea4fcc543abb2",
+    "pruebas": {
+     "14": {
+      "componentes": 2,
+      "conectada": false,
+      "separacion_px": {
+       "entrada": 0.0,
+       "sube": 26.83,
+       "baja": 0.0
+      },
+      "areas": {
+       "entrada": 1322,
+       "sube": 517,
+       "baja": 1322
+      }
+     },
+     "21": {
+      "componentes": 2,
+      "conectada": false,
+      "separacion_px": {
+       "entrada": 0.0,
+       "sube": 26.83,
+       "baja": 0.0
+      },
+      "areas": {
+       "entrada": 1298,
+       "sube": 510,
+       "baja": 1298
+      }
+     },
+     "28": {
+      "componentes": 2,
+      "conectada": false,
+      "separacion_px": {
+       "entrada": 0.0,
+       "sube": 26.83,
+       "baja": 0.0
+      },
+      "areas": {
+       "entrada": 1276,
+       "sube": 499,
+       "baja": 1276
+      }
+     },
+     "35": {
+      "componentes": 2,
+      "conectada": false,
+      "separacion_px": {
+       "entrada": 0.0,
+       "sube": 26.83,
+       "baja": 0.0
+      },
+      "areas": {
+       "entrada": 1253,
+       "sube": 485,
+       "baja": 1253
+      }
+     },
+     "43": {
+      "componentes": 2,
+      "conectada": false,
+      "separacion_px": {
+       "entrada": 0.0,
+       "sube": 26.83,
+       "baja": 0.0
+      },
+      "areas": {
+       "entrada": 1225,
+       "sube": 458,
+       "baja": 1225
+      }
+     }
+    }
+   },
+   "corregido": {
+    "huella": "219b48c1a3c8b2ca834a865de93279ad164b015f284c9d0d1d29a6736353a235",
+    "pruebas": {
+     "14": {
+      "componentes": 1,
+      "conectada": true,
+      "separacion_px": {
+       "entrada": 0.0,
+       "sube": 0.0,
+       "baja": 0.0
+      },
+      "areas": {
+       "entrada": 2081,
+       "sube": 2081,
+       "baja": 2081
+      }
+     },
+     "21": {
+      "componentes": 1,
+      "conectada": true,
+      "separacion_px": {
+       "entrada": 0.0,
+       "sube": 0.0,
+       "baja": 0.0
+      },
+      "areas": {
+       "entrada": 2019,
+       "sube": 2019,
+       "baja": 2019
+      }
+     },
+     "28": {
+      "componentes": 1,
+      "conectada": true,
+      "separacion_px": {
+       "entrada": 0.0,
+       "sube": 0.0,
+       "baja": 0.0
+      },
+      "areas": {
+       "entrada": 1937,
+       "sube": 1937,
+       "baja": 1937
+      }
+     },
+     "35": {
+      "componentes": 1,
+      "conectada": true,
+      "separacion_px": {
+       "entrada": 0.0,
+       "sube": 0.0,
+       "baja": 0.0
+      },
+      "areas": {
+       "entrada": 1852,
+       "sube": 1852,
+       "baja": 1852
+      }
+     },
+     "43": {
+      "componentes": 1,
+      "conectada": true,
+      "separacion_px": {
+       "entrada": 0.0,
+       "sube": 0.0,
+       "baja": 0.0
+      },
+      "areas": {
+       "entrada": 1739,
+       "sube": 1739,
+       "baja": 1739
+      }
+     }
+    }
+   },
+   "ventana": [
+    660,
+    433,
+    892,
+    585
+   ],
+   "extremos": {
+    "entrada": [
+     664,
+     518,
+     717,
+     574
+    ],
+    "sube": [
+     804,
+     444,
+     863,
+     509
+    ],
+    "baja": [
+     792,
+     512,
+     852,
+     576
+    ]
+   },
+   "metodo": "Umbrales sobre R−G y R−B, con R > 86 y |G−B| < 35. Conexidad de ocho vecinos. Ninguna interpolación.",
+   "alcance": "Solo comprueba si se ve continua una bifurcación en una vista fija del modelo."
+  },
+  "muestreo": {
+   "planos": {
+    "izquierdo": {
+     "capa": {
+      "puntos": 91540,
+      "resolucion": 48,
+      "antes": {
+       "salidas": 2014,
+       "peor_mm": 0.48743,
+       "pieza": 145,
+       "xz": [
+        5.208,
+        45.0
+       ],
+       "piezas": {
+        "138": 102,
+        "145": 1912
+       }
+      },
+      "corregido": {
+       "salidas": 0,
+       "peor_mm": -0.45278,
+       "pieza": 575,
+       "xz": [
+        2.417,
+        43.979
+       ],
+       "piezas": {}
+      }
+     },
+     "antes": {
+      "ramas": 18,
+      "fallas": {
+       "51.11/1": {
+        "invasiones": 43,
+        "retornos": 1,
+        "minimo_mm": -0.5873
+       },
+       "49.01/1": {
+        "invasiones": 23,
+        "retornos": 1,
+        "minimo_mm": -0.0965
+       },
+       "44.24/1": {
+        "invasiones": 24,
+        "retornos": 1,
+        "minimo_mm": -0.2445
+       },
+       "42.18/1": {
+        "invasiones": 31,
+        "retornos": 1,
+        "minimo_mm": -0.2045
+       },
+       "46.06/1": {
+        "invasiones": 39,
+        "retornos": 1,
+        "minimo_mm": -0.411
+       },
+       "43.07/-1": {
+        "invasiones": 37,
+        "retornos": 1,
+        "minimo_mm": -0.3563
+       },
+       "43.07/1": {
+        "invasiones": 54,
+        "retornos": 1,
+        "minimo_mm": -1.5637
+       },
+       "50.75/-1": {
+        "invasiones": 37,
+        "retornos": 1,
+        "minimo_mm": -0.1993
+       },
+       "50.75/1": {
+        "invasiones": 24,
+        "retornos": 1,
+        "minimo_mm": -0.1515
+       }
+      },
+      "leidas": 3114,
+      "margen_minimo_mm": -1.56367
+     },
+     "despues": {
+      "ramas": 18,
+      "fallas": {},
+      "leidas": 4284,
+      "margen_minimo_mm": 0.49011
+     }
+    },
+    "derecho": {
+     "capa": {
+      "puntos": 91553,
+      "resolucion": 48,
+      "antes": {
+       "salidas": 484,
+       "peor_mm": 0.42231,
+       "pieza": 144,
+       "xz": [
+        6.354,
+        41.5
+       ],
+       "piezas": {
+        "137": 119,
+        "144": 325,
+        "662": 40
+       }
+      },
+      "corregido": {
+       "salidas": 0,
+       "peor_mm": -0.25754,
+       "pieza": 662,
+       "xz": [
+        3.167,
+        49.458
+       ],
+       "piezas": {}
+      }
+     },
+     "antes": {
+      "ramas": 18,
+      "fallas": {
+       "46.68/1": {
+        "invasiones": 49,
+        "retornos": 1,
+        "minimo_mm": -1.034
+       },
+       "51.11/1": {
+        "invasiones": 34,
+        "retornos": 1,
+        "minimo_mm": -0.3274
+       },
+       "49.01/1": {
+        "invasiones": 15,
+        "retornos": 1,
+        "minimo_mm": -0.0494
+       },
+       "44.24/1": {
+        "invasiones": 38,
+        "retornos": 1,
+        "minimo_mm": -0.3768
+       },
+       "42.18/1": {
+        "invasiones": 37,
+        "retornos": 1,
+        "minimo_mm": -0.3635
+       },
+       "46.06/1": {
+        "invasiones": 33,
+        "retornos": 1,
+        "minimo_mm": -0.2775
+       },
+       "43.07/-1": {
+        "invasiones": 41,
+        "retornos": 1,
+        "minimo_mm": -0.4124
+       },
+       "43.07/1": {
+        "invasiones": 54,
+        "retornos": 1,
+        "minimo_mm": -1.9794
+       },
+       "48.24/1": {
+        "invasiones": 33,
+        "retornos": 1,
+        "minimo_mm": -0.2707
+       },
+       "50.75/1": {
+        "invasiones": 53,
+        "retornos": 1,
+        "minimo_mm": -1.2781
+       }
+      },
+      "leidas": 3114,
+      "margen_minimo_mm": -1.97945
+     },
+     "despues": {
+      "ramas": 18,
+      "fallas": {},
+      "leidas": 4284,
+      "margen_minimo_mm": 0.48074
+     }
+    }
+   },
+   "codigo": {
+    "AstraApoyoDatos.inl": "41c5df3e305da269b3f79ba0e6f24d8caba2b9282fae1335c567e3dc9370f9f4",
+    "AstraAtlasPared.inl": "cbb21fb294573acd62f171cb5259953fb60ef784049ce4b831620ff62bec3b4d",
+    "AstraTrayectoQ.inl": "9dcc44fbe1316c2ac4a685d8e11c57864b8c2c10adc44cffbd11ec4e79546170"
+   },
+   "piezas": "072da5e5bc7e2b2f84d5bdc5a7eb2ed7bb9a80ba4d93c2161ae5eba59eacc935",
+   "campo": "60ef0dbc8105913543ffaa71286cc776fb24c6c6aeee73fd4e9a12e7dd13b2fa",
+   "limites": "Malla en reposo. El contraste se limita a puntos del modelo. Se comprueban intersecciones internas."
+  },
+  "pigmentos": {
+   "sha256": "a76389679c1386859dee9bb8dcccf5179a67963efd95630d0d2dad9b2500076f",
+   "lectura": {
+    "arteria": {
+     "luz_antes": 98.3,
+     "luz_muestra": 172.1,
+     "luz_ahora": 178.1,
+     "dispersion_antes": 18.62,
+     "dispersion_muestra": 21.78,
+     "dispersion_ahora": 20.36,
+     "diferencia_rgb_media_antes": 75.51,
+     "diferencia_rgb_media_ahora": 5.19
+    },
+    "tejido": {
+     "luz_antes": 96.8,
+     "luz_muestra": 168.7,
+     "luz_ahora": 167.9,
+     "dispersion_antes": 19.71,
+     "dispersion_muestra": 30.08,
+     "dispersion_ahora": 24.08,
+     "diferencia_rgb_media_antes": 70.78,
+     "diferencia_rgb_media_ahora": 1.95
+    }
+   }
+  },
+  "seguimiento": [
+   {
+    "sha256": "cfb3b5bf44e9d41e1dd8363637c89bb283423e89e0e9619cbf137ff8f2c13a0c",
+    "contenido": "d3040ea122ffc756119dba588a4a618005674ce3fdb41f8e80d7868c8b07cfff",
+    "primero": 3018,
+    "ultimo": 3347,
+    "n": 330,
+    "ancho": 960,
+    "alto": 540,
+    "mediciones": {
+     "metal": {
+      "inicio": 27.18,
+      "fin": 205.98,
+      "avance": 2.67,
+      "retroceso": -0.71,
+      "intermedios": [
+       27.2,
+       26.1,
+       26.1,
+       31.2,
+       40.2,
+       51.8,
+       67.3,
+       83.9,
+       103.0,
+       120.3,
+       140.9,
+       158.8,
+       177.2,
+       194.5
+      ]
+     },
+     "hueco": {
+      "inicio": 0.0,
+      "fin": 114.0,
+      "avance": 1.0,
+      "retroceso": -1.0,
+      "intermedios": [
+       0.0,
+       0.0,
+       0.0,
+       3.0,
+       9.0,
+       17.0,
+       26.0,
+       38.0,
+       50.0,
+       62.0,
+       74.0,
+       86.0,
+       97.0,
+       107.0
+      ]
+     },
+     "arterias": {
+      "inicio": 82.72,
+      "fin": 194.5,
+      "avance": 1.14,
+      "retroceso": -0.12,
+      "intermedios": [
+       82.7,
+       83.0,
+       83.3,
+       86.4,
+       91.8,
+       99.6,
+       109.0,
+       119.8,
+       131.6,
+       143.4,
+       155.6,
+       167.1,
+       177.9,
+       187.9
+      ]
+     }
+    },
+    "correlaciones": {
+     "metal_hueco": 0.999837,
+     "metal_arterias": 0.99986,
+     "hueco_arterias": 0.999941
+    },
+    "alcance": "Separaciones en la misma toma. No se usan como distancias en el cuerpo, mediciones en pacientes ni demostración de causalidad."
+   },
+   {
+    "sha256": "d8db08b3221167a7a765df1f4fc8dc795b88bea27fe207df544a280ffe97ca6b",
+    "contenido": "d3040ea122ffc756119dba588a4a618005674ce3fdb41f8e80d7868c8b07cfff",
+    "primero": 21945,
+    "ultimo": 22274,
+    "n": 330,
+    "ancho": 960,
+    "alto": 540,
+    "mediciones": {
+     "metal": {
+      "inicio": 27.18,
+      "fin": 205.98,
+      "avance": 2.67,
+      "retroceso": -0.71,
+      "intermedios": [
+       27.2,
+       26.1,
+       26.1,
+       31.2,
+       40.2,
+       51.8,
+       67.3,
+       83.9,
+       103.0,
+       120.3,
+       140.9,
+       158.8,
+       177.2,
+       194.5
+      ]
+     },
+     "hueco": {
+      "inicio": 0.0,
+      "fin": 114.0,
+      "avance": 1.0,
+      "retroceso": -1.0,
+      "intermedios": [
+       0.0,
+       0.0,
+       0.0,
+       3.0,
+       9.0,
+       17.0,
+       26.0,
+       38.0,
+       50.0,
+       62.0,
+       74.0,
+       86.0,
+       97.0,
+       107.0
+      ]
+     },
+     "arterias": {
+      "inicio": 82.72,
+      "fin": 194.5,
+      "avance": 1.14,
+      "retroceso": -0.12,
+      "intermedios": [
+       82.7,
+       83.0,
+       83.3,
+       86.4,
+       91.8,
+       99.6,
+       109.0,
+       119.8,
+       131.6,
+       143.4,
+       155.6,
+       167.1,
+       177.9,
+       187.9
+      ]
+     }
+    },
+    "correlaciones": {
+     "metal_hueco": 0.999837,
+     "metal_arterias": 0.99986,
+     "hueco_arterias": 0.999941
+    },
+    "alcance": "Separaciones en la misma toma. No se usan como distancias en el cuerpo, mediciones en pacientes ni demostración de causalidad."
+   }
+  ],
+  "montaje": {
+   "video": "Bypass coronario · Del tórax al corazón.mp4",
+   "huella": "d8db08b3221167a7a765df1f4fc8dc795b88bea27fe207df544a280ffe97ca6b",
+   "cuadros": 65048,
+   "texto": 433,
+   "capitulos": 63,
+   "originales": 64731,
+   "pruebas": 27,
+   "peor_correlacion": 0.999799
+  },
+  "archivo": "Bypass coronario · Las arterias de la pared torácica.mp4",
+  "segundos": 300.75,
+  "cuadros": 7218,
+  "srt": 75,
+  "peor_correlacion": 0.99989,
+  "huella": "cfb3b5bf44e9d41e1dd8363637c89bb283423e89e0e9619cbf137ff8f2c13a0c",
+  "continuaciones": {
+   "base": "60ef0dbc8105913543ffaa71286cc776fb24c6c6aeee73fd4e9a12e7dd13b2fa",
+   "lector": "41c5df3e305da269b3f79ba0e6f24d8caba2b9282fae1335c567e3dc9370f9f4",
+   "malla": "cbb21fb294573acd62f171cb5259953fb60ef784049ce4b831620ff62bec3b4d",
+   "lados": {
+    "884": {
+     "antes": {
+      "puntos": 1032,
+      "sin_base": 242,
+      "finales_cubiertos": 5,
+      "tramos": [
+       {
+        "trayecto": 0,
+        "ramo": 0,
+        "controles": 129,
+        "sin_base": 69,
+        "primer_fallo": 60,
+        "fin_en_malla": false
+       },
+       {
+        "trayecto": 0,
+        "ramo": 1,
+        "controles": 129,
+        "sin_base": 0,
+        "primer_fallo": null,
+        "fin_en_malla": true
+       },
+       {
+        "trayecto": 0,
+        "ramo": 2,
+        "controles": 129,
+        "sin_base": 44,
+        "primer_fallo": 72,
+        "fin_en_malla": false
+       },
+       {
+        "trayecto": 0,
+        "ramo": 3,
+        "controles": 129,
+        "sin_base": 129,
+        "primer_fallo": 0,
+        "fin_en_malla": false
+       },
+       {
+        "trayecto": 1,
+        "ramo": 0,
+        "controles": 129,
+        "sin_base": 0,
+        "primer_fallo": null,
+        "fin_en_malla": true
+       },
+       {
+        "trayecto": 1,
+        "ramo": 1,
+        "controles": 129,
+        "sin_base": 0,
+        "primer_fallo": null,
+        "fin_en_malla": true
+       },
+       {
+        "trayecto": 1,
+        "ramo": 2,
+        "controles": 129,
+        "sin_base": 0,
+        "primer_fallo": null,
+        "fin_en_malla": true
+       },
+       {
+        "trayecto": 1,
+        "ramo": 3,
+        "controles": 129,
+        "sin_base": 0,
+        "primer_fallo": null,
+        "fin_en_malla": true
+       }
+      ]
+     },
+     "corregido": {
+      "puntos": 1032,
+      "sin_base": 0,
+      "finales_cubiertos": 8,
+      "tramos": [
+       {
+        "trayecto": 0,
+        "ramo": 0,
+        "controles": 129,
+        "sin_base": 0,
+        "primer_fallo": null,
+        "fin_en_malla": true
+       },
+       {
+        "trayecto": 0,
+        "ramo": 1,
+        "controles": 129,
+        "sin_base": 0,
+        "primer_fallo": null,
+        "fin_en_malla": true
+       },
+       {
+        "trayecto": 0,
+        "ramo": 2,
+        "controles": 129,
+        "sin_base": 0,
+        "primer_fallo": null,
+        "fin_en_malla": true
+       },
+       {
+        "trayecto": 0,
+        "ramo": 3,
+        "controles": 129,
+        "sin_base": 0,
+        "primer_fallo": null,
+        "fin_en_malla": true
+       },
+       {
+        "trayecto": 1,
+        "ramo": 0,
+        "controles": 129,
+        "sin_base": 0,
+        "primer_fallo": null,
+        "fin_en_malla": true
+       },
+       {
+        "trayecto": 1,
+        "ramo": 1,
+        "controles": 129,
+        "sin_base": 0,
+        "primer_fallo": null,
+        "fin_en_malla": true
+       },
+       {
+        "trayecto": 1,
+        "ramo": 2,
+        "controles": 129,
+        "sin_base": 0,
+        "primer_fallo": null,
+        "fin_en_malla": true
+       },
+       {
+        "trayecto": 1,
+        "ramo": 3,
+        "controles": 129,
+        "sin_base": 0,
+        "primer_fallo": null,
+        "fin_en_malla": true
+       }
+      ]
+     }
+    },
+    "893": {
+     "antes": {
+      "puntos": 1032,
+      "sin_base": 241,
+      "finales_cubiertos": 5,
+      "tramos": [
+       {
+        "trayecto": 0,
+        "ramo": 0,
+        "controles": 129,
+        "sin_base": 69,
+        "primer_fallo": 60,
+        "fin_en_malla": false
+       },
+       {
+        "trayecto": 0,
+        "ramo": 1,
+        "controles": 129,
+        "sin_base": 0,
+        "primer_fallo": null,
+        "fin_en_malla": true
+       },
+       {
+        "trayecto": 0,
+        "ramo": 2,
+        "controles": 129,
+        "sin_base": 43,
+        "primer_fallo": 72,
+        "fin_en_malla": false
+       },
+       {
+        "trayecto": 0,
+        "ramo": 3,
+        "controles": 129,
+        "sin_base": 129,
+        "primer_fallo": 0,
+        "fin_en_malla": false
+       },
+       {
+        "trayecto": 1,
+        "ramo": 0,
+        "controles": 129,
+        "sin_base": 0,
+        "primer_fallo": null,
+        "fin_en_malla": true
+       },
+       {
+        "trayecto": 1,
+        "ramo": 1,
+        "controles": 129,
+        "sin_base": 0,
+        "primer_fallo": null,
+        "fin_en_malla": true
+       },
+       {
+        "trayecto": 1,
+        "ramo": 2,
+        "controles": 129,
+        "sin_base": 0,
+        "primer_fallo": null,
+        "fin_en_malla": true
+       },
+       {
+        "trayecto": 1,
+        "ramo": 3,
+        "controles": 129,
+        "sin_base": 0,
+        "primer_fallo": null,
+        "fin_en_malla": true
+       }
+      ]
+     },
+     "corregido": {
+      "puntos": 1032,
+      "sin_base": 0,
+      "finales_cubiertos": 8,
+      "tramos": [
+       {
+        "trayecto": 0,
+        "ramo": 0,
+        "controles": 129,
+        "sin_base": 0,
+        "primer_fallo": null,
+        "fin_en_malla": true
+       },
+       {
+        "trayecto": 0,
+        "ramo": 1,
+        "controles": 129,
+        "sin_base": 0,
+        "primer_fallo": null,
+        "fin_en_malla": true
+       },
+       {
+        "trayecto": 0,
+        "ramo": 2,
+        "controles": 129,
+        "sin_base": 0,
+        "primer_fallo": null,
+        "fin_en_malla": true
+       },
+       {
+        "trayecto": 0,
+        "ramo": 3,
+        "controles": 129,
+        "sin_base": 0,
+        "primer_fallo": null,
+        "fin_en_malla": true
+       },
+       {
+        "trayecto": 1,
+        "ramo": 0,
+        "controles": 129,
+        "sin_base": 0,
+        "primer_fallo": null,
+        "fin_en_malla": true
+       },
+       {
+        "trayecto": 1,
+        "ramo": 1,
+        "controles": 129,
+        "sin_base": 0,
+        "primer_fallo": null,
+        "fin_en_malla": true
+       },
+       {
+        "trayecto": 1,
+        "ramo": 2,
+        "controles": 129,
+        "sin_base": 0,
+        "primer_fallo": null,
+        "fin_en_malla": true
+       },
+       {
+        "trayecto": 1,
+        "ramo": 3,
+        "controles": 129,
+        "sin_base": 0,
+        "primer_fallo": null,
+        "fin_en_malla": true
+       }
+      ]
+     }
+    }
+   },
+   "metodol": "Coordenadas horizontales y verticales del modelo en reposo. Se exige un triángulo debajo del eje. Independiente de la prueba de movimiento del programa. No se cuantifica tejido real.",
+   "fuentes": [
+    "https://pubmed.ncbi.nlm.nih.gov/40728769/",
+    "https://www.ncbi.nlm.nih.gov/books/NBK537337/",
+    "https://pubmed.ncbi.nlm.nih.gov/1104794/"
+   ]
+  },
+  "tramos": 12,
+  "duracion_ensamble": "00:45:10.333",
+  "registro": {
+   "Pared43Q": "3b94d9bf4f27a0efcbff6a38c2621d4164f6d5192b1150904bb395be7f83c022",
+   "Mesa43A": "e8ef13ade082b389646a2b20cccb9094fdee58682505f77a558f3f37aaaa5148",
+   "Rodaje43C": "34b681aa930c22325887c1395283096bfc1f084ff383ed07cc6386230a3d0a75",
+   "Instalado43C": "15009124191a917a9a141804657ebb05f78d7717e0791a4353881cd1e0374abb"
+  },
+  "instalado": "Lanzador43B",
+  "editor": "Pared43T",
+  "pantallas": {
+   "produccion": "4c9b88ad3e7952f74a825542ca9818ce958c799cbc09a0771bd579401f40195d",
+   "referencia": "Pared43Q",
+   "destino": "Instalado43C",
+   "planos": {
+    "p01x560": {
+     "editor": "62f76c88b1fc8f36ebf0db4c63913f4dac64565e69cda64dbcdcf8aaa8dc3396",
+     "escritorio": "046e5d683bc9e1de07cdf6ff3a2b5a554f3f839bb2815a3ecb6a7640f83eb22c",
+     "principal": {
+      "diferencia_media": 3.551,
+      "grandes_pct": 0.08,
+      "correlacion": 0.98934
+     },
+     "comparacion": {
+      "diferencia_media": 0.0,
+      "grandes_pct": 0.0,
+      "correlacion": 1.0
+     }
+    },
+    "p05x560": {
+     "editor": "39141b07676ce3518550a195d5c86c8cc3f0925d4c2af35621800db0814a36c1",
+     "escritorio": "219b48c1a3c8b2ca834a865de93279ad164b015f284c9d0d1d29a6736353a235",
+     "principal": {
+      "diferencia_media": 3.371,
+      "grandes_pct": 0.132,
+      "correlacion": 0.99218
+     },
+     "comparacion": {
+      "diferencia_media": 0.0,
+      "grandes_pct": 0.0,
+      "correlacion": 1.0
+     }
+    },
+    "p06x930": {
+     "editor": "90b59842a99445efa5c84ee8972bb6d9425eafc70c9bc6b47dc5f13dd8c9baa8",
+     "escritorio": "306e2e46b4e0929aa24c2e348ea0214f3e26c3929e78634de0c357063d32ab58",
+     "principal": {
+      "diferencia_media": 4.113,
+      "grandes_pct": 0.518,
+      "correlacion": 0.98422
+     },
+     "comparacion": {
+      "diferencia_media": 0.0,
+      "grandes_pct": 0.0,
+      "correlacion": 1.0
+     }
+    },
+    "p08x560": {
+     "editor": "a39bc30bf7a3ae458cad66c79c0e291771f89d407762d2757528996bf7dd4113",
+     "escritorio": "87b06205fc03f1261658dc17c2c61c122b9538660a40fe1238fc44493741f6f0",
+     "principal": {
+      "diferencia_media": 0.617,
+      "grandes_pct": 0.025,
+      "correlacion": 0.99957
+     },
+     "comparacion": {
+      "diferencia_media": 2.97,
+      "grandes_pct": 0.137,
+      "correlacion": 0.99704
+     }
+    },
+    "p09x560": {
+     "editor": "410106c8ac196c6058d893ed006207044a5cc0ec758a350bc1a57ca81fc1326c",
+     "escritorio": "102ed6011dada3788c644376ef4e353f9dce255eb3aa60c94b97ac8fe4e27633",
+     "principal": {
+      "diferencia_media": 1.115,
+      "grandes_pct": 0.192,
+      "correlacion": 0.99742
+     },
+     "comparacion": {
+      "diferencia_media": 3.643,
+      "grandes_pct": 0.551,
+      "correlacion": 0.99526
+     }
+    },
+    "p10x560": {
+     "editor": "e201277926ed64a52887ef9f4a5edce592d1940c0b860278b2db5c4021318bac",
+     "escritorio": "515369b0a2fab98569c5d8430ea4df29c7bc38f3c28f9b02e1e5846776b6f5b2",
+     "principal": {
+      "diferencia_media": 0.992,
+      "grandes_pct": 0.016,
+      "correlacion": 0.99857
+     },
+     "comparacion": {
+      "diferencia_media": 2.283,
+      "grandes_pct": 0.225,
+      "correlacion": 0.9975
+     }
+    },
+    "p11x560": {
+     "editor": "877082932550ae2b764364dc2b970592ee46fc38ab2ebcb9321638f8958abe82",
+     "escritorio": "acdbc3a5f59449be4bd325047531af205f8bbeb5528c4f2c366d45f968e71182",
+     "principal": {
+      "diferencia_media": 1.531,
+      "grandes_pct": 0.296,
+      "correlacion": 0.99367
+     },
+     "comparacion": {
+      "diferencia_media": 2.999,
+      "grandes_pct": 0.686,
+      "correlacion": 0.99502
+     }
+    },
+    "p13x337": {
+     "editor": "9c29704e964501f78692acfc54130a830363a11417803873eeb160d9bcf6013f",
+     "escritorio": "6764ca2853f0384e7ee64d78831efaac957fb853eb091885c69e27bee01870a4",
+     "principal": {
+      "diferencia_media": 2.621,
+      "grandes_pct": 0.109,
+      "correlacion": 0.99625
+     },
+     "comparacion": {
+      "diferencia_media": 0.0,
+      "grandes_pct": 0.0,
+      "correlacion": 1.0
+     }
+    },
+    "p13x532": {
+     "editor": "119d835d1c42f4c8b933ae9100b5ce1bb4d93476cc510d998944b63bf7573071",
+     "escritorio": "d8b9f8dc567729adbd4126bb8eb6b3c45fab1783a61c7738b562fb0120c2e80e",
+     "principal": {
+      "diferencia_media": 2.797,
+      "grandes_pct": 0.659,
+      "correlacion": 0.99529
+     },
+     "comparacion": {
+      "diferencia_media": 0.0,
+      "grandes_pct": 0.0,
+      "correlacion": 1.0
+     }
+    },
+    "p15x560": {
+     "editor": "04acb6c0df37cc4d7dfc7ae548a69fe7d2881fb1353edf565553ce5a6e0bea9e",
+     "escritorio": "3c5a75d2f493d4390169e8b1efedad0578e2717cf94a35f2862e5a7b9ccbf528",
+     "principal": {
+      "diferencia_media": 2.276,
+      "grandes_pct": 0.188,
+      "correlacion": 0.99351
+     },
+     "comparacion": {
+      "diferencia_media": 0.0,
+      "grandes_pct": 0.0,
+      "correlacion": 1.0
+     }
+    },
+    "p17x641": {
+     "editor": "50403f06f77c3e73cf3ff64277f4bc745077074b1c3981edbf28ea681785e22d",
+     "escritorio": "37e7756544d828f052652190aacd0e8e6f5030b17d6dcd7169062a85f70750ce",
+     "principal": {
+      "diferencia_media": 2.987,
+      "grandes_pct": 0.197,
+      "correlacion": 0.99671
+     },
+     "comparacion": {
+      "diferencia_media": 0.0,
+      "grandes_pct": 0.0,
+      "correlacion": 1.0
+     }
+    },
+    "p18x560": {
+     "editor": "22221086c45053a7b8e759d72956ee76b4846b18e89a2b268f4fd870e66e40d9",
+     "escritorio": "d6f2b19b115ab31b2475e8aa4ed02b4eb094e25a6ac52eb8aefab1b107903590",
+     "principal": {
+      "diferencia_media": 1.435,
+      "grandes_pct": 0.162,
+      "correlacion": 0.9983
+     },
+     "comparacion": {
+      "diferencia_media": 2.503,
+      "grandes_pct": 0.171,
+      "correlacion": 0.99752
+     }
+    },
+    "p20x560": {
+     "editor": "24ca53ddde462d23cbde00951321f086823390bd6b476cd93f235e7b804a2bef",
+     "escritorio": "6af983b02d9336d30bd519fe336a695262f65fb6a9dc00447e6f9f374121efed",
+     "principal": {
+      "diferencia_media": 2.052,
+      "grandes_pct": 0.35,
+      "correlacion": 0.99704
+     },
+     "comparacion": {
+      "diferencia_media": 2.462,
+      "grandes_pct": 0.144,
+      "correlacion": 0.99767
+     }
+    },
+    "p21x560": {
+     "editor": "d431c5809a66b8f7d42efb71ec3ca07a2b072d555f955abd007ae1d96b7bda52",
+     "escritorio": "b1a5057ddfae216b01f29a00ce8f523394d16c467971d950163497dc4e379818",
+     "principal": {
+      "diferencia_media": 1.423,
+      "grandes_pct": 0.597,
+      "correlacion": 0.98565
+     },
+     "comparacion": {
+      "diferencia_media": 2.108,
+      "grandes_pct": 0.858,
+      "correlacion": 0.99389
+     }
+    }
+   },
+   "edicion_previa": {
+    "esternonx680.png": {
+     "antes": "b91d439800f2f950ea8be98fc910db48cd7374f0fb2d80ef4994c372487a8155",
+     "despues": "b1060d2b4f62cb62070b453a135261e7f31ad846b1d5ae6ee4a054ff70af5339",
+     "marca": 0.68
+    },
+    "separadorx371.png": {
+     "antes": "1c5d0c0d6e805ce87a66659a45929f839daa836a17502c1aa5fa4309b2b5a135",
+     "despues": "0cd3599858dadf9b42843b90f566a2c0d945d4085819f63537036919e688ffd8",
+     "marca": 0.371
+    },
+    "mamariax495.png": {
+     "antes": "332d062f01589b80f0d9fe9f1afe71d24151b1a40c18b46a4fa6c8e5b27ed1f2",
+     "despues": "a3ac59993c23a20fa234718c5180e2e98970e5f434807bd47882eefe298cd535",
+     "marca": 0.495
+    },
+    "mamariax556.png": {
+     "antes": "a5467e82dc9ede9f3e44dc35b862c94fe2919c5d90734dd60010b8e22a968042",
+     "despues": "55e940dfce7a7d7b9ccc8cbeee09b19a1e0ba2b451ea9e2763910db983a92ec4",
+     "marca": 0.556
+    },
+    "mamariax646.png": {
+     "antes": "24eaedb473f6ba665b8ab855140009e913833a8d35325125aceadb9c6aac1f36",
+     "despues": "c1af6afcb5cc80dde8135c88327b56a6d94295fc98a2310c67ddd598b81f7f3e",
+     "marca": 0.646
+    }
+   },
+   "controles": {
+    "mamariax537": "5685c1665c00810e8ff7f94b92263abdd9df40a21f01f889587d764504589923",
+    "puntodevista0": "f5cdd7a773b3ebe4650fd05ed15584feff22e184e0d5326fb3b80d0d0f97b8e0",
+    "puntodevista1": "87a4958fb1e0e8b3ee98def9799c7e449af5e889c9cb8cd11ee20e5024e787b0",
+    "puntodevista2": "7e24488ad092b4e9e9bf5c666063708303b45248721af8b799ea91da379f0983"
+   },
+   "metodo": "Diferencia absoluta media de canales RGB de 8 bits y correlación del brillo medio por píxel entre dos ejecuciones con el mismo ángulo. El reloj de animación puede desplazar una marca unos píxeles. Esta es una comprobación del despliegue gráfico."
+  },
+  "control_visual": {
+   "ejecutable": "4c9b88ad3e7952f74a825542ca9818ce958c799cbc09a0771bd579401f40195d",
+   "identificador": "e8cab34a049e467da341a5cd69812450",
+   "prueba": "f9631a4411a054732fad852cc5937a977afb1b4c7293a30885cfd68bf3cf1e75",
+   "secuencia": [
+    "ANATOMY ASTRA  /  Comprobación de la aplicación nativa",
+    "OK  Plano de control  p01x560",
+    "PLANO p01x560,0,1,19.8383,1,416997,0",
+    "OK  Plano de control  p05x560",
+    "PLANO p05x560,0,1,74.6900,5,416997,0",
+    "OK  Plano de control  p06x930",
+    "PLANO p06x930,0,1,94.5325,6,416997,0",
+    "OK  Plano de control  p08x560",
+    "PLANO p08x560,0,1,118.9483,8,576577,0",
+    "OK  Plano de control  p09x560",
+    "PLANO p09x560,0,1,133.4500,9,875040,0",
+    "OK  Plano de control  p10x560",
+    "PLANO p10x560,0,1,147.5733,10,853359,0",
+    "OK  Plano de control  p11x560",
+    "PLANO p11x560,0,1,161.6867,11,891779,0",
+    "OK  Plano de control  p13x337",
+    "PLANO p13x337,0,1,185.5870,13,426839,0",
+    "OK  Plano de control  p13x532",
+    "PLANO p13x532,0,1,188.0002,13,428353,0",
+    "OK  Plano de control  p15x560",
+    "PLANO p15x560,0,1,216.4783,15,431511,0",
+    "OK  Plano de control  p17x641",
+    "PLANO p17x641,0,1,243.7165,17,435351,0",
+    "OK  Plano de control  p18x560",
+    "PLANO p18x560,0,1,255.9483,18,808175,0",
+    "OK  Plano de control  p20x560",
+    "PLANO p20x560,0,1,281.7967,20,588850,0",
+    "OK  Plano de control  p21x560",
+    "PLANO p21x560,0,1,294.6450,21,410839,0",
+    "OK  Plano de control  esternonx680",
+    "PLANO esternonx680,0,1,25.1600,4,747060,0",
+    "OK  Plano de control  separadorx371",
+    "PLANO separadorx371,0,1,14.0980,2,874804,0",
+    "OK  Plano de control  mamariax495",
+    "PLANO mamariax495,0,1,25.4719,3,426431,0",
+    "OK  Plano de control  mamariax556",
+    "PLANO mamariax556,0,1,28.6108,3,426431,0",
+    "OK  Plano de control  mamariax646",
+    "PLANO mamariax646,0,1,33.2421,4,431511,0",
+    "OK  Plano de control  mamariax537",
+    "PLANO mamariax537,0,1,27.6331,3,426431,0",
+    "OK  Plano de control  puntodevista0",
+    "PLANO puntodevista0,0,1,143.5000,10,853359,0",
+    "OK  Plano de control  puntodevista1",
+    "PLANO puntodevista1,0,1,143.5000,10,853359,0",
+    "OK  Plano de control  puntodevista2",
+    "PLANO puntodevista2,0,1,143.5000,10,853359,0",
+    "FIN   fallos=0"
+   ],
+   "metodo": "Prueba local cerrada en el ejecutable instalado con reloj de Unreal y 4 vistas del modo interactivo sin cámara de cine.",
+   "huellas": {
+    "esternonx680.png": "b1060d2b4f62cb62070b453a135261e7f31ad846b1d5ae6ee4a054ff70af5339",
+    "mamariax495.png": "a3ac59993c23a20fa234718c5180e2e98970e5f434807bd47882eefe298cd535",
+    "mamariax537.png": "5685c1665c00810e8ff7f94b92263abdd9df40a21f01f889587d764504589923",
+    "mamariax556.png": "55e940dfce7a7d7b9ccc8cbeee09b19a1e0ba2b451ea9e2763910db983a92ec4",
+    "mamariax646.png": "c1af6afcb5cc80dde8135c88327b56a6d94295fc98a2310c67ddd598b81f7f3e",
+    "p01x560.png": "046e5d683bc9e1de07cdf6ff3a2b5a554f3f839bb2815a3ecb6a7640f83eb22c",
+    "p05x560.png": "219b48c1a3c8b2ca834a865de93279ad164b015f284c9d0d1d29a6736353a235",
+    "p06x930.png": "306e2e46b4e0929aa24c2e348ea0214f3e26c3929e78634de0c357063d32ab58",
+    "p08x560.png": "87b06205fc03f1261658dc17c2c61c122b9538660a40fe1238fc44493741f6f0",
+    "p09x560.png": "102ed6011dada3788c644376ef4e353f9dce255eb3aa60c94b97ac8fe4e27633",
+    "p10x560.png": "515369b0a2fab98569c5d8430ea4df29c7bc38f3c28f9b02e1e5846776b6f5b2",
+    "p11x560.png": "acdbc3a5f59449be4bd325047531af205f8bbeb5528c4f2c366d45f968e71182",
+    "p13x337.png": "6764ca2853f0384e7ee64d78831efaac957fb853eb091885c69e27bee01870a4",
+    "p13x532.png": "d8b9f8dc567729adbd4126bb8eb6b3c45fab1783a61c7738b562fb0120c2e80e",
+    "p15x560.png": "3c5a75d2f493d4390169e8b1efedad0578e2717cf94a35f2862e5a7b9ccbf528",
+    "p17x641.png": "37e7756544d828f052652190aacd0e8e6f5030b17d6dcd7169062a85f70750ce",
+    "p18x560.png": "d6f2b19b115ab31b2475e8aa4ed02b4eb094e25a6ac52eb8aefab1b107903590",
+    "p20x560.png": "6af983b02d9336d30bd519fe336a695262f65fb6a9dc00447e6f9f374121efed",
+    "p21x560.png": "b1a5057ddfae216b01f29a00ce8f523394d16c467971d950163497dc4e379818",
+    "puntodevista0.png": "f5cdd7a773b3ebe4650fd05ed15584feff22e184e0d5326fb3b80d0d0f97b8e0",
+    "puntodevista1.png": "87a4958fb1e0e8b3ee98def9799c7e449af5e889c9cb8cd11ee20e5024e787b0",
+    "puntodevista2.png": "7e24488ad092b4e9e9bf5c666063708303b45248721af8b799ea91da379f0983",
+    "separadorx371.png": "0cd3599858dadf9b42843b90f566a2c0d945d4085819f63537036919e688ffd8"
+   }
+  },
+  "cruces": {
+   "huella": "53de908d8d1d33ca17a4925d5149dfcd120abb073315ddc5ccda2699bf58ddae",
+   "contextos": 635,
+   "resultado": {
+    "piel → piel": {
+     "pares": 676,
+     "conectados": 676,
+     "minimo": 0,
+     "maximo": 4,
+     "sin_ruta": 0,
+     "ejemplos": []
+    },
+    "piel → borde": {
+     "pares": 650,
+     "conectados": 650,
+     "minimo": 1,
+     "maximo": 4,
+     "sin_ruta": 0,
+     "ejemplos": []
+    },
+    "piel → pared": {
+     "pares": 572,
+     "conectados": 572,
+     "minimo": 1,
+     "maximo": 4,
+     "sin_ruta": 0,
+     "ejemplos": []
+    },
+    "borde → piel": {
+     "pares": 650,
+     "conectados": 650,
+     "minimo": 1,
+     "maximo": 3,
+     "sin_ruta": 0,
+     "ejemplos": []
+    },
+    "borde → borde": {
+     "pares": 625,
+     "conectados": 625,
+     "minimo": 0,
+     "maximo": 3,
+     "sin_ruta": 0,
+     "ejemplos": []
+    },
+    "borde → pared": {
+     "pares": 550,
+     "conectados": 550,
+     "minimo": 1,
+     "maximo": 5,
+     "sin_ruta": 0,
+     "ejemplos": []
+    },
+    "pared → piel": {
+     "pares": 572,
+     "conectados": 572,
+     "minimo": 1,
+     "maximo": 4,
+     "sin_ruta": 0,
+     "ejemplos": []
+    },
+    "pared → borde": {
+     "pares": 550,
+     "conectados": 550,
+     "minimo": 1,
+     "maximo": 3,
+     "sin_ruta": 0,
+     "ejemplos": []
+    },
+    "pared → pared": {
+     "pares": 484,
+     "conectados": 484,
+     "minimo": 0,
+     "maximo": 3,
+     "sin_ruta": 0,
+     "ejemplos": []
+    }
+   }
+  },
+  "medidas": {
+   "nota": "Comparación visual de zonas manuales. La proyección, iluminación, tamaño y la preparación de tejidos varían. No se ajustan colores clínicos ni se registran geometrías por píxel.",
+   "poligonos": {
+    "p06x930": {
+     "arteria": [
+      [
+       [
+        730,
+        160
+       ],
+       [
+        772,
+        158
+       ],
+       [
+        779,
+        313
+       ],
+       [
+        737,
+        313
+       ]
+      ],
+      [
+       [
+        741,
+        364
+       ],
+       [
+        781,
+        364
+       ],
+       [
+        784,
+        400
+       ],
+       [
+        748,
+        451
+       ]
+      ],
+      [
+       [
+        749,
+        508
+       ],
+       [
+        797,
+        467
+       ],
+       [
+        778,
+        561
+       ],
+       [
+        735,
+        561
+       ]
+      ],
+      [
+       [
+        719,
+        618
+       ],
+       [
+        769,
+        618
+       ],
+       [
+        767,
+        632
+       ],
+       [
+        717,
+        725
+       ],
+       [
+        683,
+        717
+       ]
+      ]
+     ],
+     "tejido": [
+      [
+       [
+        214,
+        102
+       ],
+       [
+        529,
+        109
+       ],
+       [
+        478,
+        260
+       ],
+       [
+        283,
+        237
+       ],
+       [
+        162,
+        240
+       ]
+      ],
+      [
+       [
+        239,
+        695
+       ],
+       [
+        436,
+        623
+       ],
+       [
+        467,
+        772
+       ],
+       [
+        197,
+        776
+       ]
+      ]
+     ]
+    }
+   },
+   "escenas": {
+    "p06x930": {
+     "datos": {
+      "arteria": {
+       "pixeles": 17236,
+       "rgb": [
+        215.72999572753906,
+        167.6300048828125,
+        170.75
+       ],
+       "media": 178.0800018310547,
+       "sigma": 20.36,
+       "percentiles_Y": [
+        137.17,
+        181.35,
+        206.74,
+        220.98,
+        233.21
+       ],
+       "pico_canal_pct": 0.0,
+       "diferencia_1_3_7_px": [
+        3.490000009536743,
+        7.489999771118164,
+        11.210000038146973
+       ]
+      },
+      "tejido": {
+       "pixeles": 71559,
+       "rgb": [
+        166.57000732421875,
+        169.50999450683594,
+        155.22000122070312
+       ],
+       "media": 167.85000610351562,
+       "sigma": 24.08,
+       "percentiles_Y": [
+        126.07,
+        169.98,
+        203.44,
+        212.65,
+        221.54
+       ],
+       "pico_canal_pct": 0.0,
+       "diferencia_1_3_7_px": [
+        3.130000114440918,
+        7.380000114440918,
+        12.0600004196167
+       ]
+      }
+     },
+     "archivo": "306e2e46b4e0929aa24c2e348ea0214f3e26c3929e78634de0c357063d32ab58"
+    }
+   },
+   "referencia": "f4c08c9d45236c1afca23e150f6b06ee7c58955fb1644e9f5137536e37d76797"
+  },
+  "contacto": {
+   "anterior": {
+    "884": {
+     "tramo": "39,5–53,99 cm del atlas",
+     "deslizamiento_mm": [
+      0.0,
+      0.0,
+      20.9318
+     ],
+     "minimo_respecto_eje_mm": [
+      7.620121420285422,
+      53.64
+     ],
+     "margen_ventana_central_mm": [
+      9.1241,
+      10.2334,
+      11.709
+     ],
+     "margen_alto_mm": [
+      -16.0403,
+      -9.1611,
+      15.4998
+     ],
+     "apoyo_central_mm": [
+      1.4472,
+      1.6869,
+      2.0491
+     ],
+     "incremento_3D_mm": 1.0276022481492317,
+     "muestras_sin_apoyo": [],
+     "evaluaciones": 3278
+    },
+    "893": {
+     "tramo": "39,5–53,99 cm del atlas",
+     "deslizamiento_mm": [
+      0.0,
+      0.0,
+      33.1669
+     ],
+     "minimo_respecto_eje_mm": [
+      -4.454928784444161,
+      53.75
+     ],
+     "margen_ventana_central_mm": [
+      10.1773,
+      11.5066,
+      12.9756
+     ],
+     "margen_alto_mm": [
+      -27.3899,
+      -17.2785,
+      16.762
+     ],
+     "apoyo_central_mm": [
+      1.3778,
+      1.7011,
+      2.4708
+     ],
+     "incremento_3D_mm": 1.0299169869459737,
+     "muestras_sin_apoyo": [],
+     "evaluaciones": 3190
+    }
+   },
+   "aplicado": {
+    "884": {
+     "tramo": "39,5–53,99 cm del atlas",
+     "deslizamiento_mm": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "minimo_respecto_eje_mm": [
+      14.114250000000006,
+      39.54
+     ],
+     "margen_ventana_central_mm": [
+      9.1241,
+      10.2334,
+      11.709
+     ],
+     "margen_alto_mm": [
+      2.9052,
+      5.6424,
+      16.1976
+     ],
+     "apoyo_central_mm": [
+      1.4472,
+      1.6869,
+      2.0491
+     ],
+     "incremento_3D_mm": 1.0276022481492317,
+     "muestras_sin_apoyo": [],
+     "evaluaciones": 3278
+    },
+    "893": {
+     "tramo": "39,5–53,99 cm del atlas",
+     "deslizamiento_mm": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "minimo_respecto_eje_mm": [
+      14.049999999999997,
+      39.5
+     ],
+     "margen_ventana_central_mm": [
+      10.1773,
+      11.5066,
+      12.9756
+     ],
+     "margen_alto_mm": [
+      3.1863,
+      5.3926,
+      17.698
+     ],
+     "apoyo_central_mm": [
+      1.3778,
+      1.7011,
+      2.4708
+     ],
+     "incremento_3D_mm": 1.0299169869459737,
+     "muestras_sin_apoyo": [],
+     "evaluaciones": 3190
+    }
+   },
+   "componente": "41c5df3e305da269b3f79ba0e6f24d8caba2b9282fae1335c567e3dc9370f9f4",
+   "datos": "60ef0dbc8105913543ffaa71286cc776fb24c6c6aeee73fd4e9a12e7dd13b2fa"
+  },
+  "metodo": {
+   "documentos": 17,
+   "citas": 415,
+   "temas": 60,
+   "vectores": 540,
+   "huella": "14756ac848e68531beb31f9f3a9200ff16f4fbfcea82e27c09c67e82ea1d9ffb"
+  },
+  "portatil": {
+   "zip": "53de908d8d1d33ca17a4925d5149dfcd120abb073315ddc5ccda2699bf58ddae",
+   "bytes": 1575837,
+   "rutas": 1109,
+   "control": {
+    "marcas_de_borde": 25,
+    "vectores_de_borde": 125,
+    "aristas_de_borde": 125,
+    "entradas_a_borde": 25,
+    "vectores_de_base": 3682,
+    "fichas": 204,
+    "revision_de_aula": "b771d494361fb3ce9907650c94233d1f40c4057ac2e446a40f3d2c8dbc0f8441",
+    "marcas_de_pared": 22,
+    "vectores_de_pared": 180,
+    "aristas_de_pared": 110,
+    "entradas_a_pared": 62,
+    "comparaciones": 11,
+    "figuras": 4,
+    "relaciones_con_borde": 2,
+    "preguntas_de_observacion": 122,
+    "marcas_de_piel": 26,
+    "preguntas_de_aula": 252,
+    "vistas_de_aula": 635,
+    "vecinos_por_vista": [
+     16,
+     17,
+     18
+    ],
+    "puntos_de_lectura": 43,
+    "preguntas_de_video": 82,
+    "capitulos_integrados": 45,
+    "instantes": 332,
+    "modelo": "intfloat/multilingual-e5-small",
+    "vectores": 3987,
+    "dimensiones": 384,
+    "escenas": 54,
+    "frases": 634,
+    "entidades": 1378,
+    "relaciones": 3572,
+    "destinos_docentes": 456,
+    "citas": 415,
+    "temas": 60,
+    "escenas_con_criterios": 54,
+    "frases_con_criterios_propios": 177
+   }
+  },
+  "indice": {
+   "modelo": "intfloat/multilingual-e5-small",
+   "revision": "614241f622f53c4eeff9890bdc4f31cfecc418b3",
+   "dimension": 384,
+   "planos": 22,
+   "aristas": 110,
+   "entradas": 62,
+   "vectores": 180,
+   "firma": "b771d494361fb3ce9907650c94233d1f40c4057ac2e446a40f3d2c8dbc0f8441",
+   "preguntas": 252,
+   "contextos": 635,
+   "indice_anterior": "4f8f53b22d802fc7de1540b904dc456f5ca7781516a68c76a110a023a5884848",
+   "e5": "f1004595b4681dcb397619c3d4b5e395cc9d547658aa4427b2cd8cb47d3f72b0",
+   "conexiones": 2,
+   "comparaciones": 11,
+   "sha256": "f8eb5c6a51948ff89fe7e891483083bf2a9bb532d8dc04b980041547aebafcc3",
+   "bytes": 966656,
+   "banco_json": "5e131506c8cc11a5a9bdee0b8f51d41eb729c04c44fcfd425bbf8eeaf15fc61f"
+  },
+  "lector": "43780d3f015a49d09f9527ee835f2a0b2e1605c8cb8b44c6b03519d10faed992",
+  "ampliacion": "b1654b6bdc96d550b0c4fed2f2eddd146a6b86f5488e7343124db5a25851e27f",
+  "ordenes": 22,
+  "otras_consultas": 23,
+  "desarrollo": {
+   "total": 13,
+   "uno": 10,
+   "dos": 12,
+   "otros": 3,
+   "fuera_de_pared": 3,
+   "desacuerdos": [
+    {
+     "consulta": "¿De qué manera se alimenta el centro de la caja torácica?",
+     "orden": 2,
+     "sugerencia": [
+      [
+       "bypass piel",
+       2,
+       "revisar"
+      ]
+     ]
+    },
+    {
+     "consulta": "¿Cómo puede salir sangre de una estructura tan dura?",
+     "orden": 2,
+     "sugerencia": [
+      [
+       "bypass piel",
+       21,
+       "relacionado"
+      ]
+     ]
+    },
+    {
+     "consulta": "Al separar los dos lados del hueso, ¿qué ocurre con los vasos que van pegados?",
+     "orden": null,
+     "sugerencia": [
+      [
+       "bypass pared",
+       10,
+       "relacionado"
+      ]
+     ]
+    }
+   ],
+   "archivo": "lectura-muestraE.json",
+   "sha256": "f058bade902dc225c264dd2e1e14494bf18627407b1ed746d6afdaceb1952714",
+   "criterio": "Exploratorio. El primer ejemplo ya se usó durante el desarrollo. Los 12 siguientes son preguntas nuevas. Los tres últimos comprueban cambios de tema."
+  },
+  "reservadas": {
+   "total": 13,
+   "uno": 8,
+   "dos": 9,
+   "otros": 5,
+   "fuera_de_pared": 5,
+   "desacuerdos": [
+    {
+     "consulta": "¿Los colores de esta reconstrucción con rayos X son los verdaderos?",
+     "orden": null,
+     "sugerencia": []
+    },
+    {
+     "consulta": "¿Las costillas arrastran a los vasos con ellas al separarse?",
+     "orden": null,
+     "sugerencia": [
+      [
+       "bypass pared",
+       10,
+       "relacionado"
+      ]
+     ]
+    },
+    {
+     "consulta": "¿Cuál es el extremo de la mamaria que conserva su unión original?",
+     "orden": 2,
+     "sugerencia": [
+      [
+       "bypass conducto",
+       3,
+       "relacionado"
+      ]
+     ]
+    },
+    {
+     "consulta": "¿Qué se comunica por dentro una vez que se cose la arteria del pecho?",
+     "orden": null,
+     "sugerencia": [
+      [
+       "corazon arteria",
+       null,
+       "revisar"
+      ]
+     ]
+    },
+    {
+     "consulta": "¿Quitan la obstrucción al terminar la derivación o sigue ahí?",
+     "orden": null,
+     "sugerencia": [
+      [
+       "bypass trayecto",
+       11,
+       "revisar"
+      ]
+     ]
+    }
+   ],
+   "archivo": "lectura-ciega1.json",
+   "sha256": "db5cf2e93484ec2396331ddbf25aff13926ed4bb3d43def001aa735cb420be5d",
+   "criterio": "Control independiente, 13 preguntas más cinco cambios de tema. Índices desde cero."
+  },
+  "alcance": "Verificación técnica de una recreación educativa. Se separan las rutas directas de la búsqueda por similitud y la prueba en el modelo de la medición clínica."
+ }
+}

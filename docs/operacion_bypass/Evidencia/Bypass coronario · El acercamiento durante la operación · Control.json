@@ -1,0 +1,98 @@
+{
+ "titulo": "Bypass coronario · El acercamiento durante la operación",
+ "archivo": "Extractos/Bypass coronario · El acercamiento durante la operación.mp4",
+ "bytes": 33610022,
+ "sha256": "32ebbabd86eb4d9f969037ae6bfee1753bea323933a6400f1b105dd825c3c4af",
+ "fuente": "Vista nativa de Anatomy Astra en Unreal Engine. Captura directa, sin montaje de imágenes externas.",
+ "modelo": "Perfil anatómico ilustrativo de la piel sobre el esternón. No se extrae tejido durante la simulación. La línea transversal muestra el plano de observación.",
+ "escena": "by_incision → by_borde",
+ "cuadros": 1017,
+ "segundos": 42.375,
+ "dimensiones": [
+  1920,
+  1080
+ ],
+ "fps": 24,
+ "capitulos": [
+  {
+   "segundos": 0.0,
+   "titulo": "El bisturí y la marca"
+  },
+  {
+   "segundos": 11.125,
+   "titulo": "La misma gota"
+  },
+  {
+   "segundos": 21.541666666666668,
+   "titulo": "El plano de observación"
+  },
+  {
+   "segundos": 32.25,
+   "titulo": "De frente a perfil"
+  }
+ ],
+ "audio": "b094da87e7a242a321bd4e2e4ae2399b2370f6a0c4e2b08561bd2ef4251e9dab",
+ "menor_correlacion_voz": 0.999916,
+ "correlacion_por_frase": [
+  0.99992,
+  0.999939,
+  0.999943,
+  0.999916,
+  0.999933
+ ],
+ "frecuencia": 24000,
+ "subtitulos": 10,
+ "sha256_srt": "639f7120d3676810f73d5f3ba1a903a1622d3e50575d9f7b3dbdea8e5978099c",
+ "escenas": "7706b4b06e0d28a1670cc4c015c0c40714f36ebe3b201174ddcad932ff9b412c",
+ "movimiento": [
+  {
+   "frase": 1,
+   "variacion_media": 0.7926,
+   "con_cambio": 130,
+   "intervalos": 134
+  },
+  {
+   "frase": 2,
+   "variacion_media": 1.1245,
+   "con_cambio": 131,
+   "intervalos": 131
+  },
+  {
+   "frase": 3,
+   "variacion_media": 0.5044,
+   "con_cambio": 249,
+   "intervalos": 249
+  },
+  {
+   "frase": 4,
+   "variacion_media": 0.8618,
+   "con_cambio": 256,
+   "intervalos": 256
+  },
+  {
+   "frase": 5,
+   "variacion_media": 1.8834,
+   "con_cambio": 224,
+   "intervalos": 242
+  }
+ ],
+ "guion": "945209925607f0b4393ddb5c0e0f8f7750777fe97b4427c4500052eb18f412ff",
+ "editor": "9f5efc409886e12d4c053245be60aa3fa58f14b0668c32a243786a2016e74545",
+ "edicion": "06",
+ "enlace": {
+  "paso": "incision",
+  "entrada": "bypass incision",
+  "detalle": "bypass borde",
+  "inicio_ms": 530333,
+  "pregunta_ms": 550144
+ },
+ "toma": "ZoomCampo42A",
+ "navega_en_tiempo_real": true,
+ "grabacion": "Paso fijo de 24 fotogramas por segundo desde la operación. Entra por el mismo evento de la primera gota que usa el reproductor interactivo.",
+ "instante_de_cambio": 11.111666666666666,
+ "entrada_frames": 267,
+ "origen_frames": 715,
+ "hasta_frames": 1465,
+ "vista": "Frases 1 y 2 de incisión. Frases 4 a 6 del acercamiento. Continúa con el micrótomo, a los 61,04 segundos del capítulo detallado.",
+ "registro": "49c875eaa889b7dd5ba63e83a51bd01bbde9239dfc3acc20876bc19b78cc6461"
+}

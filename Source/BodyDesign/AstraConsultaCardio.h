@@ -13,6 +13,7 @@ struct FAstraResultadoCardio {
     FString Id,Titulo,Pregunta,Texto,Detalle,Limite,Fuente,Comando,Origen,Familia,Nivel;
     int32 Orden=0;
     FString TextoRelato;
+    FString LeyendaOperacion,AccesoOperacion;
     int32 FraseOperacion=INDEX_NONE;
     int32 Plano=INDEX_NONE,FraseLocal=INDEX_NONE,FraseGlobal=INDEX_NONE;
     bool Exacto=false;

@@ -163,10 +163,14 @@ void CCuaderno::Consultas(P& p,double x,double y,double w,double h){
             p.Txt(u,z,FString::Printf(TEXT("EN LA CLASE     %02d:%02d:%02d    ·    FRASE %d"),seg/3600,(seg/60)%60,seg%60,r.FraseLocal+1),11.,P::Oro,true,an);
             z=p.Parrafo(u,z+25.,an,r.TextoRelato,15.,P::Blanco,3)+18.;
         }
-        z=p.Parrafo(u,z,an,r.Texto,14.,momento>=0.?P::Gris:P::Blanco,momento>=0.?3:6)+16.;
+        const bool conPie=r.Origen==TEXT("bypass")&&!r.LeyendaOperacion.IsEmpty();
+        if(conPie){
+            p.Txt(u,z,TEXT("LECTURA DE LA FIGURA"),11.,P::Oro,true,an);
+            z=p.Parrafo(u,z+23.,an,r.LeyendaOperacion,14.,P::Blanco,6)+17.;
+        }else z=p.Parrafo(u,z,an,r.Texto,14.,momento>=0.?P::Gris:P::Blanco,momento>=0.?3:6)+16.;
         if(z+82.<y+h-73.)z=p.Parrafo(u,z,an,r.Detalle,13.3,P::Gris,momento>=0.?3:6)+18.;
         if(z+74.<y+h-68.)p.Parrafo(u,z,an,r.Limite,12.2,P::Oro,3);
-        p.Boton(u,y+h-51.,235.,43.,TEXT("Abrir en el modelo    ›"),TEXT("ver.cor.destino"),true,12.5);
+        p.Boton(u,y+h-51.,235.,43.,conPie?TEXT("Lectura y modelo    ›"):TEXT("Abrir en el modelo    ›"),TEXT("ver.cor.destino"),true,12.5);
         if(momento>=0.)p.Boton(u+247.,y+h-51.,FMath::Min(an-249.,238.),43.,TEXT("Escuchar desde aquí"),TEXT("ver.cor.escuchar"),false,12.);
         else p.Txt(u+254.,y+h-40.,FString::Printf(TEXT("%d conexiones   ·   %d fuentes"),r.Relaciones.Num(),r.Fuentes.Num()),12.,P::Gris,false,an-259.);
     }

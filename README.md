@@ -32,6 +32,16 @@ Cada etapa quirúrgica parte de una ficha contractual verificable (`Documentacio
 | **Contraste Cuantitativo con Cohorte Clínica (*Halfwerk, n = 50*)** | **Del Espasmo Vascular al Hierro del Hemo (`sGC · PDB 6JT2`)** |
 | ![Comparación de medianas de caudal e índice de pulsatilidad](docs/imagenes/09_bypass_validacion_cohorte_halfwerk.png) | ![Acción molecular de nitroglicerina y óxido nítrico sobre guanilato ciclasa](docs/imagenes/10_bypass_tono_vascular_guanilato_ciclasa_6JT2.png) |
 
+
+### Ampliación Multiescala `2026-12-31`: *De la Piel y la Pared Torácica al Corazón (`Capítulos 41–43`)*
+- **Continuidad física desde la superficie antes de abrir el tórax**: nuevos módulos en C++17 (`AstraOperacionPiel.cpp`, `AstraParedVascular.h`, `AstraPielTorax.inl`, `AstraAtlasPared.inl`, `AstraPreguntas.cpp`, `AstraVerificacion.cpp`) y bases `CardioGrafo` (`piel.sqlite3`, `borde.sqlite3`, `pared.sqlite3`).
+- **Nuevas películas quirúrgicas incluidas en `Release v1.0.0`**:
+  - *Bypass coronario · Del tórax al corazón* (edición completa con continuidad desde pared torácica y arteria mamaria interna).
+  - *Piel y hemostasia · Por qué sangra al abrir el pecho*.
+  - *Bypass coronario · De la incisión al capilar*.
+  - *Bypass coronario · Las arterias de la pared torácica*.
+- **Skill portátil `anatomy-astra-operaciones` v2** (`Guiones/skills/anatomy-astra-operaciones/`): grafo E5 `384-D` ampliado con vectores verificados por `SHA-256` para `operacion`, `criterios`, `piel`, `borde` y `pared`.
+
 ---
 
 ### 2. Integración Vertical «Todo en 1»: Fisiología, Patología, Farmacología, Biología Celular y Síntesis de Proteínas

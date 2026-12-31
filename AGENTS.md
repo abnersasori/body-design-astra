@@ -62,3 +62,9 @@ Al entregar videos y materiales de estudio seguí [la organización por órgano 
 Antes de una tarea pesada y al cerrar, leé el skill limpieza-memoria-segura-windows de ~/.gemini/config/skills o su copia local. Al retomar, verificá la aplicación activa, los entregables y los scripts existentes. No dupliques el proyecto ni sus binarios. Cerrá con una medición física, el retiro exclusivo de tus intermedios ya verificados y verify-shortcuts.
 
 En una maniobra, [mostrá de dónde viene cada pieza](Guiones/skills/realidad-aumentada-por-escalas/references/accion-y-respuesta.md#continuidad-de-origen-a-destino). Aplicá el [control de temporales de la producción](Guiones/skills/realidad-aumentada-por-escalas/references/accion-y-respuesta.md#disco-y-memoria-de-trabajo) en cada sesión.
+
+## Operaciones de Anatomy Astra
+
+Para retomar el caso del injerto, abrí la [skill de Operaciones](Guiones/skills/anatomy-astra-operaciones/SKILL.md). Identificá el origen que queda sujeto, el extremo que se libera y la conexión interior al volver al primer plano. Al retomar un paso ya visto, conservá el estado alcanzado de la sutura o la abertura. Verificá ese enlace sin sonido.
+
+La [guía de consulta y transferencia](Guiones/skills/anatomy-astra-operaciones/references/consulta.md) explica cómo pasar a otro chat el contexto y consultar las fuentes. Los criterios editoriales enlazados por identidad de escena son independientes de la similitud de los vectores. Las fuentes clínicas de cada caso conservan su propia procedencia.

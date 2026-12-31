@@ -1,0 +1,1132 @@
+{
+ "archivo": "Bypass coronario · Del tórax al corazón.mp4",
+ "carpeta": "Rodaje43C",
+ "bytes": 1106623015,
+ "sha256": "d8db08b3221167a7a765df1f4fc8dc795b88bea27fe207df544a280ffe97ca6b",
+ "cuadros": 65048,
+ "fps": 24,
+ "segundos": 2710.3333333333335,
+ "audio_hz": 24000,
+ "capitulos": [
+  {
+   "desde": 0,
+   "hasta": 1192,
+   "nombre": "01 · Un puente para el corazón"
+  },
+  {
+   "desde": 1192,
+   "hasta": 2411,
+   "nombre": "02 · El territorio en riesgo"
+  },
+  {
+   "desde": 2411,
+   "hasta": 3573,
+   "nombre": "03 · Antes de abrir el tórax"
+  },
+  {
+   "desde": 3573,
+   "hasta": 4709,
+   "nombre": "04 · Dos conductos en el cuello"
+  },
+  {
+   "desde": 4709,
+   "hasta": 6025,
+   "nombre": "05 · El viaje de la sonda"
+  },
+  {
+   "desde": 6025,
+   "hasta": 7548,
+   "nombre": "06 · Falta la vista necesaria"
+  },
+  {
+   "desde": 7548,
+   "hasta": 8787,
+   "nombre": "07 · De la sonda a la imagen plana"
+  },
+  {
+   "desde": 8787,
+   "hasta": 10346,
+   "nombre": "08 · Reconocer una contracción"
+  },
+  {
+   "desde": 10346,
+   "hasta": 11720,
+   "nombre": "09 · Una pared se mueve menos"
+  },
+  {
+   "desde": 11720,
+   "hasta": 12728,
+   "nombre": "10 · La pared anterior"
+  },
+  {
+   "desde": 12728,
+   "hasta": 12995,
+   "nombre": "11 · El bisturí y la marca"
+  },
+  {
+   "desde": 12995,
+   "hasta": 13245,
+   "nombre": "12 · La misma gota"
+  },
+  {
+   "desde": 13245,
+   "hasta": 13502,
+   "nombre": "13 · El plano de observación"
+  },
+  {
+   "desde": 13502,
+   "hasta": 13745,
+   "nombre": "14 · De frente a perfil"
+  },
+  {
+   "desde": 13745,
+   "hasta": 14052,
+   "nombre": "15 · Del corte al micrótomo"
+  },
+  {
+   "desde": 14052,
+   "hasta": 15164,
+   "nombre": "16 · Cómo leer la muestra humana"
+  },
+  {
+   "desde": 15164,
+   "hasta": 16229,
+   "nombre": "17 · El paso de la hoja en dos escalas"
+  },
+  {
+   "desde": 16229,
+   "hasta": 17574,
+   "nombre": "18 · Qué hace el aspirador"
+  },
+  {
+   "desde": 17574,
+   "hasta": 18323,
+   "nombre": "19 · Plaquetas y fibrina"
+  },
+  {
+   "desde": 18323,
+   "hasta": 18927,
+   "nombre": "20 · De vuelta al esternón"
+  },
+  {
+   "desde": 18927,
+   "hasta": 20169,
+   "nombre": "21 · Reconocer la pared del pecho"
+  },
+  {
+   "desde": 20169,
+   "hasta": 20874,
+   "nombre": "22 · El tejido y las ramas"
+  },
+  {
+   "desde": 20874,
+   "hasta": 21574,
+   "nombre": "23 · Cómo se obtiene la imagen"
+  },
+  {
+   "desde": 21574,
+   "hasta": 22275,
+   "nombre": "24 · Dos caras de la apertura"
+  },
+  {
+   "desde": 22275,
+   "hasta": 23281,
+   "nombre": "25 · Por qué sangra el hueso"
+  },
+  {
+   "desde": 23281,
+   "hasta": 24280,
+   "nombre": "26 · El origen de la mamaria"
+  },
+  {
+   "desde": 24280,
+   "hasta": 24890,
+   "nombre": "27 · El extremo que cambia de sitio"
+  },
+  {
+   "desde": 24890,
+   "hasta": 25886,
+   "nombre": "28 · El pericardio y la superficie del corazón"
+  },
+  {
+   "desde": 25886,
+   "hasta": 26207,
+   "nombre": "29 · El recorrido de la mamaria hasta la coronaria"
+  },
+  {
+   "desde": 26207,
+   "hasta": 26531,
+   "nombre": "30 · La nueva vía de sangre"
+  },
+  {
+   "desde": 26531,
+   "hasta": 28059,
+   "nombre": "31 · Coagulación bajo vigilancia"
+  },
+  {
+   "desde": 28059,
+   "hasta": 28924,
+   "nombre": "32 · Una zona más quieta"
+  },
+  {
+   "desde": 28924,
+   "hasta": 29364,
+   "nombre": "33 · Las dos aberturas y la sutura"
+  },
+  {
+   "desde": 29364,
+   "hasta": 29505,
+   "nombre": "34 · El portaagujas"
+  },
+  {
+   "desde": 29505,
+   "hasta": 29782,
+   "nombre": "35 · Qué une la sutura · Corte virtual"
+  },
+  {
+   "desde": 29782,
+   "hasta": 30369,
+   "nombre": "36 · La pared del vaso por dentro"
+  },
+  {
+   "desde": 30369,
+   "hasta": 31184,
+   "nombre": "37 · Dos caminos hacia un territorio"
+  },
+  {
+   "desde": 31184,
+   "hasta": 31517,
+   "nombre": "38 · Dos entradas de sangre"
+  },
+  {
+   "desde": 31517,
+   "hasta": 32106,
+   "nombre": "39 · Del injerto al músculo cardíaco"
+  },
+  {
+   "desde": 32106,
+   "hasta": 33415,
+   "nombre": "40 · La segunda sonda"
+  },
+  {
+   "desde": 33415,
+   "hasta": 34648,
+   "nombre": "41 · El sensor pierde la señal"
+  },
+  {
+   "desde": 34648,
+   "hasta": 36499,
+   "nombre": "42 · Leer el caudal del injerto"
+  },
+  {
+   "desde": 36499,
+   "hasta": 38197,
+   "nombre": "43 · Cuando cambia el sentido"
+  },
+  {
+   "desde": 38197,
+   "hasta": 39616,
+   "nombre": "44 · Dos vías en competencia"
+  },
+  {
+   "desde": 39616,
+   "hasta": 40984,
+   "nombre": "45 · Cuando cuesta atravesar el puente"
+  },
+  {
+   "desde": 40984,
+   "hasta": 42684,
+   "nombre": "46 · ¿Se parece a una medición real?"
+  },
+  {
+   "desde": 42684,
+   "hasta": 44089,
+   "nombre": "47 · La prueba con otro grupo"
+  },
+  {
+   "desde": 44089,
+   "hasta": 45891,
+   "nombre": "48 · Una traza por debajo de cero"
+  },
+  {
+   "desde": 45891,
+   "hasta": 47366,
+   "nombre": "49 · La misma medida después"
+  },
+  {
+   "desde": 47366,
+   "hasta": 48651,
+   "nombre": "50 · Volver a mirar el corazón"
+  },
+  {
+   "desde": 48651,
+   "hasta": 49701,
+   "nombre": "51 · Comprobar antes del cierre"
+  },
+  {
+   "desde": 49701,
+   "hasta": 50837,
+   "nombre": "52 · Reconstruir la pared"
+  },
+  {
+   "desde": 50837,
+   "hasta": 51991,
+   "nombre": "53 · Las primeras horas"
+  },
+  {
+   "desde": 51991,
+   "hasta": 53337,
+   "nombre": "54 · Un estrechamiento que cambia"
+  },
+  {
+   "desde": 53337,
+   "hasta": 54375,
+   "nombre": "55 · El músculo que rodea la luz"
+  },
+  {
+   "desde": 54375,
+   "hasta": 56120,
+   "nombre": "56 · Cómo disminuye el tono vascular"
+  },
+  {
+   "desde": 56120,
+   "hasta": 56998,
+   "nombre": "57 · De la célula al conducto"
+  },
+  {
+   "desde": 56998,
+   "hasta": 58139,
+   "nombre": "58 · La respuesta observada"
+  },
+  {
+   "desde": 58139,
+   "hasta": 59601,
+   "nombre": "59 · Al día siguiente"
+  },
+  {
+   "desde": 59601,
+   "hasta": 60930,
+   "nombre": "60 · De un injerto a todo el organismo"
+  },
+  {
+   "desde": 60930,
+   "hasta": 62347,
+   "nombre": "61 · Hacia las venas pulmonares"
+  },
+  {
+   "desde": 62347,
+   "hasta": 63864,
+   "nombre": "62 · La presión a ambos lados del riñón"
+  },
+  {
+   "desde": 63864,
+   "hasta": 65048,
+   "nombre": "63 · Después del hospital"
+  }
+ ],
+ "origenes": {
+  "Operación · Un puente para el corazón · Edición integrada.mp4": "c7128f2d9aa65fd284b8d69da41e321a6fa9bfcd2cb187cf17b4b868814b7616",
+  "Extractos/Bypass coronario · El acercamiento durante la operación.mp4": "32ebbabd86eb4d9f969037ae6bfee1753bea323933a6400f1b105dd825c3c4af",
+  "Bypass coronario · De la incisión al capilar.mp4": "c25f4aa5944853d4f53225b49c92643677f2e632e2d118f785c27d5fb20a0ca3",
+  "Bypass coronario · Las arterias de la pared torácica.mp4": "cfb3b5bf44e9d41e1dd8363637c89bb283423e89e0e9619cbf137ff8f2c13a0c"
+ },
+ "tramos": [
+  {
+   "fuente": "Operación · Un puente para el corazón · Edición integrada.mp4",
+   "desde": 0,
+   "hasta": 12728,
+   "comienzo": 0,
+   "final": 12728,
+   "titulo": "Del paciente a la pared del pecho"
+  },
+  {
+   "fuente": "Extractos/Bypass coronario · El acercamiento durante la operación.mp4",
+   "desde": 0,
+   "hasta": 1017,
+   "comienzo": 12728,
+   "final": 13745,
+   "titulo": "El paso de la hoja y el acercamiento"
+  },
+  {
+   "fuente": "Bypass coronario · De la incisión al capilar.mp4",
+   "desde": 1465,
+   "hasta": 6647,
+   "comienzo": 13745,
+   "final": 18927,
+   "titulo": "Del micrótomo al origen de la gota"
+  },
+  {
+   "fuente": "Bypass coronario · Las arterias de la pared torácica.mp4",
+   "desde": 0,
+   "hasta": 5963,
+   "comienzo": 18927,
+   "final": 24890,
+   "titulo": "El esternón, sus vasos y el origen de la mamaria"
+  },
+  {
+   "fuente": "Operación · Un puente para el corazón · Edición integrada.mp4",
+   "desde": 18889,
+   "hasta": 19885,
+   "comienzo": 24890,
+   "final": 25886,
+   "titulo": "El pericardio y la superficie del corazón"
+  },
+  {
+   "fuente": "Bypass coronario · Las arterias de la pared torácica.mp4",
+   "desde": 5963,
+   "hasta": 6608,
+   "comienzo": 25886,
+   "final": 26531,
+   "titulo": "La mamaria llega a la coronaria"
+  },
+  {
+   "fuente": "Operación · Un puente para el corazón · Edición integrada.mp4",
+   "desde": 21264,
+   "hasta": 24097,
+   "comienzo": 26531,
+   "final": 29364,
+   "titulo": "Del control de la coagulación al lugar de la unión"
+  },
+  {
+   "fuente": "Operación · Un puente para el corazón · Edición integrada.mp4",
+   "desde": 24645,
+   "hasta": 24786,
+   "comienzo": 29364,
+   "final": 29505,
+   "titulo": "El portaagujas"
+  },
+  {
+   "fuente": "Bypass coronario · Las arterias de la pared torácica.mp4",
+   "desde": 6608,
+   "hasta": 6885,
+   "comienzo": 29505,
+   "final": 29782,
+   "titulo": "El hilo y el paso interior"
+  },
+  {
+   "fuente": "Operación · Un puente para el corazón · Edición integrada.mp4",
+   "desde": 25048,
+   "hasta": 26450,
+   "comienzo": 29782,
+   "final": 31184,
+   "titulo": "La pared y las dos corrientes de sangre"
+  },
+  {
+   "fuente": "Bypass coronario · Las arterias de la pared torácica.mp4",
+   "desde": 6885,
+   "hasta": 7218,
+   "comienzo": 31184,
+   "final": 31517,
+   "titulo": "La ruta nueva y la arteria de origen"
+  },
+  {
+   "fuente": "Operación · Un puente para el corazón · Edición integrada.mp4",
+   "desde": 26767,
+   "hasta": 60298,
+   "comienzo": 31517,
+   "final": 65048,
+   "titulo": "Del control del flujo a la recuperación"
+  }
+ ],
+ "cuadros_sin_recodificar": 64731,
+ "ajustes_h264": [
+  {
+   "fuente": "Bypass coronario · Las arterias de la pared torácica.mp4",
+   "inicio": 6463,
+   "fin": 6608,
+   "destino": 26386
+  },
+  {
+   "fuente": "Operación · Un puente para el corazón · Edición integrada.mp4",
+   "inicio": 24095,
+   "fin": 24097,
+   "destino": 29362
+  },
+  {
+   "fuente": "Bypass coronario · Las arterias de la pared torácica.mp4",
+   "inicio": 6608,
+   "fin": 6713,
+   "destino": 29505
+  },
+  {
+   "fuente": "Operación · Un puente para el corazón · Edición integrada.mp4",
+   "inicio": 26385,
+   "fin": 26450,
+   "destino": 31119
+  }
+ ],
+ "subtitulos": 433,
+ "srt": "f5bdf889023c2b15222d1c16f2e4fa715809c464f086e6e52c4bb407365e2e3a",
+ "csv": "24dff43a2ee6adbb4b9d1f88a117a8d8cb5701a921a8bcf7741da7ca4d05cac8",
+ "tiempos_comandos": {
+  "bypass cuerpo": 0,
+  "bypass territorio": 49667,
+  "bypass preparacion": 100458,
+  "bypass via": 148875,
+  "bypass sonda": 196208,
+  "bypass ventana": 251042,
+  "bypass plano": 314500,
+  "bypass latido": 366125,
+  "bypass segmento": 431083,
+  "bypass linea": 488333,
+  "bypass incision": 530333,
+  "bypass borde 4": 541458,
+  "bypass borde 5": 551875,
+  "bypass borde 6": 562583,
+  "bypass borde 7": 572709,
+  "bypass borde 8": 585500,
+  "bypass borde 9": 598000,
+  "bypass borde 10": 609750,
+  "bypass borde 11": 621584,
+  "bypass borde 12": 631834,
+  "bypass borde 13": 644542,
+  "bypass borde 14": 655292,
+  "bypass borde 15": 666000,
+  "bypass borde 16": 676209,
+  "bypass borde 17": 687917,
+  "bypass borde 18": 699042,
+  "bypass borde 19": 709459,
+  "bypass borde 20": 720584,
+  "bypass borde 21": 732250,
+  "bypass borde 22": 741167,
+  "bypass borde 23": 751875,
+  "bypass borde 24": 763459,
+  "bypass borde 25": 775000,
+  "bypass pared 1": 788625,
+  "bypass pared 2": 801417,
+  "bypass pared 3": 814000,
+  "bypass pared 4": 826292,
+  "bypass pared 5": 840375,
+  "bypass pared 6": 855125,
+  "bypass pared 7": 869750,
+  "bypass pared 8": 884167,
+  "bypass pared 9": 898917,
+  "bypass pared 10": 914375,
+  "bypass pared 11": 928125,
+  "bypass pared 12": 942542,
+  "bypass pared 13": 956417,
+  "bypass pared 14": 970042,
+  "bypass pared 15": 982417,
+  "bypass pared 16": 996750,
+  "bypass pared 17": 1011667,
+  "bypass pared 18": 1023875,
+  "bypass pericardio": 1037084,
+  "bypass pared 19": 1078583,
+  "bypass pared 20": 1091958,
+  "bypass heparina": 1105458,
+  "bypass estabilizador": 1169125,
+  "bypass encuentro": 1205166,
+  "bypass trayecto 17": 1213000,
+  "bypass union": 1223500,
+  "bypass pared 21": 1229375,
+  "bypass trayecto 20": 1265375,
+  "bypass trayecto 21": 1276293,
+  "bypass trayecto 22": 1289013,
+  "bypass pared 22": 1299333,
+  "bypass dos_vias": 1313209,
+  "bypass sensor": 1337750,
+  "bypass registro": 1392292,
+  "bypass lectura": 1443667,
+  "bypass origen": 1520792,
+  "bypass competencia": 1591542,
+  "bypass resistencia": 1650667,
+  "bypass mediciones": 1707667,
+  "bypass externa": 1778500,
+  "bypass inversion": 1837042,
+  "bypass relectura": 1912125,
+  "bypass control": 1973584,
+  "bypass balance": 2027125,
+  "bypass cierre": 2070875,
+  "bypass vigilancia": 2118209,
+  "bypass espasmo": 2166292,
+  "bypass capa_media": 2222375,
+  "bypass moleculas": 2265625,
+  "bypass distension": 2338334,
+  "bypass nitrato": 2374917,
+  "bypass reevaluacion": 2422459,
+  "bypass aporte": 2483375,
+  "bypass pulmon": 2538750,
+  "bypass rinon": 2597792,
+  "bypass recuperacion": 2661000
+ },
+ "comprobacion": {
+  "archivo": "Bypass coronario · Del tórax al corazón.mp4",
+  "sha256": "d8db08b3221167a7a765df1f4fc8dc795b88bea27fe207df544a280ffe97ca6b",
+  "conteo": {
+   "paquetes_video": 65048,
+   "paquetes_bit_a_bit": 64731,
+   "capitulos_comprobados": 63
+  },
+  "voz": {
+   "muestras": 65048000,
+   "minima_por_subtitulo": 0.999799,
+   "peor_subtitulo": 179,
+   "media": 0.9999471,
+   "correlaciones": [
+    0.999925,
+    0.999967,
+    0.999957,
+    0.999954,
+    0.999956,
+    0.999953,
+    0.999951,
+    0.999959,
+    0.999957,
+    0.999938,
+    0.999927,
+    0.999952,
+    0.999965,
+    0.999964,
+    0.999892,
+    0.999959,
+    0.999942,
+    0.999954,
+    0.999958,
+    0.999928,
+    0.999955,
+    0.999956,
+    0.999963,
+    0.999962,
+    0.999928,
+    0.999961,
+    0.999911,
+    0.999957,
+    0.99996,
+    0.999953,
+    0.999943,
+    0.999958,
+    0.99995,
+    0.999949,
+    0.999957,
+    0.999956,
+    0.999955,
+    0.999963,
+    0.999961,
+    0.999948,
+    0.999955,
+    0.999954,
+    0.999957,
+    0.999954,
+    0.999953,
+    0.99995,
+    0.999944,
+    0.999952,
+    0.999956,
+    0.99996,
+    0.999941,
+    0.99995,
+    0.999952,
+    0.999958,
+    0.999943,
+    0.999951,
+    0.999947,
+    0.999961,
+    0.99994,
+    0.99996,
+    0.999959,
+    0.999938,
+    0.999946,
+    0.999952,
+    0.999955,
+    0.999955,
+    0.999945,
+    0.999959,
+    0.99995,
+    0.999951,
+    0.999964,
+    0.999942,
+    0.999939,
+    0.999957,
+    0.999956,
+    0.999952,
+    0.999936,
+    0.999941,
+    0.999957,
+    0.999954,
+    0.999953,
+    0.999937,
+    0.999954,
+    0.999946,
+    0.999938,
+    0.999958,
+    0.999957,
+    0.999944,
+    0.999956,
+    0.999954,
+    0.999964,
+    0.999953,
+    0.999962,
+    0.999947,
+    0.999959,
+    0.999945,
+    0.999966,
+    0.999967,
+    0.999902,
+    0.999938,
+    0.999952,
+    0.999943,
+    0.999954,
+    0.999958,
+    0.999953,
+    0.999961,
+    0.999959,
+    0.999958,
+    0.999959,
+    0.99995,
+    0.999936,
+    0.999957,
+    0.999942,
+    0.999951,
+    0.99995,
+    0.999953,
+    0.999943,
+    0.999952,
+    0.999953,
+    0.999855,
+    0.99996,
+    0.999933,
+    0.999946,
+    0.999959,
+    0.999962,
+    0.999955,
+    0.999951,
+    0.999955,
+    0.999936,
+    0.999953,
+    0.999957,
+    0.999957,
+    0.99995,
+    0.999953,
+    0.999935,
+    0.999955,
+    0.999954,
+    0.999958,
+    0.999938,
+    0.999958,
+    0.999948,
+    0.999956,
+    0.999928,
+    0.999962,
+    0.99995,
+    0.999935,
+    0.999949,
+    0.999955,
+    0.999945,
+    0.999955,
+    0.999965,
+    0.999951,
+    0.99996,
+    0.999933,
+    0.999958,
+    0.999954,
+    0.999951,
+    0.999949,
+    0.999958,
+    0.999944,
+    0.999939,
+    0.999954,
+    0.999962,
+    0.999951,
+    0.999952,
+    0.999939,
+    0.999951,
+    0.999949,
+    0.999955,
+    0.999939,
+    0.999956,
+    0.999954,
+    0.999957,
+    0.999954,
+    0.999962,
+    0.999954,
+    0.999956,
+    0.999942,
+    0.999799,
+    0.999925,
+    0.999959,
+    0.999958,
+    0.999956,
+    0.999948,
+    0.999953,
+    0.999956,
+    0.999956,
+    0.99994,
+    0.999943,
+    0.999949,
+    0.999938,
+    0.999953,
+    0.999943,
+    0.999956,
+    0.999956,
+    0.999938,
+    0.999963,
+    0.999957,
+    0.999964,
+    0.999974,
+    0.999953,
+    0.999955,
+    0.99995,
+    0.999953,
+    0.999948,
+    0.999954,
+    0.999951,
+    0.999958,
+    0.999959,
+    0.999964,
+    0.999932,
+    0.999953,
+    0.999964,
+    0.999895,
+    0.999929,
+    0.999951,
+    0.999953,
+    0.999852,
+    0.999942,
+    0.999959,
+    0.99995,
+    0.999942,
+    0.99993,
+    0.999943,
+    0.999947,
+    0.999931,
+    0.999963,
+    0.999954,
+    0.999955,
+    0.999952,
+    0.999941,
+    0.999894,
+    0.999959,
+    0.999948,
+    0.999959,
+    0.999962,
+    0.999957,
+    0.999956,
+    0.999947,
+    0.999954,
+    0.999949,
+    0.999961,
+    0.99996,
+    0.999959,
+    0.999949,
+    0.999945,
+    0.999951,
+    0.99995,
+    0.999951,
+    0.99995,
+    0.999947,
+    0.999953,
+    0.999948,
+    0.999959,
+    0.999935,
+    0.999951,
+    0.999949,
+    0.999942,
+    0.999937,
+    0.999952,
+    0.999947,
+    0.999955,
+    0.999946,
+    0.999934,
+    0.999954,
+    0.999952,
+    0.999954,
+    0.999938,
+    0.99995,
+    0.999964,
+    0.999968,
+    0.999953,
+    0.99995,
+    0.999939,
+    0.999946,
+    0.99992,
+    0.999927,
+    0.999951,
+    0.999954,
+    0.999952,
+    0.999937,
+    0.999947,
+    0.999951,
+    0.999946,
+    0.999944,
+    0.999931,
+    0.999945,
+    0.999945,
+    0.999954,
+    0.999966,
+    0.999938,
+    0.999953,
+    0.999936,
+    0.999918,
+    0.999962,
+    0.999944,
+    0.999957,
+    0.999958,
+    0.999935,
+    0.999959,
+    0.999947,
+    0.999928,
+    0.999936,
+    0.999925,
+    0.999957,
+    0.999941,
+    0.999959,
+    0.99996,
+    0.999953,
+    0.999947,
+    0.999956,
+    0.999949,
+    0.999953,
+    0.999954,
+    0.999956,
+    0.999955,
+    0.999895,
+    0.999955,
+    0.999944,
+    0.999916,
+    0.999949,
+    0.999941,
+    0.99993,
+    0.999942,
+    0.999932,
+    0.999945,
+    0.999941,
+    0.999952,
+    0.999941,
+    0.999915,
+    0.99994,
+    0.999951,
+    0.999934,
+    0.999934,
+    0.99996,
+    0.999935,
+    0.999955,
+    0.999949,
+    0.999921,
+    0.999955,
+    0.999937,
+    0.999939,
+    0.999917,
+    0.999941,
+    0.999936,
+    0.999962,
+    0.999933,
+    0.999945,
+    0.999949,
+    0.999956,
+    0.999963,
+    0.99995,
+    0.999955,
+    0.999943,
+    0.999953,
+    0.999924,
+    0.999956,
+    0.999943,
+    0.999924,
+    0.999943,
+    0.999953,
+    0.999955,
+    0.999941,
+    0.999955,
+    0.999945,
+    0.999959,
+    0.999955,
+    0.999955,
+    0.999956,
+    0.999952,
+    0.999945,
+    0.99995,
+    0.999942,
+    0.999948,
+    0.999959,
+    0.999948,
+    0.999951,
+    0.999955,
+    0.999942,
+    0.999957,
+    0.999957,
+    0.999953,
+    0.999924,
+    0.999952,
+    0.999959,
+    0.999949,
+    0.999944,
+    0.999956,
+    0.999901,
+    0.999878,
+    0.999941,
+    0.999947,
+    0.99995,
+    0.999954,
+    0.999945,
+    0.999951,
+    0.999952,
+    0.999949,
+    0.999901,
+    0.999958,
+    0.999953,
+    0.99992,
+    0.999901,
+    0.999948,
+    0.999948,
+    0.999945,
+    0.999885,
+    0.999955,
+    0.999951,
+    0.999953,
+    0.999945,
+    0.999959,
+    0.999956,
+    0.99995,
+    0.999942,
+    0.999945,
+    0.999879,
+    0.999958,
+    0.999952,
+    0.999949,
+    0.999955,
+    0.999947,
+    0.999944,
+    0.999934,
+    0.999963,
+    0.999947,
+    0.999927,
+    0.999955,
+    0.999951,
+    0.999917,
+    0.999899,
+    0.999953,
+    0.999944
+   ],
+   "pico_voz": 0.850089,
+   "alrededor_del_corte_6_ms": {
+    "12728": 0.0,
+    "13745": 0.0,
+    "18927": 0.0,
+    "24890": 0.0,
+    "25886": 0.0,
+    "26531": 0.0,
+    "29364": 0.0,
+    "29505": 0.0,
+    "29782": 0.0,
+    "31184": 0.0,
+    "31517": 0.0
+   }
+  },
+  "busquedas": {
+   "0": [
+    0.0,
+    0.0
+   ],
+   "12727": [
+    0.0,
+    0.0
+   ],
+   "12728": [
+    0.0,
+    0.0
+   ],
+   "13744": [
+    0.0,
+    0.0
+   ],
+   "13745": [
+    0.0,
+    0.0
+   ],
+   "18926": [
+    0.0,
+    0.0
+   ],
+   "18927": [
+    0.0,
+    0.0
+   ],
+   "24889": [
+    0.0,
+    0.0
+   ],
+   "24890": [
+    0.0,
+    0.0
+   ],
+   "25885": [
+    0.0,
+    0.0
+   ],
+   "25886": [
+    0.0,
+    0.0
+   ],
+   "26458": [
+    0.4845,
+    1.022
+   ],
+   "26530": [
+    0.7337,
+    1.4325
+   ],
+   "26531": [
+    0.0,
+    0.0
+   ],
+   "29363": [
+    0.4709,
+    0.9562
+   ],
+   "29364": [
+    0.0,
+    0.0
+   ],
+   "29504": [
+    0.0,
+    0.0
+   ],
+   "29505": [
+    0.5498,
+    1.0851
+   ],
+   "29557": [
+    0.4441,
+    0.908
+   ],
+   "29781": [
+    0.0,
+    0.0
+   ],
+   "29782": [
+    0.0,
+    0.0
+   ],
+   "31151": [
+    0.4872,
+    1.0212
+   ],
+   "31183": [
+    0.4205,
+    0.9314
+   ],
+   "31184": [
+    0.0,
+    0.0
+   ],
+   "31516": [
+    0.0,
+    0.0
+   ],
+   "31517": [
+    0.0,
+    0.0
+   ],
+   "65047": [
+    0.0,
+    0.0
+   ]
+  },
+  "unidades_busqueda": "Diferencia media absoluta y cuadrática media de luminancia en 8 bits, tras decodificar por tiempo.",
+  "decodificados": 65048
+ },
+ "mapa": "Evidencia/Bypass coronario · Del tórax al corazón · De la película a la clase.csv",
+ "subtitulo": "Subtítulos/Bypass coronario · Del tórax al corazón.srt",
+ "lectura": "Lecturas/Bypass coronario · Del tórax al corazón · Guía de la operación.md",
+ "sha_lectura": "0e9ab97194b41cb2af0e170888bacef37a50cc076eca2dc69010abb31c6227f0"
+}

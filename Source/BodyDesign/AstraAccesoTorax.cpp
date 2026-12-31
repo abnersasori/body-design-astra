@@ -1,4 +1,9 @@
 #include "AstraAccesoTorax.h"
+#include "AstraParedVascular.h"
+#include "AstraInstantePiel.h"
+#include "AstraVolumen.h"
+#include "Serialization/MemoryReader.h"
+#include "Misc/FileHelper.h"
 #include "AstraDibujo.h"
 #if __has_include("AstraInjerto.h")
 #include "AstraInjerto.h"
@@ -282,7 +287,7 @@ struct FEstado
     FEstado(int fase,double u,double segundos)
     {
         Fase=fase;U=u;T=segundos;
-        Partes=fase==1?S(.333,.579,u):(fase==2||fase==6||fase==7)?1.:fase==4?1.-S(.66,.95,u):0.;
+        Partes=fase==1?AstraInstantePiel::Separar(u):(fase==2||fase==6||fase==7)?1.:fase==4?1.-S(.66,.95,u):0.;
         Brecha=fase==2?S(.07,.88,u):fase==7?1.:fase==4?1.-S(.273,.491,u):0.;
         Marca=fase==1?S(.131,.166,u)*(1.-S(.307,.339,u)):0.;
         Campo=fase==1?S(.00,.18,u):(fase==2||fase==6||fase==7)?1.:fase==4?1.-S(.86,1.,u):0.;
@@ -290,7 +295,7 @@ struct FEstado
         Aire=fase==3?0.:(.5-.5*FMath::Cos(Tau*segundos/4.8))*(1.-Brecha)*.107;
     }
     bool Transparente()const {return Fase==6&&U>=.58&&U<.90;}
-    double Barrido()const {return Fase==1?S(.135,.315,U):S(.321,.569,U);}
+    double Barrido()const {return Fase==1?AstraInstantePiel::Fraccion(U):S(.321,.569,U);}
     double Division()const {return Fase==6?S(.318,.36,U):Fase==2?1.-S(.0,.06,Brecha):0.;}
     double SacoAbierto()const {return Fase==7?S(.164,.408,U):Fase==4?1.:0.;}
     double MuestraSierra()const {return S(.04,.18,U)*(1.-S(.70,.86,U));}
@@ -303,7 +308,8 @@ struct FEstado
     double Suelo(double z)const {return S(36.2,40.8,z)*(1.-S(50.9,55.4,z));}
     double Borde(int lado,double z)const
     {
-        return Hueco(lado,z)+Partes*(2.75+.35*Brecha)*Suelo(z);
+        const double local=Fase==1?AstraInstantePiel::Avance(U,z)*(.054+.009*FMath::Cos(z*9.+lado))*(1.-Partes):0.;
+        return local+Hueco(lado,z)+Partes*(2.75+.35*Brecha)*Suelo(z);
     }
     double Ypiel(double x,double z)const
     {
@@ -319,6 +325,17 @@ struct FEstado
     }
 };
 
+
+// Acabado de las superficies externas del campo. Una etiqueta de material
+// afecta sólo a su propia pieza 3D. Las otras lecciones conservan el mismo atlas.
+static FColor AcabadoQ(FColor c,uint8 clase,const FEstado& s){
+    if(s.Fase==2||s.Fase==6)c.A=clase;
+    return c;
+}
+static void HerramientaQ(M& g,int inicio,const FEstado& s){
+    if(s.Fase!=2&&s.Fase!=6)return;
+    for(int i=inicio;i<g.C.Num();i++)g.C[i].A=193;
+}
 // Textura de la piel en coordenadas anatómicas y sombra de contacto bajo el campo.
 // El paño estéril tiene un dobladillo y una trama propios, no es un rectángulo 2D.
 static double AnchoPiel(double z)
@@ -341,7 +358,7 @@ static void Superficie(M& g,const FEstado& s,int lado)
     const FColor tejido=C(0xB77562),grasa=C(0xD9AD68),fascia=C(0xCBA08A);
     // Una superficie en reposo por columna. El segundo lado tiene su propio
     // grano y su propio campo de desplazamiento al abrir la pared.
-    Pano(g,87,182,-lado,[&](double u,double v)->FPunto{
+    Pano(g,s.Fase==1?108:87,s.Fase==1?234:182,-lado,[&](double u,double v)->FPunto{
         const double z=26.+38.*v,x=AnchoPiel(z)*u;
         const V p=PielLocal(s,lado,x,z);
         const double a=FMath::Abs(p.X),i=Ventana(s,lado,z)-a;
@@ -351,8 +368,11 @@ static void Superficie(M& g,const FEstado& s,int lado)
         const double borde=.17*s.Partes*s.Suelo(z)*Bulto(x*1.6);
         const double oclusion=.105*Bulto(x*1.7)*S(38.,41.,z)*(1.-S(51.,55.,z));
         const double canal=.15*Bulto((z-53.95+Cuad(x*.13))/.52)*(1.-S(3.,10.,x));
-        const double l=1.+grano-sombra-borde-oclusion-canal-.23*S(12.,17.,x);
-        return {p,Luz(Mez(piel,leve,tono),l)};
+        const double herida=s.Fase==1?AstraInstantePiel::Avance(s.U,z)*Bulto(x*8.1):0.;
+        const double filo=s.Fase==1?AstraInstantePiel::Sombra(s.U)*
+            Bulto((z-AstraInstantePiel::Altura(s.U)+p.X*.365-.105)/(.22+.052*a))*Bulto((p.X+1.44)/2.7):0.;
+        const double l=1.+grano-sombra-borde-oclusion-canal-.23*S(12.,17.,x)-.37*filo;
+        return {p,AcabadoQ(Luz(Mez(Mez(piel,leve,tono),C(0x9A443B),.54*herida),l),194,s)};
     });
     if(s.Partes>.0001){
         // Borde redondeado con transición de piel, tejido subcutáneo y fascia.
@@ -366,7 +386,7 @@ static void Superficie(M& g,const FEstado& s,int lado)
             const double y=s.Ypiel(0.,z)-S(0.,.14,h)*(.10+2.31*u-.11*FMath::Cos(Tau*u))+.012;
             const FColor fibra=Mez(grasa,fascia,S(.48,.74,u));
             const FColor col=Mez(Mez(piel,fibra,S(.09,.23,u)),tejido,S(.78,1.,u));
-            return {V(lado*x,y,z),Luz(col,1.-.37*u+.145*lobulo-.12*Bulto((u-.13)*23.))};
+            return {V(lado*x,y,z),AcabadoQ(Luz(col,1.-.43*u+.22*lobulo-.12*Bulto((u-.13)*23.)),195,s)};
         });
         // Plano profundo común detrás de los cartílagos. Termina justo en el
         // borde óseo, de modo que nunca cubre la ventana central de la escena.
@@ -380,7 +400,8 @@ static void Superficie(M& g,const FEstado& s,int lado)
             const double y=FMath::Min(Cutis(0.,z)-.62,b.Frente-.44+.30*plano)
                            +.033*veteado-.096*seno-.14*u;
             const double i=.90+.059*veteado-.28*seno-.18*S(2.3,3.06,x);
-            return {s.Hueso(lado,x,y,z),Luz(Mez(fascia,tejido,.18+.60*plano),i)};
+            const double penumbra=.51*s.Partes*Bulto((x-2.645)*1.47)*s.Suelo(z);
+            return {s.Hueso(lado,x,y,z),AcabadoQ(Luz(Mez(fascia,tejido,.18+.60*plano),i*(1.-penumbra)),196,s)};
         });
     }
     if(s.Campo>.001){
@@ -395,17 +416,16 @@ static void Superficie(M& g,const FEstado& s,int lado)
             const double y=base+.37+costura*.16+ondula-.30*FMath::Max(0.,x-ancho)
                            +.29*S(ancho-2.4,ancho,x);
             const double hilo=1.+.038*FMath::Sin(41.*z+11.7*d)+.053*FMath::Cos(28.*d);
-            return {V(x*lado,y,z),Luz(campo,hilo+costura*.23-.22*S(6.,13.,d))};
+            return {V(x*lado,y,z),AcabadoQ(Luz(campo,hilo+costura*.23-.22*S(6.,13.,d)),199,s)};
         });
     }
 }
 
-// Señal clínica ilustrada. La hoja de referencia nunca está en contacto con la
-// piel. La cicatriz se representa con relieve propio y maduración cualitativa.
+// Relieve de la cicatriz tras el cierre, independiente del acceso.
 static void LineaMedia(M& g,const FEstado& s)
 {
     const bool cicatriz=s.Fase>=4;
-    const double intensidad=cicatriz?s.Cicatriz:s.Fase==1?s.Marca:.0;
+    const double intensidad=cicatriz?s.Cicatriz:.0;
     if(intensidad<=.0001)return;
     const double maduro=s.Fase==5?S(.02,.94,s.U):0.;
     const FColor base=C(0xD19B79),marca=cicatriz?Mez(C(0xAB544B),C(0xE8B599),maduro):C(0x9F574D);
@@ -427,7 +447,7 @@ static void ReferenciaMedia(FAstraDibujo& e,const FEstado& s)
     for(int i=0;i<19;i++){
         const double z=38.86+i*.80;
         const V a(0.,s.Ypiel(0.,z)+.045,z),b(0.,s.Ypiel(0.,z+.36)+.045,z+.36);
-        const double trazo=s.Fase==1?1.-S(.002,.043,s.Barrido()-(18.-i)/18.):1.;
+        const double trazo=s.Fase==1?1.-S(-.15,.25,z-AstraInstantePiel::Altura(s.U)):1.;
         if(trazo>.025)e.Tubo({a,b},.043*nivel*trazo,0xF8DFAC,7);
     }
 }
@@ -444,7 +464,12 @@ static void MedioEsternon(M& g,const FEstado& s,int lado)
         const double y=L(b.Fondo,b.Frente,.5+.5*Redondear(FMath::Sin(t),.74));
         const double junta=Bulto((z-50.58-.039*x*x)*12.)+.89*Bulto((z-40.30+.075*x*x)*14.);
         const double d=.99+.04*FMath::Sin(x*8.+z*1.7)+.018*FMath::Cos(18.2*z+4.2*x)-.17*junta-.19*S(.7,1.,x/b.Ancho);
-        return {s.Hueso(lado,x,y-.12*junta*FMath::Sin(t),z),Luz(Mez(cortical,articular,.7*junta),d)};
+        const double barra=.625+s.Hueco(lado,46.2)-s.Hueco(lado,z);
+        const double cubre=S(39.07,39.32,z)*(1.-S(50.14,50.65,z));
+        const double sombra=s.Fase==2?.44*cubre*Bulto((x-barra-.14)*1.98):.0;
+        FColor color=Luz(Mez(cortical,articular,.7*junta),d*(1.-sombra));
+        if(s.Fase==2||s.Fase==6||s.Fase==3)color.A=198;
+        return {s.Hueso(lado,x,y-.12*junta*FMath::Sin(t),z),color};
     });
     if(s.Brecha<.00001)return;
     Pano(g,14,130,-lado,[&](double u,double v)->FPunto{
@@ -454,7 +479,11 @@ static void MedioEsternon(M& g,const FEstado& s,int lado)
         const double y=L(b.Fondo+.12*junta,b.Frente-.12*junta,u);
         const double capa=S(.05,.17,u)*(1.-S(.83,.95,u));
         const double grano=.16*FMath::Sin(14.21*z+38.6*u)*FMath::Cos(63.8*u-7.44*z);
-        return {s.Hueso(lado,.0,y,z),Luz(Mez(cortical,interior,capa),.86+grano-.26*junta)};
+        // Importante mantener el número de vértices. La lupa de hueso reutiliza la cara.
+        const double mancha=.49+.22*FMath::Sin(17.16*z+u*12.7)+.22*FMath::Cos(21.41*z-34.2*u)+.33*grano;
+        auto color=Luz(Mez(cortical,Mez(interior,C(0x782325),.35+.54*mancha),capa),.99+grano-.21*junta);
+        color.A=capa>.32?231:234;
+        return {s.Hueso(lado,.0,y,z),color};
     });
 }
 
@@ -512,7 +541,7 @@ static void Costillas(M& g,const FEstado& s,int lado)
             const double fibra=FMath::Cos(171.*u-15.*v+1.1*j);
             const double relieve=S(.03,.33,v)*(1.-S(.69,.97,v));
             const double dia=.75+.26*relieve+.092*fibra;
-            return {V(lado*q.X,q.Y-.19*relieve-.035*fibra,q.Z),Luz(musculo,dia)};
+            return {s.Hueso(lado,q.X,q.Y-.19*relieve-.035*fibra,q.Z),Luz(musculo,dia)};
         });
     }
 }
@@ -752,7 +781,9 @@ static void Saco(FAstraDibujo& e,const FEstado& s)
             const FColor estroma=Mez(conectivo,adiposo,.17+.69*lobulos);
             const FColor color=Mez(Mez(Mez(base,sombra,S(.74,1.,u)),borde,arruga),estroma,reflejoSuperior);
             const double luz=.96+trama-sombraBorde+reflejo-contacto+.21*reflejoSuperior*(lobulos-.5);
-            return {p,Luz(color,FMath::Max(.21,luz))};
+            const double bordeSombra=s.Brecha*(1.-S(.0,2.18,h));
+            const double sombraQ=(s.Fase==2?.47:.0)*bordeSombra;
+            return {p,AcabadoQ(Luz(color,FMath::Max(.12,luz*(1.-sombraQ))),197,s)};
         });
         // El pliegue presenta un borde redondeado con retorno hacia la cara
         // interna. El epicardio sigue adherido al corazón bajo esta ventana.
@@ -819,44 +850,9 @@ static void Division(M& g,const FEstado& s)
     });
 }
 
-// Muestras de instrumental. El mango y la hoja se ven de perfil, separados de
-// la línea media, sin trayectoria de corte ni posición de trabajo de una mano.
-static V ReglaBisturi(double t)
-{
-    return V(-7.20+2.82*t,14.82-4.18*t,40.63+11.71*t);
-}
-static void Bisturi(FAstraDibujo& e,M& g)
-{
-    const FColor mango=C(0xABBFC5),hoja=C(0xD3E0E2);
-    const V eje=V(.972,0.,-.234).GetSafeNormal();
-    Perfil(g,68,24,eje,.27,true,[&](double t)->FTramo{
-        const double rebaje=.18*S(.62,.92,t),punta=.31*S(.94,1.,t);
-        const double ancho=(.509-rebaje)*(1.-punta)*(.77+.23*S(0.,.072,t));
-        const double estria=1.-.17*S(.36,.52,t)*(.5+.5*FMath::Cos(106.*t));
-        return {ReglaBisturi(.701*t),ancho,.093,Luz(mango,estria)};
-    });
-    for(int j=0;j<13;j++){
-        const double t=.315+.0225*j;
-        const V o=ReglaBisturi(t)+V(.0,.105,.03);
-        e.Tubo({o-eje*.30,o+eje*.30},.018,0x627A86,6);
-    }
-    Barra(g,ReglaBisturi(.687),ReglaBisturi(.807),eje,.178,.074,0x8A9DA4);
-    Perfil(g,34,20,eje,.43,true,[&](double t)->FTramo{
-        const double a=.037+.394*FMath::Sqrt(FMath::Max(0.,1.-t*t))*(.45+.55*S(0.,.23,t));
-        const double asim=.078+.16*FMath::Sin(t*4.17);
-        return {ReglaBisturi(.74+.26*t)+eje*asim,a,.038,hoja};
-    });
-    // Ranura de montaje y bisel de la hoja.
-    Barra(g,ReglaBisturi(.754)+V(0.,.080,0.),ReglaBisturi(.867)+V(0.,.08,.02),eje,.068,.016,0x56656D);
-    TArray<V> bisel;
-    for(int i=0;i<=22;i++){
-        const double t=.14+.86*i/22.;
-        const double a=.037+.394*FMath::Sqrt(FMath::Max(0.,1.-t*t))*(.45+.55*S(0.,.23,t));
-        bisel.Add(ReglaBisturi(.74+.26*t)+eje*(a*.87+.078+.16*FMath::Sin(t*4.17))+V(0.,.037,.009));
-    }
-    e.Tubo(bisel,.018,0xF3F6EF,7);
-    const V extremo=ReglaBisturi(.045)+V(.0,.097,.03);
-    e.Bola(extremo,V(.09,.034,.16),0x617381,FRotator(0.,0.,13.),12);
+#include "AstraManoPiel.inl"
+namespace Tejido {
+#include "AstraPuntoPiel.inl"
 }
 
 // Pieza de referencia a un lado del campo. El cuerpo, la camisa metálica,
@@ -913,16 +909,12 @@ static void Sierra(FAstraDibujo& e,M& g,const FEstado& s)
 // la superficie real del plano seleccionado. No reproduce la pose quirúrgica.
 static void IndicadorPlano(FAstraDibujo& e,const FEstado& s)
 {
-    const bool piel=s.Fase==1;
-    const double nivel=piel?S(.043,.094,s.U)*(1.-S(.31,.33,s.U)):
-                             S(.241,.302,s.U)*(1.-S(.548,.579,s.U));
+    const double nivel=S(.241,.302,s.U)*(1.-S(.548,.579,s.U));
     if(nivel<.012)return;
-    const double z=piel?L(54.11,38.46,s.Barrido()):L(53.97,38.60,s.Barrido());
-    const V punto=piel?V(.0,s.Ypiel(.0,z)+.111,z):CentroDivision(s,z)+V(.0,.105,.0);
-    const V origen=piel?ReglaBisturi(.895)+V(.41,.114,.0):EjeSierra(s,.846)+V(.35,.185,.0);
-    // El punteado se acorta y desaparece cuando el ojo ya sigue al punto.
-    const double conexion=piel?S(.043,.119,s.U)*(1.-S(.135,.174,s.U)):
-                                 S(.238,.296,s.U)*(1.-S(.339,.382,s.U));
+    const double z=L(53.97,38.60,s.Barrido());
+    const V punto=CentroDivision(s,z)+V(.0,.105,.0);
+    const V origen=EjeSierra(s,.846)+V(.35,.185,.0);
+    const double conexion=S(.238,.296,s.U)*(1.-S(.339,.382,s.U));
     const auto guia=[&](double t){return origen+(punto-origen)*t+V(.0,5.7*t*(1.-t),.0);};
     for(int j=0;j<11&&conexion>.01;j++){
         const double u=(.11+j*.073),seccion=conexion;
@@ -930,7 +922,7 @@ static void IndicadorPlano(FAstraDibujo& e,const FEstado& s)
         e.Tubo({guia(u),guia(u+.038)},.047,0x73EADD,8);
     }
     if(conexion>.018)e.Bola(origen,V(.074,.043,.074)*conexion,0x9FFFF0,FRotator::ZeroRotator,10);
-    const double libertad=piel?S(.103,.127,s.U):S(.276,.310,s.U);
+    const double libertad=S(.276,.310,s.U);
     if(libertad<.03)return;
     const double escala=nivel*libertad;
     e.Bola(punto,V(.147,.113,.147)*escala,0xFFF3BE,FRotator::ZeroRotator,16);
@@ -1110,16 +1102,7 @@ static void Rotular(FAstraDibujo& e,const FEstado& s)
         e.Rotulo(sitio(46.95),TEXT("Línea media"),1,.0,Ocre);
         e.Rotulo(PielLocal(s,-1,5.24,43.1),TEXT("Piel"),-1,-.4,Menta);
         break;
-    case 1:
-        e.Rotulo(ReglaBisturi(.82),TEXT("Bisturí"),-1,1.2,Acero);
-        if(s.Partes<.13){
-            e.Rotulo(sitio(47.74),TEXT("Línea media"),1,.1,Ocre);
-            e.Rotulo(PielLocal(s,1,3.78,43.82),TEXT("Piel"),1,-.9,Menta);
-        }else{
-            e.Rotulo(anterior(1,.18,48.1),TEXT("Esternón"),1,.6,Marfil);
-            e.Rotulo(PielLocal(s,1,.06,43.61),TEXT("Borde cutáneo"),1,-.9,Menta);
-        }
-        break;
+    case 1:break; // El acceso conserva los rótulos vinculados al punto móvil.
     case 2:
         e.Rotulo(Brazo(s,-1,46.07)+V(0.,.263,0.),TEXT("Separador"),-1,.1,Acero);
         e.Rotulo(anterior(1,1.14,47.57),s.Brecha>.15?TEXT("Mitad izquierda"):TEXT("Esternón"),1,.6,Marfil);
@@ -1193,9 +1176,99 @@ static void Rotular(FAstraDibujo& e,const FEstado& s)
     }
 }
 } // Pared
+} // AstraAccesoTorax
+
+#include "AstraSoporteTorax.inl"
+#include "AstraApoyoDatos.inl"
+#include "AstraAtlasPared.inl"
+
+namespace AstraAccesoTorax
+{
+FVector MamariaOriginal(double Z){return Pared::Mamaria(Z);}
+FVector DorsoEsternon(double Z){return FVector(-.25,Pared::Esternon(Z).Fondo,Z);}
+FVector ParedProfunda(double X,double Z,double Apertura)
+{
+    using namespace Pared;
+    FEstado s(3,.85,0.);
+    s.Brecha=Sat(Apertura);
+    double profundidad=0.;
+    if(Entorno().Intercostal(X,Z,profundidad))return s.Hueso(1,X,profundidad,Z);
+    // Convertir el punto parasternal a una coordenada en el mismo paño que une las costillas.
+    if(X<1.55){
+        const auto b=Esternon(Z);
+        return s.Hueso(1,FMath::Max(.16,X),b.Fondo+.096,Z);
+    }
+    V anterior=V::ZeroVector;
+    for(int j=0;j<=6;++j){
+        double inf=0.,sup=.77;
+        for(int k=0;k<11;k++){
+            const double t=.5*(inf+sup);
+            if(CurvaV(Costales[j],7,t).X<X)inf=t;else sup=t;
+        }
+        V p=CurvaV(Costales[j],7,.5*(inf+sup));
+        if(j>0&&(p.Z<=Z||j==6)){
+            const double u=Sat((anterior.Z-Z)/FMath::Max(.01,anterior.Z-p.Z));
+            const V q=anterior+(p-anterior)*u;
+            return s.Hueso(1,q.X,q.Y-.095,q.Z);
+        }
+        anterior=p;
+    }
+    return s.Hueso(1,X,anterior.Y,Z);
+}
+void Lecho(FAstraDibujo& E,double Apertura,double Segundos,bool Frente,bool UnLado,bool YaDibujada)
+{
+    using namespace Pared;
+    FEstado s(3,.85,Segundos);
+    s.Aire=0.; // mismo lecho inmóvil a ambos lados del corte de cámara
+    const auto& datos=Entorno();
+    s.Brecha=Sat(Apertura);
+    s.Partes=s.Brecha;
+    M& g=E.Piel[0];
+    for(int lado:{-1,1}){
+        if(UnLado&&lado<0)continue;
+        if(Frente||s.Brecha>.00001||!AstraParedVascular::Disponible())MedioEsternon(g,s,lado);
+        if(!datos.Valida)Costillas(g,s,lado);
+    }
+    if(datos.Valida){
+        for(const auto& gr:datos.Partes){
+            // Desde la cavidad despejamos el arco interpuesto para
+            // conservar la vista de la pared y de los dos orígenes subclavios.
+            if(!Frente&&AstraParedVascular::Disponible()&&
+                (gr.Clase==7||gr.Id==1293||gr.Id==1321||gr.Id==1260))continue;
+            if((gr.Clase==7&&Frente)||(gr.Clase==5&&YaDibujada))continue;
+            if(UnLado&&gr.Vertices[0].X<0.)continue;
+            // Desde atrás la aorta descendente pasaría delante del campo de estudio.
+            if(gr.Clase==8&&(gr.Id==980||gr.Id==1014||(!Frente&&gr.Id==878)))continue;
+            const int32 primero=g.C.Num();
+            FAnatomiaRegional::Agregar(g,gr,&s);
+            if(AstraParedVascular::Disponible()){
+                for(int32 i=primero;i<g.C.Num();i++){
+                    if(gr.Clase<=2){
+                        const V q=g.V[i];
+                        auto t=Mez(g.C[i],C(gr.Clase==1?0xB6ADA5:0xD9BAA7),.52+.24*FMath::Sin(q.Z*4.8+q.X*5.3));
+                        t.A=188;g.C[i]=t;
+                    }else if(gr.Clase<=4){
+                        auto t=Mez(g.C[i],C(0xA2685A),.26);t.A=189;g.C[i]=t;
+                    }else g.C[i].A=190;
+                }
+            }
+            const double luz=gr.Clase==8||(gr.Clase==6&&gr.Id==1014)?.49:gr.Clase==7?.68:YaDibujada&&gr.Clase<=4?.55:1.;
+            if(luz<.999)for(int32 i=primero;i<g.C.Num();++i){
+                const uint8 tipo=g.C[i].A;
+                g.C[i]=Luz(g.C[i],luz);g.C[i].A=tipo;
+            }
+        }
+        return;
+    }
+    Perfil(g,70,24,V(0.,1.,0.),1.,false,[&](double t)->FTramo{
+        const V p=CurvaV(Subclavia,UE_ARRAY_COUNT(Subclavia),t);
+        const double r=.388-.052*S(.69,1.,t);
+        return {p,r,r,Luz(C(0xB6473D),1.+.05*FMath::Cos(Tau*(t*2.+Segundos/.8)))};
+    });
+}
 
 void Construir(FAstraDibujo& E,int32 Fase,double U,double Segundos,
-               FVector& CentroCM,double& AltoCM,double& GiroGrados,double& ElevGrados)
+               FVector& CentroCM,double& AltoCM,double& GiroGrados,double& ElevGrados,const Seguimiento* Enlace)
 {
     using namespace Pared;
     const FEstado s(FMath::Clamp(Fase,0,7),FMath::IsFinite(U)?Sat(U):0.,FMath::IsFinite(Segundos)?Segundos:0.);
@@ -1203,6 +1276,23 @@ void Construir(FAstraDibujo& E,int32 Fase,double U,double Segundos,
     const int32 activa=E.Capa;
     E.Capa=0;
     M& g=E.Piel[0];
+    const Seguimiento normal;
+    const auto& op=Enlace?*Enlace:normal;
+    if(s.Fase==1){
+        Tejido::Lente(s,CentroCM,AltoCM,GiroGrados,ElevGrados,op.Cerca,Enlace?op.VistaDeLaLupa:0.);
+        if(op.Esqueleto){
+            for(int lado:{-1,1}){MedioEsternon(g,s,lado);Costillas(g,s,lado);}
+            const auto b=Esternon(AstraInstantePiel::Nivel);
+            const V punto=s.Hueso(1,.01,b.Frente+.11,AstraInstantePiel::Nivel);
+            for(int j=-7;j<=7;++j){
+                const double z=AstraInstantePiel::Nivel+j*.86;
+                E.Tubo({s.Hueso(1,0.,Esternon(z).Frente+.13,z),s.Hueso(1,0.,Esternon(z+.44).Frente+.13,z+.44)},.067,0xFFDB87,8);
+            }
+            E.Bola(punto,V(.307,.159,.307),0x5FF6D3,FRotator::ZeroRotator,16);
+            CentroCM=punto;AltoCM=24.6;GiroGrados=-90.;ElevGrados=9.;
+            E.Capa=activa;return;
+        }
+    }
     const bool dentro=s.Fase==3;
     if(s.Brecha>.00001||s.Transparente()){
         Mediastino(g,s);
@@ -1223,18 +1313,29 @@ void Construir(FAstraDibujo& E,int32 Fase,double U,double Segundos,
             Costillas(g,s,lado);
         }
     }
-    if(dentro||s.Brecha>.00001)Vasos(g,s);
+    if(s.Fase==2&&s.Brecha>.00001&&AstraParedVascular::Disponible())
+        AstraParedVascular::ContraPared(g,s.Brecha,s.T,s.Aire);
+    else if(dentro||s.Brecha>.00001)Vasos(g,s);
     if(!dentro){
         ReferenciaMedia(E,s);
         LineaMedia(g,s);
     }
-    if(s.Fase==1)Bisturi(E,g);
+    if(s.Fase==1){
+        const double sangre=op.Visible<0.?AstraInstantePiel::Punto(s.U):op.Visible;
+        Tejido::Hendidura(g,s);
+        Tejido::Herramienta(E,g,s);
+        Tejido::Halo(E,s,op.Cerca,op.Plano,sangre,op.Detalle);
+        Tejido::Apoyo(E,g,s,op);
+        if(!op.Mapa)Tejido::Nombres(E,s,op.Cerca,op.Plano,sangre);
+    }
     if(s.Fase==6||s.Fase==2)Division(g,s);
-    if(s.Fase==6)Sierra(E,g,s);
-    if(s.Fase==1||s.Fase==6)IndicadorPlano(E,s);
-    if(s.Fase==2||s.Fase==7)Separador(E,g,s);
+    if(s.Fase==6){const int inicio=g.C.Num();Sierra(E,g,s);HerramientaQ(g,inicio,s);}
+    if(s.Fase==6)IndicadorPlano(E,s);
+    if(s.Fase==2||s.Fase==7){const int inicio=g.C.Num();Separador(E,g,s);HerramientaQ(g,inicio,s);}
     if(s.Fase==4){DrenajeVisible(E,s);Cierre(E,s);}
     Rotular(E,s);
     E.Capa=activa;
 }
 }
+
+#include "AstraPielTorax.inl"

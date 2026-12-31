@@ -154,7 +154,7 @@ void OP::Datos(P& p,double x,double y,double w,double h){
     using namespace TintaPuente;
     const bool ext=Es(TEXT("externa")),cine=Cine(p);
     Cabecera(p,x,y,w,ext?TEXT("LEVINER Y COLS.   /   REQUEST   ·   TABLA 3"):TEXT("HALFWERK Y COLS.    /    MEDICIONES PAREADAS"),ext?TEXT("Otra población, el mismo ajuste"):TEXT("¿Qué acertó el circuito?"));
-    p.Txt(x,y+65.,ext?TEXT("212 injertos simples, sin bomba"):TEXT("50 personas con bypass sin bomba"),13.5,gris,false,cine?w:w-233.);
+    p.Txt(x,y+65.,ext?TEXT("212 injertos simples   ·   Sin bomba"):TEXT("50 personas   ·   14 injertos secuenciales"),13.5,gris,false,cine?w:w-233.);
     if(!cine&&HabilitaCaso())p.Boton(x+w-222.,y+55.,222.,41.,TEXT("Comparar modelos    C"),TEXT("op.estudio.abrir"),true,12.5);
     if((ext&&Frase>=2)||(!ext&&Frase>=5)){GraficaNarrada(p,x,y+111.,w,h-111.);return;}
     const double t=y+126.,a=x+w*.39,b=x+w*.756;

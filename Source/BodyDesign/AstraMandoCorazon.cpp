@@ -373,7 +373,14 @@ bool FCardio::Orden(A& a,D& d,const FString& k,double u){
         if(r.Comando.StartsWith(TEXT("corazon "))&&Indice.Contains(r.Comando.Mid(8)))Navegar(a,d,Indice.FindRef(r.Comando.Mid(8)));
         else if(r.Comando.StartsWith(TEXT("bypass "))){
             const auto resultado=r;
-            if(FAstraOperacion::Cargar(a)){HojaDe(d,0);a.Operacion->Derivar(a,resultado.Comando,resultado.FraseOperacion);}
+            if(FAstraOperacion::Cargar(a)){
+                HojaDe(d,0);a.Operacion->Derivar(a,resultado.Comando,resultado.FraseOperacion);
+                auto& op=*a.Operacion;
+                const int32 i=op.FiguraDe(resultado);
+                if(i!=INDEX_NONE&&FAstraOperacion::Activa(a)&&op.N().Id==resultado.Id){
+                    op.Menu(a,TEXT("figuras"));op.Figura=i;op.ConsultaExterna=true;
+                }
+            }
             return true;
         }else if(r.Comando.StartsWith(TEXT("red "))&&r.Comando.Len()<=120){
             const FString txt=r.Comando;HojaDe(d,0);a.Ir(txt);

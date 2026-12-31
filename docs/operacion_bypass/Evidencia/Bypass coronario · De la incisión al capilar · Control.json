@@ -1,0 +1,241 @@
+{
+ "titulo": "Bypass coronario · De la incisión al capilar",
+ "archivo": "Bypass coronario · De la incisión al capilar.mp4",
+ "bytes": 183175895,
+ "sha256": "c25f4aa5944853d4f53225b49c92643677f2e632e2d118f785c27d5fb20a0ca3",
+ "fuente": "Vista nativa de Anatomy Astra en Unreal Engine. Captura directa, sin montaje de imágenes externas.",
+ "modelo": "Piel sobre el esternón. Vasos y hemostasia ilustrativos. El laboratorio es una comparación independiente.",
+ "escena": "by_borde",
+ "cuadros": 6647,
+ "segundos": 276.9583333333333,
+ "dimensiones": [
+  1920,
+  1080
+ ],
+ "fps": 24,
+ "capitulos": [
+  {
+   "segundos": 0.0,
+   "titulo": "El punto de la incisión"
+  },
+  {
+   "segundos": 40.208333333333336,
+   "titulo": "El borde que se amplía"
+  },
+  {
+   "segundos": 73.83333333333333,
+   "titulo": "Cómo leer la muestra humana"
+  },
+  {
+   "segundos": 120.16666666666667,
+   "titulo": "El paso de la hoja en dos escalas"
+  },
+  {
+   "segundos": 164.54166666666666,
+   "titulo": "Qué hace el aspirador"
+  },
+  {
+   "segundos": 220.58333333333334,
+   "titulo": "Plaquetas y fibrina"
+  },
+  {
+   "segundos": 251.79166666666666,
+   "titulo": "De vuelta al esternón"
+  }
+ ],
+ "audio": "81c8c0389566d2cf20c108fe3b2812d5f5d5e13948d7384746d417c843aeb30c",
+ "menor_correlacion_voz": 0.999872,
+ "correlacion_por_frase": [
+  0.999909,
+  0.999938,
+  0.999936,
+  0.999942,
+  0.999921,
+  0.999927,
+  0.999924,
+  0.999937,
+  0.999926,
+  0.999934,
+  0.999926,
+  0.999937,
+  0.999943,
+  0.999928,
+  0.999919,
+  0.999872,
+  0.999919,
+  0.99992,
+  0.999934,
+  0.999931,
+  0.999898,
+  0.999911,
+  0.999918,
+  0.999934,
+  0.999936
+ ],
+ "frecuencia": 24000,
+ "subtitulos": 73,
+ "sha256_srt": "4e597a43e91b13d96f2b0ceffe9dfdfe46834bdba6ee762d498e4f90c7f0f425",
+ "escenas": "7706b4b06e0d28a1670cc4c015c0c40714f36ebe3b201174ddcad932ff9b412c",
+ "movimiento": [
+  {
+   "frase": 1,
+   "variacion_media": 0.0749,
+   "con_cambio": 223,
+   "intervalos": 272
+  },
+  {
+   "frase": 2,
+   "variacion_media": 0.5071,
+   "con_cambio": 206,
+   "intervalos": 208
+  },
+  {
+   "frase": 3,
+   "variacion_media": 0.9455,
+   "con_cambio": 232,
+   "intervalos": 232
+  },
+  {
+   "frase": 4,
+   "variacion_media": 0.3253,
+   "con_cambio": 249,
+   "intervalos": 249
+  },
+  {
+   "frase": 5,
+   "variacion_media": 0.8622,
+   "con_cambio": 256,
+   "intervalos": 256
+  },
+  {
+   "frase": 6,
+   "variacion_media": 1.8833,
+   "con_cambio": 227,
+   "intervalos": 242
+  },
+  {
+   "frase": 7,
+   "variacion_media": 1.9848,
+   "con_cambio": 279,
+   "intervalos": 306
+  },
+  {
+   "frase": 8,
+   "variacion_media": 1.8494,
+   "con_cambio": 268,
+   "intervalos": 299
+  },
+  {
+   "frase": 9,
+   "variacion_media": 2.0262,
+   "con_cambio": 274,
+   "intervalos": 281
+  },
+  {
+   "frase": 10,
+   "variacion_media": 0.8475,
+   "con_cambio": 241,
+   "intervalos": 283
+  },
+  {
+   "frase": 11,
+   "variacion_media": 3.0742,
+   "con_cambio": 242,
+   "intervalos": 245
+  },
+  {
+   "frase": 12,
+   "variacion_media": 0.6345,
+   "con_cambio": 304,
+   "intervalos": 304
+  },
+  {
+   "frase": 13,
+   "variacion_media": 0.1042,
+   "con_cambio": 257,
+   "intervalos": 257
+  },
+  {
+   "frase": 14,
+   "variacion_media": 1.0905,
+   "con_cambio": 256,
+   "intervalos": 256
+  },
+  {
+   "frase": 15,
+   "variacion_media": 1.4608,
+   "con_cambio": 244,
+   "intervalos": 244
+  },
+  {
+   "frase": 16,
+   "variacion_media": 0.1175,
+   "con_cambio": 261,
+   "intervalos": 280
+  },
+  {
+   "frase": 17,
+   "variacion_media": 0.1002,
+   "con_cambio": 266,
+   "intervalos": 266
+  },
+  {
+   "frase": 18,
+   "variacion_media": 0.1667,
+   "con_cambio": 132,
+   "intervalos": 249
+  },
+  {
+   "frase": 19,
+   "variacion_media": 0.3494,
+   "con_cambio": 266,
+   "intervalos": 266
+  },
+  {
+   "frase": 20,
+   "variacion_media": 0.1697,
+   "con_cambio": 92,
+   "intervalos": 279
+  },
+  {
+   "frase": 21,
+   "variacion_media": 1.1858,
+   "con_cambio": 213,
+   "intervalos": 213
+  },
+  {
+   "frase": 22,
+   "variacion_media": 1.8283,
+   "con_cambio": 256,
+   "intervalos": 256
+  },
+  {
+   "frase": 23,
+   "variacion_media": 1.3754,
+   "con_cambio": 277,
+   "intervalos": 277
+  },
+  {
+   "frase": 24,
+   "variacion_media": 1.419,
+   "con_cambio": 257,
+   "intervalos": 276
+  },
+  {
+   "frase": 25,
+   "variacion_media": 0.1113,
+   "con_cambio": 276,
+   "intervalos": 326
+  }
+ ],
+ "guion": "3bcefc75134eb32ef2986a0521899da51cd75a918a2d489e7c5a1becdc52b5dc",
+ "editor": "ce22dc5873a74d75ddd6ad42a73d1b23b12bfabea84ba587c250d9f0e6098232",
+ "edicion": "06",
+ "enlace": {
+  "paso": "incision",
+  "entrada": "bypass incision",
+  "detalle": "bypass borde",
+  "inicio_ms": 530333,
+  "pregunta_ms": 550144
+ }
+}

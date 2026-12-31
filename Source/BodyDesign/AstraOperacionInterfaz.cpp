@@ -1,4 +1,5 @@
 #include "AstraOperacionTinta.h"
+#include "AstraPreguntas.h"
 #include "AstraSensorACT.h"
 using OP=FAstraOperacion;
 void OP::Inicio(P& p){
@@ -32,9 +33,19 @@ void OP::Inicio(P& p){
         p.Txt(x+79.,y+62.,op?TEXT("Bypass coronario con el corazón latiendo"):TEXT("Sistemas, órganos, células y proteínas"),15.,color,true,w-109.);
         p.Parrafo(x+79.,y+99.,w-112.,op?TEXT("Seguí el injerto, leé las mediciones y volvé al punto donde cambió el flujo."):TEXT("Relacioná estructuras y funciones con estudios, enfermedades y fármacos."),13.1,gris,2);
     };
-    tarjeta(m-132.,false);tarjeta(m+42.,true);
+    tarjeta(m-132.,false);
+    if(!Q.Nodos.IsEmpty()){
+        const double y=m+42.;
+        p.Caja(x,y,w,157.,panel);p.Caja(x,y,3.,157.,ambar);
+        p.Txt(x+27.,y+21.,TEXT("02"),13.,ambar,true);
+        p.Txt(x+79.,y+11.,TEXT("Operación"),24.,papel,true,w-100.);
+        p.Txt(x+79.,y+55.,TEXT("Del problema al quirófano y a los monitores"),13.4,gris,false,w-88.);
+        p.Boton(x+22.,y+91.,w*.45,47.,TEXT("Corazón   ·   Bypass"),TEXT("op.iniciar"),false,14.,ambar);
+        p.Boton(x+w*.45+33.,y+91.,w*.55-55.,47.,TEXT("Estómago   ·   Manga     Q"),TEXT("op.quirofano"),true,14.);
+    }else tarjeta(m+42.,true);
     p.Boton(x,m+229.,260.,43.,TEXT("Mapa de la operación     Tab"),TEXT("op.mapa"),false,12.,ambar);
     p.Boton(x+274.,m+229.,w-274.,43.,TEXT("Buscar en el atlas     F4"),TEXT("op.buscar"),false,12.,agua);
+    if(!FichasPiel.IsEmpty())p.Boton(x,m+291.,w,44.,TEXT("Piel y hemostasia    ·    ¿Por qué sangra al abrir el pecho?     H"),TEXT("op.piel"),false,13.1,agua);
     p.Parrafo(x,Al-76.,w,TEXT("Para estudiar anatomía y fisiología. Las simulaciones ilustran principios generales y requieren supervisión docente para su uso clínico."),11.,tenue,2);
 }
 void OP::Modelo(P& p){
@@ -80,8 +91,9 @@ void OP::Modelo(P& p){
             }
         }
     }
+    if(ClaseQ||ClaseT||ClasePiel)return;
     if(Anclas.Num()==regs.Num()+6){
-        int indice=Parte;
+        int indice=EcoAbierta()?Eco.Vista.Parte:Parte;
         if(indice<0&&Es(TEXT("plano")))indice=Frase<4?0:Frase==4?1:Frase==5?2:3;
         if(indice>=0&&indice<6){
             const auto& pt=Anclas[regs.Num()+indice];
@@ -93,7 +105,7 @@ void OP::Modelo(P& p){
     if(tono&&Es(TEXT("moleculas")))fuente=U<.24?TEXT("RCSB PDB    /    4FR8    ·    ALDH2"):U<.72?TEXT("RCSB PDB    /    6JT2    ·    Ciclasa"):TEXT("RCSB PDB    /    4Z07    ·    PKG");
     if(Enlace<0&&Es(TEXT("esternon"))&&U>=.58&&U<.9)fuente=TEXT("Hueso en transparencia");
     if(Es(TEXT("segmento"))||Es(TEXT("latido"))||Es(TEXT("plano")))fuente=TEXT("Plano del modelo   /   75 latidos por minuto");
-    if(Es(TEXT("reevaluacion")))fuente=TEXT("Referencia anatómica   /   ECG de otro caso");
+    if(Es(TEXT("reevaluacion")))fuente=TEXT("Referencia anatómica   /   ECG inicial de Vyas");
     if(Enlace>=0)fuente=Enlace==1?TEXT("Corte ideal del tramo de estudio"):Enlace==5?TEXT("Sensor de flujo   /   Simulación"):Enlace>=2?TEXT("Atlas   /   Modelo circulatorio"):TEXT("Unión de las dos vías   /   Simulación");
     if(Enlace==2&&CorteRed&&Vivo.U.Acoplar){
         // Volumen del circuito, en fase con la geometría. Escala idéntica en ambos ensayos.
@@ -127,9 +139,20 @@ void OP::Modelo(P& p){
     if(Lector.Activa())fuente=Lector.Gong?TEXT("Atlas    ·    Latido independiente del registro"):Lector.Pared?TEXT("Capa media    ·    Esquema sin escala"):Lector.Angio()?TEXT("Ejemplo de calibre    ·    Sin ajuste al caso"):TEXT("Territorio anatómico    ·    Atlas");
     if(Enlace<0&&!Lector.Activa()&&GrupoEstudio())fuente=Narrado.Grupo==0?TEXT("Aporte nativo interrumpido    /    Simulación"):TEXT("Vía nativa abierta   ·   Simulación a velocidad 1/6");
     if(Lector.Activa()&&GrupoEstudio())fuente=Estudio.Retroceso>0.?TEXT("REBOBINANDO   /   Inicio de la comparación"):TEXT("Modelo    /    Un ciclo de 0,95 s a velocidad 1/6");
+    if(EcoAbierta())fuente=Eco.Vista.Plano==0?TEXT("Perfil del atlas    /    Orientación anatómica"):TEXT("Modelo   ·   75 latidos/min   ·   Ritmo independiente");
+    if(EcoAbierta()&&Eco.Vista.SalidaVI>=0.)fuente=Eco.Vista.SalidaVI>.698?TEXT("Modelo   ·   Desde la raíz aórtica"):TEXT("Modelo   ·   Salida del ventrículo izquierdo");
     if(EnRetorno||MomentoVuelta>=0.||VueltaRed>=0.)fuente=TEXT("REBOBINANDO   /   Vuelta a la referencia");
-    p.Caja(14.,baseY,394.,37.,0x06121C,.90f);
-    p.Txt(26.,baseY+9.,fuente,11.7,EnRetorno||MomentoVuelta>=0.?ambar:gris,true,371.);
+    if(!cine&&TienePiel())p.Boton(14.,baseY,353.,37.,TEXT("Piel    ·    ¿Por qué sangra?     H"),TEXT("op.piel"),false,12.7,agua);
+    else if(!cine&&TieneTrayecto())p.Boton(14.,baseY,337.,37.,TEXT("¿De dónde viene el puente?     T"),TEXT("op.trayecto"),false,12.4,agua);
+    else{
+        if(TieneTrayecto()&&MomentoVuelta<0.&&!EnRetorno){
+            if(Es(TEXT("mamaria")))fuente=TEXT("Mamaria izquierda   /   Cara interna del pecho");
+            if(Es(TEXT("conducto")))fuente=TEXT("Origen fijo   /   Extremo móvil en turquesa");
+            if(Es(TEXT("dos_vias")))fuente=TEXT("Puente   /   Viene de la subclavia izquierda");
+        }
+        p.Caja(14.,baseY,394.,37.,0x06121C,.90f);
+        p.Txt(26.,baseY+9.,fuente,11.7,EnRetorno||MomentoVuelta>=0.?ambar:gris,true,371.);
+    }
     if(actGrupo!=2&&!ClaseAbdomen&&(Lector.Activa()?(Lector.Gong||!Lector.Angio()):(!tono||Es(TEXT("moleculas"))))&&AltoCM>0.){
         const double cm=AltoCM*83./PH;
         const double exp=FMath::Pow(10.,FMath::FloorToDouble(FMath::LogX(10.,cm)));
@@ -152,13 +175,18 @@ void OP::Modelo(P& p){
 void OP::Trazar(P& p){
     using namespace TintaPuente;
     if(!Pasos.IsValidIndex(Actual))return;
-    if(Lector.Activa()){if(GrupoEstudio())MostrarEstudio(p);else MostrarCaso(p);return;}
+    if(ClasePiel){MostrarPiel(p);return;}
+    if(ClaseT){MostrarTrayecto(p);return;}
+    if(ClaseQ){MostrarQuirofano(p);return;}
+    if(ClaseEco){MostrarGuiaEco(p);if(Panel==TEXT("buscar")||Panel==TEXT("figuras"))Paneles(p);return;}
+    if(Lector.Activa()){if(EsEco())MostrarEco(p);else if(GrupoEstudio())MostrarEstudio(p);else MostrarCaso(p);return;}
     if(Portada()){Inicio(p);Paneles(p);return;}
-    if(ClaseAbdomen){PintarAbdomen(p);return;}
-    if(Enlace>=0){if(Demostracion)MostrarPractica(p);else Red(p);return;}
+    if(ClaseAbdomen){PintarAbdomen(p);if(Panel==TEXT("buscar")||Panel==TEXT("figuras"))Paneles(p);return;}
+    if(Enlace>=0){if(Demostracion)MostrarPractica(p);else Red(p);if(Panel==TEXT("buscar")||Panel==TEXT("figuras"))Paneles(p);return;}
     const bool cine=Cine(p);
     auto& a=p.A;
     const auto& n=N();const auto& cap=a.Cap();
+    if(EfectosActivos()&&!cine){DibujarEfectos(p);return;}
     const bool principal=n.Principal();
     const double y0=PY-.5*PH,y1=PY+.5*PH;
     const uint32 col=principal?agua:ambar;
@@ -182,7 +210,10 @@ void OP::Trazar(P& p){
         }
         p.Txt(An-228.,10.,TEXT("ANATOMY   /   ASTRA"),11.,tenue,true,200.,2);
     }else{
-        p.Txt(PW+18.,12.,principal?TEXT("RECORRIDO PRINCIPAL"):TEXT("DESVÍO    /    ")+n.Rama.ToUpper()+TEXT("    ")+Dig(n.Local+1)+TEXT(" / ")+Dig(n.Total),11.,col,true,An-PW-255.);
+        if(EnLecturaRelacionada()){
+            if(const int32* padreDeEfecto=PorID.Find(Pila.Last().Id))
+                p.Boton(PW+18.,2.,An-PW-243.,31.,TEXT("‹    Volver a ")+Pasos[*padreDeEfecto].Nombre+TEXT("    Esc"),TEXT("op.volver"),false,11.6,ambar);
+        }else p.Txt(PW+18.,12.,principal?TEXT("RECORRIDO PRINCIPAL"):TEXT("DESVÍO    /    ")+n.Rama.ToUpper()+TEXT("    ")+Dig(n.Local+1)+TEXT(" / ")+Dig(n.Total),11.,col,true,An-PW-255.);
         p.Txt(An-220.,12.,TEXT("ANATOMY   /   ASTRA"),10.9,gris,true,196.,2);
         const double w=(An-PW-59.)/5.;
         auto nav=[&](int k,const FString& txt,const FString& cmd,bool res=false){
@@ -193,9 +224,13 @@ void OP::Trazar(P& p){
         nav(3,TEXT("Fuentes"),TEXT("op.fuentes"));nav(4,TEXT("Buscar   F4"),TEXT("op.buscar"));
     }
     Modelo(p);
-    p.Caja(PW,y0,An-PW,PH,panel);
-    p.Caja(PW,y0,1.,PH,surco);
-    Lectura(p,PW+24.,y0+19.,An-PW-48.,PH-38.);
+    if(EsPasoBorde())MostrarBorde(p);
+    else if(PanelPared())MostrarPared(p);
+    else{
+        p.Caja(PW,y0,An-PW,PH,panel);
+        p.Caja(PW,y0,1.,PH,surco);
+        Lectura(p,PW+24.,y0+19.,An-PW-48.,PH-38.);
+    }
     p.Caja(0.,y1,An,Al-y1,tinta);
     p.Caja(0.,y1,An,1.,surco);
     const double tam=cine?17.:15.8;
@@ -232,7 +267,8 @@ void OP::Trazar(P& p){
         b(158.,TEXT("Conexiones   F5"),TEXT("op.red"),false,azul);
         const double derecha=An-24.;
         const bool desvios=padre.Ramas.Num()>0;
-        p.Boton(xx,uy,(derecha-xx)*(desvios?.478:1.),43.,TEXT("Ficha del paso"),TEXT("op.detalle"),false,12.);
+        const bool conEfectos=Efectos.Contains(n.Id);
+        p.Boton(xx,uy,(derecha-xx)*(desvios?.478:1.),43.,conEfectos?TEXT("Efectos   E"):TEXT("Ficha del paso"),conEfectos?TEXT("op.efectos"):TEXT("op.detalle"),false,12.,agua);
         if(desvios){
             const double desde=xx+(derecha-xx)*.478+7.;
             p.Boton(desde,uy,derecha-desde,43.,TEXT("Explorar desvíos     /    ")+FString::FromInt(padre.Ramas.Num()),TEXT("op.desvios"),false,12.,ambar);
@@ -246,7 +282,9 @@ void OP::Paneles(P& p){
     p.A.Areas.Reset();
     p.Caja(0.,0.,p.W,p.H,0x020910,.88f);
     p.Hit(0.,0.,p.W,p.H,TEXT("op.cerrar"));
-    if(Panel==TEXT("mapa"))Mapa(p);else Informacion(p);
+    if(Panel==TEXT("mapa"))Mapa(p);
+    else if(Panel==TEXT("figuras"))PresentarFiguras(p);
+    else Informacion(p);
 }
 
 void OP::Informacion(P& p){
@@ -258,18 +296,25 @@ void OP::Informacion(P& p){
     p.Caja(x,y,w,h,panel);
     p.Caja(x,y,w,3.,agua);p.Hit(x,y,w,h,TEXT("op.nada"));
     const bool fuentes=Panel==TEXT("fuentes"),buscar=Panel==TEXT("buscar"),detalle=Panel==TEXT("detalle");
-    p.Txt(l,y+21.,buscar?TEXT("ATLAS   /   ÍNDICE LOCAL"):TEXT("BYPASS CORONARIO   /   ")+q.Grupo.ToUpper(),12.,agua,true,w-240.);
-    p.Txt(l,y+46.,buscar?TEXT("Buscar un tema o comprobar una propuesta"):fuentes?TEXT("Fuentes de la etapa"):detalle?q.Nombre:Panel==TEXT("anatomia")?TEXT("Ubicar en el cuerpo"):TEXT("¿Qué querés poner a prueba?"),23.,papel,true,w-265.);
+    const bool guia=buscar&&!Propuesta&&TieneTrayecto();
+    const double anchoTitulo=buscar?w-(guia?646.:455.):w-265.;
+    const FString desde=Propuesta||Portada()?FString(TEXT("ATLAS   /   ÍNDICE LOCAL")):TEXT("DESDE   /   ")+cap.Titulo.ToUpper();
+    p.Txt(l,y+21.,buscar?desde:TEXT("BYPASS CORONARIO   /   ")+q.Grupo.ToUpper(),12.,agua,true,anchoTitulo);
+    p.Txt(l,y+46.,buscar?TEXT("Buscar en el atlas"):fuentes?TEXT("Fuentes de la etapa"):detalle?q.Nombre:Panel==TEXT("anatomia")?TEXT("Ubicar en el cuerpo"):TEXT("¿Qué querés poner a prueba?"),23.,papel,true,anchoTitulo);
     p.Boton(x+w-205.,y+25.,172.,44.,TEXT("Cerrar     Esc"),TEXT("op.cerrar"),true,13.);
     p.Caja(l,y+100.,an,1.,surco);
     if(buscar){
+        if(guia)p.Boton(x+w-611.,y+25.,189.,44.,TEXT("Origen del injerto    ›"),TEXT("op.trayecto"),false,12.8,agua);
+        if(!Figuras.IsEmpty())p.Boton(x+w-410.,y+25.,193.,44.,TEXT("Leer las figuras"),TEXT("op.fig.abrir"),false,13.,agua);
         p.Caja(l,y+120.,an-413.,63.,0x020B13);
         p.Caja(l,y+181.,an-413.,2.,agua);
-        if(Texto.IsEmpty())p.Txt(l+16.,y+139.,TEXT("Escribí tu pregunta. Por ejemplo, ¿por qué se invierte el flujo del injerto?"),13.3,gris,false,an-437.);
+        if(Texto.IsEmpty())p.Txt(l+16.,y+139.,TEXT("Preguntá o escribí un minuto del bypass, por ejemplo 11:47."),13.3,gris,false,an-437.);
         else p.Parrafo(l+15.,y+128.,an-442.,Texto+TEXT(" |"),11.95,papel,2);
         p.Boton(l+an-396.,y+121.,136.,61.,TEXT("Buscar"),TEXT("op.enviar"),!Propuesta,13.);
         p.Boton(l+an-250.,y+121.,250.,61.,TEXT("Comprobar propuesta"),TEXT("op.propuesta"),Propuesta,13.);
-        p.Txt(l,y+197.,Estado.IsEmpty()?TEXT("La búsqueda local combina los temas del atlas, sus conexiones y las frases narradas."):Estado,12.5,ambar,false,an);
+        if(FAstraPreguntas::Pintar(*this,p,l,y,an))return;
+        if(!Dudas||Dudas->Banco.IsEmpty())
+        p.Txt(l,y+197.,Estado.IsEmpty()?TEXT("El tiempo de la edición integrada abre la frase en el modelo. Para buscar un tema, escribí con tus palabras."):Estado,12.5,ambar,false,an);
         if(Busca.Resultados.IsEmpty()&&!Busca.Ocupada()){
             p.Txt(l,y+293.,TEXT("Cómo usar el índice"),19.,papel,true);
             Ficha(p,l,y+357.,an*.49,160.,TEXT("PARA ESTUDIAR"),TEXT("Preguntá con tus palabras. Elegí un resultado para ver el modelo, la evidencia y el contexto que le dan sentido."),agua,15.);
@@ -280,7 +325,8 @@ void OP::Informacion(P& p){
             const double yj=y+236.+j*86.;
             const bool by=r.Comando.StartsWith(TEXT("bypass "));
             const int practica=PracticaDe(r);
-            const double fila=an-(practica?197.:0.);
+            const int32 il=FiguraDe(r);
+            const double fila=an-((practica||il!=INDEX_NONE)?197.:0.);
             CajaActiva(p,l,yj,fila,79.,TEXT("op.hallado.")+FString::FromInt(j),by?ambar:agua);
             if(practica>0){
                 const double u=l+fila+9.;
@@ -288,10 +334,16 @@ void OP::Informacion(P& p){
                 p.Txt(u+3.,yj+9.,TEXT("PRÁCTICA RELACIONADA"),10.6,agua,true,182.,1);
                 p.Boton(u+8.,yj+31.,172.,39.,FString(NombrePractica(practica))+TEXT("    ›"),TEXT("op.practicar.")+FString::FromInt(j),false,12.4,agua);
             }
+            else if(il!=INDEX_NONE){
+                const double u=l+fila+9.;
+                p.Caja(u,yj,188.,79.,0x102B34);
+                p.Txt(u+4.,yj+9.,TEXT("LECTURA DE LA FIGURA"),10.6,agua,true,180.,1);
+                p.Boton(u+8.,yj+31.,172.,39.,TEXT("Ver evidencia    ›"),TEXT("op.fig.leer.")+FString::FromInt(j),false,12.4,agua);
+            }
             p.Txt(l+16.,yj+8.,by?TEXT("OPERACIÓN"):TEXT("FISIOLOGÍA"),11.1,by?ambar:agua,true,126.);
             p.Txt(l+16.,yj+31.,r.Nivel,10.8,gris,false,128.);
             p.Txt(l+165.,yj+7.,r.Titulo,14.,papel,true,fila-204.);
-            const FString& resumen=r.TextoRelato.IsEmpty()?r.Pregunta:r.TextoRelato;
+            const FString& resumen=il!=INDEX_NONE?r.LeyendaOperacion:(r.TextoRelato.IsEmpty()?r.Pregunta:r.TextoRelato);
             p.Parrafo(l+165.,yj+33.,fila-220.,resumen,11.45,gris,2);
             Flecha(p,V2(l+fila-45.,yj+39.),V2(l+fila-23.,yj+39.),by?ambar:agua);
         }

@@ -1346,5 +1346,364 @@
         "Revisá sin voz tres momentos"
       ]
     ]
+  },
+  {
+    "tema": "Cómo convertir una pregunta del principiante en una relación útil del atlas.",
+    "caso": "Las dos explicaciones existen pero no sé cómo se pasa de una a la otra. ¿Qué conexión falta?",
+    "nodos": [
+      [
+        "Método del autor",
+        "pruebas-del-recorrido",
+        "El autor de Anatomy Astra propuso"
+      ],
+      [
+        "Ejemplo",
+        "pruebas-del-recorrido",
+        "La prueba del vaso que parecía flotar"
+      ],
+      [
+        "Diagnóstico de la falta",
+        "pruebas-del-recorrido",
+        "Para revisar una duda pendiente"
+      ],
+      [
+        "Comprobación",
+        "pruebas-del-recorrido",
+        "Para medir la búsqueda"
+      ]
+    ]
+  },
+  {
+    "tema": "Capas de la piel del tórax, profundidad de la incisión y origen del sangrado.",
+    "caso": "¿Si el esternón y la piel tienen vasos, por qué no se desangra la persona cuando se abre el pecho?",
+    "nodos": [
+      [
+        "Encuadre",
+        "pruebas-del-recorrido",
+        "La prueba de la incisión"
+      ],
+      [
+        "Observación",
+        "pruebas-del-recorrido",
+        "Compará el modelo con la micrografía"
+      ],
+      [
+        "Balance",
+        "pruebas-del-recorrido",
+        "Para explicar una pérdida"
+      ],
+      [
+        "Contexto",
+        "accion-y-respuesta",
+        "En la variante de bypass"
+      ]
+    ]
+  },
+  {
+    "tema": "Comparar aspirar la sangre acumulada con controlar el sangrado del vaso.",
+    "caso": "La herida parece limpia. ¿Qué lectura permite saber si sigue saliendo sangre y si puede volver a llenarse?",
+    "nodos": [
+      [
+        "Pregunta",
+        "pruebas-del-recorrido",
+        "Para explicar una pérdida"
+      ],
+      [
+        "Repetir",
+        "pruebas-del-recorrido",
+        "El ensayo A y B"
+      ],
+      [
+        "Dependencia",
+        "pruebas-del-recorrido",
+        "Organizá el cálculo en dependencias"
+      ],
+      [
+        "Evidencia",
+        "pruebas-del-recorrido",
+        "Anotá la pregunta, el dato de partida"
+      ]
+    ]
+  },
+  {
+    "tema": "Grafo de interdependencias, contratos, cambio de una variable y retroalimentación.",
+    "caso": "Quiero que al mover una entrada las señales del resto de sistemas se ajusten en tiempo real y poder rebobinar.",
+    "nodos": [
+      [
+        "Tiempo",
+        "pruebas-del-recorrido",
+        "Organizá el cálculo en dependencias"
+      ],
+      [
+        "Comparar",
+        "pruebas-del-recorrido",
+        "El ensayo A y B"
+      ],
+      [
+        "Interfaz",
+        "pruebas-del-recorrido",
+        "Al autocompletar preguntas"
+      ],
+      [
+        "Origen",
+        "pruebas-del-recorrido",
+        "El autor de Anatomy Astra propuso"
+      ]
+    ]
+  },
+  {
+    "tema": "Sugerir y autocompletar preguntas desde la vista seleccionada con embeddings y relaciones del grafo.",
+    "caso": "¿Qué preguntas le puedo proponer a un estudiante que no sabe el nombre técnico de lo que está mirando?",
+    "nodos": [
+      [
+        "Entrada",
+        "pruebas-del-recorrido",
+        "Al autocompletar preguntas"
+      ],
+      [
+        "Seguimiento",
+        "pruebas-del-recorrido",
+        "Para revisar una duda pendiente"
+      ],
+      [
+        "Validación",
+        "pruebas-del-recorrido",
+        "Para medir la búsqueda"
+      ],
+      [
+        "Privacidad",
+        "pruebas-del-recorrido",
+        "Separá notas privadas"
+      ]
+    ]
+  },
+  {
+    "tema": "Cómo pasar el contexto de una clase, su grafo y el minuto correcto a otro chat.",
+    "caso": "¿Cómo pruebo la skill y el RAG sin la conversación ni los datos privados de los alumnos?",
+    "nodos": [
+      [
+        "Relojes",
+        "pruebas-del-recorrido",
+        "Cada clase independiente"
+      ],
+      [
+        "Límite",
+        "pruebas-del-recorrido",
+        "Separá notas privadas"
+      ],
+      [
+        "Controles",
+        "pruebas-del-recorrido",
+        "Para medir la búsqueda"
+      ],
+      [
+        "Vuelta",
+        "pruebas-del-recorrido",
+        "El ensayo A y B"
+      ]
+    ]
+  },
+  {
+    "tema": "Cómo enseñar el instante de una acción y luego mostrar ese mismo lugar de cerca sin perder el contexto.",
+    "caso": "No se entiende qué relación tiene la ampliación con la operación en tiempo real. Cuando se abre la piel hay que mostrar dónde se rompe el vaso.",
+    "nodos": [
+      [
+        "Cambio de escala",
+        "vista-del-gesto-al-detalle",
+        "En un recorrido continuo"
+      ],
+      [
+        "Antes",
+        "vista-del-gesto-al-detalle",
+        "Señalar el lugar"
+      ],
+      [
+        "Acción",
+        "vista-del-gesto-al-detalle",
+        "Distinguir la marca prevista"
+      ],
+      [
+        "Huella",
+        "vista-del-gesto-al-detalle",
+        "Reconocer el mismo acontecimiento"
+      ]
+    ]
+  },
+  {
+    "tema": "Cómo sincronizar la herramienta y las dos vistas de una operación al frenar, repetir o volver desde una pregunta.",
+    "caso": "Al ver el mismo hecho en cámara lenta, la mano y la consecuencia deben pertenecer al mismo instante. La vuelta conserva la pausa y la posición.",
+    "nodos": [
+      [
+        "Tiempo",
+        "vista-del-gesto-al-detalle",
+        "Al repetir en cámara lenta"
+      ],
+      [
+        "Marco",
+        "vista-del-gesto-al-detalle",
+        "Elegí el instante"
+      ],
+      [
+        "Regreso",
+        "vista-del-gesto-al-detalle",
+        "Volver al mismo punto"
+      ],
+      [
+        "Pregunta directa",
+        "vista-del-gesto-al-detalle",
+        "Al entrar directamente"
+      ]
+    ]
+  },
+  {
+    "tema": "Cómo distinguir la muestra de microscopio del modelo anatómico durante una explicación de piel, dermis y microtomía.",
+    "caso": "¿La micrografía es de ese paciente? ¿Qué se hizo en el laboratorio y qué se simuló al abrir la piel? ¿De dónde sale la gota?",
+    "nodos": [
+      [
+        "Evidencia",
+        "vista-del-gesto-al-detalle",
+        "La fotografía de una muestra"
+      ],
+      [
+        "Ubicación",
+        "vista-del-gesto-al-detalle",
+        "La línea clara"
+      ],
+      [
+        "Procedencia",
+        "vista-del-gesto-al-detalle",
+        "Separar lo observado"
+      ],
+      [
+        "Destino",
+        "vista-del-gesto-al-detalle",
+        "Al añadir un equipo"
+      ]
+    ]
+  },
+  {
+    "tema": "Cómo comprobar con un principiante si puede conectar el sistema y la pieza sin ayuda de la voz.",
+    "caso": "El usuario reconoce los dos dibujos pero no entiende cuándo ocurre el detalle ni dónde. Ver la escena no demuestra que aprendiera a interpretarla.",
+    "nodos": [
+      [
+        "Prueba directa",
+        "vista-del-gesto-al-detalle",
+        "Congelá tres momentos"
+      ],
+      [
+        "Motivo",
+        "vista-del-gesto-al-detalle",
+        "La pregunta de partida"
+      ],
+      [
+        "Resultado",
+        "vista-del-gesto-al-detalle",
+        "Una prueba útil"
+      ],
+      [
+        "Transferencia",
+        "vista-del-gesto-al-detalle",
+        "En una bomba de agua"
+      ]
+    ]
+  },
+  {
+    "tema": "Cómo modelar desde varias imágenes reales de piezas aisladas y trasladar su aspecto al atlas.",
+    "caso": "Hay una disección humana que muestra los vasos a los lados de la pared del pecho. Quiero conseguir que la geometría y el material se vean parecidos y que tengan sentido con el cuerpo completo.",
+    "nodos": [
+      [
+        "Política de lectura",
+        "vista-material-y-apoyo",
+        "Una persona que ve"
+      ],
+      [
+        "Referencia",
+        "vista-material-y-apoyo",
+        "Reuní una vista amplia"
+      ],
+      [
+        "Orientación",
+        "vista-material-y-apoyo",
+        "Ubicá dos estructuras"
+      ],
+      [
+        "Eje",
+        "vista-material-y-apoyo",
+        "Seguí el eje"
+      ]
+    ]
+  },
+  {
+    "tema": "Cómo reproducir la superficie húmeda y fibrosa de los tejidos bajo la misma luz de la cámara.",
+    "caso": "Las costillas parecen plástico y los vasos parecen un tubo flotando. ¿Cómo se miden los materiales y se comprueba la textura en Unreal?",
+    "nodos": [
+      [
+        "Color",
+        "vista-material-y-apoyo",
+        "Medí zonas pequeñas"
+      ],
+      [
+        "Forma",
+        "vista-material-y-apoyo",
+        "Construí primero el volumen"
+      ],
+      [
+        "Anclaje",
+        "vista-material-y-apoyo",
+        "Anclá la textura"
+      ],
+      [
+        "Prueba",
+        "vista-material-y-apoyo",
+        "Calibrá la apariencia"
+      ]
+    ]
+  },
+  {
+    "tema": "Qué geometría sujeta una arteria a la pared y cómo conservar su posición cuando se abre el tórax.",
+    "caso": "Al separar las dos mitades el vaso cambia de lugar y parece en el aire. ¿Cómo asegurar que viaje con la pared y se reconozca su extremo antes y después?",
+    "nodos": [
+      [
+        "Soporte",
+        "vista-material-y-apoyo",
+        "Reconstruí lo que toca"
+      ],
+      [
+        "Movimiento",
+        "vista-material-y-apoyo",
+        "Hasta la separación"
+      ],
+      [
+        "Extremos",
+        "vista-material-y-apoyo",
+        "Si cambia el destino"
+      ],
+      [
+        "Ejemplo",
+        "vista-material-y-apoyo",
+        "En la operación de bypass"
+      ]
+    ]
+  },
+  {
+    "tema": "Cómo unir la amplificación de una rama en la fotografía con el mismo tipo de unión en la vista en tres dimensiones.",
+    "caso": "Me gusta ver la imagen médica junto al modelo. Quiero que el acercamiento me enseñe a comparar la evidencia con lo que representa la simulación.",
+    "nodos": [
+      [
+        "Límite",
+        "vista-material-y-apoyo",
+        "La imagen vecina responde"
+      ],
+      [
+        "Prueba",
+        "vista-material-y-apoyo",
+        "Sin narración"
+      ],
+      [
+        "Pregunta",
+        "vista-material-y-apoyo",
+        "Hacé una pregunta sobre la imagen"
+      ]
+    ]
   }
 ]

@@ -95,7 +95,15 @@
         Foto(TEXT("Vyas_3"));
     }
     if(F==1535)mandar(TEXT("op.estudio.paso.0"));
-    if(F==1539)Foto(TEXT("Vyas_0"));
+    if(F==1538)Foto(TEXT("Vyas_0"));
+    if(F==1539){
+        Verifica(o.Lector.Paso==0&&hay(TEXT("op.estudio.detalle")),TEXT("V2 solo en el ECG de las primeras dos horas"));
+        FAstraOperacion::Tecla(a,EKeys::D,false);o.Lector.Tick(.55);
+    }
+    if(F==1541){
+        Verifica(o.Lector.Detallar&&o.Lector.Lupa==1.,TEXT("Ampliar la derivación V2 del ECG inicial"));
+        Foto(TEXT("Vyas_V2"));
+    }
     if(F==1542){mandar(TEXT("op.estudio.paso.1"));mandar(TEXT("op.estudio.red"));}
     if(F==1547){
         Verifica(!o.Lector.Activa()&&o.Enlace==1&&o.Vivo.U.Tono==0.,TEXT("La maqueta de radio sigue sin parámetros del paciente"));

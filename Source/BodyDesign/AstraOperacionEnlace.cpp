@@ -69,8 +69,8 @@ void OP::Seleccionar(A& a,int32 indice){
     Acercar=a.Zoom=1.;a.Giro=0.;a.Elevacion=0.;a.UltimaCapa={-91};
 }
 void OP::IniciarRed(A& a){
-    if(Enlace>=0||Portada()||!Panel.IsEmpty())return;
-    Alternativa=EstadoRed{};Regreso=Guardar(a);
+    if(Enlace>=0||Portada()||(!Panel.IsEmpty()&&!EfectosActivos()))return;
+    Alternativa=EstadoRed{};Regreso=Guardar(a);Panel.Reset();
     a.PararVoz();a.Pausa=true;
     RedPausa=false;MomentoVuelta=-1.;VueltaRed=-1.;RedGuardada=false;NotaRed.Reset();
     Variables v;

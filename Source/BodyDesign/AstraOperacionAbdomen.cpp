@@ -435,6 +435,7 @@ void OP::PintarAbdomen(P& p){
     p.Txt(22.,10.,TEXT("OPERACIÓN    /    CONEXIONES    /    ESTÓMAGO Y PULMÓN"),11.4,agua,true,PW-40.);
     p.Txt(22.,33.,titulo,20.4,papel,true,PW-40.);
     p.Txt(x,11.,manual?FString(TEXT("EXPLORACIÓN LIBRE")):TEXT("CIRUGÍA GÁSTRICA    /    ")+Dig(Frase+1)+TEXT("    DE    ")+Dig(cap.Frases.Num()),11.5,color,true,w-186.);
+    if(!cine&&!Q.Nodos.IsEmpty())p.Boton(PW-216.,4.,192.,35.,Q.Regreso>=0.?TEXT("Volver a la clase    Q"):TEXT("Ver el quirófano    Q"),TEXT("op.quirofano"),false,12.,ambar);
     if(!cine)p.Boton(x+w-180.,4.,180.,30.,TEXT("Practicar    F8"),TEXT("op.meseta"),false,12.,ambar);
     else p.Txt(x+w-180.,11.,TEXT("ANATOMY    /    ASTRA"),11.,tenue,true,180.,2);
     p.Txt(x,34.,sim?TEXT("Hipótesis mecánica   ·   sin paciente individual"):primer?TEXT("Atlas 3D   ·   relaciones anatómicas"):final?TEXT("Una pregunta para el seguimiento"):TEXT("Sümer y cols.   ·   Grupo de control   ·   30 personas"),13.,gris,false,w);

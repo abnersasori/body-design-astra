@@ -1,0 +1,297 @@
+{
+ "titulo": "Bypass coronario · Las arterias de la pared torácica",
+ "archivo": "Bypass coronario · Las arterias de la pared torácica.mp4",
+ "bytes": 201857891,
+ "sha256": "cfb3b5bf44e9d41e1dd8363637c89bb283423e89e0e9619cbf137ff8f2c13a0c",
+ "fuente": "Fotogramas del modelo nativo de Unreal Engine y las láminas de Spindler y colaboradores dentro de Anatomy Astra.",
+ "modelo": "BodyParts3D 884, 893 y 506. Trayecto adaptado a los relieves del tórax. Vasos acompañantes, tejidos y ramas finas ilustrativos.",
+ "escena": "by_pared",
+ "cuadros": 7218,
+ "segundos": 300.75,
+ "dimensiones": [
+  1920,
+  1080
+ ],
+ "fps": 24,
+ "capitulos": [
+  {
+   "segundos": 0.0,
+   "titulo": "Reconocer la pared del pecho"
+  },
+  {
+   "segundos": 51.75,
+   "titulo": "El tejido y las ramas"
+  },
+  {
+   "segundos": 81.125,
+   "titulo": "Cómo se obtiene la imagen"
+  },
+  {
+   "segundos": 110.29166666666667,
+   "titulo": "Dos caras de la apertura"
+  },
+  {
+   "segundos": 139.5,
+   "titulo": "Por qué sangra el hueso"
+  },
+  {
+   "segundos": 181.41666666666666,
+   "titulo": "El origen de la mamaria"
+  },
+  {
+   "segundos": 223.04166666666666,
+   "titulo": "El extremo que cambia de sitio"
+  },
+  {
+   "segundos": 261.8333333333333,
+   "titulo": "La nueva vía de sangre"
+  }
+ ],
+ "audio": "e05798df42cb99878223582d9fa306e9a11dc9fb1a55c5165495deb3ff627cbd",
+ "menor_correlacion_voz": 0.99989,
+ "correlacion_por_frase": [
+  0.999913,
+  0.999926,
+  0.999944,
+  0.999943,
+  0.999927,
+  0.999938,
+  0.999921,
+  0.999925,
+  0.999941,
+  0.99989,
+  0.999914,
+  0.999918,
+  0.999926,
+  0.999929,
+  0.999932,
+  0.999933,
+  0.999925,
+  0.999913,
+  0.999935,
+  0.999938,
+  0.999915,
+  0.999938
+ ],
+ "frecuencia": 24000,
+ "subtitulos": 75,
+ "sha256_srt": "4fedb14422fac1e7a32f258e29c4180ec0507b519de4aa2a99502e9803e88a01",
+ "escenas": "7622b0f073a5cf565e360464cd0d231b73ef46ec7915e8255116cc5bcd66e3f0",
+ "movimiento": [
+  {
+   "frase": 1,
+   "variacion_media": 0.0882,
+   "con_cambio": 286,
+   "intervalos": 306
+  },
+  {
+   "frase": 2,
+   "variacion_media": 0.2967,
+   "con_cambio": 301,
+   "intervalos": 301
+  },
+  {
+   "frase": 3,
+   "variacion_media": 0.475,
+   "con_cambio": 291,
+   "intervalos": 294
+  },
+  {
+   "frase": 4,
+   "variacion_media": 0.3005,
+   "con_cambio": 337,
+   "intervalos": 337
+  },
+  {
+   "frase": 5,
+   "variacion_media": 1.3344,
+   "con_cambio": 350,
+   "intervalos": 353
+  },
+  {
+   "frase": 6,
+   "variacion_media": 0.3851,
+   "con_cambio": 347,
+   "intervalos": 350
+  },
+  {
+   "frase": 7,
+   "variacion_media": 2.1441,
+   "con_cambio": 267,
+   "intervalos": 345
+  },
+  {
+   "frase": 8,
+   "variacion_media": 0.2123,
+   "con_cambio": 344,
+   "intervalos": 353
+  },
+  {
+   "frase": 9,
+   "variacion_media": 0.3397,
+   "con_cambio": 357,
+   "intervalos": 370
+  },
+  {
+   "frase": 10,
+   "variacion_media": 0.4099,
+   "con_cambio": 329,
+   "intervalos": 329
+  },
+  {
+   "frase": 11,
+   "variacion_media": 1.1714,
+   "con_cambio": 319,
+   "intervalos": 345
+  },
+  {
+   "frase": 12,
+   "variacion_media": 0.5917,
+   "con_cambio": 296,
+   "intervalos": 332
+  },
+  {
+   "frase": 13,
+   "variacion_media": 0.2686,
+   "con_cambio": 313,
+   "intervalos": 326
+  },
+  {
+   "frase": 14,
+   "variacion_media": 3.2629,
+   "con_cambio": 296,
+   "intervalos": 296
+  },
+  {
+   "frase": 15,
+   "variacion_media": 3.3818,
+   "con_cambio": 343,
+   "intervalos": 343
+  },
+  {
+   "frase": 16,
+   "variacion_media": 2.3469,
+   "con_cambio": 355,
+   "intervalos": 357
+  },
+  {
+   "frase": 17,
+   "variacion_media": 3.5909,
+   "con_cambio": 292,
+   "intervalos": 292
+  },
+  {
+   "frase": 18,
+   "variacion_media": 3.0921,
+   "con_cambio": 205,
+   "intervalos": 316
+  },
+  {
+   "frase": 19,
+   "variacion_media": 0.15,
+   "con_cambio": 281,
+   "intervalos": 320
+  },
+  {
+   "frase": 20,
+   "variacion_media": 2.7157,
+   "con_cambio": 323,
+   "intervalos": 323
+  },
+  {
+   "frase": 21,
+   "variacion_media": 2.1221,
+   "con_cambio": 276,
+   "intervalos": 276
+  },
+  {
+   "frase": 22,
+   "variacion_media": 3.1458,
+   "con_cambio": 332,
+   "intervalos": 332
+  }
+ ],
+ "guion": "022156ff7fbaadc9933cc2908ba3265aa53d52b59f88ce5fb9819584eca3308b",
+ "inicio": 0,
+ "fin": 21,
+ "editor": "945cb88f96f4b7ab03cc4d1d53d47f44dd5a61b544f4c6908b1913acb0c82dbe",
+ "edicion": "07",
+ "laminas": {
+  "url": "https://journals.publisso.de/en/publisso_gold/export/pdf/article/934/iprs000111.pdf",
+  "doi": "10.3205/iprs000111",
+  "autoría": "Spindler et al., 2017",
+  "licencia": "https://creativecommons.org/licenses/by/4.0/",
+  "figuras": {
+   "1": {
+    "página": 4,
+    "objeto": 25,
+    "rgb": "7c3ef5e32a23c7535a99121d16c4fec7e5b5b9facddc7c9bc913ceb60fb99979",
+    "dimensiones": [
+     693,
+     582
+    ],
+    "sha256": "da5733511c25c83ce1ab6cc8239ccadbddf01422e340b678f66027826c1bca97",
+    "archivo": "Pared43_Fig1.png"
+   },
+   "2": {
+    "página": 4,
+    "objeto": 26,
+    "rgb": "f753a1c00df61a41f6e1842e3c88ea0ca832921fbceb33a212d0f2d0f1a99d33",
+    "dimensiones": [
+     673,
+     312
+    ],
+    "sha256": "9c76cd8cab0c9ac1cf9e8c4e204c325fb448dacb338f8bf4cc85aff0cbb0f07d",
+    "archivo": "Pared43_Fig2.png"
+   },
+   "5": {
+    "página": 5,
+    "objeto": 33,
+    "rgb": "c4b16d09df9943b7e83b153995a3a0b8ed3b58d2da6814b899f1ba96be216d81",
+    "dimensiones": [
+     521,
+     422
+    ],
+    "sha256": "06dde260ea72c6d928403be09a620c20eda19a680bf1ccb680fafa955f9f8289",
+    "archivo": "Pared43_Fig5.png"
+   },
+   "6": {
+    "página": 6,
+    "objeto": 38,
+    "rgb": "d920439abb1bee2c02fa7c786616e50227df3f2e8271f792bd04f694d949d15d",
+    "dimensiones": [
+     331,
+     280
+    ],
+    "sha256": "4616d36a989ffc975f629a2a41dd343eefdf1fd80fdf1372efc9c4c92c30050d",
+    "archivo": "Pared43_Fig6.png"
+   }
+  },
+  "pdf": "940bbe4bbf1360db2535de0f1032d21373dc8e0fad56b38fd02abf0aebb8c114"
+ },
+ "base": "60ef0dbc8105913543ffaa71286cc776fb24c6c6aeee73fd4e9a12e7dd13b2fa",
+ "fuentes": {
+  "AstraDibujo.h": "5353934148c0be3e0d06f40229b3ca1e31ea25ac689b6dd5649667b79c4af00a",
+  "AstraOperacionVista.cpp": "5bac83a58f19e44dcd530969d0987fe2bb1327034bf9e90ce78e60fd84f25627",
+  "AstraAccesoTorax.cpp": "9179e8c5b8282e6e9052a7b491bc4c08166fb84c0f232082a3ab7c4afb412036",
+  "AstraQuirofano.cpp": "f86163de1aed2e0250ef501e3855d43c5b4c39bde662dd0e1d2d7c0400e49f59",
+  "AstraPielTorax.inl": "a944feaf4aeba7a71a44e2ebda21f9d05c98ec9920415d94d2d17185090fbebb",
+  "AstraTrayectoQ.inl": "9dcc44fbe1316c2ac4a685d8e11c57864b8c2c10adc44cffbd11ec4e79546170",
+  "AstraOperacionInterfaz.cpp": "402d6a49617775c5880ef7b5898c715d5c4928277c273a945af8c392448b7d0d",
+  "AstraOperacion.h": "58b0ee9a3785a9e653c19a4aa034803d9e49c3700939c54672c9520f18981445",
+  "AstraOperacion.cpp": "7ece79429518639aee01d86d07b55da38bd048dcfb3c8d1419e33b8a7d967c2f",
+  "AstraOperacionPiel.cpp": "4c0388884e073049aa0a0e0f23e76bd0a9dbf8a64806ca0a130655bf0001c611",
+  "AstraVerificacion.cpp": "ce2361ea1b31a1383a817a3412ccbaab49dbd680f12451750ea95bee222b552d",
+  "AstraPreguntas.cpp": "18ba5c2538b06632bc526a91b179a57bd034add0fcaf744f333b73635bf13eb9",
+  "AstraApoyoDatos.inl": "41c5df3e305da269b3f79ba0e6f24d8caba2b9282fae1335c567e3dc9370f9f4",
+  "AstraAtlasPared.inl": "cbb21fb294573acd62f171cb5259953fb60ef784049ce4b831620ff62bec3b4d",
+  "AstraClasePared.inl": "919820e1e53253f9455a474a793a1c7202fd362d5ced8cc14c22d24a47d88e43",
+  "AstraEnsayoPared.inl": "b609b625dea292922813bd07c347701a905da01c41a8380d3eb3a9caa522c4af",
+  "AstraFotoPared.inl": "c40b73427e748c50588a6ccbdc9a720bc8d5339a7c66dc30dc7880373718909c",
+  "AstraParedVascular.h": "b577feacd5acd75b3d680e2982dba56f8a3af8a1c15455d187394d18ff37ef5b",
+  "AstraInjerto.inl": "656b3fcb45e76b9c6e95f303d78e89099d1119f47d80f4ebf291418352e7053f",
+  "AstraSeccionArco.inl": "bba40d976580db3a316f36fefe36328797c504cd2e8e5cf31e4c667f7aea0676",
+  "AstraEnsayoPiel.inl": "e729599b4e8a6c405d3231f5b938f070c00c0358b67f75a86ced0be7f8718d9a",
+  "AstraPreguntas.h": "7908a4f8cdc476a994f2fcf76074abf3a9e1e175fff70ea469f6c29f5ea89c3d"
+ }
+}

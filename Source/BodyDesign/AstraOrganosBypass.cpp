@@ -114,7 +114,9 @@ static V Columna(FAstraDibujo& e,V origen,V base,double inicial,double final,
 struct FAnclas
 {
     V Corazon=V(3.50339,7.15338,44.40012);
-    V RenalA=V(2.56714,1.26293,25.98141);
+    // Triángulo 23 de la arteria izquierda (910). El punto se apoya en la pared anterior,
+    // suficientemente lejos del cruce aparente con la vena en el encuadre de la cámara.
+    V RenalA=V(2.10,1.4292288252,26.35);
     V RenalV=V(.79342,3.17158,25.38941);
     V Rinon=V(6.19503,-.29022,25.97805);
     V Cava=V(-.62986,2.26480,27.26165);
@@ -182,13 +184,19 @@ static FPlano Pulmon(FAstraDibujo& e,double u,double segundos,double auricula)
 static FPlano Rinon(FAstraDibujo& e,double u,double segundos,double aorta,double venosa,double pulso,bool conPuente)
 {
     const FAnclas a=Troncos(e,segundos,false,pulso,conPuente);
-    const double t=Suave(.36,.69,u),aparece=Suave(.57,.69,u),cambio=Suave(.69,.92,u);
+    // El primer tramo del relato sigue la aorta. Al nombrar la arteria y la vena ya estamos en la cara anterior.
+    // La escala de presión aparece después, cuando se plantea el gradiente. La sala conserva las mismas entradas.
+    const double t=Suave(.032,.234,u),aparece=Suave(.555,.69,u),cambio=Suave(.69,.92,u);
     const V p=Punto(HaciaRinon,t);
     const V linea=FMath::Lerp(HaciaRinon[0],HaciaRinon[20],t);
     const V centro=FMath::Lerp(V(1.35,-1.26,46.2),V(3.08,1.04,25.80),t)
                   +(p-linea)*(.36*FMath::Sin(UE_DOUBLE_PI*t));
-    const FPlano c={centro,24.2-7.8*t,157.+109.*Suave(.13,.69,u),8.+6.*t};
-    Foco(e,c,p,u);
+    const FPlano c={centro,24.2-7.8*t,157.+109.*Suave(.016,.226,u),8.+6.*t};
+    // La guía indica posición en pantalla, no rapidez de la sangre. Se extingue tras identificar la estructura.
+    if(u<.25)Foco(e,c,p,.30+.45*Suave(.01,.25,u));
+    else if(u<.36)Foco(e,c,a.Rinon,.307+.45*Suave(.25,.36,u));
+    else if(u<.43)Foco(e,c,a.RenalA,.307+.45*Suave(.36,.43,u));
+    else if(u<.55)Foco(e,c,a.RenalV,.307+.45*Suave(.43,.55,u));
     // Ambas columnas nacen en el mismo plano y usan la misma escala gráfica en mmHg.
     constexpr double factor=.036;
     const V pv=Columna(e,a.RenalV,V(1.93,3.48,27.37),factor*5.,factor*(venosa>0.?venosa:18.),aparece,venosa>0.?1.:cambio,Venoso);
@@ -212,6 +220,7 @@ static FPlano Rinon(FAstraDibujo& e,double u,double segundos,double aorta,double
         e.Rotulo(a.RenalA,TEXT("Arteria renal"),1,1.86,Arterial);
         e.Rotulo(a.RenalV,TEXT("Vena renal"),-1,-1.62,Venoso);
         e.Rotulo(a.Rinon,TEXT("Riñón izq."),1,-2.46,Tejido);
+        if(u>=.43&&u<.555)e.Rotulo(a.Cava,TEXT("Cava inferior"),-1,.63,Venoso);
         if(u<.69)e.Rotulo(a.Aorta,TEXT("Aorta"),-1,2.38,Arterial);
         else e.Rotulo((pa+pv)*.5,TEXT("Gradiente"),-1,2.72,Diferencia);
     }

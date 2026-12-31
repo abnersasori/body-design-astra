@@ -1,0 +1,219 @@
+{
+ "titulo": "Piel y hemostasia · ¿Por qué sangra al abrir el pecho?",
+ "archivo": "Piel y hemostasia · Por qué sangra al abrir el pecho.mp4",
+ "bytes": 134334700,
+ "sha256": "632761dd59c2820a558996d230639f45c02ebeca0a94c1d7c4df51d823de912f",
+ "fuente": "Captura de la clase de Unreal Engine. Audio y capítulos en la misma pasada.",
+ "resolucion": [
+  1920,
+  1080
+ ],
+ "cuadros": 7592,
+ "fps": 24,
+ "duracion": 316.3333333333333,
+ "frases": 26,
+ "capitulos": 6,
+ "cortes": [
+  "00:00.000",
+  "00:33.583",
+  "01:50.292",
+  "02:37.708",
+  "03:15.042",
+  "04:16.125"
+ ],
+ "audio": "fc9978d230d11b025c88d1fdb0ac1b03e38e12c13fa7a8c315bfa4b11c1775f6",
+ "menor_correlacion_voz": 0.999842,
+ "correlacion_por_frase": [
+  0.999842,
+  0.999926,
+  0.99994,
+  0.999913,
+  0.999935,
+  0.99993,
+  0.999929,
+  0.999917,
+  0.999924,
+  0.999935,
+  0.999925,
+  0.999927,
+  0.999944,
+  0.999934,
+  0.999942,
+  0.999934,
+  0.99994,
+  0.999944,
+  0.99993,
+  0.999925,
+  0.999941,
+  0.999933,
+  0.999925,
+  0.999933,
+  0.999924,
+  0.999936
+ ],
+ "frecuencia": 24000,
+ "subtitulos": 80,
+ "sha256_srt": "785f14d50017717f3862aeb8c7bda425f11a6e7c00621c6fe544cfefaec706c6",
+ "vacios": 0,
+ "control": "Decodificación de todos los cuadros. Variación entre instantes en el área del modelo a 128 × 72 y comparación punto a punto de la voz decodificada contra la fuente de cada frase. La variación no verifica por sí sola la exactitud de una representación.",
+ "imagen": [
+  {
+   "frase": 1,
+   "variacion_media": 0.5483,
+   "con_cambio": 236,
+   "intervalos": 238
+  },
+  {
+   "frase": 2,
+   "variacion_media": 0.2027,
+   "con_cambio": 191,
+   "intervalos": 264
+  },
+  {
+   "frase": 3,
+   "variacion_media": 0.2322,
+   "con_cambio": 250,
+   "intervalos": 301
+  },
+  {
+   "frase": 4,
+   "variacion_media": 0.999,
+   "con_cambio": 263,
+   "intervalos": 288
+  },
+  {
+   "frase": 5,
+   "variacion_media": 1.4554,
+   "con_cambio": 308,
+   "intervalos": 308
+  },
+  {
+   "frase": 6,
+   "variacion_media": 0.9811,
+   "con_cambio": 312,
+   "intervalos": 312
+  },
+  {
+   "frase": 7,
+   "variacion_media": 2.9275,
+   "con_cambio": 296,
+   "intervalos": 302
+  },
+  {
+   "frase": 8,
+   "variacion_media": 1.5233,
+   "con_cambio": 225,
+   "intervalos": 319
+  },
+  {
+   "frase": 9,
+   "variacion_media": 0.0376,
+   "con_cambio": 85,
+   "intervalos": 306
+  },
+  {
+   "frase": 10,
+   "variacion_media": 0.1185,
+   "con_cambio": 260,
+   "intervalos": 260
+  },
+  {
+   "frase": 11,
+   "variacion_media": 0.8993,
+   "con_cambio": 277,
+   "intervalos": 277
+  },
+  {
+   "frase": 12,
+   "variacion_media": 0.9292,
+   "con_cambio": 287,
+   "intervalos": 287
+  },
+  {
+   "frase": 13,
+   "variacion_media": 0.3731,
+   "con_cambio": 310,
+   "intervalos": 310
+  },
+  {
+   "frase": 14,
+   "variacion_media": 1.0373,
+   "con_cambio": 307,
+   "intervalos": 307
+  },
+  {
+   "frase": 15,
+   "variacion_media": 1.7594,
+   "con_cambio": 278,
+   "intervalos": 278
+  },
+  {
+   "frase": 16,
+   "variacion_media": 1.3505,
+   "con_cambio": 308,
+   "intervalos": 308
+  },
+  {
+   "frase": 17,
+   "variacion_media": 0.5992,
+   "con_cambio": 285,
+   "intervalos": 285
+  },
+  {
+   "frase": 18,
+   "variacion_media": 0.1242,
+   "con_cambio": 303,
+   "intervalos": 303
+  },
+  {
+   "frase": 19,
+   "variacion_media": 0.0947,
+   "con_cambio": 289,
+   "intervalos": 289
+  },
+  {
+   "frase": 20,
+   "variacion_media": 0.317,
+   "con_cambio": 292,
+   "intervalos": 292
+  },
+  {
+   "frase": 21,
+   "variacion_media": 0.1619,
+   "con_cambio": 87,
+   "intervalos": 292
+  },
+  {
+   "frase": 22,
+   "variacion_media": 0.902,
+   "con_cambio": 273,
+   "intervalos": 292
+  },
+  {
+   "frase": 23,
+   "variacion_media": 0.0649,
+   "con_cambio": 158,
+   "intervalos": 233
+  },
+  {
+   "frase": 24,
+   "variacion_media": 0.5172,
+   "con_cambio": 267,
+   "intervalos": 323
+  },
+  {
+   "frase": 25,
+   "variacion_media": 0.1961,
+   "con_cambio": 273,
+   "intervalos": 274
+  },
+  {
+   "frase": 26,
+   "variacion_media": 0.1416,
+   "con_cambio": 254,
+   "intervalos": 318
+  }
+ ],
+ "escenas": "59a3f1978ed957c127e9779c9d91e9bde2eed84983d50749281d79f74d23c6b0",
+ "histologia": "743aa4555b5436c07e7c052b4676ed9e0b92ae19f676e3724ef2d9998ee55d59"
+}

@@ -5,6 +5,9 @@
 #include "AstraOrganosEnRed.h"
 #include "AstraPrediccion.h"
 #include "AstraLecturaCaso.h"
+#include "AstraEcoDocente.h"
+#include "AstraGuiaEco.h"
+#include "AstraQuirofano.h"
 #include "AstraCompararCaudal.h"
 #include "AstraPresionAbdominal.h"
 
@@ -26,9 +29,9 @@ struct FAstraGuardadoBypass{
     AstraCircuitoPuente::Entrada Mandos;
     FVector Viaje=FVector::ZeroVector;
     int32 Parte=-1,Pieza=-1;
-    double Organo=-1.;
+    double Organo=-1.,TiempoVideo=-1.;
     FVector Posicion=FVector::ZeroVector;
-    bool Comparar=false,FaltaRegistro=false;
+    bool Comparar=false,FaltaRegistro=false,VerEfectos=false;
     FString NombrePieza;
     AstraCircuitoPuente::Entrada Traza;
 };
@@ -46,6 +49,17 @@ struct FAstraOperacion {
     using Control=AstraCircuitoPuente::Entrada;
     TArray<Paso> Pasos;
     TMap<FString,int32> PorID;
+    struct FRelacionPaso {
+        FString Pregunta,Sitio,Local,Alcance,Pendiente,Destino,Fuente,URL;
+        int32 Frase=0;
+    };
+    TMap<FString,FRelacionPaso> Efectos;
+    bool CargarEfectos(const A& a);
+    bool EfectosActivos()const{return Panel==TEXT("efectos");}
+    bool EnLecturaRelacionada()const;
+    int PracticaDelPaso()const;
+    bool OrdenEfectos(A& a,const FString& cmd);
+    void DibujarEfectos(P& p);
     TMap<FString,TSharedPtr<FAstraBypassMedia>> Archivo;
     TArray<int32> Principal,Ramas;
     int32 Actual=-1,Frase=0,Pieza=-1,Parte=-1,VolverA=-1,Visible=0;
@@ -67,6 +81,93 @@ struct FAstraOperacion {
     void MostrarEstudio(P& p);
     bool AccionEstudio(A& a,const FString& cmd,double valor);
     bool HabilitaCaso()const;
+    bool EsEco()const;
+    bool EcoAbierta()const{return Lector.Activa()&&EsEco();}
+    double TiempoVideo=-1.;
+    AstraEcoDocente::Mesa Eco;
+    void IniciarEco();
+    bool MandoEco(A& a,const FString& cmd,double valor);
+    void MostrarEco(P& p);
+    TSharedPtr<struct FAstraCorazonCorte> RaizAortica;
+    bool ClaseEco=false,ClaseQ=false,ClaseT=false;
+    struct TramoMamaria{FString Titulo,Clave,Fuente,Enlace,Destino;int32 Local=0,Grupo=0;};
+    TArray<TramoMamaria> OrigenVaso;
+    // Ampliación nativa sobre la misma pieza anatómica. El ensayo congela el
+    // reloj de voz y retoma la clase sin perder la posición del paso quirúrgico.
+    struct LeccionPiel{
+        FString Titulo,Clave,Pregunta,Detalle,Limite,Fuente,Enlace,Destino;
+        int32 Grupo=0,Local=0;
+    };
+    TArray<LeccionPiel> FichasPiel,FichasBorde,FichasPared;
+    bool ClasePared=false,MarcasPared=true;
+    bool CargarPared(TArray<FAstraTexto>& caps);
+    bool PanelPared()const;
+    bool IniciarPared(A& a,int n=0);
+    int FotoPared()const;
+    void GeometriaPared(FAstraDibujo& e,FVector& centro,double& alto,double& giro,double& eleva);
+    void InsertarPared(FAstraDibujo& e,FVector ojo,FVector frente,FVector der,FVector arriba,double focal,double distancia);
+    void MostrarPared(P& p);
+    bool ClaseBorde=false;
+    bool SeguimosIncision=false,DetalleYaVisto=false;
+    bool EntrarDesdeLaGota(A& a,double anterior);
+    bool ContinuarTrasLaGota(A& a);
+    bool CargarBorde(TArray<FAstraTexto>& caps);
+    bool EsPasoBorde()const;
+    // El laboratorio conserva el tiempo de la narración y cambia solo la
+    // observación que se ofrece en la ficha. Índices internos desde cero.
+    int32 FraseObservable()const{
+        if(!PruebaPiel)return FMath::Max(0,Frase);
+        return ClaseBorde?(ControlPiel?18:15):(ControlPiel?19:17);
+    }
+    bool DobleBorde()const;
+    const TArray<LeccionPiel>& LeccionesPiel()const{return ClasePared?FichasPared:ClaseBorde?FichasBorde:FichasPiel;}
+    void GeometriaBorde(FAstraDibujo& e,FVector& centro,double& alto,double& giro,double& eleva);
+    void InsertarBorde(FAstraDibujo& e,FVector ojo,FVector frente,FVector der,FVector arriba,double focal,double distancia);
+    void MostrarBorde(P& p);
+    Registro DesdePiel;
+    bool VuelveAPiel=false;
+    Registro VueltaPiel;
+    bool ClasePiel=false,PruebaPiel=false,ControlPiel=false,CorrePiel=false,VeniaPausada=false;
+    double RelojPiel=0.,NivelPiel=1.;
+    bool CargarPiel(TArray<FAstraTexto>& caps);
+    bool TienePiel()const;
+    bool IniciarPiel(A& a,int n=0,bool borde=false);
+    void ActualizarPiel(A& a,double dt);
+    void GeometriaPiel(FAstraDibujo& e,FVector& centro,double& alto,double& giro,double& eleva);
+    bool TeclaPiel(A& a,const FKey& k);
+    bool MandarPiel(A& a,const FString& c,double f);
+    void MostrarPiel(P& p);
+    Registro VueltaT;
+    bool CargarTrayecto(TArray<FAstraTexto>& caps);
+    bool TieneTrayecto()const;
+    bool IniciarTrayecto(A& a,int n=0);
+    void MostrarTrayecto(P& p);
+    bool TeclaTrayecto(A& a,const FKey& k);
+    bool MandarTrayecto(A& a,const FString& c,double f);
+    void Entender(P& p);
+    AstraQuirofano::Sala Q;
+    bool CargarQuirofano(TArray<FAstraTexto>& caps);
+    bool IniciarQuirofano(A& a,int32 n=INDEX_NONE);
+    void ActualizarQuirofano(A& a,double dt);
+    void MostrarQuirofano(P& p);
+    void MapaQuirofano(P& p);
+    void PlacaQuirofano(P& p);
+    void DatosQuirofano(P& p);
+    bool MandarQuirofano(A& a,const FString& c,double f);
+    bool TeclaQuirofano(A& a,const FKey& k);
+    struct MemoriaEco {
+        Registro Paso{},Camara{};
+        AstraEcoDocente::Mesa Origen;
+        double Continuar=-1.;
+        bool Valida=false;
+    } RetornoEco;
+    TArray<FString> TitulosEco,NotasEco;
+    AstraGuiaEco::Muestra EscenaEco;
+    bool IniciarGuiaEco(A& a,int32 frase=INDEX_NONE);
+    bool MandarGuiaEco(A& a,const FString& cmd,double f);
+    void MostrarGuiaEco(P& p);
+    void ActualizarGuiaEco(A& a);
+    void DejarGuiaEco(A& a,bool conservarPunto);
     bool MandoDeCaso(A& a,const FString& cmd,double posicion);
     void CentrarCaso(A& a);
     void MostrarCaso(P& p);
@@ -77,6 +178,22 @@ struct FAstraOperacion {
     TArray<FVector> Trayecto;
     TStrongObjectPtr<UMaterialInterface> Material,Previo;
     FAstraConsultaCardio Busca;
+    TSharedPtr<struct FAstraPreguntas> Dudas;
+    // La leyenda es una explicación propia. Está enlazada con una frase, pero nunca le presta texto a la voz.
+    struct LecturaFigura {
+        FString Id,Nombre,Pregunta,Familia,Fuente,Enlace,Leyenda,Voz,PasoID,Acceso,Previo;
+        int32 Grupo=-1,Numero=0,Total=0,Frase=0,Orden=0;
+        double Tiempo=0.;
+    };
+    TArray<LecturaFigura> Figuras;
+    TArray<int32> PrimerasFiguras;
+    int32 Figura=0;
+    bool ConsultaExterna=false;
+    void CargarFiguras(const A& a);
+    int32 FiguraDe(const FAstraResultadoCardio& resultado)const;
+    void PresentarFiguras(P& p);
+    bool MandarFigura(A& a,const FString& c);
+    void VerFigura(A& a,bool interactiva);
     FVector FocoCM=FVector::ZeroVector,Posicion=FVector::ZeroVector;
     FVector Viaje=FVector::ZeroVector,AntesDeVolver=FVector::ZeroVector;
     Medida Serie,Base,Traza;

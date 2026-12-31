@@ -116,7 +116,7 @@ def sincronizar_coordinacion_en_ejecutable():
             shutil.copy2(lp(src_f), lp(dst_f))
             copiados += 1
     cat_dst = destino / "distribucion_cardio.json"
-    if not os.path.isfile(lp(cat_dst)):
+    if not os.path.isfile(lp(cat_dst)) or os.stat(lp(cat_dst)).st_size != os.stat(lp(catalogo)).st_size:
         os.makedirs(lp(destino), exist_ok=True)
         shutil.copy2(lp(catalogo), lp(cat_dst))
     if copiados:

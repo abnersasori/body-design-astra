@@ -1,5 +1,8 @@
 #include "AstraTriplano.h"
+#include "Materials/MaterialInterface.h"
+#include "AstraParedVascular.h"
 #include "AstraOperacion.h"
+#include "AstraPreguntas.h"
 #include "AstraPruebaMemoria.h"
 #include "AstraRetornoCardio.h"
 #include "Circulacion.h"
@@ -32,7 +35,17 @@ void ACirculacion::VerificarAtlas(){
     const bool TCPrueba=FParse::Param(FCommandLine::Get(),TEXT("AstraTresPlanos"));
     const bool SerieMapa=FParse::Param(FCommandLine::Get(),TEXT("AstraOrientarLocal"));
     const bool SeriePanel=FParse::Param(FCommandLine::Get(),TEXT("AstraPanelLocal"));
-    const FString Raiz=FPaths::ProjectSavedDir()/(PruebaPuente?TEXT("ComprobacionPuente"):PruebaVaso?TEXT("ComprobacionVaso"):PruebaRedCardio?TEXT("ComprobacionRegreso"):PruebaLectura?TEXT("ComprobacionLectura"):TCPrueba?TEXT("ComprobacionTresPlanos"):SerieMapa?TEXT("ComprobacionUbicar"):SeriePanel?TEXT("ComprobacionPanelAstra"):TEXT("ComprobacionAstra"));
+    FString Raiz=FPaths::ProjectSavedDir()/(PruebaPuente?TEXT("ComprobacionPuente"):PruebaVaso?TEXT("ComprobacionVaso"):PruebaRedCardio?TEXT("ComprobacionRegreso"):PruebaLectura?TEXT("ComprobacionLectura"):TCPrueba?TEXT("ComprobacionTresPlanos"):SerieMapa?TEXT("ComprobacionUbicar"):SeriePanel?TEXT("ComprobacionPanelAstra"):TEXT("ComprobacionAstra"));
+    // El comprobador usa una subcarpeta única y local. Nunca interpreta una ruta del usuario.
+    if(PruebaPuente){
+        FString Lote;
+        if(FParse::Value(FCommandLine::Get(),TEXT("PuenteLote="),Lote)&&Lote.Len()==32){
+            bool Limpio=true;
+            for(TCHAR Letra:Lote)if(!FChar::IsHexDigit(Letra))Limpio=false;
+            if(Limpio)Raiz=Raiz/Lote;
+        }
+    }
+    const bool SinFotos=PruebaPuente&&FParse::Param(FCommandLine::Get(),TEXT("PuenteSinFotos"));
     const FString Ruta=Raiz/TEXT("PruebaNativa.txt");
     // Conservar también en memoria cada comprobación. Una lectura concurrente de la
     // consola de diagnóstico podía bloquear temporalmente el archivo de Windows.
@@ -46,7 +59,7 @@ void ACirculacion::VerificarAtlas(){
         Informe(FString(Cumple?TEXT("OK  "):TEXT("FALLO  "))+Texto);
     };
     auto Foto=[&](const FString& Nombre){
-        FScreenshotRequest::RequestScreenshot(Raiz/(Nombre+TEXT(".png")),true,false);
+        if(!SinFotos)FScreenshotRequest::RequestScreenshot(Raiz/(Nombre+TEXT(".png")),true,false);
     };
     auto Fin=[&](){
         Informe(FString::Printf(TEXT("FIN   fallos=%d"),FallosAstra));DiagnosticoAstra=false;
@@ -69,6 +82,73 @@ void ACirculacion::VerificarAtlas(){
 if(PruebaPuente){
     if(F==15)AbreAtlas(TEXT("inicio"));
     if(F<23)return;
+#if UE_BUILD_SHIPPING
+    // Carta de control del material. Compara 19 encuadres de cine con el editor y
+    // otros cuatro desde el visor normal. El lote solo admite acciones enumeradas.
+    if(FParse::Param(FCommandLine::Get(),TEXT("PuenteMuestrasPared"))){
+        if(!Atlas||!Atlas->Operacion||SinFotos){
+            Verifica(false,TEXT("No se pudo iniciar el control visual de pared"));Fin();return;
+        }
+        auto& visor=*Atlas;
+        auto& curso=*visor.Operacion;
+        struct FMuestraLocal {const TCHAR* Id;const TCHAR* Nombre;double Pos;bool Cine;int32 Panel;};
+        static const FMuestraLocal vistas[]={
+            {TEXT("by_pared"),TEXT("p01x560"),0.06596287060127459,true,0},
+            {TEXT("by_pared"),TEXT("p05x560"),0.2483458021612635,true,0},
+            {TEXT("by_pared"),TEXT("p06x930"),0.3143225270157938,true,0},
+            {TEXT("by_pared"),TEXT("p08x560"),0.3955056802438349,true,0},
+            {TEXT("by_pared"),TEXT("p09x560"),0.4437240232751454,true,0},
+            {TEXT("by_pared"),TEXT("p10x560"),0.490684400110834,true,0},
+            {TEXT("by_pared"),TEXT("p11x560"),0.5376115267387088,true,0},
+            {TEXT("by_pared"),TEXT("p13x337"),0.617080770296481,true,0},
+            {TEXT("by_pared"),TEXT("p13x532"),0.6251044610695483,true,0},
+            {TEXT("by_pared"),TEXT("p15x560"),0.7197949570518148,true,0},
+            {TEXT("by_pared"),TEXT("p17x641"),0.8103625658077029,true,0},
+            {TEXT("by_pared"),TEXT("p18x560"),0.8510335272928788,true,0},
+            {TEXT("by_pared"),TEXT("p20x560"),0.9369797727902467,true,0},
+            {TEXT("by_pared"),TEXT("p21x560"),0.9797007481296758,true,0},
+            {TEXT("by_esternon"),TEXT("esternonx680"),0.68,true,0},
+            {TEXT("by_separador"),TEXT("separadorx371"),0.371,true,0},
+            {TEXT("by_mamaria"),TEXT("mamariax495"),0.495,true,0},
+            {TEXT("by_mamaria"),TEXT("mamariax556"),0.556,true,0},
+            {TEXT("by_mamaria"),TEXT("mamariax646"),0.646,true,0},
+            {TEXT("by_mamaria"),TEXT("mamariax537"),0.537,false,0},
+            {TEXT("by_pared"),TEXT("puntodevista0"),0.4771404821280133,false,0},
+            {TEXT("by_pared"),TEXT("puntodevista1"),0.4771404821280133,false,1},
+            {TEXT("by_pared"),TEXT("puntodevista2"),0.4771404821280133,false,2},
+        };
+        constexpr int32 Periodo=34;
+        const int32 i=(F-23)/Periodo;
+        const int32 pulso=(F-23)%Periodo;
+        if(i>=static_cast<int32>(UE_ARRAY_COUNT(vistas))){Fin();return;}
+        const auto& toma=vistas[i];
+        if(pulso==0){
+            if(!toma.Cine&&visor.Grabador)visor.FinalizarCaptura();
+            const auto* indice=visor.Indice.Find(toma.Id);
+            if(!indice||toma.Cine!=visor.Grabador.IsValid()){
+                Verifica(false,FString(TEXT("Modo o plano no disponible  "))+toma.Nombre);Fin();return;
+            }
+            visor.Ver(*indice);visor.VistaLimpia=toma.Cine;
+            if(!toma.Cine&&!visor.Pausa)visor.CambiarPausa();
+            if(auto* pc=GetWorld()->GetFirstPlayerController())pc->bShowMouseCursor=false;
+        }
+        if(toma.Cine||pulso==0)visor.Tiempo=visor.Cap().Duracion*toma.Pos;
+        if(pulso==8&&toma.Panel>0){
+            visor.Tocar(TEXT("op.buscar"));visor.Tocar(TEXT("op.d.nuevo"));
+        }
+        if(pulso==13&&toma.Panel>1)visor.Tocar(TEXT("op.d.masPreguntas"));
+        if(pulso==28){
+            const bool material=curso.Material.IsValid()&&curso.Material.Get()->GetFName()==FName(TEXT("M_AstraPared"));
+            const bool visible=visor.Cap().Id==toma.Id&&(toma.Panel>0?!curso.Panel.IsEmpty():curso.Panel.IsEmpty());
+            const bool enPared=visor.Cap().Id==TEXT("by_pared");
+            Verifica(visible&&(!enPared||(curso.ClasePared&&material)),FString(TEXT("Plano de control  "))+toma.Nombre);
+            Informe(FString::Printf(TEXT("PLANO %s,0,1,%.4f,%d,%d,%d"),toma.Nombre,visor.Tiempo,
+                visor.E.Frase,visor.E.Piel[0].I.Num()/3,visor.E.Organos.Num()));
+            Foto(toma.Nombre);
+        }
+        return;
+    }
+#endif
     if(F==50){
         Verifica(!Atlas,TEXT("El recorrido de fisiología abre el cuerpo"));
         OrdenAstra(TEXT("inicio"));
@@ -184,7 +264,7 @@ if(PruebaPuente){
         a.Ir(TEXT("bypass latido"));mandar(TEXT("op.var.video"),.325);
     }
     if(F==206){
-        Verifica(o.Manual&&o.Fijo&&FMath::IsNearlyEqual(o.Reloj,5.44*.325,.01),TEXT("Revisión independiente del ecocardiograma"));
+        Verifica(o.Manual&&o.Fijo&&FMath::IsNearlyEqual(o.TiempoVideo,44./25.,.00001)&&FMath::Abs(o.Reloj)<.00001,TEXT("Revisión independiente del ecocardiograma"));
         Foto(TEXT("09_Eco"));
     }
     if(F>=212&&F<212+45*5){
@@ -603,15 +683,47 @@ if(PruebaPuente){
     }
 #include "AstraEnsayoCaso.inl"
 #include "AstraEnsayoEstudio.inl"
-    if(F==1782){
-        Verifica(o.Enlace<0&&o.Portada()&&hay(TEXT("op.buscar")),TEXT("Inicio desde el laboratorio deja disponible la búsqueda"));
+#include "AstraEnsayoFiguras.inl"
+#include "AstraEnsayoEco.inl"
+#include "AstraEnsayoGuiaEco.inl"
+#include "AstraEnsayoEfectos.inl"
+#include "AstraEnsayoQuirofano.inl"
+#include "AstraEnsayoPiel.inl"
+#include "AstraEnsayoBorde.inl"
+#include "AstraEnsayoPared.inl"
+    if(F==3800){
+        Verifica(o.Enlace<0&&o.Portada()&&hay(TEXT("op.buscar")),TEXT("Inicio desde la pared deja disponible la búsqueda"));
         if(!FParse::Param(FCommandLine::Get(),TEXT("PuenteConGrafo"))){Fin();return;}
         mandar(TEXT("op.buscar"));o.Texto=TEXT("bypass registro");mandar(TEXT("op.propuesta"));
     }
-    if(F>1782){
+    if(F>3800){
         static int tramoBusqueda=0;
-        if(F>4350){Verifica(false,TEXT("Tiempo de espera del lector"));Fin();return;}
-        if(o.Busca.Ocupada())return;
+        // En Windows la captura sin ventana puede dibujar miles de fotogramas antes
+        // de que termine la primera consulta local. El reloj de la lección avanza a
+        // 24 fps simulados. El lector y el límite de la prueba usan tiempo real.
+        static int ultimoTramo=INDEX_NONE;
+        static double desdeTramo=0.;
+        static bool anotado=false;
+        const double ahora=FPlatformTime::Seconds();
+        if(tramoBusqueda!=ultimoTramo){
+            ultimoTramo=tramoBusqueda;desdeTramo=ahora;anotado=false;
+        }
+        // Actualizar() del lector mantiene el límite de 120 s por consulta.
+        // Los cinco segundos adicionales detectan un visor que no procesa su salida.
+        if(ahora-desdeTramo>125.){
+            Verifica(false,FString::Printf(TEXT("El lector no devolvió el control. Tramo %d"),tramoBusqueda));
+            Fin();return;
+        }
+        if(o.Busca.Ocupada()){
+            // Solo durante esta comprobación no interactiva, ceder la CPU al lector.
+            FPlatformProcess::Sleep(.018f);
+            return;
+        }
+        if(!anotado&&(tramoBusqueda==0||tramoBusqueda==1||tramoBusqueda==5||tramoBusqueda==8||tramoBusqueda==17||tramoBusqueda==21)){
+            anotado=true;
+            Informe(FString::Printf(TEXT("LECTOR  tramo=%d  ms=%.1f  estado=%s"),tramoBusqueda,o.Busca.Milisegundos,*o.Busca.Estado));
+            Verifica(o.Busca.Milisegundos>=0.&&o.Busca.Milisegundos<=120000.&&o.Busca.Error.IsEmpty(),TEXT("Consulta resuelta dentro del límite del visor"));
+        }
         if(tramoBusqueda==0){
             const bool primero=o.Busca.Resultados.Num()&&o.Busca.Resultados[0].Comando==TEXT("bypass registro");
             Verifica(primero,TEXT("Control de duplicados y contrato de búsqueda    /    ")+o.Estado);
@@ -668,7 +780,100 @@ if(PruebaPuente){
             mandar(TEXT("op.volver"));
             Verifica(o.Es(TEXT("registro"))&&o.Enlace<0,TEXT("El resultado de laboratorio conserva la procedencia"));
         }
-        if(tramoBusqueda++>12)Fin();
+        if(tramoBusqueda==7){
+            mandar(TEXT("op.buscar"));
+            o.Texto=o.Figuras[25].Leyenda;
+            mandar(TEXT("op.enviar"));tramoBusqueda=8;return;
+        }
+        if(tramoBusqueda==8){
+            const bool tiene=o.Busca.Resultados.Num()&&o.FiguraDe(o.Busca.Resultados[0])==25;
+            Verifica(tiene,TEXT("El lector recupera la leyenda de origen y su voz independiente   /   ")+o.Estado);
+            if(!tiene){Fin();return;}
+            tramoBusqueda=9;return;
+        }
+        if(tramoBusqueda==9){
+            Verifica(hay(TEXT("op.fig.leer.0")),TEXT("La tarjeta enlaza a la figura"));
+            Foto(TEXT("Ficha_Hallada"));tramoBusqueda=10;return;
+        }
+        if(tramoBusqueda==10){
+            mandar(TEXT("op.fig.leer.0"));
+            Verifica(o.Panel==TEXT("figuras")&&o.Figura==25,TEXT("Aterrizaje en la lectura correcta por F4"));
+            FAstraOperacion::Tecla(a,EKeys::Escape,false);
+            Verifica(o.Panel==TEXT("buscar")&&o.Texto==o.Figuras[25].Leyenda&&!o.Busca.Resultados.IsEmpty(),TEXT("Sigue la consulta anterior"));
+            mandar(TEXT("op.fig.leer.0"));mandar(TEXT("op.fig.estudiar"));tramoBusqueda=11;return;
+        }
+        if(tramoBusqueda==11){
+            Verifica(o.Es(TEXT("espasmo"))&&o.Lector.Activa()&&o.Lector.Paso==1&&o.Frase==3,TEXT("De la coincidencia a la angiografía y a su modelo"));
+            Foto(TEXT("Ficha_Estudio"));
+        }
+        if(tramoBusqueda==12){
+            FAstraOperacion::Abrir(a,TEXT("bypass piel 18"));
+            mandar(TEXT("op.buscar"));o.Texto=TEXT("¿Por qué vuelve a llenarse?");
+            mandar(TEXT("op.enviar"));tramoBusqueda=13;return;
+        }
+        if(tramoBusqueda==13){
+            const bool valido=o.Busca.Resultados.Num()&&o.Busca.Resultados[0].Comando==TEXT("bypass piel")&&
+               o.Busca.Resultados[0].FraseOperacion==18&&o.Busca.Error.IsEmpty();
+            Informe(FString::Printf(TEXT("LECTOR  tramo=%d  ms=%.1f  estado=%s"),tramoBusqueda,o.Busca.Milisegundos,*o.Busca.Estado));
+            Verifica(valido,TEXT("La pregunta elíptica recupera la herida tras retirar el aspirador    /    ")+o.Estado);
+            if(!valido){Fin();return;}
+            tramoBusqueda=14;return;
+        }
+        if(tramoBusqueda==14){
+            Verifica(hay(TEXT("op.hallado.0"))&&hay(TEXT("op.d.anotar")),TEXT("Abrir la respuesta o anotar el hueco en la misma vista"));
+            mandar(TEXT("op.hallado.0"));tramoBusqueda=15;return;
+        }
+        if(tramoBusqueda==15){
+            Verifica(o.ClasePiel&&o.Frase==18&&o.Panel.IsEmpty()&&hay(TEXT("op.p.probar")),TEXT("Desde la pregunta se llega al ensayo visible en Piel 19"));
+            mandar(TEXT("op.buscar"));o.Texto=TEXT("bypass borde 8");mandar(TEXT("op.enviar"));
+            tramoBusqueda=16;return;
+        }
+        if(tramoBusqueda==16){
+            const bool fotoActiva=o.ClaseBorde&&o.Frase==7&&o.Panel.IsEmpty();
+            Verifica(fotoActiva,TEXT("El comando de la micrografía se abre en F4 sin otra ventana"));
+            if(!fotoActiva){Fin();return;}
+            mandar(TEXT("op.buscar"));o.Texto=TEXT("¿Esa muestra es del paciente que estamos viendo?");
+            mandar(TEXT("op.enviar"));tramoBusqueda=17;return;
+        }
+        if(tramoBusqueda==17){
+            const bool local=o.Busca.Resultados.Num()&&o.Busca.Resultados[0].Comando==TEXT("bypass borde")&&
+                o.Busca.Resultados[0].FraseOperacion==7&&o.Busca.Resultados[0].Texto.Contains(TEXT("otra muestra"))&&
+                !o.Busca.Resultados[0].Exacto&&o.Busca.Error.IsEmpty();
+            Verifica(local,TEXT("La duda sobre la procedencia identifica la muestra independiente en pantalla    /    ")+o.Estado);
+            if(!local){Fin();return;}
+            tramoBusqueda=18;return;
+        }
+        if(tramoBusqueda==18){
+            Verifica(hay(TEXT("op.hallado.0")),TEXT("La observación sobre la muestra ofrece una ruta comprobable"));
+            mandar(TEXT("op.hallado.0"));tramoBusqueda=19;return;
+        }
+        if(tramoBusqueda==19){
+            Verifica(o.ClaseBorde&&o.Frase==7&&o.Panel.IsEmpty(),TEXT("La orientación devuelve la foto y el modelo de esa misma región"));
+            mandar(TEXT("op.buscar"));o.Texto=TEXT("bypass pared 6");mandar(TEXT("op.enviar"));
+            tramoBusqueda=20;return;
+        }
+        if(tramoBusqueda==20){
+            const bool lista=o.ClasePared&&o.Frase==5&&o.Panel.IsEmpty()&&o.FotoPared()==2;
+            Verifica(lista,TEXT("Pared 43. F4 lleva al apoyo de la arteria y a la figura 2"));
+            if(!lista){Fin();return;}
+            mandar(TEXT("op.buscar"));o.Texto=TEXT("¿Se deduce la velocidad de la sangre mirando una disección?");
+            mandar(TEXT("op.enviar"));tramoBusqueda=21;return;
+        }
+        if(tramoBusqueda==21){
+            const bool acierto=o.Busca.Resultados.Num()&&o.Busca.Resultados[0].Comando==TEXT("bypass pared")&&
+                o.Busca.Resultados[0].FraseOperacion==6&&!o.Busca.Resultados[0].Exacto&&o.Busca.Error.IsEmpty();
+            Verifica(acierto,TEXT("Pared 43. La consulta libre encuentra la diferencia entre forma y flujo    /    ")+o.Estado);
+            if(!acierto){Fin();return;}
+            tramoBusqueda=22;return;
+        }
+        if(tramoBusqueda==22){
+            mandar(TEXT("op.hallado.0"));tramoBusqueda=23;return;
+        }
+        if(tramoBusqueda==23){
+            Verifica(o.ClasePared&&o.Frase==6&&o.Panel.IsEmpty()&&o.FotoPared()==5,TEXT("Pared 43. El resultado enfoca la conexión y la figura 5"));
+            Fin();return;
+        }
+        tramoBusqueda++;
     }
     return;
 }

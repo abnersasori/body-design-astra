@@ -2,6 +2,7 @@
 // Datos en coordenadas del atlas. Lectura educativa de vasos y ultrasonido.
 #include "AstraInjerto.h"
 #include "AstraLatido.h"
+#include "AstraAccesoTorax.h"
 
 namespace AstraInjerto
 {
@@ -278,6 +279,10 @@ struct Estado
     double u,tiempo,pulso,camino;
     bool puente,caso,y,torax,eco;
     bool circuito=false,red=false;
+    // Paso 19 y su ampliación T. El resto de las
+    // escenas, incluidos los laboratorios, conserva la ventana anterior.
+    bool dosVias=false;
+    double localizar=0.;
     double injertoT=0.,nativaT=0.,distalT=0.;
     // campo mantiene la DA a la vista durante la explicación exterior.
     // adherencia regula el movimiento del tejido próximo, sin detener el ventrículo.
@@ -286,6 +291,7 @@ struct Estado
     {
         return L(pulsoGlobal,pulso,S(3.95,5.8,s)*S(10.68,9.14,s));
     }
+    bool acabadoPared=false;
     double espasmo=0.,ventana=0.;
     double lesion=0.,abrirDA=0.,abrirUnion=0.,resaltar=0.,flujo=0.,riesgo=0.,sensor=0.;
     Estado(int32 f,double progreso,double segundos,bool enTorax=false)
@@ -467,12 +473,44 @@ struct MarcoVaso
     double h=0.,c=Pi*.5,placa=0.,encaje=0.;
     Color pared{},luz{};
     double espasmo=0.;
+    double opuesto=-1.;
+    double Derecha()const{return opuesto<0.?c:opuesto;}
 };
 struct Extremos
 {
     V ext,interior,n;
 };
 inline double Apertura(double u){return .5*Pi*(1.-K(u));}
+inline double AnguloPuente(const Estado& e)
+{
+    if(!e.dosVias)return Apertura(e.abrirUnion);
+    // Una ventana central conserva los dos hombros externos donde se
+    // ve cosida la mamaria. Antes de cubrir la DA se cierra el injerto.
+    return Apertura(S(.18,1.,e.abrirUnion)*(1.-.50*S(.0,.087,e.u)));
+}
+inline double AnguloReborde(const Estado& e)
+{
+    const double c=AnguloPuente(e);
+    return e.dosVias?CF::Mayor(c,1.215*S(.0,.050,e.u)):c;
+}
+inline double BiselInterior(double s)
+{
+    // El injerto entra oblicuo. Si ambos perímetros coinciden en todas
+    // las estaciones longitudinales, la pared se invierte en el talón.
+    // Se empareja la luz con estaciones un poco más distales de la
+    // misma DA. No varían su eje, radio ni estrechez. En la punta, cero.
+    const double talon=UnionDA-Semieje;
+    if(s<talon)return .086*S(talon-.30,talon,s);
+    return .043*CF::Mayor(0.,1.-(s-UnionDA)/Semieje);
+}
+inline double AnguloBoca(double u,double c)
+{
+    // Una misma partición angular en ambas paredes, también cuando cambie
+    // el corte. Los índices 16 y 48 coinciden con sus labios móviles.
+    if(u<=.25)return 4.*u*c;
+    if(u>=.75)return Pi-4.*(1.-u)*c;
+    return c+(Pi-2.*c)*(u-.25)*2.;
+}
 inline double RadioLuz(double r){return CF::Menor(CF::R*CF::Esc,.75*r);}
 inline Extremos Arteria(const Marco& f,double ang,double placa)
 {
@@ -492,12 +530,13 @@ struct Encuentro
         lateral=frente^llegada;
         centro=eje.p+eje.a*eje.r;
     }
-    Extremos Borde(double ang)const
+    Extremos Borde(double ang,bool bisel=false)const
     {
         const double s=UnionDA+Semieje*std::cos(ang);
         const Marco marco=EnDA(s,pulso);
         const double h=std::asin(Relacion*std::sin(ang));
         Extremos r=Arteria(marco,h,0.);
+        if(bisel)r.interior=Arteria(EnDA(s+BiselInterior(s),pulso),h,0.).interior;
         r.n=Unidad(r.n+(lateral*std::cos(ang)+frente*std::sin(ang))*1.45);
         return r;
     }
@@ -562,9 +601,14 @@ inline double ArcoReposo(const Ruta& r,double distancia)
 {
     return distancia-DeltaArco(r)*K((distancia-2.60)/2.50);
 }
-inline Extremos Perfil(const MarcoVaso& r,double a,const Encuentro* entrada)
+inline Extremos Perfil(const MarcoVaso& r,double a,const Encuentro* entrada,bool bisel=false,const Marco* interno=nullptr)
 {
-    if(!entrada)return Arteria(r.f,a,r.placa);
+    if(!entrada)
+    {
+        Extremos x=Arteria(r.f,a,r.placa);
+        if(interno)x.interior=Arteria(*interno,a,r.placa).interior;
+        return x;
+    }
     const V n=r.f.Radio(a);
     // En el ejemplo de vasoespasmo la pared se repliega. Se conserva el
     // área del anillo de la pared en la sección ideal y varía la de la luz.
@@ -574,7 +618,7 @@ inline Extremos Perfil(const MarcoVaso& r,double a,const Encuentro* entrada)
     Extremos x{r.f.p+n*externa,r.f.p+n*paso,n};
     if(r.encaje>0.)
     {
-        const Extremos y=entrada->Borde(a);
+        const Extremos y=entrada->Borde(a,bisel);
         const V centro=entrada->centro;
         x.ext+=r.encaje*(y.ext-centro-n*r.f.r);
         x.interior+=r.encaje*(y.interior-centro-n*(r.f.r*.739));
@@ -586,33 +630,77 @@ inline double Frente(const MarcoVaso& r,int32 j,double u)
 {
     if(j==0)return L(-Pi,-r.h,u);
     if(j==1)return L(r.h,CF::Mayor(r.h,r.c),u);
-    return L(Pi-r.c,Pi,u);
+    return L(Pi-r.Derecha(),Pi,u);
 }
-static void Conducto(Piel& g,const TArray<MarcoVaso>& arcos,const Encuentro* entrada)
+static void Conducto(Piel& g,const TArray<MarcoVaso>& arcos,const Encuentro* entrada,bool dosVias=false,double pulso=0.,bool acabadoPared=false)
 {
     const int32 pasos=arcos.Num()-1;
     if(pasos<1)return;
+    TArray<Marco> internos;
+    if(dosVias&&!entrada)
+    {
+        internos.Reserve(arcos.Num());
+        for(const MarcoVaso& r:arcos)
+        {
+            const double d=BiselInterior(r.f.s);
+            internos.Add(d>0.?EnDA(r.f.s+d,pulso):r.f);
+        }
+    }
+    auto forma=[&](int32 i,double a)
+    {
+        return Perfil(arcos[i],a,entrada,dosVias,internos.Num()?&internos[i]:nullptr);
+    };
     // La cara que mira al observador retrocede de manera continua. Los dos
     // labios longitudinales se prolongan por el injerto, sin cerrar su boca.
     for(int32 sector=0;sector<3;++sector)
     {
-        const int32 n=sector==0?Muestras*2:Muestras;
+        const int32 n=sector==0?(dosVias&&entrada?4:2)*Muestras:Muestras;
         const int32 b=g.V.Num();
         for(int32 i=0;i<=pasos;++i)
         {
             const MarcoVaso& r=arcos[i];
-            const bool visible=sector==0 || (r.c>1.e-6 && (sector==2 || r.c>r.h+1.e-7));
+            const double corte=sector==2?r.Derecha():r.c;
+            const bool visible=sector==0 || (corte>1.e-6 && (sector==2 || corte>r.h+1.e-7));
             for(int32 j=0;j<=n;++j)
             {
-                const double a=Frente(r,sector,double(j)/n);
-                const Extremos x=Perfil(r,a,entrada);
+                const double u=double(j)/n;
+                double a=Frente(r,sector,u);
+                if(dosVias&&entrada&&sector==0&&r.encaje>0.)
+                    a=L(a,-Pi+AnguloBoca(u,arcos[0].c),S(.58,1.,r.encaje));
+                const Extremos x=forma(i,a);
                 const double v=.941+.068*std::cos(3.*a+.76*r.f.s)+.029*std::sin(8.*a-4.26*r.f.s);
-                g.Vertice(x.ext,x.n,Luz(r.pared,v));
+                Color pared=Luz(r.pared,v);
+                Color interior=r.luz;
+                if(dosVias)
+                {
+                    // El pliegue pertenece a la pared. No se superponen
+                    // discos, ligaduras ni tubos a la luz comunicada.
+                    const double distancia=entrada?arcos[0].f.s-r.f.s:
+                        (std::abs(a)<1.35?.139*std::abs(std::sqrt(
+                         Sq((r.f.s-UnionDA)/Semieje)+Sq(std::sin(a)/Relacion))-1.):1.);
+                    const double borde=S(.066,.015,distancia),linea=S(.024,.0,distancia);
+                    pared=Mez(pared,T(0xFFAB88),.54*borde);
+                    pared=Mez(pared,T(0x973E37),.73*linea);
+                    interior=Mez(interior,T(0x6E2935),.39*linea);
+                }
+                if(acabadoPared){
+                    // Sólo cambia la cara exterior. Respetar el color de la luz,
+                    // los bordes de corte y los trazadores de sangre de la vista doble.
+                    if(entrada){
+                        pared=Mez(pared,T(0xDF8179),.83);
+                        pared.A=182;
+                    }else{
+                        pared=Mez(pared,T(0xB95A4A),.35);
+                        pared.A=183;
+                    }
+                }
+                g.Vertice(x.ext,x.n,pared);
                 const double brillo=.76+.206*CF::Mayor(0.,-std::sin(a));
-                g.Vertice(x.interior,-x.n,Luz(r.luz,brillo));
+                g.Vertice(x.interior,-x.n,Luz(interior,brillo));
                 if(!i||!j)continue;
                 const MarcoVaso& anterior=arcos[i-1];
-                if(!visible && (anterior.c<1.e-6 || (sector==1&&anterior.c<=anterior.h+1.e-7)))continue;
+                if(!visible && ((sector==2?anterior.Derecha():anterior.c)<1.e-6 ||
+                    (sector==1&&anterior.c<=anterior.h+1.e-7)))continue;
                 const int32 k=b+2*(i*(n+1)+j),m=k-2*(n+1);
                 Par(g,m-2,m,k,k-2);
                 Par(g,m-1,m+1,k+1,k-1);
@@ -626,13 +714,14 @@ static void Conducto(Piel& g,const TArray<MarcoVaso>& arcos,const Encuentro* ent
         {
             const MarcoVaso& r=arcos[i];
             if(lado==0 && r.h>r.c+.000001){previo=false;continue;}
-            const double a=lado==0?r.c:Pi-r.c;
-            const Extremos v=Perfil(r,a,entrada);
-            const V normal=Unidad(r.f.n*std::cos(r.c)-r.f.a*((lado==0?1.:-1.)*std::sin(r.c)));
+            const double corte=lado==0?r.c:r.Derecha();
+            const double a=lado==0?corte:Pi-corte;
+            const Extremos v=forma(i,a);
+            const V normal=Unidad(r.f.n*std::cos(corte)-r.f.a*((lado==0?1.:-1.)*std::sin(corte)));
             const int32 b=g.V.Num();
             // Tres tonos distinguen la pared seccionada de la íntima y del relieve de la placa.
             const double espesor=(v.interior-v.ext).Size();
-            const double w=entrada?0.:K((espesor-(r.f.r-RadioLuz(r.f.r)))/.065);
+            const double w=entrada||(dosVias&&r.placa==0.)?0.:K((espesor-(r.f.r-RadioLuz(r.f.r)))/.065);
             const double d=CF::Menor(.74,.026/CF::Mayor(espesor,.001));
             const Color placa=Mez(T(0xF3BA8E,233),T(0xFFD665,233),w);
             const V sitios[]={v.ext,L(v.ext,v.interior,.18*d),L(v.ext,v.interior,d),L(v.ext,v.interior,.88),v.interior};
@@ -640,7 +729,7 @@ static void Conducto(Piel& g,const TArray<MarcoVaso>& arcos,const Encuentro* ent
             for(int32 k=0;k<5;++k)
             {
                 g.Vertice(sitios[k],normal,valores[k]);
-                if(k>0 && previo && (r.c<.5*Pi-1.e-5 || arcos[i-1].c<.5*Pi-1.e-5))
+                if(k>0 && previo && (corte<.5*Pi-1.e-5 || (lado==0?arcos[i-1].c:arcos[i-1].Derecha())<.5*Pi-1.e-5))
                     Par(g,b+k-6,b+k-5,b+k,b+k-1);
             }
             previo=true;
@@ -662,8 +751,10 @@ static void Principal(Piel& g,const Estado& e)
     const Color media=T(0xE16F51),lumen=T(0x82243C),brillo=T(Calido);
     TArray<MarcoVaso> anillos;
     anillos.Reserve(225);
-    const double c=Apertura(e.abrirUnion);
+    const double c=AnguloPuente(e);
     const double q=std::asin(Relacion*std::sin(c));
+    const double ce=AnguloReborde(e);
+    const double qe=std::asin(Relacion*std::sin(ce));
     auto Poner=[&](double s,double h)
     {
         const Marco f=EnDA(s,e.PulsoDA(s));
@@ -674,7 +765,7 @@ static void Principal(Piel& g,const Estado& e)
         if(e.abrirUnion>0.)
         {
             const double x=S(1.04,.59,std::abs(s-UnionDA));
-            corte=L(corte,L(.5*Pi,q,S(0.,.21,e.abrirUnion)),x);
+            corte=L(corte,L(.5*Pi,q,S(0.,e.dosVias?.18:.21,e.abrirUnion)),x);
         }
         const double avance=(e.circuito?1.12:3.58)*e.nativaT;
         const double trazo=MarcaFlujo(e,e.circuito?s-UnionDA:s,avance,1.37);
@@ -688,7 +779,16 @@ static void Principal(Piel& g,const Estado& e)
         l=Mez(l,brillo,trazo*peso*.55*mostrar);
         l=Mez(l,T(Cian),j*.45*mostrar);
         if(e.puente && e.resaltar>0.)p=Mez(p,T(0xFFC391),e.resaltar*cerca*.15);
-        anillos.Add(MarcoVaso{f,h,corte,k,0.,p,l});
+        MarcoVaso anillo{f,h,corte,k,0.,p,l};
+        if(e.dosVias&&std::abs(s-UnionDA)<.65)
+        {
+            // Solo el labio que recibe la mamaria conserva más superficie.
+            // Su límite en la boca coincide con el del injerto en movimiento.
+            anillo.opuesto=corte;
+            const double ala=CF::Menor(h+.54,qe+.135*S(qe,qe-.14,h));
+            anillo.c=L(corte,CF::Mayor(corte,ala),S(.65,.222,std::abs(s-UnionDA)));
+        }
+        anillos.Add(anillo);
     };
     auto Serie=[&](double a,double b,int32 n)
     {
@@ -696,14 +796,16 @@ static void Principal(Piel& g,const Estado& e)
     };
     Serie(-.05,4.2,29);Serie(4.2,Lesion,40);Serie(Lesion,6.1,38);
     Serie(6.1,UnionDA-Semieje,29);
-    for(int32 j=0;j<2*Muestras;++j)
+    const int32 cantidadBoca=(e.dosVias?4:2)*Muestras;
+    for(int32 j=0;j<cantidadBoca;++j)
     {
-        const double a=Pi*(1.-double(j)/(2*Muestras));
+        const double t=double(j)/cantidadBoca;
+        const double a=e.dosVias?Pi-AnguloBoca(t,ce):Pi*(1.-t);
         Poner(UnionDA+Semieje*std::cos(a),e.puente?std::asin(Relacion*e.unionVisible*std::sin(a)):0.);
     }
     Serie(UnionDA+Semieje,8.52,34);Serie(8.52,11.36,29);
     Poner(11.36,0.);
-    Conducto(g,anillos,nullptr);
+    Conducto(g,anillos,nullptr,e.dosVias,e.pulso,e.acabadoPared);
     if(e.fase==15 && e.unionVisible>1.e-6 && e.unionVisible<.999999)
     {
         // Volumen de la pared en el breve intervalo de fusión explicativa.
@@ -720,7 +822,8 @@ static void Principal(Piel& g,const Estado& e)
 }
 static void Injerto(Piel& g,const Estado& e,const Encuentro& boca,const Ruta& r)
 {
-    const double c=Apertura(e.abrirUnion);
+    const double c=AnguloPuente(e);
+    const double ce=AnguloReborde(e);
     const double avance=(e.fase==8?-1.:1.)*e.injertoT*(e.circuito?1.35:3.7);
     const int32 n=int32(r.fin*10.)+24;
     TArray<MarcoVaso> anillos;
@@ -749,7 +852,8 @@ static void Injerto(Piel& g,const Estado& e,const Encuentro& boca,const Ruta& r)
         p=Mez(p,b,onda*.94*e.flujo);
         const Color sangre=Mez(T(0xA1283E),b,onda*.56*e.flujo);
         p=Mez(p,T(0xE68062),.45*espasmo);
-        anillos.Add(MarcoVaso{f,0.,L(.5*Pi,c,abrir)*(1.-mostrar),0.,h,p,sangre,espasmo});
+        const double corte=L(.5*Pi,c,abrir)+(ce-c)*S(.206,.042,distancia);
+        anillos.Add(MarcoVaso{f,0.,corte*(1.-mostrar),0.,h,p,sangre,espasmo});
     };
     for(int32 i=0;i<=n;++i)
     {
@@ -759,7 +863,7 @@ static void Injerto(Piel& g,const Estado& e,const Encuentro& boca,const Ruta& r)
             Anillo(SitioCalibre);
         Anillo(s);
     }
-    Conducto(g,anillos,&boca);
+    Conducto(g,anillos,&boca,e.dosVias,0.,e.acabadoPared);
     // El borde del extremo libre deja ver la pared y la luz. La cara terminal
     // se retira al terminar de compartir el borde interno y externo con la DA.
     if(e.libre>1.e-6)
@@ -772,6 +876,77 @@ static void Injerto(Piel& g,const Estado& e,const Encuentro& boca,const Ruta& r)
             const V p=L(v.ext,v.interior,k)+anillo.f.t*(.0035*std::sin(Pi*k));
             const V bordeLibre=Unidad(anillo.f.t+v.n*(.57-1.14*k));
             g.Vertice(p,bordeLibre,T(i==0?0xE07967:i==1?0xF6BA9C:i==2?0xCB6555:0xECA184,233));
+        });
+    }
+}
+
+// En el corte de los dos aportes la hebra queda sujeta a las dos caras
+// exteriores. Cada extremo se oculta dentro de su pared. Se representan
+// los mismos 17 puntos ilustrativos de la escena contigua, con el grosor
+// ampliado a escala de lectura. El interior queda libre para los trazadores.
+static void SuturaDosVias(Piel& g,const Estado& v,const Encuentro& b,const Ruta& r,double alto)
+{
+    const double c=AnguloReborde(v);
+    const double apertura=.5*Pi-CF::Menor(c,1.215);
+    const double referencia=CF::Acota(.0051,.0106,alto*.00268);
+    constexpr int32 pasos=16;
+    auto pared=[&](double d,double ang)
+    {
+        const Nodo q=r.Leer(r.fin-d,0.);
+        const Marco f{q.p,b.llegada,b.lateral,b.frente,q.r,q.s};
+        const MarcoVaso anillo{f,0.,c,0.,S(.55,0.,d)};
+        return Perfil(anillo,ang,&b);
+    };
+    for(int32 i=0;i<17;++i)
+    {
+        const double medio=(i+.62)*Tau/17.;
+        const double margen=std::abs(std::remainder(medio-.5*Pi,Tau))-apertura;
+        // Un punto del lado anterior solo se descubre cuando sus dos
+        // extremos tienen pared. Los que pertenecen al corte se retiran.
+        const double aparece=std::sin(medio)>0.?S(.062,.107,v.u):1.;
+        const double vis=L(S(.183,.245,margen)*aparece,1.,S(.922,.948,v.u));
+        if(vis<.04)continue;
+        V centro[pasos+1],normal[pasos+1];
+        double radio[pasos+1];
+        for(int32 j=0;j<=pasos;++j)
+        {
+            const double z=2.*j/pasos-1.;
+            const double ang=medio+.059*z;
+            Extremos cara;
+            if(j<pasos/2)
+            {
+                // Los últimos anillos de la mamaria son rectos y usan el
+                // mismo marco transportado y el mismo encaje que Injerto.
+                const double d=-.048*z;
+                cara=pared(d,ang);
+                // La dirección radial del tubo deja de ser la normal junto
+                // al bisel. Usar las dos tangentes de la pared ya encajada.
+                const V t=Unidad(pared(d+.0001,ang).ext-pared(d-.0001,ang).ext);
+                const V a=Unidad(pared(d,ang+.001).ext-pared(d,ang-.001).ext);
+                cara.n=Unidad(L(b.Borde(ang).n,Unidad(t^a),S(.0,.645,-z)));
+            }else{
+                const double s=UnionDA+(Semieje+.045*z)*std::cos(ang);
+                const double h=std::asin((Relacion+.036*z)*std::sin(ang));
+                cara=Arteria(EnDA(s,b.pulso),h,0.);
+                cara.n=Unidad(L(b.Borde(ang).n,cara.n,S(.0,.59,z)));
+            }
+            normal[j]=cara.n;
+            const double extremo=Sq(Sq(z));
+            radio[j]=referencia*vis*(1.-.34*extremo);
+            centro[j]=cara.ext+cara.n*(.80*radio[j]-CF::Mayor(.008,2.72*radio[j])*extremo);
+        }
+        V a=V::ZeroVector,n=V::ZeroVector;
+        Tela(g,pasos,9,[&](int32 j,int32 k,double u)
+        {
+            if(k==0)
+            {
+                const V tangente=Unidad(centro[j<pasos?j+1:j]-centro[j>0?j-1:j]);
+                n=Perp(normal[j],tangente);
+                a=tangente^n;
+            }
+            const V radial=n*std::cos(Tau*u)+a*std::sin(Tau*u);
+            const Color hilo=Mez(T(0x183953,255),T(0x5497BE,255),S(.03,1.,radial|normal[j]));
+            g.Vertice(centro[j]+radial*radio[j],radial,hilo);
         });
     }
 }
@@ -1032,7 +1207,7 @@ static constexpr int32 AnilloAorta[]={21415,21416,21423,21430,21433,21428,21425,
 inline bool ArcoVisible(const Estado& e)
 {
     return !e.torax && (e.fase<=1 || e.fase==4 || e.fase==5 || e.fase==7 || e.caso ||
-                          e.fase==12 || e.fase==13 || e.fase==16);
+                          e.fase==12 || e.fase==13 || e.fase==16 || e.localizar>0.);
 }
 inline bool BocaAorta(int32 i)
 {
@@ -1099,6 +1274,147 @@ static void Recortar(Piel& g,int32 a,int32 b,int32 c,double da,double db,double 
     }
     for(int32 k=2;k<cantidad;++k)g.Cara(fila[0],fila[k-1],fila[k]);
 }
+// Apoyo local del vaso visible en dos_vias. El relieve y la oclusión se
+// calculan sobre los vértices reales de ACORON03. No se crea una segunda
+// superficie por debajo del vaso ni se toca la posición de su eje.
+struct ApoyoDA
+{
+    struct Estacion{V q;double s,r;};
+    struct Vecino
+    {
+        double distancia=1.e5,altura=0.,s=0.,radio=0.,escala=1.;
+    };
+    struct Punto
+    {
+        double delta=0.,sombra=0.,tono=0.,rama=0.;
+        V normal=V::ZeroVector;
+    };
+    TArray<Punto> trama[2];
+
+    static Vecino Cercano(const TArray<Estacion>& eje,V p)
+    {
+        Vecino r;
+        for(int32 j=1;j<eje.Num();++j)
+        {
+            const auto& a=eje[j-1];const auto& b=eje[j];
+            const V d=b.q-a.q,f=p-a.q;
+            const double den=d.X*d.X+d.Y*d.Y;
+            if(den<1.e-12)continue;
+            const double u=K((d.X*f.X+d.Y*f.Y)/den);
+            const double h=Sq(f.X-d.X*u)+Sq(f.Y-d.Y*u);
+            if(h>=r.distancia)continue;
+            r.distancia=h;r.altura=a.q.Z+d.Z*u;
+            r.s=L(a.s,b.s,u);r.radio=L(a.r,b.r,u);
+            r.escala=1.+d.Z*d.Z/den;
+        }
+        r.distancia=std::sqrt(r.distancia);r.escala=std::sqrt(r.escala);
+        return r;
+    }
+
+    ApoyoDA()
+    {
+        const auto& datos=CF::Archivo();
+        const auto& campo=Campo();
+        for(int32 k=0;k<2;++k)
+        {
+            auto& m=trama[k];
+            m.SetNum(datos.Puntos.Num());
+            const Ruta r=Encuentro(double(k)).Trayecto(false);
+            TArray<Estacion> ad,am;
+            for(int32 j=0;j<=80;++j)
+            {
+                const double s=4.03+.06*j;
+                const Nodo z=DA(s,k);
+                ad.Add(Estacion{campo.Local(z.p),s,z.r});
+            }
+            for(int32 j=0;j<=60;++j)
+            {
+                const double d=.06*j;
+                const Nodo z=r.Leer(r.fin-d,0.);
+                am.Add(Estacion{campo.Local(z.p),d,z.r});
+            }
+            auto pos=[&](int32 j){const auto& x=datos.Puntos[j];return x.P+x.D*k;};
+            for(int32 i=0;i<m.Num();++i)
+            {
+                const auto& x=datos.Puntos[i];
+                if(x.Tipo!=1&&!(x.Tipo>=2&&x.Pieza>1081))continue;
+                const V q=campo.Local(pos(i));
+                if(std::abs(q.X)>=3.||q.Y<=-3.85||q.Y>=1.94||std::abs(q.Z)>=2.45)continue;
+                const Vecino d=Cercano(ad,q);
+                if(x.Tipo!=1)
+                {
+                    // Conservar el trayecto de las ramas pequeñas en la
+                    // pared, salvo en la franja de la DA que se descubre.
+                    // La pieza 1096 también pasa por detrás de la mamaria.
+                    m[i].rama=.57*S(x.Pieza==1096?.52:.30,.10,d.distancia);
+                    continue;
+                }
+                const Vecino a=Cercano(am,q);
+                // La pared externa apoya en el lecho sin invadir la luz.
+                // En la mamaria se conserva libre el trayecto hacia arriba.
+                const double hd=d.altura-.922*d.radio*d.escala;
+                const double ha=a.altura-.874*a.radio*a.escala;
+                const double zona=S(4.17,4.57,d.s)*S(8.72,8.27,d.s);
+                const double wd=S(.39,.139,d.distancia)*zona*S(.50,.29,std::abs(q.Z-hd));
+                const double wa=S(.50,.135,a.distancia)*S(1.88,1.13,a.s)*S(.135,.56,a.s)*S(.53,.32,std::abs(q.Z-ha));
+                const double cara=S(-.04,.29,x.N|campo.n);
+                const double delta=CF::Acota(-.27,.27,L(L(q.Z,ha,wa),hd,wd)-q.Z)*cara;
+                Punto& v=m[i];
+                v.delta=delta;
+                // El borde de la sombra se ensancha y pierde intensidad en
+                // el tramo libre. Permanece adherido al tejido durante el latido.
+                const double hueco=CF::Mayor(0.,ha-q.Z-delta);
+                const double junto=zona*S(.54,.15,std::abs(q.Z+delta-hd));
+                const double cerca=S(3.55,2.73,a.s)*S(.69,.14,std::abs(ha-q.Z-delta));
+                const double sa=cerca*std::exp(-Sq(a.distancia/(a.radio+.068+.38*hueco)));
+                const double sd=junto*std::exp(-Sq(d.distancia/(d.radio+.069)));
+                v.sombra=K(cara*CF::Mayor(sd,.88*sa));
+                v.tono=cara*CF::Mayor(junto*S(.53,.16,d.distancia),
+                    .83*cerca*S(.42,.135,a.distancia)*S(1.94,.92,a.s));
+            }
+            // Una corrección común a cada triángulo impide invertir sus
+            // caras, incluso en el fondo del surco interventricular.
+            TArray<int32> cerca;
+            for(int32 j=0;j<datos.Indices.Num();j+=3)
+            {
+                const int32 a=datos.Indices[j],b=datos.Indices[j+1],c=datos.Indices[j+2];
+                if(datos.Puntos[a].Tipo==1 && (std::abs(m[a].delta)>.00001||
+                   std::abs(m[b].delta)>.00001||std::abs(m[c].delta)>.00001))cerca.Add(j);
+            }
+            for(int32 paso=0;paso<21;++paso)
+            {
+                bool cambio=false;
+                for(int32 j:cerca)
+                {
+                    const int32 a=datos.Indices[j],b=datos.Indices[j+1],c=datos.Indices[j+2];
+                    const V u=pos(b)-pos(a),v=pos(c)-pos(a),n=u^v;
+                    const double den=n|n;
+                    if(den<1.e-18)continue;
+                    // La variación del producto de áreas es lineal, pues
+                    // los tres desplazamientos son paralelos a la misma normal.
+                    const double db=(campo.n^v)|n,dc=(u^campo.n)|n,da=-db-dc;
+                    const double actual=den+da*m[a].delta+db*m[b].delta+dc*m[c].delta;
+                    if(actual>=.205*den&&actual<=3.1*den)continue;
+                    const double pasoArea=(CF::Acota(.235*den,3.*den,actual)-actual)/
+                        CF::Mayor(1.e-20,da*da+db*db+dc*dc);
+                    m[a].delta+=da*pasoArea;m[b].delta+=db*pasoArea;m[c].delta+=dc*pasoArea;
+                    cambio=true;
+                }
+                if(!cambio)break;
+            }
+            auto nuevo=[&](int32 j){return pos(j)+campo.n*m[j].delta;};
+            for(int32 j:cerca)
+            {
+                const int32 a=datos.Indices[j],b=datos.Indices[j+1],c=datos.Indices[j+2];
+                V n=(nuevo(b)-nuevo(a))^(nuevo(c)-nuevo(a));
+                const V previo=(pos(b)-pos(a))^(pos(c)-pos(a));
+                if((previo|(datos.Puntos[a].N+datos.Puntos[b].N+datos.Puntos[c].N))<0.)n=-n;
+                m[a].normal+=n;m[b].normal+=n;m[c].normal+=n;
+            }
+            for(Punto& v:m)if((v.normal|v.normal)>1.e-18)v.normal=Unidad(v.normal);
+        }
+    }
+};
 static void Corazon(Piel& g,const Estado& e,double nivelCorte=20.)
 {
     const auto& datos=CF::Archivo();
@@ -1111,6 +1427,9 @@ static void Corazon(Piel& g,const Estado& e,double nivelCorte=20.)
     if(cortar)plano.Reserve(cuenta);
     const Color region=T(0xC686AD,232),rama=T(0xFF9968),foco=T(0xB06168);
     const V normal=NormalETE(),emisor=OrigenETE();
+    const ApoyoDA* apoyo=nullptr;
+    if(e.dosVias){static const ApoyoDA tejido;apoyo=&tejido;}
+    const double pesoApoyo=apoyo?S(.0,.075,e.u)*(1.-S(.927,1.,e.u)):0.;
     for(int32 i=0;i<cuenta;++i)
     {
         const auto& x=datos.Puntos[i];
@@ -1120,8 +1439,27 @@ static void Corazon(Piel& g,const Estado& e,double nivelCorte=20.)
         V p=x.P+x.D*k;
         const double seccion=CF::Mayor(e.abrirDA,e.abrirUnion);
         p+=t.surco*seccion+t.canal*(e.campo*(1.-seccion));
-        const V n=ArcoVisible(e) && BocaAorta(i)?RadialAorta(p):Unidad(L(x.N,x.N0,k));
+        V n=ArcoVisible(e) && BocaAorta(i)?RadialAorta(p):Unidad(L(x.N,x.N0,k));
         Color color=CF::Realce(x);
+        if(apoyo&&x.Tipo==1)
+        {
+            const auto& a=apoyo->trama[0][i];const auto& b1=apoyo->trama[1][i];
+            const double d=L(a.delta,b1.delta,k);
+            p=L(p,x.P+x.D*k+Campo().n*d,pesoApoyo);
+            const V superficie=L(a.normal,b1.normal,k);
+            if((superficie|superficie)>.01)
+                n=Unidad(L(n,superficie,pesoApoyo*.82*S(.0,.049,std::abs(d))));
+            const double tono=L(a.tono,b1.tono,k)*pesoApoyo;
+            if(tono>.001)
+                color=Mez(color,T(0xBC7053,232),tono*(.265+.285*CF::Ruido(
+                    x.P.X*12.7+x.P.Y*11.5,x.P.Z*11.4+x.P.X*9.8)));
+            color=Luz(color,1.-.77*pesoApoyo*L(a.sombra,b1.sombra,k));
+        }
+        if(apoyo&&x.Tipo>=2&&x.Pieza>1081)
+        {
+            const double nivelRama=L(apoyo->trama[0][i].rama,apoyo->trama[1][i].rama,k);
+            p+=t.surco*((nivelRama-seccion)*pesoApoyo);
+        }
         if(x.Tipo==1 && e.riesgo>.0)color=Mez(color,region,e.riesgo*x.Peso*(.61+.065*std::sin(4.*e.tiempo)));
         if(x.Tipo==3 && !e.caso && e.fase!=16)color=Mez(color,rama,.31*Destello(x.Arco,e.camino*3.58,1.37));
         if(e.eco && x.Tipo==0 && x.P.Y<.85)color=Mez(color,foco,.24);
@@ -1736,7 +2074,27 @@ static Cam Camara(const Estado& v,const Encuentro& b,const Ruta& r,bool extremo=
         case 14:return Viaje(llegada,apoyada,S(.0,.325,u));
         case 15:return Viaje(Viaje(apoyada,extremos,S(.02,.37,u)),exterior,S(.415,.815,u));
         case 2:return Viaje(exterior,unionCerca,S(.16,.60,u));
-        case 3:return Viaje(Viaje(unionCerca,doble,S(.0,.092,u)),intermedio,S(.73,1.,u));
+        case 3:
+        {
+            if(v.dosVias)
+            {
+                // En «ambos trayectos se encuentran» se ve el borde común
+                // entre la mamaria y la DA, conservando los tres recorridos.
+                const Cam reunion{medio+V(-.112,.074,-.087),4.14,-134.,15.};
+                const Cam hilo{b.centro-b.llegada*.169,1.86,-144.,14.};
+                const double detalle=S(.405,.482,u)*(1.-S(.536,.615,u));
+                const Cam inicial=Viaje(unionCerca,reunion,S(.0,.092,u));
+                const Cam normal=Viaje(Viaje(inicial,hilo,detalle),intermedio,S(.73,1.,u));
+                if(v.localizar<=0.)return normal;
+                const Cam raiz{V(2.63,4.52,48.66),22.80,-71.,10.};
+                // Girar dentro del campo despejado antes de admitir las costillas.
+                // El regreso recorre las mismas poses en orden inverso.
+                Cam puente=Viaje(normal,raiz,S(.25,1.,v.localizar));
+                puente.giro=L(normal.giro,raiz.giro,S(.0,.42,v.localizar));
+                return puente;
+            }
+            return Viaje(Viaje(unionCerca,doble,S(.0,.092,u)),intermedio,S(.73,1.,u));
+        }
         case 4:return Viaje(Viaje(intermedio,medida,S(.0,.28,u)),intermedio,S(.79,1.,u));
         case 5:return Viaje(Viaje(intermedio,superior,S(0.,.145,u)),total,S(.72,1.,u));
         case 6:
@@ -1820,7 +2178,7 @@ static void Anclas(FAstraDibujo& e,const Estado& v,const Cam& c,const Encuentro&
         rot(r.Leer(SitioCalibre-.845,0.).p,TEXT("Torácica interna"),-1,.254,Calido);
         if(v.fase==12 && c.alto>16.5)rot(boca,TEXT("Unión distal"),1,-.291,Blanco);
         if(v.fase==12 && v.u>=.38)rot(mitad,TEXT("Espasmo difuso"),1,.003,Rosa);
-        if(v.fase==13)rot(mitad,v.u<.32?TEXT("Luz estrecha"):v.u<.69?TEXT("Cambio de calibre"):TEXT("Luz más amplia"),1,.003,v.u<.52?Rosa:Cian);
+        if(v.fase==13)rot(mitad,v.u<.2?TEXT("Luz estrecha"):v.u<.69?TEXT("Cambio de calibre"):TEXT("Luz más amplia"),1,.003,v.u<.52?Rosa:Cian);
         return;
     }
     if(v.fase==10 || v.fase==11)
@@ -1932,6 +2290,21 @@ static void Anclas(FAstraDibujo& e,const Estado& v,const Cam& c,const Encuentro&
             rot(distal,TEXT("DA distal"),1,-.26,Calido);
             break;
         case 3:
+            if(v.dosVias){
+                if(v.localizar>.63){
+                    if(c.alto>17.)rot(MamariaProximal(false).Leer(0.,0.).p,TEXT("Origen en la subclavia"),1,.04,Calido);
+                    rot(r.Leer(.4*r.fin,0.).p,TEXT("Torácica interna"),-1,.102,Cian);
+                    rot(boca,TEXT("Unión distal"),1,-.14,Blanco);
+                    break;
+                }
+                if(c.alto>3.20)rot(placa,TEXT("La placa permanece"),1,.18,Calido);
+                else rot(SobreDA(6.815,v.pulso,.042),TEXT("DA nativa"),1,.081,Calido);
+                rot(vaso,TEXT("Mamaria · injerto"),-1,.129,Cian);
+                if(v.u>.044&&v.u<.911)
+                    rot(b.Borde(.62*Tau/17.).ext,TEXT("Unión suturada"),-1,-.066,Blanco);
+                rot(distal,TEXT("DA distal"),1,-.084,Calido);
+                break;
+            }
             if(v.red){
                 rot(SobreDA(6.19,v.pulso,.055),TEXT("Coronaria nativa"),1,.239,Calido);
                 rot(vaso,TEXT("Injerto"),-1,.101,Cian);
@@ -2039,12 +2412,37 @@ static void Portaagujas(FAstraDibujo& e,const Estado& v,const Encuentro& b)
     }
 }
 
-static Cam Escena(FAstraDibujo& e,const Estado& v)
+static Cam Escena(FAstraDibujo& e,Estado v)
 {
+    // Si la toma anterior ya mostró la unión, respetar el estado alcanzado.
+    // El pulso y la cámara siguen siendo los de la escena. La reproducción
+    // interactiva normal conserva el proceso completo desde el primer punto.
+    v.acabadoPared=e.Id==TEXT("by_pared")||e.Id==TEXT("by_trayecto")||e.Id==TEXT("by_conducto");
+    bool retomaLuz=false;
+#if WITH_EDITOR
+    if(e.Retoma==FAstraDibujo::ERetoma::SuturaCompleta&&v.fase==15&&e.Id==TEXT("by_encuentro")&&e.Frase==4)
+        v.hilo=1.;
+    if(e.Retoma==FAstraDibujo::ERetoma::LuzAbierta&&v.fase==2&&e.Id==TEXT("by_union")&&e.Frase==2)
+    {
+        v.abrirUnion=1.;v.flujo=1.;retomaLuz=true;
+    }
+#endif
+    v.dosVias=v.fase==3&&!v.red&&!v.torax&&(e.Id==TEXT("by_dos_vias")||(v.circuito&&e.Id==TEXT("by_trayecto")));
+    if(v.dosVias)
+    {
+        // La pared debe cubrir la luz antes de que las ramas recobren
+        // la posición de la vista exterior. Las marcas ya son externas.
+        // En el paso 19 el origen se identifica al oír "desde la subclavia".
+        // La lección T y las comparaciones conservan su propio reloj.
+        if(e.Id==TEXT("by_dos_vias"))
+            v.localizar=S(.281,.335,v.u)*(1.-S(.407,.461,v.u));
+        const double ventana=(1.-S(.846,.945,v.u))*(1.-S(.11,.68,v.localizar));
+        v.abrirDA*=ventana;v.abrirUnion*=ventana;
+    }
     Piel& g=e.Piel[0];
-    const int32 limite=g.V.Num()+105000;
+    const int32 limite=g.V.Num()+(v.dosVias?120000:105000);
     g.V.Reserve(limite);g.N.Reserve(limite);g.C.Reserve(limite);
-    g.I.Reserve(g.I.Num()+520000);
+    g.I.Reserve(g.I.Num()+(v.dosVias?682000:520000));
     const Encuentro b(v.pulso);
     const Ruta r=b.Trayecto(v.y,v.libre);
     const Cam c=Camara(v,b,r,e.Id==TEXT("by_conducto"));
@@ -2105,10 +2503,12 @@ static Cam Escena(FAstraDibujo& e,const Estado& v)
         Corazon(g,v);
         Principal(g,v);
         if(v.puente)Injerto(g,v,b,r);
-        if(v.fase==15 || v.fase==2 || v.fase==3)Sutura(g,v,b,c.alto);
+        if(v.dosVias)SuturaDosVias(g,v,b,r,c.alto);
+        else if(v.fase==15 || v.fase==2 || v.fase==3)Sutura(g,v,b,c.alto);
         if(!v.torax)
         {
             if(ArcoVisible(v))ContextoSuperior(e,v,r,vista,c.alto,base);
+            if(v.localizar>.42)AstraAccesoTorax::HombroIzquierdo(e);
             if(!v.circuito && v.puente && v.flujo>0. && c.alto>4.)
             {
                 const int32 signo=v.fase==8?-1:1;
@@ -2117,7 +2517,7 @@ static Cam Escena(FAstraDibujo& e,const Estado& v)
             }
             if(v.circuito)TrazasCircuito(e,v,r,vista,c.alto);
             else if(v.abrirDA>.0 || v.abrirUnion>.0)SeguirSangre(e,v,b,r);
-            if(v.fase==2)Portaagujas(e,v,b);
+            if(v.fase==2&&!retomaLuz)Portaagujas(e,v,b);
             if(v.fase==4)Sensor(e,v,r);
             if(v.fase==14 || v.fase==15)Estabilizador(g,v);
             if(v.fase>=12 && v.ventana>.95)
@@ -2141,9 +2541,46 @@ static Cam Escena(FAstraDibujo& e,const Estado& v)
 }
 } // GeometriaPuente
 
+FVector RecorridoMamaria(double Pulso,double Libre,double U,double& Radio)
+{
+    using namespace GeometriaPuente;
+    // Misma interpolación y mismo origen que en EnTorax. El latido ya
+    // está aplicado en Trayecto. No se aplica una segunda vez al leer.
+    static const Ruta alta=MamariaProximal(false);
+    const Ruta baja=Encuentro(K(Tiempo(Pulso))).Trayecto(false,K(Tiempo(Libre)));
+    const double s=K(Tiempo(U))*(alta.fin+baja.fin);
+    const Nodo q=s<=alta.fin?alta.Leer(s,0.):baja.Leer(s-alta.fin,0.);
+    Radio=q.r;
+    return q.p;
+}
+
+// Un trayecto por estado físico. Las estaciones se leen sin reconstruir
+// 125 veces la misma unión ni conservar una caché entre pacientes o fotogramas.
+void MuestrearMamaria(double Pulso,double Libre,TConstArrayView<double> U,TArray<FVector>& Puntos,TArray<double>& Radios)
+{
+    using namespace GeometriaPuente;
+    static const Ruta alta=MamariaProximal(false);
+    const Ruta baja=Encuentro(K(Tiempo(Pulso))).Trayecto(false,K(Tiempo(Libre)));
+    Puntos.Reset(U.Num());Radios.Reset(U.Num());
+    for(double u:U){
+        const double s=K(Tiempo(u))*(alta.fin+baja.fin);
+        const Nodo q=s<=alta.fin?alta.Leer(s,0.):baja.Leer(s-alta.fin,0.);
+        Puntos.Add(q.p);Radios.Add(q.r);
+    }
+}
 double ContraccionETE(double Segundos)
 {
     return GeometriaPuente::Acortamiento(Segundos);
+}
+DatoDeCiclo DatosETE(double Segundos)
+{
+    const auto& s=GeometriaPuente::Modelo().En(GeometriaPuente::Tiempo(Segundos));
+    return {s.P[AstraLatido::AI],s.P[AstraLatido::VI],s.V[AstraLatido::VI],
+        s.Q[AstraLatido::AI],s.Q[AstraLatido::VI],GeometriaPuente::AperturaAV(Segundos,true)};
+}
+double PresionAortaETE(double Segundos)
+{
+    return GeometriaPuente::Modelo().En(GeometriaPuente::Tiempo(Segundos)).P[AstraLatido::Aorta];
 }
 FVector ReferenciaETE(int32 Parte,double Segundos)
 {
@@ -2153,6 +2590,20 @@ void PlanoETE(FAstraDibujo& E,double Segundos)
 {
     GeometriaPuente::Corazon(E.Piel[0],GeometriaPuente::Estado(6,0.,Segundos),7.7);
     GeometriaPuente::ViaPosterior(E.Piel[0]);
+}
+void AntesDeConectar(FAstraDibujo& E,double Segundos)
+{
+    using namespace GeometriaPuente;
+    const Estado v(0,0.,Segundos);
+    Piel& g=E.Piel[0];
+    const int32 base=g.V.Num();
+    Corazon(g,v);
+    Principal(g,v);
+    ContinuarArco(g,base);
+}
+FVector PuntoDA(double Segundos,double S,double Radio)
+{
+    return GeometriaPuente::SobreDA(S,GeometriaPuente::CF::Contraccion(Segundos),Radio);
 }
 void EnTorax(FAstraDibujo& E,double Segundos,bool ConPuente,double Pulso,bool RamasAltas)
 {
@@ -2205,4 +2656,5 @@ void Calibre(FAstraDibujo& E,double Espasmo,double Segundos,
     CentroCM=cam.centro;AltoCM=cam.alto;GiroGrados=cam.giro;ElevGrados=cam.elev;
 }
 } // AstraInjerto
+#include "AstraSeccionArco.inl"
 
