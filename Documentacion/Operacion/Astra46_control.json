@@ -1,0 +1,194 @@
+{
+ "metodo": "astra-skill-operaciones-10",
+ "aplicacion": "astra-campo-09",
+ "zip": "21b1d28f0a3073e98d66ecc274e238ff6c4896457881808bfbb4d8ed787001a2",
+ "bytes": 15130108,
+ "archivos": 93,
+ "verificados": {
+  "estado": "correcto",
+  "archivos_comprobados": 92,
+  "figuras_locales": 19,
+  "ejercicios_con_reparos": 7,
+  "tablas": {
+   "lamina": 115,
+   "origen": 115,
+   "estructura": 2248,
+   "arista": 3664,
+   "pasaje": 381,
+   "busqueda_e5_rowids": 381,
+   "tarea": 9
+  },
+  "limite": "Control de integridad y coherencia interna de esta edición. No valida exactitud clínica ni la identidad del emisor."
+ },
+ "referencias_3d_contrastadas": 115,
+ "vecinos_contrastados": 474,
+ "enlaces_locales": 213,
+ "pruebas_de_relacion": 38,
+ "lecturas_en_ambos_sentidos": 50,
+ "ejemplos": [
+  "condicion_no_cumplida",
+  "respaldado",
+  "respaldado",
+  "respaldado",
+  "sin_respaldo",
+  "respaldado",
+  "respaldado",
+  "respaldado",
+  "estudios_distintos"
+ ],
+ "comparaciones_vectoriales": 575,
+ "prioridad": [
+  "to03",
+  "to04",
+  "to10",
+  "to06",
+  "to08"
+ ],
+ "vectores_contrastados": 381,
+ "casos": 7,
+ "puntos": 28,
+ "grafos": {
+  "autor": {
+   "vectores": 4011,
+   "citas": 431,
+   "temas": 64
+  },
+  "campo": {
+   "vectores": 381,
+   "aristas": 3664,
+   "componentes": 2248
+  }
+ },
+ "original_en_panel": {
+  "original": "TO01 - Dos arterias detrás del esternón.png",
+  "captura": "02.jpg",
+  "recuadro_px": [
+   730,
+   89,
+   1123,
+   419
+  ],
+  "version": "5.1.0",
+  "resultado": "patrón compatible con reutilización de la foto",
+  "pares": 398,
+  "ajuste": 298,
+  "reserva": 100,
+  "mediana_px": 0.247,
+  "p90_px": 0.443,
+  "cobertura": 0.8085,
+  "mapa_original_a_captura_px": [
+   [
+    0.56514,
+    2e-05,
+    730.277
+   ],
+   [
+    -2e-05,
+    0.56514,
+    89.18398
+   ]
+  ]
+ },
+ "modelo_en_otro_panel": {
+  "original": "TO01 - Dos arterias detrás del esternón.png",
+  "captura": "02.jpg",
+  "recuadro_px": [
+   1,
+   51,
+   684,
+   593
+  ],
+  "version": "5.1.0",
+  "resultado": "sin coincidencia de textura comprobable",
+  "pares": 0
+ },
+ "capturas": {
+  "cubierto": "a93fb947a7b164d8b6e00eb10a8ced72c2e44674c06d520bc0a28ada827ae70a",
+  "apartado": "b44894e672b45c3d99af5fb15733503b01293eeae2a6302ed745164b421345b8",
+  "atlas": "6e2bc50b82f887e41fecc7369873c6d32046b85a59ca2845fafa0de49da7edb6",
+  "caso9": "6beb76c467b51d1b2ad7b18f92da94edb8f40515a5ac0b8d6487a80f0e73c0f4"
+ },
+ "aclaracion": "El cotejo de textura comprueba la reproducción de la foto, no la exactitud anatómica. Los ensayos verifican software y procedencia.",
+ "geometria_contrastada": {
+  "version": "astra-campo-09",
+  "muestra": "astra-corazon-07",
+  "iguales": 13,
+  "extensiones": [
+   {
+    "ruta": "Source/BodyDesign/AstraAccesoTorax.cpp",
+    "desde_linea": 1187,
+    "lineas_agregadas": 16,
+    "sha256_09": "284c215332aadb55da19f87f688fa4f8ac891ea1dcdb88553b0be13e141bbfba",
+    "sha256_07": "9179e8c5b8282e6e9052a7b491bc4c08166fb84c0f232082a3ab7c4afb412036"
+   },
+   {
+    "ruta": "Source/BodyDesign/AstraInjerto.inl",
+    "desde_linea": 2594,
+    "lineas_agregadas": 86,
+    "sha256_09": "84f3fec16614bc7df887d9ae89c64cc1971da97f0e21a90dd3452a6384c3073a",
+    "sha256_07": "656b3fcb45e76b9c6e95f303d78e89099d1119f47d80f4ebf291418352e7053f"
+   }
+  ],
+  "archivos_del_proyecto_contrastados": 15,
+  "piezas": 20,
+  "triangulos": 37766,
+  "estados_muestra": 21,
+  "estaciones_muestra": 75,
+  "limite": "Compara las fuentes, las mallas seleccionadas y la geometría de la muestra. No acredita idéntica apariencia en dos renders, equivalencia de navegación ni validez clínica."
+ },
+ "regresion": {
+  "archivos_por_huella": 92,
+  "triangulos": 37766,
+  "estados": 21,
+  "estaciones": 75,
+  "vistas": 22,
+  "subtitulos": 508,
+  "defectos_detectados": [
+   "lado cambiado",
+   "cámara reflejada",
+   "origen flotante",
+   "coronaria antes de la lesión",
+   "rama desconectada",
+   "pulso inmóvil",
+   "malla 1081 desplazada",
+   "empalme superior movido",
+   "formato -1:02",
+   "formato 01:60",
+   "formato 02:01:62",
+   "formato 5",
+   "formato 00:03.1234",
+   "formato 00:13:7",
+   "fin exacto de la clase",
+   "un cuadro de desfase"
+  ]
+ },
+ "montajes": {
+  "vistas": 22,
+  "subtitulos": 508,
+  "capitulos": 71,
+  "bordes_probados": 88,
+  "videos_verificados_por_sha256": 2
+ },
+ "aplicacion_skills": {
+  "lector": {
+   "nombre": "Anatomy Astra · Operaciones",
+   "sha256": "04ce5fa9cbc8bbc58513e2d520db3232502e26ef4797d93b1b411016e4fe5bb6"
+  },
+  "vitrinas": {
+   "Medicina": {
+    "boton": "Ver la pared torácica   ·   05:01",
+    "archivo": "Bypass coronario · Las arterias de la pared torácica.mp4",
+    "cantidad": 1
+   },
+   "Medicina/Operaciones": {
+    "boton": "Ver el bypass   ·   45:10",
+    "archivo": "Bypass coronario · Del tórax al corazón.mp4",
+    "cantidad": 1
+   }
+  },
+  "paquete": {
+   "HDROP_en_memoria": 93,
+   "archivos_identicos": 93
+  }
+ }
+}

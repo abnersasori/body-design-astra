@@ -1,0 +1,47 @@
+{
+ "autores": "Shuo Wang, Tong Ren, Nan Cheng, Li Zhang, Rong Wang",
+ "obra": "Innovative Integration of 4D Cardiovascular Reconstruction and Hologram: Framework Development of a New Visualization Tool for Coronary Artery Bypass Grafting Planning",
+ "revista": "JMIR Medical Informatics",
+ "fecha": "2025",
+ "doi": "10.2196/72237",
+ "publicacion": "https://medinform.jmir.org/2025/1/e72237",
+ "licencia": "https://creativecommons.org/licenses/by/4.0/",
+ "cambios": "Originales completos sin editar",
+ "figuras": [
+  {
+   "archivo": "Figura 3 · Wang 2025.jpg",
+   "figura": 3,
+   "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12483336/#F3",
+   "sha256": "3919ed531fe267f65410b4534cd6f1aa5e956b8c537f2ee0d3bdb299133046a6",
+   "origen": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12483336.1/medinform-v13-e72237-g003.jpg"
+  },
+  {
+   "archivo": "Figura 5 · Wang 2025.jpg",
+   "figura": 5,
+   "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12483336/#F5",
+   "sha256": "9966430976f65950e71132262c09cc4df489eb13ede7ef1fdb81c1e0a38ef00b",
+   "origen": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12483336.1/medinform-v13-e72237-g005.jpg"
+  },
+  {
+   "archivo": "Figura 6 · Wang 2025.jpg",
+   "figura": 6,
+   "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12483336/#F6",
+   "sha256": "178494e33e46a07712247e27b9c1815315f3f98f08c5c8821a7f9c7bbdceff32",
+   "origen": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12483336.1/medinform-v13-e72237-g006.jpg"
+  },
+  {
+   "archivo": "Figura 7 · Wang 2025.jpg",
+   "figura": 7,
+   "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12483336/#F7",
+   "sha256": "8277ffcce373217d63d1df941182ac6f8840c44197c4eac9c4a4d0734a269fc9",
+   "origen": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12483336.1/medinform-v13-e72237-g007.jpg"
+  },
+  {
+   "archivo": "Figura 8 · Wang 2025.jpg",
+   "figura": 8,
+   "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12483336/#F8",
+   "sha256": "11c79a4615a715794c2c55e82dc2d8bd831edc11a9d7a0cf0e2dff0e7916f1b4",
+   "origen": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12483336.1/medinform-v13-e72237-g008.jpg"
+  }
+ ]
+}

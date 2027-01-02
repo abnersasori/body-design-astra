@@ -99,6 +99,7 @@ struct FAstraOperacion {
         int32 Grupo=0,Local=0;
     };
     TArray<LeccionPiel> FichasPiel,FichasBorde,FichasPared;
+    TSharedPtr<struct FAstraCampo45> Campo45;
     bool ClasePared=false,MarcasPared=true;
     bool CargarPared(TArray<FAstraTexto>& caps);
     bool PanelPared()const;

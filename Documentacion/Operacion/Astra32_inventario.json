@@ -1,13 +1,13 @@
 {
  "formato": 1,
- "version": "astra-corazon-07",
- "cantidad_con_grafos": 2211,
+ "version": "astra-campo-09",
+ "cantidad_con_grafos": 2611,
  "grupos": {
   "solucion": [
    {
     "ruta": "AGENTS.md",
-    "bytes": 9796,
-    "sha256": "48a8570ed132b07614e173562de1144fc232d81ee95ac2bd1aad061ab039e985"
+    "bytes": 11572,
+    "sha256": "c46d94a2e8fdb733e7002adcec47904cedfca91eb7256022a1fbec9e26edd18b"
    },
    {
     "ruta": "AnatomyAstra.uproject",
@@ -16,8 +16,13 @@
    },
    {
     "ruta": "CLAUDE.md",
-    "bytes": 7438,
-    "sha256": "efa7ae51852c2eb908008ab51454b5f8b4c0645f38a5098784b34fda411befea"
+    "bytes": 7979,
+    "sha256": "5744331dae5d416af75b8cdd8d6155af6fcd53dedfbe8b4d83679dbb2d7e3161"
+   },
+   {
+    "ruta": "Content/Astra/M_AstraCampo.uasset",
+    "bytes": 87619,
+    "sha256": "fb4068598a2b1c96f9093f6def3f1e8a22b11ceac1e67cbcfee764a7ddcd408a"
    },
    {
     "ruta": "Content/Astra/M_AstraPared.uasset",
@@ -680,6 +685,601 @@
     "sha256": "c7e03761c04361fbedbb87cff12b5e81f15e8602219ad4c7c2a5b56ce07edf8a"
    },
    {
+    "ruta": "Content/Datos/Astra/operacion/laminas/anclas45.json",
+    "bytes": 16219,
+    "sha256": "bb567269fa02555541047ae3f9da8cb32e1e86fc282977963277367b4f131191"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/laminas/arterias45.bin",
+    "bytes": 2368736,
+    "sha256": "1fc4b6aa191c399de9baddc417c3648bcabe2aad11ce0dca75d5823438fbf64e"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/laminas/arterias45.json",
+    "bytes": 7544,
+    "sha256": "d7da1762be54932e066bc2dfbd92d703d0b03cb39b8b0ea12d3729719ce3af97"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/laminas/atlas45.json",
+    "bytes": 271545,
+    "sha256": "31a086b115399dc0f6676ae949277baeca8fafefa7e39de648bc2e1ac825267b"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/laminas/ce01.jpg",
+    "bytes": 33251,
+    "sha256": "7d74aaa625b182c8e9020145f44b834259ab1ba8ee925b15577267f1f23563b8"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/laminas/ce02.jpg",
+    "bytes": 60790,
+    "sha256": "a65716b02264f94011bbca1ef78df0c1f5188f31a1985f67f6e3dab5b9612ecd"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/laminas/ce03.jpg",
+    "bytes": 39933,
+    "sha256": "57dceec5e36c5324cbef783f4ecc5a37a3ef8f13c0f66efa649a5fcbc3863ba4"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/laminas/ce04.jpg",
+    "bytes": 1811029,
+    "sha256": "6550c07d204f5e77423c19a6f3f60282cc31b9b32e40153f763e71887cd84d84"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/laminas/ce05.jpg",
+    "bytes": 2453249,
+    "sha256": "93d2ca6c528c2930ca48bf098f006f0bafad248f91e5597b865e81e8261cbba1"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/laminas/ce06.jpg",
+    "bytes": 2284905,
+    "sha256": "0281aa6dd42ff087f9147ad68bc777ff13a63424ab6de06e3b19277eee21ffb9"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/laminas/ce07.jpg",
+    "bytes": 2262860,
+    "sha256": "c95d22150499f902152739fde4b270075e3406d9ebdd2654bede11760fc90a34"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/laminas/ce08.jpg",
+    "bytes": 118649,
+    "sha256": "4344c994b6229cb34b3b2fefbfcb53ddc7070359061067143b96166f883b3019"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/laminas/ce09.jpg",
+    "bytes": 72952,
+    "sha256": "aaba46f765c7ebc631871157d53c0f18794ac488870ffff003862c906c011dea"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/laminas/ce10.jpg",
+    "bytes": 225557,
+    "sha256": "67dba624b16f44faed8c1cf2f0cde0d4a968b993f902ffa89c5ae9abbf3291d0"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/laminas/ce11.jpg",
+    "bytes": 106152,
+    "sha256": "648ef8f6a4ef4d3d0534af40b54ac885b52429bd7d0751f42173bd94509bf94f"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/laminas/ce12.jpg",
+    "bytes": 76886,
+    "sha256": "b0576193db652683a1f4d6f856353f2b0381f40220ea48e5be65160e70a29a86"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/laminas/ce13.jpg",
+    "bytes": 180624,
+    "sha256": "98e3075ce5316f158a34b40d0046b343044e8b4550a0eae18659bc205d3521b8"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/laminas/ce14.jpg",
+    "bytes": 258585,
+    "sha256": "e3cdf5432a10b411a00d13408213187224edfdfad3c06a104aa188ef7ed9253c"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/laminas/ce15.jpg",
+    "bytes": 157276,
+    "sha256": "a28666e4a8afb4a3711bff76ca39420d14e3f83769143141d464a77a689c0600"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/laminas/ce16.jpg",
+    "bytes": 88590,
+    "sha256": "60606e4ae242d0f025b0cb00857c958de96db30c4475607995459c4ec69ef6d7"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/laminas/ce17.jpg",
+    "bytes": 160912,
+    "sha256": "4a57b0b82ad85ea3847d5a3947cbe9346c762b119bc6fc3ad984b329fc9481d1"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/laminas/ce18.jpg",
+    "bytes": 151108,
+    "sha256": "e2ad5f50f77290888908e7e5c6ea079437f39fe388a16966706eea1785309933"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/laminas/ce19.jpg",
+    "bytes": 153736,
+    "sha256": "facac0f0edf0fdd0344626a01128a6e32785f72c8eb8b2e6412ca1e498475f17"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/laminas/ce20.jpg",
+    "bytes": 51047,
+    "sha256": "748d285a72b1f934ba2f1c4d1ac58e5bbae502f10230236cedd1cb1e696acb26"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/laminas/ce21.jpg",
+    "bytes": 54629,
+    "sha256": "a51dc1438501082b12c9f991696423833da3800dbc1384ff1b359f10efe6fc04"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/laminas/ce22.jpg",
+    "bytes": 222364,
+    "sha256": "168206d1f1dbfe1ca30176a276badab8f686097f752dc6b5c877bcccb6bc2312"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/laminas/ce23.jpg",
+    "bytes": 137498,
+    "sha256": "49073c0bcae194656ad5a94cace272cef154938a7f8f21295b5dda90796a5452"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/laminas/ce24.jpg",
+    "bytes": 319838,
+    "sha256": "bbc3b98c46bcf99ba09deb42fdc67f86dc340e3f8e83c373662c7a2670056a54"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/laminas/ce25.jpg",
+    "bytes": 139568,
+    "sha256": "bc92adf7b4b740bf4499ffb684087bb06f02d0feb63c9a630157cca2435803a7"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/laminas/ce26.jpg",
+    "bytes": 124461,
+    "sha256": "29934c25cba8e5ac14e4909d6fc12e7d03fe4d19bb2a4def62bf5b0a50ef3b58"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/laminas/ce27.jpg",
+    "bytes": 167374,
+    "sha256": "c6cbee8cddc085d98f330832dd136cc77472e318aff7e7a9e245c2e0922a6205"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/laminas/ce28.jpg",
+    "bytes": 268384,
+    "sha256": "ddeb9c87b6732e9ed49a97ce861f4236c3b720435618a5076b9317c488b2f354"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/laminas/ce29.jpg",
+    "bytes": 242489,
+    "sha256": "95745429a4e1db9314cda8df93ba001246dba7539a02371b54b9236176208952"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/laminas/ce30.jpg",
+    "bytes": 79207,
+    "sha256": "609c8a57daa410505376afca5d93178453a9d7d83c47f466002b943ecc1f1eb9"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/laminas/entorno45.bin",
+    "bytes": 1027656,
+    "sha256": "9b14d56ca7283d8c321413e8c6610a5777a450be0ace301066056b9beeb823aa"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/laminas/epicardio45.bin",
+    "bytes": 1005054,
+    "sha256": "2b520e5cc5762014fc0fad16af890b0eb94caf4b1b5f01f7f8abd9cb635c9d9e"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/laminas/ex01.jpg",
+    "bytes": 42233,
+    "sha256": "8866adc1e34388c68a01a32c3aac54cbd4d95cdf19c3bde56f668aa0a2ffbda6"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/laminas/ex02.jpg",
+    "bytes": 107978,
+    "sha256": "e263b7a254ce1f1568deb5d5452dbf00eff5de0d5a40cdfe37ac6a412eed79e1"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/laminas/ex03.jpg",
+    "bytes": 127981,
+    "sha256": "9fbc871c15604d826a9f2dd2d79f1c52cd23d16a023d426e7f729cd02032c855"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/laminas/ex04.jpg",
+    "bytes": 64462,
+    "sha256": "775978ab37c2b2e78ff2f211d3bd4635386e65ce9cf16966302e3f07b727e790"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/laminas/lo01.jpg",
+    "bytes": 117113,
+    "sha256": "086b1e8ad8caff17af34188ee7a5c1b7ccf196efa50826d21493d96a737f9ce2"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/laminas/lo02.jpg",
+    "bytes": 237805,
+    "sha256": "f778313a32d85acf7da0981db3b69c386e823b77f35ec6e717052c6e51b18738"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/laminas/lo03.jpg",
+    "bytes": 344935,
+    "sha256": "ef49bf35b6e3c483b691a0c478a643db0b641f565f96d0adfec06f31d39d2bc8"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/laminas/lo04.jpg",
+    "bytes": 80651,
+    "sha256": "59c56505c312875a7ec72dc9dff2d4845cadaa1266cb9be3f63b7af8d47ffa91"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/laminas/lo05.jpg",
+    "bytes": 124898,
+    "sha256": "7d1f690b7c4640a576c240094d1e96ac95a91f733c7885f61d15ecdb3530b491"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/laminas/lo06.jpg",
+    "bytes": 701766,
+    "sha256": "9f079b6f577d7338861b35f7eed9b156e0f1ba89416d06b38bf65c1c3881d0df"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/laminas/lo07.jpg",
+    "bytes": 108284,
+    "sha256": "edcb105f3637ec5e3015d28820905622539fe25a51ecb60c6a9fc5a5b69407ce"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/laminas/lo08.jpg",
+    "bytes": 89562,
+    "sha256": "96f12b802cca1451eb51fe1684116708969b08768510d8f0198a284785576d80"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/laminas/lo09.jpg",
+    "bytes": 129133,
+    "sha256": "e28afb07b3d728270c88cdd3505488bb2bd02339a6fca308d76d2b12eaaf9d92"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/laminas/lo10.jpg",
+    "bytes": 210629,
+    "sha256": "f45f66cf47d358c98f784597d00431867ef1233a5259b0c10db8db0d2908f0d0"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/laminas/lo11.jpg",
+    "bytes": 120621,
+    "sha256": "76bf5cc6c8da72dbf4341f5bda9fdfbf533126faf734edfc5b6af4822ef07231"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/laminas/lo12.jpg",
+    "bytes": 103557,
+    "sha256": "b3f558c83ed4e9e4ca42d911ef50715a7a706a35cddf2b52f41b533cd6a5a3c0"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/laminas/lo13.jpg",
+    "bytes": 228827,
+    "sha256": "3ae8a024ccc489a9166c0ecc5097ec0e5818c8aaf21da50640254c80129f48e9"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/laminas/lo14.jpg",
+    "bytes": 167492,
+    "sha256": "9396d54360a209ccb7f828de384266463b475c47715ed18bec0bde93f60c184d"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/laminas/lo15.jpg",
+    "bytes": 134554,
+    "sha256": "d88b241b2451124b7941694caa031007879534037cf6eed2cd9be18fb19c13c5"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/laminas/lo16.jpg",
+    "bytes": 143611,
+    "sha256": "e64c5bc12d88d3eb43172813e773e27f413d1a94977494e49199977e0a4be72b"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/laminas/lo17.jpg",
+    "bytes": 179724,
+    "sha256": "7c1766f35067fc09c225a495963d0b6f4a1073acd24477654090372128a7f10f"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/laminas/lo18.jpg",
+    "bytes": 140628,
+    "sha256": "d77888aa8d4f0669da08e11c74e47b10cb9a623836c26cdf9ffc88c95a9a0812"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/laminas/lo19.jpg",
+    "bytes": 100708,
+    "sha256": "8819ee302273876e605d02610260fcac667bd149a79f0997942761f4cc93ea77"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/laminas/lo20.jpg",
+    "bytes": 167955,
+    "sha256": "b83b540fea137e65195fb60ed30f276a4dc254948935830e266fe11376c67993"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/laminas/lo21.jpg",
+    "bytes": 349164,
+    "sha256": "e036034cdfe1065836e0d779dcc899034531d1ca3453aa491ec06237b455d0ea"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/laminas/lo22.jpg",
+    "bytes": 265773,
+    "sha256": "5a0be3dbeeff70ec250fd328ac63471c2adbbfe16d26984cc78cbd554b28427f"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/laminas/lo23.jpg",
+    "bytes": 135057,
+    "sha256": "a27dae6179d7fe7493739da5e1e461ae09bb72e6144c73c76a83fe3eab320d45"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/laminas/lo24.jpg",
+    "bytes": 85915,
+    "sha256": "1ce52c6071b4ea2e0dea8d83cf2800eaf25a2f2dbfed5613fdeb3c2a6a8bd1ca"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/laminas/lo25.jpg",
+    "bytes": 171583,
+    "sha256": "d438039681dc530d0d862ba425ddf741df0eadcb65d77802feadd6d7d2580c9b"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/laminas/lo26.jpg",
+    "bytes": 67339,
+    "sha256": "c5acdf65d3504871f19aef1922480d4e2704fe111d62ce981bb7cbb8fbf482dd"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/laminas/narracion45.bin",
+    "bytes": 5045597,
+    "sha256": "cfd26407b48f02340c631999d02b09a83c02067acfe5f1d90370e8e6d04e4d79"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/laminas/tc03.jpg",
+    "bytes": 171954,
+    "sha256": "3919ed531fe267f65410b4534cd6f1aa5e956b8c537f2ee0d3bdb299133046a6"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/laminas/tc05.jpg",
+    "bytes": 97458,
+    "sha256": "9966430976f65950e71132262c09cc4df489eb13ede7ef1fdb81c1e0a38ef00b"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/laminas/tc06.jpg",
+    "bytes": 238588,
+    "sha256": "178494e33e46a07712247e27b9c1815315f3f98f08c5c8821a7f9c7bbdceff32"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/laminas/tc07.jpg",
+    "bytes": 114784,
+    "sha256": "8277ffcce373217d63d1df941182ac6f8840c44197c4eac9c4a4d0734a269fc9"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/laminas/tc08.jpg",
+    "bytes": 127209,
+    "sha256": "11c79a4615a715794c2c55e82dc2d8bd831edc11a9d7a0cf0e2dff0e7916f1b4"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/laminas/to02.jpg",
+    "bytes": 414218,
+    "sha256": "5bc4e4bba21b7bd4361d66c379ee809a88d9ce43c14b389561a9497d86709c64"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/laminas/to03.jpg",
+    "bytes": 156906,
+    "sha256": "d054112180a963d54ff9fb858a6a99018310240ddc3b96f23144695d27ca20ca"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/laminas/to04.jpg",
+    "bytes": 182344,
+    "sha256": "94e29e840604daa790e19456ee023342f1459ed3c70f8a425ca4e328ce285b91"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/laminas/to05.jpg",
+    "bytes": 139468,
+    "sha256": "4d49be28bb1aca65f9ecff278032ff36fdc3b5aba96ae54e3796d39812ae474a"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/laminas/to08.jpg",
+    "bytes": 280084,
+    "sha256": "57a15a9d7af0e9d79d3133c59eb4c5ac3b3917b6f710571675f6e70e512419c6"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/laminas/to10.jpg",
+    "bytes": 127951,
+    "sha256": "00c847c518b4e917d3b5dbf4ba33f3e8587e760759bab830d18b00e39ef4fbb9"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/laminas/to11.jpg",
+    "bytes": 91841,
+    "sha256": "844829a0dab2c11154ed6fd71d7d495634c26f9c60961c871f684c82ef1a3a9c"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/laminas/to12.jpg",
+    "bytes": 178187,
+    "sha256": "412bfb6ef7b626c75293c3cf7f17aa3b2da7c3f2b9a2e9ffe317ea20ca364600"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/laminas/to13.jpg",
+    "bytes": 290135,
+    "sha256": "29f02b0d6cc4348119a7453a0aac5b38f4850140b5fdb4c6a399763598ff8081"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/laminas/to14.jpg",
+    "bytes": 167368,
+    "sha256": "8ae3c29d29ba141556cee80fa1a4dc01e5a73622a3af0028f483628a7ff5d107"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/laminas/to15.jpg",
+    "bytes": 143375,
+    "sha256": "de83c9b4ac85362a4aca3a5b340044a0d51ccc3cbf2d227d81bccc6ae187dd6c"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/laminas/to16.jpg",
+    "bytes": 389177,
+    "sha256": "719c7a734db4ceccb277e2882427a0dbf57b268b284ea8b53b7c038aaf9c0b76"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/laminas/to17.jpg",
+    "bytes": 169594,
+    "sha256": "b97f5124685fb1310e268c2beff862ade361729fbf9bd0404a62315f9ca73165"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/laminas/to18.jpg",
+    "bytes": 199433,
+    "sha256": "27a5287366e7493010c88f39636c60105527e0c60eabbbb306fc7abc721dd7ca"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/laminas/to19.jpg",
+    "bytes": 340207,
+    "sha256": "768eaa13d1f6ab83c6ef5298f66fda8a597ec0b752fa0889391f31b765bf5d75"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/laminas/to20.jpg",
+    "bytes": 180769,
+    "sha256": "15ee69a52f66df753e4e07d8ddae1e7d0ba61ae8371254336cc7c7a508c19242"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/laminas/to21.jpg",
+    "bytes": 203466,
+    "sha256": "be0bddf6f57f513180e986975eb97d5db5a71e463a6e485e69c6a37bac6effca"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/laminas/to22.jpg",
+    "bytes": 97549,
+    "sha256": "b9b3f1239eac8f0c8c55782475b1c4e4424c49a1187bec83ebfb0df20d1c5a68"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/laminas/to23.jpg",
+    "bytes": 118490,
+    "sha256": "241c9bce022f259a33d90df5c6806b7d6c00893befea68aca254bca355eb3d17"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/laminas/to24.jpg",
+    "bytes": 133312,
+    "sha256": "2c9594a928e62f6340bfb6e444a44c3aadd48d762090410c823a4b1e73c77fc9"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/laminas/vi01.jpg",
+    "bytes": 129267,
+    "sha256": "69cda7358447bc47d9d23db74a157d585eeb073565b5741631ab9d8a05b160da"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/laminas/vi02.jpg",
+    "bytes": 183785,
+    "sha256": "9b800cbb8ae36dd60001d265df92ac7872bd79f2081c3cae86ff1a6e42cc26a4"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/laminas/vi03.jpg",
+    "bytes": 50596,
+    "sha256": "d3c715988baa8e07f9ebc09985e0d873f0147b2d9173cf2a94aad1027b3c5dfd"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/laminas/vi04.jpg",
+    "bytes": 116791,
+    "sha256": "da413d5f838edb5327ae56e2afa10365fe44822b929188233495b12184cb14ff"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/laminas/vi05.jpg",
+    "bytes": 117837,
+    "sha256": "a3dc1fcedf4c26fc8e0bc5b8a2548b53439cdcbfb538a8d9c150cc40c1a7773f"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/laminas/vi06.jpg",
+    "bytes": 103195,
+    "sha256": "e881f0945e7b368f4fb31e03de04d0778d4bc0e55875a4ba627fc6416ed2695e"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/laminas/vi07.jpg",
+    "bytes": 89385,
+    "sha256": "a474a4155e8efb893ba57dc54297ecda7ec48340bea54249f565d7a28f0c02d4"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/laminas/vi08.jpg",
+    "bytes": 94825,
+    "sha256": "10bd88593c7539f64ef6201095cf93c401a182fa098af65c314a8ed48073e26f"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/laminas/vi09.jpg",
+    "bytes": 354894,
+    "sha256": "49cae7336bd136e694750e45077271b9e02eec976c53ca3c5a9c194a5994c708"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/laminas/vi10.jpg",
+    "bytes": 306069,
+    "sha256": "5aba3ec644f32c86b7c2079f26217d6449aaaf7d8d682fa5edefd8ca3a0d2fd1"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/laminas/vi11.jpg",
+    "bytes": 200843,
+    "sha256": "0e4305616834d5cb659b41f1c2493ce5b848dd4a1e16fb2a1064887db76fc7e2"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/laminas/vi12.jpg",
+    "bytes": 229970,
+    "sha256": "7830e667310b818315bd4f7f5af4eca6e61173b927002fa86e7111be36301e67"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/laminas/vi13.jpg",
+    "bytes": 205279,
+    "sha256": "7d7d1793f9d1897bea256f08e271a22e46214d412db8004a4225feb9615300e0"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/laminas/vi14.jpg",
+    "bytes": 107175,
+    "sha256": "49f354efbcccd41260b162f7861e93b10da0f2044c946b4d47e3db5d085361db"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/laminas/vi15.jpg",
+    "bytes": 318408,
+    "sha256": "8dd74da29e2f37c37d12eec048aefe46153abe0e5ec791ad3dd664e3daa80d60"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/laminas/vi16.jpg",
+    "bytes": 58630,
+    "sha256": "4f96fd71dcf49d80ed0ebb701d878e7d1d20b82d22096c6a2f240bff4722e6b6"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/laminas/vi17.jpg",
+    "bytes": 111777,
+    "sha256": "9a4d97ad57ea3e0857b0b3bc7425ec3fdf4b462224ad957ba4f4280adfda1ede"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/laminas/vi18.jpg",
+    "bytes": 80030,
+    "sha256": "3a3cc96f9f5de59f43e95fb6d1f8dcd6bac045bd891e2c94e20c174603e9f7c2"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/laminas/vi19.jpg",
+    "bytes": 70108,
+    "sha256": "6932af01675bfcf8b708ea011c49d417613f26975ea444d088be390bbeebd107"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/laminas/vi20.jpg",
+    "bytes": 257750,
+    "sha256": "c761014f134bf36b3cdf63429d4a87c32cd3b7f92091be6612dd8d9d66423481"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/laminas/vi21.jpg",
+    "bytes": 234794,
+    "sha256": "f0ece0f6234da6e956a873e4f67887612ebf1cd11327236209fc33610d890b94"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/laminas/vi22.jpg",
+    "bytes": 131957,
+    "sha256": "b31bae018c21a1d01f23350caefd8530fe67ab48102119be3b5bee1b7850fca8"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/laminas/vi23.jpg",
+    "bytes": 77948,
+    "sha256": "7421e0bd299487daf25e917abb3430f282fed92f1a2966d8a269aad54539cae7"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/laminas/vi24.jpg",
+    "bytes": 97082,
+    "sha256": "75da1161e6458c934e21182e463f1550a273204ca11d56673027665bc20ebed0"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/laminas/vi25.jpg",
+    "bytes": 202123,
+    "sha256": "bc70a93b396fb314950a9627c6fdfbac638635a75e1602cfec4de5b6cb79df17"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/laminas/vi26.jpg",
+    "bytes": 131736,
+    "sha256": "89864bf80c6a5eb12471326d6d0eb176b8996c15924fae3c67479c042bce2d22"
+   },
+   {
+    "ruta": "Content/Datos/Astra/operacion/laminas/visita45.json",
+    "bytes": 13480,
+    "sha256": "9779bc8189559c976a58c1fe61b0c95fb51216c4dd4ebaa9ae65a2fa662a3415"
+   },
+   {
     "ruta": "Content/Datos/Astra/operacion/pared.json",
     "bytes": 21144,
     "sha256": "022156ff7fbaadc9933cc2908ba3265aa53d52b59f88ce5fb9819584eca3308b"
@@ -771,8 +1371,8 @@
    },
    {
     "ruta": "Coordinacion/distribucion_cardio.json",
-    "bytes": 152349,
-    "sha256": "e5d41f64e05d40a712f63b4d6ecdc3d670c298bd064d1cf8a4898e0eaf4df15b"
+    "bytes": 152685,
+    "sha256": "9341c04d448e544cba88dab07d7b0cb096640b709364183251f3985c796d6829"
    },
    {
     "ruta": "Documentacion/Operacion/Astra32_comparar.png",
@@ -781,8 +1381,8 @@
    },
    {
     "ruta": "Documentacion/Operacion/Astra32_continuar.md",
-    "bytes": 28054,
-    "sha256": "1ffd23efa7923653a0745e0c2a2f3c80462c84e04cc79b107e43061ca2048cf6"
+    "bytes": 29193,
+    "sha256": "3a83ff4a5496ec17af590d4cd03d3b93459a15df847a7bdbee646ecf45e6dd6a"
    },
    {
     "ruta": "Documentacion/Operacion/Astra32_inversion.png",
@@ -791,8 +1391,8 @@
    },
    {
     "ruta": "Documentacion/Operacion/Astra32_pruebas.json",
-    "bytes": 128111,
-    "sha256": "5a73767263a02ddb3a1b630d0fae4470f440c9e62bcd9e0ecd313d6019f01104"
+    "bytes": 133578,
+    "sha256": "737dc5c4a088a0af97876d0aecbf1af665a204c0560081901e9bf6bedd8f795e"
    },
    {
     "ruta": "Documentacion/Operacion/Astra32_retorno.png",
@@ -801,8 +1401,8 @@
    },
    {
     "ruta": "Documentacion/Operacion/Astra32_verificar.py",
-    "bytes": 7124,
-    "sha256": "b3ef1d0cd2cba9ada0c215feb521c35d3dde67dfd89196b7095d3f1acb344777"
+    "bytes": 7122,
+    "sha256": "6c292383413aa189d143d9ff4062706916172ccc6b9f8fe75ac61b0c41b4fb38"
    },
    {
     "ruta": "Documentacion/Operacion/Astra41_conexiones.md",
@@ -860,6 +1460,41 @@
     "sha256": "70cd0403f9da7d65139c15bbbd369b216d8d77da87c663c1e97cd42573ca0495"
    },
    {
+    "ruta": "Documentacion/Operacion/Astra44_control.json",
+    "bytes": 2223,
+    "sha256": "efd7d9afdb76c11ca546470395256d1c7539e00749d54158c4a4e61d80f51498"
+   },
+   {
+    "ruta": "Documentacion/Operacion/Astra44_replicacion.md",
+    "bytes": 4584,
+    "sha256": "9233ccdb95d88c617a7fd888e87b1b00dcff44e9b01dd2c04b84ba38c4ab9541"
+   },
+   {
+    "ruta": "Documentacion/Operacion/Astra45_campo.md",
+    "bytes": 16880,
+    "sha256": "446a1520a83ef9a5f05f1fa5da9e267a7d8634e06ee8587381d32ed244cfd068"
+   },
+   {
+    "ruta": "Documentacion/Operacion/Astra45_control.json",
+    "bytes": 48239,
+    "sha256": "38ed20d8af2924c15cb9932470c7dca9114d6542f3e9992db7c8597c3865b7ac"
+   },
+   {
+    "ruta": "Documentacion/Operacion/Astra46_contrastar.py",
+    "bytes": 3420,
+    "sha256": "054d35317c5f6348da51cfba8ba57e33ccb02e69138591c60842dc4ef01b5de9"
+   },
+   {
+    "ruta": "Documentacion/Operacion/Astra46_control.json",
+    "bytes": 4871,
+    "sha256": "97ccc320338462a4610899f54e23b947b8b269a0fb90d80a34e3609b1efea4cd"
+   },
+   {
+    "ruta": "Documentacion/Operacion/Astra46_disecciones.md",
+    "bytes": 6668,
+    "sha256": "18d0ed12524f9d9a114dc2050baf8ebd3367b0d5f2dedbbc7ef3a6a85d8d90ab"
+   },
+   {
     "ruta": "Documentacion/Operacion/Versiones/astra-corazon-04/AnatomyAstra-04-desde-05.zst",
     "bytes": 24837034,
     "sha256": "eb4caf977626678901c3d5f7d495fb9c654c4185438b0f4f71765c86a0b46a47"
@@ -875,14 +1510,19 @@
     "sha256": "b13ec9cf1c9c342c456986cd0e3f7f7b6055268aeba6430cb2a6062a665c2d81"
    },
    {
+    "ruta": "Documentacion/Operacion/Versiones/astra-corazon-07/AnatomyAstra-07-desde-09.zst",
+    "bytes": 24261493,
+    "sha256": "ea85b54b1188bf313616e7e4d38a2abea32bbeea76150db5dafce8fbc65e2eac"
+   },
+   {
     "ruta": "GUIA_COMPLETA.md",
     "bytes": 63163,
     "sha256": "a280774e0807c7a9ec83bcbc6d89a20e9428baa41c5b1143099dbf20ba6971fc"
    },
    {
     "ruta": "Guiones/criterios/autor.sqlite3",
-    "bytes": 794624,
-    "sha256": "f055ad628973ad5e818392f7e3d1ec3ae9a234277ecbed9226a92e0f66881696"
+    "bytes": 811008,
+    "sha256": "c73174196ef96d44e68936c549a62d00e4fc5bbaf63f1d417598b293fa2043ae"
    },
    {
     "ruta": "Guiones/criterios/consultar.py",
@@ -891,8 +1531,8 @@
    },
    {
     "ruta": "Guiones/criterios/relaciones.json",
-    "bytes": 43696,
-    "sha256": "c3adc71e915dade3126acbf256c27f7f1b52a89bae5d95e06309bc6daba085c9"
+    "bytes": 40947,
+    "sha256": "1ed41b07e16cdc7fd5177dcef22091d1590ab020efc163651c1a5a53e3c0911e"
    },
    {
     "ruta": "Guiones/sincronizar_criterios.py",
@@ -901,18 +1541,158 @@
    },
    {
     "ruta": "Guiones/skills/anatomy-astra-operaciones/SKILL.md",
-    "bytes": 13512,
-    "sha256": "4c4761dedf1d49a57a5f1755573f1353edede2704326906c76d2dfb25d040cd4"
+    "bytes": 22824,
+    "sha256": "04ce5fa9cbc8bbc58513e2d520db3232502e26ef4797d93b1b411016e4fe5bb6"
    },
    {
     "ruta": "Guiones/skills/anatomy-astra-operaciones/agents/openai.yaml",
     "bytes": 301,
-    "sha256": "819c4e70255461666e65fbc6b71a827721159b59aef765ed83ea0d040eed252a"
+    "sha256": "8b38715b30d39fa4f8edb578826bb4d87547f511e5ff974c96ce450ae678c4a0"
+   },
+   {
+    "ruta": "Guiones/skills/anatomy-astra-operaciones/assets/MuestraAstraUso.inl",
+    "bytes": 1178,
+    "sha256": "aa25853ecef764bfa63ed5457345ece988b2a9e199f682a619602b7bfc52b203"
+   },
+   {
+    "ruta": "Guiones/skills/anatomy-astra-operaciones/assets/anatomia.json",
+    "bytes": 1175090,
+    "sha256": "43dbe1e8161303d562198f7c4111bf09f4942ef64e87f86f0381017301cbf2cf"
+   },
+   {
+    "ruta": "Guiones/skills/anatomy-astra-operaciones/assets/campo/apartado.png",
+    "bytes": 1180912,
+    "sha256": "b44894e672b45c3d99af5fb15733503b01293eeae2a6302ed745164b421345b8"
+   },
+   {
+    "ruta": "Guiones/skills/anatomy-astra-operaciones/assets/campo/atlas.png",
+    "bytes": 1368721,
+    "sha256": "6e2bc50b82f887e41fecc7369873c6d32046b85a59ca2845fafa0de49da7edb6"
+   },
+   {
+    "ruta": "Guiones/skills/anatomy-astra-operaciones/assets/campo/caso9.png",
+    "bytes": 1909179,
+    "sha256": "6beb76c467b51d1b2ad7b18f92da94edb8f40515a5ac0b8d6487a80f0e73c0f4"
+   },
+   {
+    "ruta": "Guiones/skills/anatomy-astra-operaciones/assets/campo/cubierto.png",
+    "bytes": 1190533,
+    "sha256": "a93fb947a7b164d8b6e00eb10a8ced72c2e44674c06d520bc0a28ada827ae70a"
+   },
+   {
+    "ruta": "Guiones/skills/anatomy-astra-operaciones/assets/campo/laminas.sqlite3",
+    "bytes": 2670592,
+    "sha256": "880f3da3afd2809dd72b061ef777cf346d9ac5f2f5aac0eccd36a7f51c4831a9"
+   },
+   {
+    "ruta": "Guiones/skills/anatomy-astra-operaciones/assets/campo/reparos.json",
+    "bytes": 6940,
+    "sha256": "44818518e1e701119b9ae4e4b6d0569bd3758417e6059210b8fcd8d00477ba02"
+   },
+   {
+    "ruta": "Guiones/skills/anatomy-astra-operaciones/assets/control.json",
+    "bytes": 9120,
+    "sha256": "b0a9e8bad487a7a24f64742ab7f4c389c3d5a7ea6e2e9909b85d445254bb3a58"
+   },
+   {
+    "ruta": "Guiones/skills/anatomy-astra-operaciones/assets/disecciones/ex01.jpg",
+    "bytes": 42233,
+    "sha256": "8866adc1e34388c68a01a32c3aac54cbd4d95cdf19c3bde56f668aa0a2ffbda6"
+   },
+   {
+    "ruta": "Guiones/skills/anatomy-astra-operaciones/assets/disecciones/ex02.jpg",
+    "bytes": 107978,
+    "sha256": "e263b7a254ce1f1568deb5d5452dbf00eff5de0d5a40cdfe37ac6a412eed79e1"
+   },
+   {
+    "ruta": "Guiones/skills/anatomy-astra-operaciones/assets/disecciones/ex03.jpg",
+    "bytes": 127981,
+    "sha256": "9fbc871c15604d826a9f2dd2d79f1c52cd23d16a023d426e7f729cd02032c855"
+   },
+   {
+    "ruta": "Guiones/skills/anatomy-astra-operaciones/assets/disecciones/ex04.jpg",
+    "bytes": 64462,
+    "sha256": "775978ab37c2b2e78ff2f211d3bd4635386e65ce9cf16966302e3f07b727e790"
+   },
+   {
+    "ruta": "Guiones/skills/anatomy-astra-operaciones/assets/disecciones/tc03.jpg",
+    "bytes": 171954,
+    "sha256": "3919ed531fe267f65410b4534cd6f1aa5e956b8c537f2ee0d3bdb299133046a6"
+   },
+   {
+    "ruta": "Guiones/skills/anatomy-astra-operaciones/assets/disecciones/tc05.jpg",
+    "bytes": 97458,
+    "sha256": "9966430976f65950e71132262c09cc4df489eb13ede7ef1fdb81c1e0a38ef00b"
+   },
+   {
+    "ruta": "Guiones/skills/anatomy-astra-operaciones/assets/disecciones/tc06.jpg",
+    "bytes": 238588,
+    "sha256": "178494e33e46a07712247e27b9c1815315f3f98f08c5c8821a7f9c7bbdceff32"
+   },
+   {
+    "ruta": "Guiones/skills/anatomy-astra-operaciones/assets/disecciones/tc07.jpg",
+    "bytes": 114784,
+    "sha256": "8277ffcce373217d63d1df941182ac6f8840c44197c4eac9c4a4d0734a269fc9"
+   },
+   {
+    "ruta": "Guiones/skills/anatomy-astra-operaciones/assets/disecciones/tc08.jpg",
+    "bytes": 127209,
+    "sha256": "11c79a4615a715794c2c55e82dc2d8bd831edc11a9d7a0cf0e2dff0e7916f1b4"
+   },
+   {
+    "ruta": "Guiones/skills/anatomy-astra-operaciones/assets/disecciones/to01.png",
+    "bytes": 875618,
+    "sha256": "da5733511c25c83ce1ab6cc8239ccadbddf01422e340b678f66027826c1bca97"
+   },
+   {
+    "ruta": "Guiones/skills/anatomy-astra-operaciones/assets/disecciones/to02.jpg",
+    "bytes": 414218,
+    "sha256": "5bc4e4bba21b7bd4361d66c379ee809a88d9ce43c14b389561a9497d86709c64"
+   },
+   {
+    "ruta": "Guiones/skills/anatomy-astra-operaciones/assets/disecciones/to03.jpg",
+    "bytes": 156906,
+    "sha256": "d054112180a963d54ff9fb858a6a99018310240ddc3b96f23144695d27ca20ca"
+   },
+   {
+    "ruta": "Guiones/skills/anatomy-astra-operaciones/assets/disecciones/to04.jpg",
+    "bytes": 182344,
+    "sha256": "94e29e840604daa790e19456ee023342f1459ed3c70f8a425ca4e328ce285b91"
+   },
+   {
+    "ruta": "Guiones/skills/anatomy-astra-operaciones/assets/disecciones/to10.jpg",
+    "bytes": 127951,
+    "sha256": "00c847c518b4e917d3b5dbf4ba33f3e8587e760759bab830d18b00e39ef4fbb9"
+   },
+   {
+    "ruta": "Guiones/skills/anatomy-astra-operaciones/assets/disecciones/to16.jpg",
+    "bytes": 389177,
+    "sha256": "719c7a734db4ceccb277e2882427a0dbf57b268b284ea8b53b7c038aaf9c0b76"
+   },
+   {
+    "ruta": "Guiones/skills/anatomy-astra-operaciones/assets/disecciones/to20.jpg",
+    "bytes": 180769,
+    "sha256": "15ee69a52f66df753e4e07d8ddae1e7d0ba61ae8371254336cc7c7a508c19242"
+   },
+   {
+    "ruta": "Guiones/skills/anatomy-astra-operaciones/assets/disecciones/to21.jpg",
+    "bytes": 203466,
+    "sha256": "be0bddf6f57f513180e986975eb97d5db5a71e463a6e485e69c6a37bac6effca"
+   },
+   {
+    "ruta": "Guiones/skills/anatomy-astra-operaciones/assets/disecciones/vi09.jpg",
+    "bytes": 354894,
+    "sha256": "49cae7336bd136e694750e45077271b9e02eec976c53ca3c5a9c194a5994c708"
+   },
+   {
+    "ruta": "Guiones/skills/anatomy-astra-operaciones/assets/disecciones/vi10.jpg",
+    "bytes": 306069,
+    "sha256": "5aba3ec644f32c86b7c2079f26217d6449aaaf7d8d682fa5edefd8ca3a0d2fd1"
    },
    {
     "ruta": "Guiones/skills/anatomy-astra-operaciones/assets/e5.json",
-    "bytes": 1441847,
-    "sha256": "f1c51295ab9226ba6bd64eb0fd4cd7929686d327708f0d89c526e8ddb62dfbfb"
+    "bytes": 1449667,
+    "sha256": "b07d5df9b3406520799fdeac8e55ecc59ded26b32cd085822340b0c743d58d1b"
    },
    {
     "ruta": "Guiones/skills/anatomy-astra-operaciones/assets/e5_borde.json",
@@ -927,7 +1707,177 @@
    {
     "ruta": "Guiones/skills/anatomy-astra-operaciones/assets/huellas.json",
     "bytes": 1247,
-    "sha256": "bb603645c023c7357b7df4f09ebc6038c0e0ad7e06cfce179b9773713480119b"
+    "sha256": "7a8ab75ce0b485a2682cca82188d8dcc2eb139ce386d961bb572624920deee12"
+   },
+   {
+    "ruta": "Guiones/skills/anatomy-astra-operaciones/assets/montaje.json",
+    "bytes": 127019,
+    "sha256": "bb86ac37f6c5aa454fbc46164a72b428072e6ef6327e2c1e18b1f72120acdf26"
+   },
+   {
+    "ruta": "Guiones/skills/anatomy-astra-operaciones/assets/unreal/Astra43_tejido.usf",
+    "bytes": 24082,
+    "sha256": "70cd0403f9da7d65139c15bbbd369b216d8d77da87c663c1e97cd42573ca0495"
+   },
+   {
+    "ruta": "Guiones/skills/anatomy-astra-operaciones/assets/unreal/AstraAccesoTorax.cpp",
+    "bytes": 64234,
+    "sha256": "9179e8c5b8282e6e9052a7b491bc4c08166fb84c0f232082a3ab7c4afb412036"
+   },
+   {
+    "ruta": "Guiones/skills/anatomy-astra-operaciones/assets/unreal/AstraApoyoDatos.inl",
+    "bytes": 17402,
+    "sha256": "41c5df3e305da269b3f79ba0e6f24d8caba2b9282fae1335c567e3dc9370f9f4"
+   },
+   {
+    "ruta": "Guiones/skills/anatomy-astra-operaciones/assets/unreal/AstraAtlasPared.inl",
+    "bytes": 23290,
+    "sha256": "cbb21fb294573acd62f171cb5259953fb60ef784049ce4b831620ff62bec3b4d"
+   },
+   {
+    "ruta": "Guiones/skills/anatomy-astra-operaciones/assets/unreal/AstraBarreraPiel.h",
+    "bytes": 5862,
+    "sha256": "05a2b8201e8d8e344c69834f17d97edf32daa9010c3a18e1e6679424c55789f4"
+   },
+   {
+    "ruta": "Guiones/skills/anatomy-astra-operaciones/assets/unreal/AstraClasePared.inl",
+    "bytes": 8808,
+    "sha256": "919820e1e53253f9455a474a793a1c7202fd362d5ced8cc14c22d24a47d88e43"
+   },
+   {
+    "ruta": "Guiones/skills/anatomy-astra-operaciones/assets/unreal/AstraDoblePiel.inl",
+    "bytes": 9937,
+    "sha256": "52796cc404879f40887324a97f996b2ceb164d3e82f4777e4bbda74ca0f1ca8a"
+   },
+   {
+    "ruta": "Guiones/skills/anatomy-astra-operaciones/assets/unreal/AstraFotoPared.inl",
+    "bytes": 9606,
+    "sha256": "c40b73427e748c50588a6ccbdc9a720bc8d5339a7c66dc30dc7880373718909c"
+   },
+   {
+    "ruta": "Guiones/skills/anatomy-astra-operaciones/assets/unreal/AstraInjerto.inl",
+    "bytes": 116439,
+    "sha256": "656b3fcb45e76b9c6e95f303d78e89099d1119f47d80f4ebf291418352e7053f"
+   },
+   {
+    "ruta": "Guiones/skills/anatomy-astra-operaciones/assets/unreal/AstraParedVascular.h",
+    "bytes": 1551,
+    "sha256": "b577feacd5acd75b3d680e2982dba56f8a3af8a1c15455d187394d18ff37ef5b"
+   },
+   {
+    "ruta": "Guiones/skills/anatomy-astra-operaciones/assets/unreal/AstraPiel884.inl",
+    "bytes": 3873,
+    "sha256": "2dc3cab063a557525345db1553db9babf070175d92ea583d185998922ad65a69"
+   },
+   {
+    "ruta": "Guiones/skills/anatomy-astra-operaciones/assets/unreal/AstraPielTorax.inl",
+    "bytes": 21720,
+    "sha256": "a944feaf4aeba7a71a44e2ebda21f9d05c98ec9920415d94d2d17185090fbebb"
+   },
+   {
+    "ruta": "Guiones/skills/anatomy-astra-operaciones/assets/unreal/AstraSoporteTorax.inl",
+    "bytes": 5578,
+    "sha256": "d988db44164b484da775f9d4ccc57464c938870e5097df83f59af745ff62acf9"
+   },
+   {
+    "ruta": "Guiones/skills/anatomy-astra-operaciones/assets/unreal/AstraTrayectoQ.inl",
+    "bytes": 27175,
+    "sha256": "9dcc44fbe1316c2ac4a685d8e11c57864b8c2c10adc44cffbd11ec4e79546170"
+   },
+   {
+    "ruta": "Guiones/skills/anatomy-astra-operaciones/assets/unreal/apoyo43.bin",
+    "bytes": 505192,
+    "sha256": "60ef0dbc8105913543ffaa71286cc776fb24c6c6aeee73fd4e9a12e7dd13b2fa"
+   },
+   {
+    "ruta": "Guiones/skills/anatomy-astra-operaciones/assets/vistas/02.jpg",
+    "bytes": 241237,
+    "sha256": "7fddb46358504d44884aabebc04112e21104f57a4dab394d11fdb0d8d48dff3e"
+   },
+   {
+    "ruta": "Guiones/skills/anatomy-astra-operaciones/assets/vistas/07-anterior.jpg",
+    "bytes": 172053,
+    "sha256": "596d8a050e3c82ca80bf93529ee61fba873cc4d2a64a2992f18f5a2310054351"
+   },
+   {
+    "ruta": "Guiones/skills/anatomy-astra-operaciones/assets/vistas/07.jpg",
+    "bytes": 209055,
+    "sha256": "382c2f13cfdcdc6f045ef6ec5a03fd7d75342490041ea9ae06a89c64f757418e"
+   },
+   {
+    "ruta": "Guiones/skills/anatomy-astra-operaciones/assets/vistas/09.jpg",
+    "bytes": 160369,
+    "sha256": "9614fe1495cacd75dc6ae2853b6522c1775775005f39a64203c9404bbd3a2f5b"
+   },
+   {
+    "ruta": "Guiones/skills/anatomy-astra-operaciones/assets/vistas/10.jpg",
+    "bytes": 164321,
+    "sha256": "88c33bff5b72131e5c18562c4fa13ed1b5aec81c1553b229a9f522117100673f"
+   },
+   {
+    "ruta": "Guiones/skills/anatomy-astra-operaciones/assets/vistas/11.jpg",
+    "bytes": 179007,
+    "sha256": "2ae36d74ac5de6385c8730b117f809770a0df76356e45ee218954fb0d51e9802"
+   },
+   {
+    "ruta": "Guiones/skills/anatomy-astra-operaciones/assets/vistas/12-despues.jpg",
+    "bytes": 178412,
+    "sha256": "c110d23408e405fb2639bc87c30425c48b56d5d5a21375828396f951fe5d5591"
+   },
+   {
+    "ruta": "Guiones/skills/anatomy-astra-operaciones/assets/vistas/12.jpg",
+    "bytes": 172105,
+    "sha256": "5bb9398b116a2d2a2a57365c7cde069ad5fcd604a4f77a799bceda0ae7176cbf"
+   },
+   {
+    "ruta": "Guiones/skills/anatomy-astra-operaciones/assets/vistas/14.jpg",
+    "bytes": 209331,
+    "sha256": "ac85cf9bcf6cc68febef8304e5510ddfc00ec627242d5589f7e7f622425b24df"
+   },
+   {
+    "ruta": "Guiones/skills/anatomy-astra-operaciones/assets/vistas/18.jpg",
+    "bytes": 230229,
+    "sha256": "1350ded430bf81bbe05903348353396c58313d9189ff7c047e22141d5d8b1116"
+   },
+   {
+    "ruta": "Guiones/skills/anatomy-astra-operaciones/assets/vistas/21.jpg",
+    "bytes": 168210,
+    "sha256": "be9285b94399faf3df54b47e09e9344f3a7a4306b1f6e6ff9316de43b5fdc0d4"
+   },
+   {
+    "ruta": "Guiones/skills/anatomy-astra-operaciones/assets/vistas/22.jpg",
+    "bytes": 162036,
+    "sha256": "c8f6b9f365978cf2ffccb17ceebac9d426791584b7442efcfa25ff3cc06fb509"
+   },
+   {
+    "ruta": "Guiones/skills/anatomy-astra-operaciones/assets/vistas/capturas.json",
+    "bytes": 2781,
+    "sha256": "9cc39c4e548ec7a32060542c655afedc9eeabf8597992908ec54dec5940f2256"
+   },
+   {
+    "ruta": "Guiones/skills/anatomy-astra-operaciones/assets/vistas/dispersion.png",
+    "bytes": 170920,
+    "sha256": "a76389679c1386859dee9bb8dcccf5179a67963efd95630d0d2dad9b2500076f"
+   },
+   {
+    "ruta": "Guiones/skills/anatomy-astra-operaciones/assets/vistas/medidas.json",
+    "bytes": 257890,
+    "sha256": "80f9cab2908ff3c536268c32c3a66b13c7cb4acfc69b0004c0715b9b09519fd8"
+   },
+   {
+    "ruta": "Guiones/skills/anatomy-astra-operaciones/references/Astra43_pared.md",
+    "bytes": 3314,
+    "sha256": "7dbfba58d965407cf135373c636c866d46fea541c4f35af99e34f24c57f61f3c"
+   },
+   {
+    "ruta": "Guiones/skills/anatomy-astra-operaciones/references/Astra44_replicacion.md",
+    "bytes": 3599,
+    "sha256": "fef01de4f3d1c30be5b19737bf799cf7365a76bcd77338cbfcee1c3cc0da79a4"
+   },
+   {
+    "ruta": "Guiones/skills/anatomy-astra-operaciones/references/atlas-visual.md",
+    "bytes": 11446,
+    "sha256": "3648b9716c8b57c14657358da5ff14f00423c399ee902d396fb45278ad31ad91"
    },
    {
     "ruta": "Guiones/skills/anatomy-astra-operaciones/references/borde.json",
@@ -935,9 +1885,24 @@
     "sha256": "6a05f0691e7cfcb2a56f54cbd3359994de6c78fe537dec3dc949548a420727bc"
    },
    {
+    "ruta": "Guiones/skills/anatomy-astra-operaciones/references/campo-y-evidencia.md",
+    "bytes": 13376,
+    "sha256": "eba8cea21863f9d584b1f85ffbcdcb56682cf1e86291fb7b7c97e3c5fefd716b"
+   },
+   {
+    "ruta": "Guiones/skills/anatomy-astra-operaciones/references/casos-aislados.md",
+    "bytes": 13615,
+    "sha256": "5a7bd9947fb336c852ed04447a17a3e638a6eb01fadcf846dbbfeb067fea00e3"
+   },
+   {
     "ruta": "Guiones/skills/anatomy-astra-operaciones/references/consulta.md",
-    "bytes": 32389,
-    "sha256": "6250bc770201e3303e5fac9e09c1e37b02bbba1a62dea9ab9fd5511d39efb545"
+    "bytes": 32886,
+    "sha256": "0927dcf71fd65ed1d79c9bd3f1b68bfe595cc7bdc54c2f0abf82bb46ebe0d7e1"
+   },
+   {
+    "ruta": "Guiones/skills/anatomy-astra-operaciones/references/contrato-y-pruebas.md",
+    "bytes": 12273,
+    "sha256": "cd10132ef2242eb6dc8acb83800f6febccdc381c037d931db626d044fc3ce25b"
    },
    {
     "ruta": "Guiones/skills/anatomy-astra-operaciones/references/coronaria.md",
@@ -946,13 +1911,23 @@
    },
    {
     "ruta": "Guiones/skills/anatomy-astra-operaciones/references/criterios.json",
-    "bytes": 220671,
-    "sha256": "ef2550ad944d2c51e5c38525cfa78f3be861ad77ab274b8aaf7587416a664b46"
+    "bytes": 232661,
+    "sha256": "46923b929651a74466d8a5e167878cf34f4bc1b2d552f81349dabf9cedbd5c7c"
+   },
+   {
+    "ruta": "Guiones/skills/anatomy-astra-operaciones/references/de-la-diseccion-al-modelo.md",
+    "bytes": 12994,
+    "sha256": "e7f29b9a049e5f102bc1c9bcc57158ab50ce78e8786bb4ae45b8006cc865aed8"
    },
    {
     "ruta": "Guiones/skills/anatomy-astra-operaciones/references/del-acto-al-detalle.md",
     "bytes": 6497,
     "sha256": "f93a80a929a8100d145d376dea0b536b4c071b6e8f2460f6ad29a1e7a35c94b9"
+   },
+   {
+    "ruta": "Guiones/skills/anatomy-astra-operaciones/references/fuentes-disecciones.md",
+    "bytes": 15142,
+    "sha256": "f2ca0666bddb42208f8ca5247ae05006705f36951f7f6e43095bfad391247cbb"
    },
    {
     "ruta": "Guiones/skills/anatomy-astra-operaciones/references/grafo.json",
@@ -970,9 +1945,19 @@
     "sha256": "1df4803796d7390731d81c28a79b27e3acc03004c3800f5956009ccc17d25ae7"
    },
    {
+    "ruta": "Guiones/skills/anatomy-astra-operaciones/references/planos-y-tiempos.md",
+    "bytes": 28385,
+    "sha256": "e531972c0c43dd16139c6bdf172184a817cf40683388fa428fdb08bd71b5a636"
+   },
+   {
     "ruta": "Guiones/skills/anatomy-astra-operaciones/references/produccion.md",
     "bytes": 8238,
     "sha256": "981cbb6a4a8af3766f0d32a13f363d97b4abc13bdd0fca5616b642d0fe4ee751"
+   },
+   {
+    "ruta": "Guiones/skills/anatomy-astra-operaciones/references/reconstruir-en-unreal.md",
+    "bytes": 23535,
+    "sha256": "4a48eff0267089060a33fb41b39c816c1ebd48c3f77d51dcf4eb504c263a883e"
    },
    {
     "ruta": "Guiones/skills/anatomy-astra-operaciones/references/vista-material-y-apoyo.md",
@@ -980,9 +1965,44 @@
     "sha256": "6b8476f3d5c484a31b5824193d72be5c75410b006a3691d8762ea7f6e992fc96"
    },
    {
+    "ruta": "Guiones/skills/anatomy-astra-operaciones/references/vista-orientacion-y-lateralidad.md",
+    "bytes": 6969,
+    "sha256": "9e54a03f1bd3bd8bdd4ebcd52caef2f5a7f4fd21d18b11beaa3db389466583f9"
+   },
+   {
+    "ruta": "Guiones/skills/anatomy-astra-operaciones/scripts/anatomia.py",
+    "bytes": 18390,
+    "sha256": "254124dd8cf10381419cc2eecd0d29d82b858827cfdb989b4bd7cd9a66e6fae4"
+   },
+   {
     "ruta": "Guiones/skills/anatomy-astra-operaciones/scripts/consultar.py",
-    "bytes": 64387,
-    "sha256": "fb1647c4d0207a6a4d1de523f3afe7c892f924b41afbdf3885d9d2b4367addff"
+    "bytes": 68248,
+    "sha256": "d2b72ac70a6641529d787508770cbb66ebd0e82487f65a5f8c68dcddbd6b4765"
+   },
+   {
+    "ruta": "Guiones/skills/anatomy-astra-operaciones/scripts/cotejar_imagen.py",
+    "bytes": 4405,
+    "sha256": "a0150b4f225eb3d498a64e0a5bcab20faca824216070a47d70c600754863b420"
+   },
+   {
+    "ruta": "Guiones/skills/anatomy-astra-operaciones/scripts/ensayo.py",
+    "bytes": 4046,
+    "sha256": "0321b64b026f1ef3f59991b7316ce90f79f3dd3e74d79df293ada437b48087c2"
+   },
+   {
+    "ruta": "Guiones/skills/anatomy-astra-operaciones/scripts/recorrido.py",
+    "bytes": 7291,
+    "sha256": "2d38d99bc0eb553b38ffd0798c91bda00a1560a7919cb11b008f8a7ec003674b"
+   },
+   {
+    "ruta": "Guiones/skills/anatomy-astra-operaciones/scripts/referencias.py",
+    "bytes": 10591,
+    "sha256": "9b4d07141a9fcb52b673256cd687384407a0907513f6d92e22fd7aee5edf59e0"
+   },
+   {
+    "ruta": "Guiones/skills/anatomy-astra-operaciones/scripts/verificar_vinculos.py",
+    "bytes": 10104,
+    "sha256": "b5ae97ba2dd7a861bb95e96d03fe1714ba10a11ac4f3aaa59c3775fff6e0d317"
    },
    {
     "ruta": "Guiones/skills/anatomy-astra/SKILL.md",
@@ -1131,8 +2151,8 @@
    },
    {
     "ruta": "Guiones/skills/realidad-aumentada-por-escalas/SKILL.md",
-    "bytes": 7814,
-    "sha256": "865341b7cc3dd1bdb96f78c0f9bae66a624ff4ea7dbcf2843ee63b78ded4bfaa"
+    "bytes": 7997,
+    "sha256": "3addb16a8f0a63ff30a93bf724b1f5b28caff5454be1b2512c219b7b41bc0265"
    },
    {
     "ruta": "Guiones/skills/realidad-aumentada-por-escalas/agents/openai.yaml",
@@ -1175,6 +2195,11 @@
     "sha256": "6b8476f3d5c484a31b5824193d72be5c75410b006a3691d8762ea7f6e992fc96"
    },
    {
+    "ruta": "Guiones/skills/realidad-aumentada-por-escalas/references/vista-orientacion-y-lateralidad.md",
+    "bytes": 6969,
+    "sha256": "9e54a03f1bd3bd8bdd4ebcd52caef2f5a7f4fd21d18b11beaa3db389466583f9"
+   },
+   {
     "ruta": "Guiones/skills/vista-del-principiante/SKILL.md",
     "bytes": 7469,
     "sha256": "0e01bfeb7be4f7a91d81c8a6b5a0c0973c471c0de27c6a9f887350ef605614d1"
@@ -1210,14 +2235,19 @@
     "sha256": "1e2c7ee623a8fffa015610555675a15577d371503ef98b2c445188638ca717ac"
    },
    {
+    "ruta": "Salida_Astra3/Windows/.NO_BORRAR",
+    "bytes": 99,
+    "sha256": "1f4b10576cc797644e591b355f4de3cccb6c9a93416da9ec26f9fcfbc70a6719"
+   },
+   {
     "ruta": "Salida_Astra3/Windows/AnatomyAstra.exe",
     "bytes": 278016,
     "sha256": "64f35b8c008a18767f60ccd6875acd127395beb2aae8c5c7c3ab983095fe5e4d"
    },
    {
     "ruta": "Salida_Astra3/Windows/AnatomyAstra/Binaries/Win64/AnatomyAstra-Win64-Shipping.exe",
-    "bytes": 202867712,
-    "sha256": "4c9b88ad3e7952f74a825542ca9818ce958c799cbc09a0771bd579401f40195d"
+    "bytes": 203142656,
+    "sha256": "80dcfe667fbf213c3a7bbbaed6d0d0f522ca2b7b4ecef279aa5051e54d1ccd53"
    },
    {
     "ruta": "Salida_Astra3/Windows/AnatomyAstra/Content/Paks/AnatomyAstra-Windows.pak",
@@ -1295,6 +2325,21 @@
     "sha256": "be1e7f1ae77f9ca40c2585a92958783f20cdafba9703d0553d5b571be0364bea"
    },
    {
+    "ruta": "Salida_Astra3/Windows/AnatomyAstra/Content/Paks/AnatomyAstra-Windows_45_P.pak",
+    "bytes": 34323031,
+    "sha256": "b83ceee394ac0d3ebb08f140437db41cf7b6172c0273d717cee300a8dea9ead9"
+   },
+   {
+    "ruta": "Salida_Astra3/Windows/AnatomyAstra/Content/Paks/AnatomyAstra-Windows_45_P.ucas",
+    "bytes": 231648,
+    "sha256": "f734b47b1e5abd8f892287c15ec632e7fa52d0a9c1d6d600ac2e288e8b28f63a"
+   },
+   {
+    "ruta": "Salida_Astra3/Windows/AnatomyAstra/Content/Paks/AnatomyAstra-Windows_45_P.utoc",
+    "bytes": 413,
+    "sha256": "2a42893736678f9ae37c7d471d52fb3d71c82b681a8a2175977b63e0cc9366be"
+   },
+   {
     "ruta": "Salida_Astra3/Windows/AnatomyAstra/Content/Paks/global.ucas",
     "bytes": 3862944,
     "sha256": "b8e6b57aedb746f5d6faebe0ee9eda953f7bf45942766f967c30c3a2d288024b"
@@ -1306,8 +2351,13 @@
    },
    {
     "ruta": "Salida_Astra3/Windows/AnatomyAstra/Coordinacion/distribucion_cardio.json",
-    "bytes": 152349,
-    "sha256": "e5d41f64e05d40a712f63b4d6ecdc3d670c298bd064d1cf8a4898e0eaf4df15b"
+    "bytes": 152685,
+    "sha256": "9341c04d448e544cba88dab07d7b0cb096640b709364183251f3985c796d6829"
+   },
+   {
+    "ruta": "Salida_Astra3/Windows/MANIFEST_VIVO.json",
+    "bytes": 164763,
+    "sha256": "8d69a72c0cd09e2573919489b0b0715d226dfe88504b0fed4efed1d3957c529f"
    },
    {
     "ruta": "Source/BodyDesign/Astra.cpp",
@@ -1326,18 +2376,28 @@
    },
    {
     "ruta": "Source/BodyDesign/AstraAccesoTorax.cpp",
-    "bytes": 64234,
-    "sha256": "9179e8c5b8282e6e9052a7b491bc4c08166fb84c0f232082a3ab7c4afb412036"
+    "bytes": 64896,
+    "sha256": "284c215332aadb55da19f87f688fa4f8ac891ea1dcdb88553b0be13e141bbfba"
    },
    {
     "ruta": "Source/BodyDesign/AstraAccesoTorax.h",
-    "bytes": 1896,
-    "sha256": "cdc6d3ec70bcdd4e63493021fd4854acfbdd5f265beb574b5bf2d9d978631c30"
+    "bytes": 1952,
+    "sha256": "ca5e48eef1adf40375ca88834851db1d85336fb05901cc61abc11d3a756f49f8"
    },
    {
     "ruta": "Source/BodyDesign/AstraAnatomiaQ.inl",
     "bytes": 12943,
     "sha256": "aa7378e6cb8bb929601fa0b179a60117085402be3e3a054e07f1d529cbd875a5"
+   },
+   {
+    "ruta": "Source/BodyDesign/AstraAngio45.inl",
+    "bytes": 12599,
+    "sha256": "ae14fe3649b982b6ee4021b50009fd3353e41135d3889bc913405eb7f7312c4b"
+   },
+   {
+    "ruta": "Source/BodyDesign/AstraAngioPanel45.inl",
+    "bytes": 14422,
+    "sha256": "47dd5caf2a6a988581ef50edd07bac93f6eaa88d2d18721460cfd6d4dfc07214"
    },
    {
     "ruta": "Source/BodyDesign/AstraAntitrombina.cpp",
@@ -1385,6 +2445,36 @@
     "sha256": "7a71e62c63674287ed38c2b53f29e8390408838b2fd3d9059eb5e8329c441411"
    },
    {
+    "ruta": "Source/BodyDesign/AstraCampo45.cpp",
+    "bytes": 7251,
+    "sha256": "0f05f85527797a0a2b5ad59128ee4f8a39bc16786bddddb3b5a52b2b3b07fad1"
+   },
+   {
+    "ruta": "Source/BodyDesign/AstraCampo45.h",
+    "bytes": 3664,
+    "sha256": "4b849e5ef9eebebd4ec48cb751a49310188423ee2411f9fbbfbca037dc8f7686"
+   },
+   {
+    "ruta": "Source/BodyDesign/AstraCampoAccion45.inl",
+    "bytes": 17710,
+    "sha256": "483e207b996f21e7c863a8a83f8ab01f541a2ed82acc32f9ec78086d44b64ecb"
+   },
+   {
+    "ruta": "Source/BodyDesign/AstraCampoBusqueda45.inl",
+    "bytes": 4777,
+    "sha256": "99587a4a28cbdcdb24b8f448942ac9b1335b8e74d8163c97f725d7d0783be09c"
+   },
+   {
+    "ruta": "Source/BodyDesign/AstraCampoMalla45.inl",
+    "bytes": 5465,
+    "sha256": "8dc783b1d2a9226e9a43389db70dab84460e1c047d0f0d9ad183e1cb542a22a9"
+   },
+   {
+    "ruta": "Source/BodyDesign/AstraCampoPantalla45.inl",
+    "bytes": 28225,
+    "sha256": "2377206ec6271537f6c95cc0d5103a588c668fcb799840333f5e59abbf65f0c7"
+   },
+   {
     "ruta": "Source/BodyDesign/AstraCanalCOX.cpp",
     "bytes": 8764,
     "sha256": "b7c653be70a48d22f244b97bb0e14ae4e2f929babf836a82ea7a0c7d60ed2c2b"
@@ -1396,8 +2486,8 @@
    },
    {
     "ruta": "Source/BodyDesign/AstraCaptura.cpp",
-    "bytes": 14608,
-    "sha256": "bee71aa4cb4ef7d1396ca4ed18d6295177cf3efd57e4e6fd38cb9ffe9dba1628"
+    "bytes": 14718,
+    "sha256": "3107a24c8a45794df0e1f3f1fd53c293b539ad85c1a2f341c09fe2f8fdf79401"
    },
    {
     "ruta": "Source/BodyDesign/AstraCasoCoronaria.inl",
@@ -1460,6 +2550,11 @@
     "sha256": "1732b68bde172e7dd23056d15756421d66f345680968ca90cfbf6b3ba7af8594"
    },
    {
+    "ruta": "Source/BodyDesign/AstraCorteEco45.inl",
+    "bytes": 5007,
+    "sha256": "1ab5659734b21e46cde97bde138234a7dac38f79f6a59233259213199ba8ab23"
+   },
+   {
     "ruta": "Source/BodyDesign/AstraCorteLamina.inl",
     "bytes": 5218,
     "sha256": "16f4c371518930b20df93ccdf2820468d85813dc469fb2012f8987e5fd468f2f"
@@ -1485,9 +2580,19 @@
     "sha256": "0e95bb04e23a81ff63397b847c9c0b7550c4d27fb20a61a7055f92f35ea5e979"
    },
    {
+    "ruta": "Source/BodyDesign/AstraEcoPanel45.inl",
+    "bytes": 2472,
+    "sha256": "03c322eb248e088d8035efa0c3fbe3a77a3857c6e91e3dea9c50731caf21248a"
+   },
+   {
     "ruta": "Source/BodyDesign/AstraEnlaceFisiologico.h",
     "bytes": 3641,
     "sha256": "3cc98b9a40827a833d332d4225f22eb7a6f4b1cea627258c5facf6d86f5c8b05"
+   },
+   {
+    "ruta": "Source/BodyDesign/AstraEnsayo45.inl",
+    "bytes": 11021,
+    "sha256": "8c522bfae1f2d447343fb07a2d2188834130a0be537afee6d3b9574f0e725267"
    },
    {
     "ruta": "Source/BodyDesign/AstraEnsayoBorde.inl",
@@ -1545,6 +2650,16 @@
     "sha256": "74b62c272ba7ce34afd9b87ca2bea483728f6d18caac3697ded45636814f8b6e"
    },
    {
+    "ruta": "Source/BodyDesign/AstraEpicardio45.inl",
+    "bytes": 2387,
+    "sha256": "467899536ad2c85746e82b6498c004990baf915e4d45d56e7375191e414aaa13"
+   },
+   {
+    "ruta": "Source/BodyDesign/AstraEscena45.inl",
+    "bytes": 6865,
+    "sha256": "998e982dac6ad19c65bc6c9fe31954b32fd1224562dcef8fd1249b4a9b5fb0a5"
+   },
+   {
     "ruta": "Source/BodyDesign/AstraEstudioCorazon.cpp",
     "bytes": 25866,
     "sha256": "3d10437e056b8870090ee2604bf9f8c8d353f6b909bd1f58895e2e3d34d60b6f"
@@ -1586,13 +2701,13 @@
    },
    {
     "ruta": "Source/BodyDesign/AstraInjerto.h",
-    "bytes": 2849,
-    "sha256": "35d7ee5eafac7af2c37b6cf1672f3c10b099c39b4a72b68804578d48666bf064"
+    "bytes": 3015,
+    "sha256": "12e040d2b47de1bed130430f8e2c57ce7d4fafc45b830682a6eca5ff0b9bfc22"
    },
    {
     "ruta": "Source/BodyDesign/AstraInjerto.inl",
-    "bytes": 116439,
-    "sha256": "656b3fcb45e76b9c6e95f303d78e89099d1119f47d80f4ebf291418352e7053f"
+    "bytes": 120341,
+    "sha256": "84f3fec16614bc7df887d9ae89c64cc1971da97f0e21a90dd3452a6384c3073a"
    },
    {
     "ruta": "Source/BodyDesign/AstraInstantePiel.h",
@@ -1623,6 +2738,11 @@
     "ruta": "Source/BodyDesign/AstraLectorClinico.h",
     "bytes": 1252,
     "sha256": "0d9f3d6e83b87530ebba8e7dd8d42410205dc788f4a0a0b58d064ed55843d5e7"
+   },
+   {
+    "ruta": "Source/BodyDesign/AstraLectura4D45.inl",
+    "bytes": 2240,
+    "sha256": "7aab3699e93f943a74470a0a28542c2f30c9f477173ad7b820bd4c266ed95079"
    },
    {
     "ruta": "Source/BodyDesign/AstraLecturaACT.cpp",
@@ -1696,13 +2816,13 @@
    },
    {
     "ruta": "Source/BodyDesign/AstraOperacion.cpp",
-    "bytes": 59404,
-    "sha256": "7ece79429518639aee01d86d07b55da38bd048dcfb3c8d1419e33b8a7d967c2f"
+    "bytes": 60442,
+    "sha256": "22eeba98de202ac097615d5284b4678ae6bfd1081205f0fff89fa591e33ae20d"
    },
    {
     "ruta": "Source/BodyDesign/AstraOperacion.h",
-    "bytes": 14216,
-    "sha256": "58b0ee9a3785a9e653c19a4aa034803d9e49c3700939c54672c9520f18981445"
+    "bytes": 14262,
+    "sha256": "1ff7124ed41ba064148f4c43345f8d7b3831f20b4ad5a30cece63d0d760ba53e"
    },
    {
     "ruta": "Source/BodyDesign/AstraOperacionAbdomen.cpp",
@@ -1751,13 +2871,13 @@
    },
    {
     "ruta": "Source/BodyDesign/AstraOperacionInterfaz.cpp",
-    "bytes": 26895,
-    "sha256": "402d6a49617775c5880ef7b5898c715d5c4928277c273a945af8c392448b7d0d"
+    "bytes": 26994,
+    "sha256": "102f35b9be669d7e41b1081a534672ccda5582dede0a4cf7f245edd870447158"
    },
    {
     "ruta": "Source/BodyDesign/AstraOperacionPiel.cpp",
-    "bytes": 30049,
-    "sha256": "4c0388884e073049aa0a0e0f23e76bd0a9dbf8a64806ca0a130655bf0001c611"
+    "bytes": 30298,
+    "sha256": "0157994d07f143825db76cebe1cf5067b9bed61d37eabda48c0699cb3b62531c"
    },
    {
     "ruta": "Source/BodyDesign/AstraOperacionPractica.cpp",
@@ -1786,8 +2906,8 @@
    },
    {
     "ruta": "Source/BodyDesign/AstraOperacionVista.cpp",
-    "bytes": 15912,
-    "sha256": "5bac83a58f19e44dcd530969d0987fe2bb1327034bf9e90ce78e60fd84f25627"
+    "bytes": 16602,
+    "sha256": "fb436c6c82c252616901ec227cabf8e42bce1c06c90816f925a93be0f57fb3ec"
    },
    {
     "ruta": "Source/BodyDesign/AstraOpticaQ.inl",
@@ -1821,8 +2941,8 @@
    },
    {
     "ruta": "Source/BodyDesign/AstraPantalla.cpp",
-    "bytes": 20955,
-    "sha256": "1122e72f24b62875a4f6f89b135207ad641ad032efa5288097693d783ad8c4ee"
+    "bytes": 21204,
+    "sha256": "08e141cc59bcb6c0c85d24ccb1bb6170f8b1d74cc41aa0107cb2e473bcb0448a"
    },
    {
     "ruta": "Source/BodyDesign/AstraParedVascular.h",
@@ -1955,6 +3075,11 @@
     "sha256": "d988db44164b484da775f9d4ccc57464c938870e5097df83f59af745ff62acf9"
    },
    {
+    "ruta": "Source/BodyDesign/AstraTejido45.inl",
+    "bytes": 10312,
+    "sha256": "6b49d6187c6a71cce26adb67244bc667ecf652661d3e85ccc25c9a798d7d9f4c"
+   },
+   {
     "ruta": "Source/BodyDesign/AstraTejidoGuiado.inl",
     "bytes": 46431,
     "sha256": "7da8a4d95fbeb01f7ff7e33536aec5804eba5a4560e3d9605f62a0491d960f88"
@@ -1981,8 +3106,8 @@
    },
    {
     "ruta": "Source/BodyDesign/AstraVerificacion.cpp",
-    "bytes": 120688,
-    "sha256": "59f54905d48a2d871ed0e4cc81def6d496154520058b0e5e6f272c25db55751c"
+    "bytes": 120743,
+    "sha256": "059453ac7cce36e3f9e931a56a347313c9113fc034482867ea28ad48a1602dbb"
    },
    {
     "ruta": "Source/BodyDesign/AstraViaETE.cpp",
@@ -1995,6 +3120,16 @@
     "sha256": "60a1308a58dbefdaaa0504641961c2e7fec2dda4c3395f03bd69b46cd2d0b1af"
    },
    {
+    "ruta": "Source/BodyDesign/AstraVisita45.inl",
+    "bytes": 7701,
+    "sha256": "c2c0f1aa1263ea5ff159f6827304c150265f809276c59b3483168465c8c06ccc"
+   },
+   {
+    "ruta": "Source/BodyDesign/AstraVolumen45.inl",
+    "bytes": 9931,
+    "sha256": "882340dde47829d018f6d2cf3ab257b739eb5697b39b34d2c6b9283f2674d89d"
+   },
+   {
     "ruta": "Source/BodyDesign/AstraXenium.cpp",
     "bytes": 35121,
     "sha256": "66a2a55df272a08b6b27803bc101e33d5a85f58298cb0beccad7e933ebc16da9"
@@ -2002,9 +3137,604 @@
   ],
   "medicina": [
    {
+    "ruta": "Colección/Atlas de disecciones/Anatomy Astra - Atlas visual de disecciones.pdf",
+    "bytes": 35019980,
+    "sha256": "01236187652b4f9dbd23f315d1eb84b750e3121caf0bfc952815434e5befcee0"
+   },
+   {
+    "ruta": "Colección/Atlas de disecciones/Anatomy Astra - Banco de pruebas coronarias.zip",
+    "bytes": 8035058,
+    "sha256": "56d9691871840bc5bc998c16c1bf60f55ea8304eea9d5bc3a72c6e19a90b2c7d"
+   },
+   {
+    "ruta": "Colección/Atlas de disecciones/Anatomy Astra - Equipos de investigación.zip",
+    "bytes": 3532476,
+    "sha256": "c420ed722ba81ad3c793264fce15bb070e4a08321c311b62f7c9350afa6c7ba8"
+   },
+   {
+    "ruta": "Colección/Atlas de disecciones/Anatomy Astra - Grafo de investigaciones.json",
+    "bytes": 18410,
+    "sha256": "fdb658db35d8ce97abf59e4e3e4b33bb5e5b707db6b9d891ec40d60f264adb73"
+   },
+   {
+    "ruta": "Colección/Atlas de disecciones/Anatomy Astra - Investigaciones para el simulador.md",
+    "bytes": 11258,
+    "sha256": "07d10ca6920e204281e02d9d2cb370fefeea538a589530231dd1099598131650"
+   },
+   {
+    "ruta": "Colección/Atlas de disecciones/Anatomy Astra - Investigación coordinada del caso 9.zip",
+    "bytes": 27455866,
+    "sha256": "1fff43a567d60209417ed7f0fb73273d91121a309c826d57bf7cc6414bc1f2c7"
+   },
+   {
+    "ruta": "Colección/Atlas de disecciones/Anatomy Astra - Investigación del bypass 4D.zip",
+    "bytes": 27431319,
+    "sha256": "3b4fbedc68301a0420b24e0b7f7944b07a17ff33a2b18516a36cebb674480af6"
+   },
+   {
+    "ruta": "Colección/Atlas de disecciones/Anatomy Astra - Investigación del bypass.zip",
+    "bytes": 23193821,
+    "sha256": "97a2c06bc708b06c5c7a53b8a4854343997759b88a0171034224573e72315886"
+   },
+   {
+    "ruta": "Colección/Atlas de disecciones/Anatomy Astra - Mapa de investigación.pdf",
+    "bytes": 1293490,
+    "sha256": "260cf7cdfde25135e446cf38a63f1c32dbcdcaa9092c5935ed718d2a9d1e5990"
+   },
+   {
+    "ruta": "Colección/Atlas de disecciones/Anatomy Astra - Piloto de angio-TC.md",
+    "bytes": 10615,
+    "sha256": "e8c0bd29f027cd7dd98c92d1bef0e8107a1b1678f87e3ed8ab9e5242d396a456"
+   },
+   {
+    "ruta": "Colección/Atlas de disecciones/Anatomy Astra - Prueba para principiantes.md",
+    "bytes": 9301,
+    "sha256": "8a8828adb2df280abf89cbfb64614a7ca5871bc733967115ddaf2ac5c88fc5d6"
+   },
+   {
+    "ruta": "Colección/Atlas de disecciones/Fuentes.json",
+    "bytes": 251245,
+    "sha256": "63d187c95c64544fafeb81cc6773cbb9952dab633b6fc8367895ceeb3f338311"
+   },
+   {
+    "ruta": "Colección/Atlas de disecciones/Leer primero.md",
+    "bytes": 31689,
+    "sha256": "1f9a02f4492348cf48cbe4c4cbe9a561638deca41f462aba44412e1730dc7331"
+   },
+   {
+    "ruta": "Colección/Atlas de disecciones/Originales/Abdomen/VI01 - El páncreas junto al duodeno.jpg",
+    "bytes": 129267,
+    "sha256": "69cda7358447bc47d9d23db74a157d585eeb073565b5741631ab9d8a05b160da"
+   },
+   {
+    "ruta": "Colección/Atlas de disecciones/Originales/Abdomen/VI02 - La vena porta detrás del páncreas.jpg",
+    "bytes": 183785,
+    "sha256": "9b800cbb8ae36dd60001d265df92ac7872bd79f2081c3cae86ff1a6e42cc26a4"
+   },
+   {
+    "ruta": "Colección/Atlas de disecciones/Originales/Abdomen/VI03 - Un nervio bajo la curva de una arteria.jpg",
+    "bytes": 50596,
+    "sha256": "d3c715988baa8e07f9ebc09985e0d873f0147b2d9173cf2a94aad1027b3c5dfd"
+   },
+   {
+    "ruta": "Colección/Atlas de disecciones/Originales/Abdomen/VI04 - El abanico que sostiene el intestino.jpg",
+    "bytes": 116791,
+    "sha256": "da413d5f838edb5327ae56e2afa10365fe44822b929188233495b12184cb14ff"
+   },
+   {
+    "ruta": "Colección/Atlas de disecciones/Originales/Abdomen/VI06 - El colon ascendente visto desde atrás.jpg",
+    "bytes": 103195,
+    "sha256": "e881f0945e7b368f4fb31e03de04d0778d4bc0e55875a4ba627fc6416ed2695e"
+   },
+   {
+    "ruta": "Colección/Atlas de disecciones/Originales/Abdomen/VI07 - El paso del duodeno al yeyuno.jpg",
+    "bytes": 89385,
+    "sha256": "a474a4155e8efb893ba57dc54297ecda7ec48340bea54249f565d7a28f0c02d4"
+   },
+   {
+    "ruta": "Colección/Atlas de disecciones/Originales/Abdomen/VI18 - Variante con fisuras junto a la vesícula.jpg",
+    "bytes": 80030,
+    "sha256": "3a3cc96f9f5de59f43e95fb6d1f8dcd6bac045bd891e2c94e20c174603e9f7c2"
+   },
+   {
+    "ruta": "Colección/Atlas de disecciones/Originales/Abdomen/VI19 - El conducto que comunica con la vesícula.jpg",
+    "bytes": 70108,
+    "sha256": "6932af01675bfcf8b708ea011c49d417613f26975ea444d088be390bbeebd107"
+   },
+   {
+    "ruta": "Colección/Atlas de disecciones/Originales/Abdomen/VI20 - Dos venas se reúnen detrás del páncreas.jpg",
+    "bytes": 257750,
+    "sha256": "c761014f134bf36b3cdf63429d4a87c32cd3b7f92091be6612dd8d9d66423481"
+   },
+   {
+    "ruta": "Colección/Atlas de disecciones/Originales/Abdomen/VI21 - El tronco celíaco junto al páncreas.jpg",
+    "bytes": 234794,
+    "sha256": "f0ece0f6234da6e956a873e4f67887612ebf1cd11327236209fc33610d890b94"
+   },
+   {
+    "ruta": "Colección/Atlas de disecciones/Originales/Abdomen/VI22 - La forma de J del estómago adulto.jpg",
+    "bytes": 131957,
+    "sha256": "b31bae018c21a1d01f23350caefd8530fe67ab48102119be3b5bee1b7850fca8"
+   },
+   {
+    "ruta": "Colección/Atlas de disecciones/Originales/Abdomen/VI23 - Variantes de forma del bazo.jpg",
+    "bytes": 77948,
+    "sha256": "7421e0bd299487daf25e917abb3430f282fed92f1a2966d8a269aad54539cae7"
+   },
+   {
+    "ruta": "Colección/Atlas de disecciones/Originales/Abdomen/VI24 - Vasos del bazo y variante arterial polar.jpg",
+    "bytes": 97082,
+    "sha256": "75da1161e6458c934e21182e463f1550a273204ca11d56673027665bc20ebed0"
+   },
+   {
+    "ruta": "Colección/Atlas de disecciones/Originales/Abdomen/VI25 - Variante con el apéndice junto al hígado.jpg",
+    "bytes": 202123,
+    "sha256": "bc70a93b396fb314950a9627c6fdfbac638635a75e1602cfec4de5b6cb79df17"
+   },
+   {
+    "ruta": "Colección/Atlas de disecciones/Originales/Abdomen/VI26 - Variantes del lóbulo caudado del hígado.jpg",
+    "bytes": 131736,
+    "sha256": "89864bf80c6a5eb12471326d6d0eb176b8996c15924fae3c67479c042bce2d22"
+   },
+   {
+    "ruta": "Colección/Atlas de disecciones/Originales/Cabeza/CE01 - El nervio detrás del ojo.jpg",
+    "bytes": 33251,
+    "sha256": "7d74aaa625b182c8e9020145f44b834259ab1ba8ee925b15577267f1f23563b8"
+   },
+   {
+    "ruta": "Colección/Atlas de disecciones/Originales/Cabeza/CE02 - El encuentro de los nervios ópticos.jpg",
+    "bytes": 60790,
+    "sha256": "a65716b02264f94011bbca1ef78df0c1f5188f31a1985f67f6e3dab5b9612ecd"
+   },
+   {
+    "ruta": "Colección/Atlas de disecciones/Originales/Cabeza/CE03 - Nervios dentro de un músculo ocular.jpg",
+    "bytes": 39933,
+    "sha256": "57dceec5e36c5324cbef783f4ecc5a37a3ef8f13c0f66efa649a5fcbc3863ba4"
+   },
+   {
+    "ruta": "Colección/Atlas de disecciones/Originales/Cabeza/CE11 - El tímpano y el mango del martillo.jpg",
+    "bytes": 106152,
+    "sha256": "648ef8f6a4ef4d3d0534af40b54ac885b52429bd7d0751f42173bd94509bf94f"
+   },
+   {
+    "ruta": "Colección/Atlas de disecciones/Originales/Cabeza/CE12 - Las ventanas del oído medio.jpg",
+    "bytes": 76886,
+    "sha256": "b0576193db652683a1f4d6f856353f2b0381f40220ea48e5be65160e70a29a86"
+   },
+   {
+    "ruta": "Colección/Atlas de disecciones/Originales/Cabeza/CE13 - El paso de la faringe al oído.jpg",
+    "bytes": 180624,
+    "sha256": "98e3075ce5316f158a34b40d0046b343044e8b4550a0eae18659bc205d3521b8"
+   },
+   {
+    "ruta": "Colección/Atlas de disecciones/Originales/Cabeza/CE14 - La mandíbula y su disco articular.jpg",
+    "bytes": 258585,
+    "sha256": "e3cdf5432a10b411a00d13408213187224edfdfad3c06a104aa188ef7ed9253c"
+   },
+   {
+    "ruta": "Colección/Atlas de disecciones/Originales/Cabeza/CE15 - Dos nervios junto a la mandíbula.jpg",
+    "bytes": 157276,
+    "sha256": "a28666e4a8afb4a3711bff76ca39420d14e3f83769143141d464a77a689c0600"
+   },
+   {
+    "ruta": "Colección/Atlas de disecciones/Originales/Cabeza/CE16 - Una arteria en el techo de la nariz.jpg",
+    "bytes": 88590,
+    "sha256": "60606e4ae242d0f025b0cb00857c958de96db30c4475607995459c4ec69ef6d7"
+   },
+   {
+    "ruta": "Colección/Atlas de disecciones/Originales/Cabeza/CE17 - La arteria junto al nervio óptico.jpg",
+    "bytes": 160912,
+    "sha256": "4a57b0b82ad85ea3847d5a3947cbe9346c762b119bc6fc3ad984b329fc9481d1"
+   },
+   {
+    "ruta": "Colección/Atlas de disecciones/Originales/Cabeza/CE30 - Los cuatro músculos rectos del ojo.jpg",
+    "bytes": 79207,
+    "sha256": "609c8a57daa410505376afca5d93178453a9d7d83c47f466002b943ecc1f1eb9"
+   },
+   {
+    "ruta": "Colección/Atlas de disecciones/Originales/Corazón/TO12 - Bajo el vaso, grasa y músculo.jpg",
+    "bytes": 178187,
+    "sha256": "412bfb6ef7b626c75293c3cf7f17aa3b2da7c3f2b9a2e9ffe317ea20ca364600"
+   },
+   {
+    "ruta": "Colección/Atlas de disecciones/Originales/Corazón/TO13 - La grasa en un corte de tejido.jpg",
+    "bytes": 290135,
+    "sha256": "29f02b0d6cc4348119a7453a0aac5b38f4850140b5fdb4c6a399763598ff8081"
+   },
+   {
+    "ruta": "Colección/Atlas de disecciones/Originales/Corazón/TO14 - La división de la coronaria izquierda.jpg",
+    "bytes": 167368,
+    "sha256": "8ae3c29d29ba141556cee80fa1a4dc01e5a73622a3af0028f483628a7ff5d107"
+   },
+   {
+    "ruta": "Colección/Atlas de disecciones/Originales/Corazón/TO15 - Variante con tres ramas coronarias.jpg",
+    "bytes": 143375,
+    "sha256": "de83c9b4ac85362a4aca3a5b340044a0d51ccc3cbf2d227d81bccc6ae187dd6c"
+   },
+   {
+    "ruta": "Colección/Atlas de disecciones/Originales/Corazón/TO16 - El puente apoyado sobre el corazón.jpg",
+    "bytes": 389177,
+    "sha256": "719c7a734db4ceccb277e2882427a0dbf57b268b284ea8b53b7c038aaf9c0b76"
+   },
+   {
+    "ruta": "Colección/Atlas de disecciones/Originales/Corazón/TO17 - Una reconstrucción larga con arteria.jpg",
+    "bytes": 169594,
+    "sha256": "b97f5124685fb1310e268c2beff862ade361729fbf9bd0404a62315f9ca73165"
+   },
+   {
+    "ruta": "Colección/Atlas de disecciones/Originales/Corazón/TO18 - Una reparación con vena y arteria.jpg",
+    "bytes": 199433,
+    "sha256": "27a5287366e7493010c88f39636c60105527e0c60eabbbb306fc7abc721dd7ca"
+   },
+   {
+    "ruta": "Colección/Atlas de disecciones/Originales/Corazón/TO19 - Variante con arteria del lado derecho.jpg",
+    "bytes": 340207,
+    "sha256": "768eaa13d1f6ab83c6ef5298f66fda8a597ec0b752fa0889391f31b765bf5d75"
+   },
+   {
+    "ruta": "Colección/Atlas de disecciones/Originales/Cuello/CE04 - El vago entre dos grandes vasos.jpg",
+    "bytes": 1811029,
+    "sha256": "6550c07d204f5e77423c19a6f3f60282cc31b9b32e40153f763e71887cd84d84"
+   },
+   {
+    "ruta": "Colección/Atlas de disecciones/Originales/Cuello/CE05 - La carótida se divide en dos.jpg",
+    "bytes": 2453249,
+    "sha256": "93d2ca6c528c2930ca48bf098f006f0bafad248f91e5597b865e81e8261cbba1"
+   },
+   {
+    "ruta": "Colección/Atlas de disecciones/Originales/Cuello/CE06 - El digástrico sobre las carótidas.jpg",
+    "bytes": 2284905,
+    "sha256": "0281aa6dd42ff087f9147ad68bc777ff13a63424ab6de06e3b19277eee21ffb9"
+   },
+   {
+    "ruta": "Colección/Atlas de disecciones/Originales/Cuello/CE07 - El hipogloso cruza las carótidas.jpg",
+    "bytes": 2262860,
+    "sha256": "c95d22150499f902152739fde4b270075e3406d9ebdd2654bede11760fc90a34"
+   },
+   {
+    "ruta": "Colección/Atlas de disecciones/Originales/Cuello/CE18 - El músculo que acerca los aritenoides.jpg",
+    "bytes": 151108,
+    "sha256": "e2ad5f50f77290888908e7e5c6ea079437f39fe388a16966706eea1785309933"
+   },
+   {
+    "ruta": "Colección/Atlas de disecciones/Originales/Cuello/CE19 - La epiglotis en un cierre simulado.jpg",
+    "bytes": 153736,
+    "sha256": "facac0f0edf0fdd0344626a01128a6e32785f72c8eb8b2e6412ca1e498475f17"
+   },
+   {
+    "ruta": "Colección/Atlas de disecciones/Originales/Cuello/CE20 - El atlas sostiene el cráneo.jpg",
+    "bytes": 51047,
+    "sha256": "748d285a72b1f934ba2f1c4d1ac58e5bbae502f10230236cedd1cb1e696acb26"
+   },
+   {
+    "ruta": "Colección/Atlas de disecciones/Originales/Cuello/CE21 - El diente del axis permite girar.jpg",
+    "bytes": 54629,
+    "sha256": "a51dc1438501082b12c9f991696423833da3800dbc1384ff1b359f10efe6fc04"
+   },
+   {
+    "ruta": "Colección/Atlas de disecciones/Originales/Cuello/CE22 - Las arterias que suben por las vértebras.jpg",
+    "bytes": 222364,
+    "sha256": "168206d1f1dbfe1ca30176a276badab8f686097f752dc6b5c877bcccb6bc2312"
+   },
+   {
+    "ruta": "Colección/Atlas de disecciones/Originales/Dorso/LO10 - Bajo la base del cráneo.jpg",
+    "bytes": 210629,
+    "sha256": "f45f66cf47d358c98f784597d00431867ef1233a5259b0c10db8db0d2908f0d0"
+   },
+   {
+    "ruta": "Colección/Atlas de disecciones/Originales/Dorso/LO11 - Dos romboides junto a la escápula.jpg",
+    "bytes": 120621,
+    "sha256": "76bf5cc6c8da72dbf4341f5bda9fdfbf533126faf734edfc5b6af4822ef07231"
+   },
+   {
+    "ruta": "Colección/Atlas de disecciones/Originales/Dorso/LO12 - Vasos bajo los romboides.jpg",
+    "bytes": 103557,
+    "sha256": "b3f558c83ed4e9e4ca42d911ef50715a7a706a35cddf2b52f41b533cd6a5a3c0"
+   },
+   {
+    "ruta": "Colección/Atlas de disecciones/Originales/Dorso/LO13 - El iliocostal bajo la fascia.jpg",
+    "bytes": 228827,
+    "sha256": "3ae8a024ccc489a9166c0ecc5097ec0e5818c8aaf21da50640254c80129f48e9"
+   },
+   {
+    "ruta": "Colección/Atlas de disecciones/Originales/Dorso/LO14 - Del longísimo a las vértebras.jpg",
+    "bytes": 167492,
+    "sha256": "9396d54360a209ccb7f828de384266463b475c47715ed18bec0bde93f60c184d"
+   },
+   {
+    "ruta": "Colección/Atlas de disecciones/Originales/Dorso/LO15 - La última costilla y su ligamento.jpg",
+    "bytes": 134554,
+    "sha256": "d88b241b2451124b7941694caa031007879534037cf6eed2cd9be18fb19c13c5"
+   },
+   {
+    "ruta": "Colección/Atlas de disecciones/Originales/Dorso/LO16 - La cadena simpática junto a la columna.jpg",
+    "bytes": 143611,
+    "sha256": "e64c5bc12d88d3eb43172813e773e27f413d1a94977494e49199977e0a4be72b"
+   },
+   {
+    "ruta": "Colección/Atlas de disecciones/Originales/Dorso/LO17 - Raíces nerviosas al final de la médula.jpg",
+    "bytes": 179724,
+    "sha256": "7c1766f35067fc09c225a495963d0b6f4a1073acd24477654090372128a7f10f"
+   },
+   {
+    "ruta": "Colección/Atlas de disecciones/Originales/Dorso/LO18 - El cuerpo y el agujero vertebral.jpg",
+    "bytes": 140628,
+    "sha256": "d77888aa8d4f0669da08e11c74e47b10cb9a623836c26cdf9ffc88c95a9a0812"
+   },
+   {
+    "ruta": "Colección/Atlas de disecciones/Originales/Encéfalo/CE08 - Tres territorios de riego cerebral.jpg",
+    "bytes": 118649,
+    "sha256": "4344c994b6229cb34b3b2fefbfcb53ddc7070359061067143b96166f883b3019"
+   },
+   {
+    "ruta": "Colección/Atlas de disecciones/Originales/Encéfalo/CE09 - El piso del cuarto ventrículo.jpg",
+    "bytes": 72952,
+    "sha256": "aaba46f765c7ebc631871157d53c0f18794ac488870ffff003862c906c011dea"
+   },
+   {
+    "ruta": "Colección/Atlas de disecciones/Originales/Encéfalo/CE10 - El arco del cuerpo calloso.jpg",
+    "bytes": 225557,
+    "sha256": "67dba624b16f44faed8c1cf2f0cde0d4a968b993f902ffa89c5ae9abbf3291d0"
+   },
+   {
+    "ruta": "Colección/Atlas de disecciones/Originales/Encéfalo/CE23 - La basilar llega al polígono de Willis.jpg",
+    "bytes": 137498,
+    "sha256": "49073c0bcae194656ad5a94cace272cef154938a7f8f21295b5dda90796a5452"
+   },
+   {
+    "ruta": "Colección/Atlas de disecciones/Originales/Encéfalo/CE24 - El puente entre las cerebrales anteriores.jpg",
+    "bytes": 319838,
+    "sha256": "bbc3b98c46bcf99ba09deb42fdc67f86dc340e3f8e83c373662c7a2670056a54"
+   },
+   {
+    "ruta": "Colección/Atlas de disecciones/Originales/Encéfalo/CE25 - La ínsula bajo los pliegues de la corteza.jpg",
+    "bytes": 139568,
+    "sha256": "bc92adf7b4b740bf4499ffb684087bb06f02d0feb63c9a630157cca2435803a7"
+   },
+   {
+    "ruta": "Colección/Atlas de disecciones/Originales/Encéfalo/CE26 - La pineal junto al tercer ventrículo.jpg",
+    "bytes": 124461,
+    "sha256": "29934c25cba8e5ac14e4909d6fc12e7d03fe4d19bb2a4def62bf5b0a50ef3b58"
+   },
+   {
+    "ruta": "Colección/Atlas de disecciones/Originales/Encéfalo/CE27 - El hipocampo y el ventrículo lateral.jpg",
+    "bytes": 167374,
+    "sha256": "c6cbee8cddc085d98f330832dd136cc77472e318aff7e7a9e245c2e0922a6205"
+   },
+   {
+    "ruta": "Colección/Atlas de disecciones/Originales/Encéfalo/CE28 - El tálamo bajo el cuerpo calloso.jpg",
+    "bytes": 268384,
+    "sha256": "ddeb9c87b6732e9ed49a97ce861f4236c3b720435618a5076b9317c488b2f354"
+   },
+   {
+    "ruta": "Colección/Atlas de disecciones/Originales/Encéfalo/CE29 - Las ramas blancas del cerebelo.jpg",
+    "bytes": 242489,
+    "sha256": "95745429a4e1db9314cda8df93ba001246dba7539a02371b54b9236176208952"
+   },
+   {
+    "ruta": "Colección/Atlas de disecciones/Originales/Miembro inferior/LO07 - Encuentro del sóleo y el gastrocnemio.jpg",
+    "bytes": 108284,
+    "sha256": "edcb105f3637ec5e3015d28820905622539fe25a51ecb60c6a9fc5a5b69407ce"
+   },
+   {
+    "ruta": "Colección/Atlas de disecciones/Originales/Miembro inferior/LO08 - Vasos y tendones del túnel del tarso.jpg",
+    "bytes": 89562,
+    "sha256": "96f12b802cca1451eb51fe1684116708969b08768510d8f0198a284785576d80"
+   },
+   {
+    "ruta": "Colección/Atlas de disecciones/Originales/Miembro inferior/LO09 - El calcáneo entre el tendón y la planta.jpg",
+    "bytes": 129133,
+    "sha256": "e28afb07b3d728270c88cdd3505488bb2bd02339a6fca308d76d2b12eaaf9d92"
+   },
+   {
+    "ruta": "Colección/Atlas de disecciones/Originales/Miembro inferior/LO19 - Los músculos que flexionan la cadera.jpg",
+    "bytes": 100708,
+    "sha256": "8819ee302273876e605d02610260fcac667bd149a79f0997942761f4cc93ea77"
+   },
+   {
+    "ruta": "Colección/Atlas de disecciones/Originales/Miembro inferior/LO20 - El tendón largo del semitendinoso.jpg",
+    "bytes": 167955,
+    "sha256": "b83b540fea137e65195fb60ed30f276a4dc254948935830e266fe11376c67993"
+   },
+   {
+    "ruta": "Colección/Atlas de disecciones/Originales/Miembro inferior/LO21 - La rótula entre el tendón y la tibia.jpg",
+    "bytes": 349164,
+    "sha256": "e036034cdfe1065836e0d779dcc899034531d1ca3453aa491ec06237b455d0ea"
+   },
+   {
+    "ruta": "Colección/Atlas de disecciones/Originales/Miembro inferior/LO22 - Detrás de la rodilla izquierda.jpg",
+    "bytes": 265773,
+    "sha256": "5a0be3dbeeff70ec250fd328ac63471c2adbbfe16d26984cc78cbd554b28427f"
+   },
+   {
+    "ruta": "Colección/Atlas de disecciones/Originales/Miembro inferior/LO23 - La safena en un corte del tobillo.jpg",
+    "bytes": 135057,
+    "sha256": "a27dae6179d7fe7493739da5e1e461ae09bb72e6144c73c76a83fe3eab320d45"
+   },
+   {
+    "ruta": "Colección/Atlas de disecciones/Originales/Miembro inferior/LO24 - El tendón que levanta el dedo gordo.jpg",
+    "bytes": 85915,
+    "sha256": "1ce52c6071b4ea2e0dea8d83cf2800eaf25a2f2dbfed5613fdeb3c2a6a8bd1ca"
+   },
+   {
+    "ruta": "Colección/Atlas de disecciones/Originales/Miembro superior/LO01 - Dos cabezas del bíceps en el hombro.jpg",
+    "bytes": 117113,
+    "sha256": "086b1e8ad8caff17af34188ee7a5c1b7ccf196efa50826d21493d96a737f9ce2"
+   },
+   {
+    "ruta": "Colección/Atlas de disecciones/Originales/Miembro superior/LO02 - La lámina blanca del tríceps.jpg",
+    "bytes": 237805,
+    "sha256": "f778313a32d85acf7da0981db3b69c386e823b77f35ec6e717052c6e51b18738"
+   },
+   {
+    "ruta": "Colección/Atlas de disecciones/Originales/Miembro superior/LO03 - El nervio radial y sus vasos vecinos.jpg",
+    "bytes": 344935,
+    "sha256": "ef49bf35b6e3c483b691a0c478a643db0b641f565f96d0adfec06f31d39d2bc8"
+   },
+   {
+    "ruta": "Colección/Atlas de disecciones/Originales/Miembro superior/LO04 - Del antebrazo a la palma.jpg",
+    "bytes": 80651,
+    "sha256": "59c56505c312875a7ec72dc9dff2d4845cadaa1266cb9be3f63b7af8d47ffa91"
+   },
+   {
+    "ruta": "Colección/Atlas de disecciones/Originales/Miembro superior/LO05 - El arco arterial profundo de la palma.jpg",
+    "bytes": 124898,
+    "sha256": "7d1f690b7c4640a576c240094d1e96ac95a91f733c7885f61d15ecdb3530b491"
+   },
+   {
+    "ruta": "Colección/Atlas de disecciones/Originales/Miembro superior/LO06 - La rama cubital que cruza la palma.jpg",
+    "bytes": 701766,
+    "sha256": "9f079b6f577d7338861b35f7eed9b156e0f1ba89416d06b38bf65c1c3881d0df"
+   },
+   {
+    "ruta": "Colección/Atlas de disecciones/Originales/Miembro superior/LO25 - El nervio mediano reparte sus ramas.jpg",
+    "bytes": 171583,
+    "sha256": "d438039681dc530d0d862ba425ddf741df0eadcb65d77802feadd6d7d2580c9b"
+   },
+   {
+    "ruta": "Colección/Atlas de disecciones/Originales/Miembro superior/LO26 - La huella del tendón en la punta del dedo.jpg",
+    "bytes": 67339,
+    "sha256": "c5acdf65d3504871f19aef1922480d4e2704fe111d62ce981bb7cbb8fbf482dd"
+   },
+   {
+    "ruta": "Colección/Atlas de disecciones/Originales/Pelvis/VI05 - Del colon sigmoide al recto.jpg",
+    "bytes": 117837,
+    "sha256": "a3dc1fcedf4c26fc8e0bc5b8a2548b53439cdcbfb538a8d9c150cc40c1a7773f"
+   },
+   {
+    "ruta": "Colección/Atlas de disecciones/Originales/Pelvis/VI14 - Dónde entra el uréter en la vejiga.jpg",
+    "bytes": 107175,
+    "sha256": "49f354efbcccd41260b162f7861e93b10da0f2044c946b4d47e3db5d085361db"
+   },
+   {
+    "ruta": "Colección/Atlas de disecciones/Originales/Pelvis/VI15 - Los nervios que llegan a la vejiga.jpg",
+    "bytes": 318408,
+    "sha256": "8dd74da29e2f37c37d12eec048aefe46153abe0e5ec791ad3dd664e3daa80d60"
+   },
+   {
+    "ruta": "Colección/Atlas de disecciones/Originales/Pelvis/VI16 - La unión de las dos venas ilíacas.jpg",
+    "bytes": 58630,
+    "sha256": "4f96fd71dcf49d80ed0ebb701d878e7d1d20b82d22096c6a2f240bff4722e6b6"
+   },
+   {
+    "ruta": "Colección/Atlas de disecciones/Originales/Pelvis/VI17 - Variante de la ilíaca interna izquierda.jpg",
+    "bytes": 111777,
+    "sha256": "9a4d97ad57ea3e0857b0b3bc7425ec3fdf4b462224ad957ba4f4280adfda1ede"
+   },
+   {
+    "ruta": "Colección/Atlas de disecciones/Originales/Pulmón/TO20 - El hilio del pulmón izquierdo.jpg",
+    "bytes": 180769,
+    "sha256": "15ee69a52f66df753e4e07d8ddae1e7d0ba61ae8371254336cc7c7a508c19242"
+   },
+   {
+    "ruta": "Colección/Atlas de disecciones/Originales/Pulmón/TO21 - El hilio del pulmón derecho.jpg",
+    "bytes": 203466,
+    "sha256": "be0bddf6f57f513180e986975eb97d5db5a71e463a6e485e69c6a37bac6effca"
+   },
+   {
+    "ruta": "Colección/Atlas de disecciones/Originales/Pulmón/TO22 - Dos lóbulos del pulmón izquierdo.jpg",
+    "bytes": 97549,
+    "sha256": "b9b3f1239eac8f0c8c55782475b1c4e4424c49a1187bec83ebfb0df20d1c5a68"
+   },
+   {
+    "ruta": "Colección/Atlas de disecciones/Originales/Pulmón/TO23 - Tres lóbulos del pulmón derecho.jpg",
+    "bytes": 118490,
+    "sha256": "241c9bce022f259a33d90df5c6806b7d6c00893befea68aca254bca355eb3d17"
+   },
+   {
+    "ruta": "Colección/Atlas de disecciones/Originales/Pulmón/TO24 - Variante con una cisura adicional.jpg",
+    "bytes": 133312,
+    "sha256": "2c9594a928e62f6340bfb6e444a44c3aadd48d762090410c823a4b1e73c77fc9"
+   },
+   {
+    "ruta": "Colección/Atlas de disecciones/Originales/Riñón/VI08 - El riñón izquierdo visto desde atrás.jpg",
+    "bytes": 94825,
+    "sha256": "10bd88593c7539f64ef6201095cf93c401a182fa098af65c314a8ed48073e26f"
+   },
+   {
+    "ruta": "Colección/Atlas de disecciones/Originales/Riñón/VI09 - Del riñón derecho al uréter.jpg",
+    "bytes": 354894,
+    "sha256": "49cae7336bd136e694750e45077271b9e02eec976c53ca3c5a9c194a5994c708"
+   },
+   {
+    "ruta": "Colección/Atlas de disecciones/Originales/Riñón/VI10 - La cubierta del uréter izquierdo.jpg",
+    "bytes": 306069,
+    "sha256": "5aba3ec644f32c86b7c2079f26217d6449aaaf7d8d682fa5edefd8ca3a0d2fd1"
+   },
+   {
+    "ruta": "Colección/Atlas de disecciones/Originales/Riñón/VI11 - Variante arterial de la suprarrenal derecha.jpg",
+    "bytes": 200843,
+    "sha256": "0e4305616834d5cb659b41f1c2493ce5b848dd4a1e16fb2a1064887db76fc7e2"
+   },
+   {
+    "ruta": "Colección/Atlas de disecciones/Originales/Riñón/VI12 - Variante con vena renal alrededor de la aorta.jpg",
+    "bytes": 229970,
+    "sha256": "7830e667310b818315bd4f7f5af4eca6e61173b927002fa86e7111be36301e67"
+   },
+   {
+    "ruta": "Colección/Atlas de disecciones/Originales/Riñón/VI13 - Variante con dos pelvis renales derechas.jpg",
+    "bytes": 205279,
+    "sha256": "7d7d1793f9d1897bea256f08e271a22e46214d412db8004a4225feb9615300e0"
+   },
+   {
+    "ruta": "Colección/Atlas de disecciones/Originales/Tórax/TO01 - Dos arterias detrás del esternón.png",
+    "bytes": 875618,
+    "sha256": "da5733511c25c83ce1ab6cc8239ccadbddf01422e340b678f66027826c1bca97"
+   },
+   {
+    "ruta": "Colección/Atlas de disecciones/Originales/Tórax/TO02 - La arteria y su vena vecina.jpg",
+    "bytes": 414218,
+    "sha256": "5bc4e4bba21b7bd4361d66c379ee809a88d9ce43c14b389561a9497d86709c64"
+   },
+   {
+    "ruta": "Colección/Atlas de disecciones/Originales/Tórax/TO03 - La cubierta de la arteria.jpg",
+    "bytes": 156906,
+    "sha256": "d054112180a963d54ff9fb858a6a99018310240ddc3b96f23144695d27ca20ca"
+   },
+   {
+    "ruta": "Colección/Atlas de disecciones/Originales/Tórax/TO04 - Un músculo sobre la arteria.jpg",
+    "bytes": 182344,
+    "sha256": "94e29e840604daa790e19456ee023342f1459ed3c70f8a425ca4e328ce285b91"
+   },
+   {
+    "ruta": "Colección/Atlas de disecciones/Originales/Tórax/TO05 - El borde del esternón desde un lado.jpg",
+    "bytes": 139468,
+    "sha256": "4d49be28bb1aca65f9ecff278032ff36fdc3b5aba96ae54e3796d39812ae474a"
+   },
+   {
+    "ruta": "Colección/Atlas de disecciones/Originales/Tórax/TO06 - Ramas que se acercan al esternón.png",
+    "bytes": 383264,
+    "sha256": "9c76cd8cab0c9ac1cf9e8c4e204c325fb448dacb338f8bf4cc85aff0cbb0f07d"
+   },
+   {
+    "ruta": "Colección/Atlas de disecciones/Originales/Tórax/TO07 - Cómo se comunican las ramas.png",
+    "bytes": 425200,
+    "sha256": "06dde260ea72c6d928403be09a620c20eda19a680bf1ccb680fafa955f9f8289"
+   },
+   {
+    "ruta": "Colección/Atlas de disecciones/Originales/Tórax/TO08 - Una válvula dentro de la vena.jpg",
+    "bytes": 280084,
+    "sha256": "57a15a9d7af0e9d79d3133c59eb4c5ac3b3917b6f710571675f6e70e512419c6"
+   },
+   {
+    "ruta": "Colección/Atlas de disecciones/Originales/Tórax/TO09 - Una arteria a lo largo de la costilla.png",
+    "bytes": 158333,
+    "sha256": "4616d36a989ffc975f629a2a41dd343eefdf1fd80fdf1372efc9c4c92c30050d"
+   },
+   {
+    "ruta": "Colección/Atlas de disecciones/Originales/Tórax/TO10 - La bifurcación del lado derecho.jpg",
+    "bytes": 127951,
+    "sha256": "00c847c518b4e917d3b5dbf4ba33f3e8587e760759bab830d18b00e39ef4fbb9"
+   },
+   {
+    "ruta": "Colección/Atlas de disecciones/Originales/Tórax/TO11 - Un cambio de calibre visible.jpg",
+    "bytes": 91841,
+    "sha256": "844829a0dab2c11154ed6fd71d7d495634c26f9c60961c871f684c82ef1a3a9c"
+   },
+   {
     "ruta": "Colección/Realidad aumentada/Guías de producción/Anatomy Astra · Operaciones y contexto.zip",
-    "bytes": 1575837,
-    "sha256": "53de908d8d1d33ca17a4925d5149dfcd120abb073315ddc5ccda2699bf58ddae"
+    "bytes": 15130108,
+    "sha256": "21b1d28f0a3073e98d66ecc274e238ff6c4896457881808bfbb4d8ed787001a2"
    },
    {
     "ruta": "Colección/Realidad aumentada/Guías de producción/Versiones anteriores/Operaciones y contexto · coronaria 04.zip",
@@ -2020,6 +3750,11 @@
     "ruta": "Colección/Realidad aumentada/Guías de producción/Versiones anteriores/Operaciones y contexto · coronaria 06.zip",
     "bytes": 1495622,
     "sha256": "c471724bd77f197abd18b2a63066c1b4689ee4d3eba53cdfcc9217b304d0e87a"
+   },
+   {
+    "ruta": "Colección/Realidad aumentada/Guías de producción/Versiones anteriores/Operaciones y contexto · método 08.zip",
+    "bytes": 4918680,
+    "sha256": "2703575003c3ee706f5c474acfb0a40a6f8589ee0d310d821e829e8a4245822a"
    },
    {
     "ruta": "Colección/Índices y guías/Todos los videos actuales.m3u8",
@@ -2152,9 +3887,19 @@
     "sha256": "5b03b9f7c1ff9f2424f8af893051e798a37c9a1739db6ffc87b17e6b1cc48eb5"
    },
    {
+    "ruta": "Corazón/Bypass coronario/Evidencia/Realismo45-guia.json",
+    "bytes": 5497,
+    "sha256": "68bf009d351bf5b3e1213cc8622110ed3d56ebb2170c79c98aa4e7f785d246c3"
+   },
+   {
     "ruta": "Corazón/Bypass coronario/Extractos/Bypass coronario · El acercamiento durante la operación.mp4",
     "bytes": 33610022,
     "sha256": "32ebbabd86eb4d9f969037ae6bfee1753bea323933a6400f1b105dd825c3c4af"
+   },
+   {
+    "ruta": "Corazón/Bypass coronario/Extractos/Bypass coronario · La arteria entre los tejidos.mp4",
+    "bytes": 156642809,
+    "sha256": "ed6bf62cac1b3a317faba75bd68ad0e746aedb92355f1e66a84a47f657d96ff3"
    },
    {
     "ruta": "Corazón/Bypass coronario/Extractos/Bypass coronario · La incisión en dos escalas.mp4",
@@ -2210,6 +3955,236 @@
     "ruta": "Corazón/Bypass coronario/Lecturas/Piel y hemostasia · Por qué sangra al abrir el pecho · Guía de lectura.md",
     "bytes": 11155,
     "sha256": "a2427daa9ea59295857dab380020d4a3c4c743c760109c724805a8975e788ce7"
+   },
+   {
+    "ruta": "Corazón/Bypass coronario/Láminas/Atlas torácico/Angio-TC · 01 · El árbol y su corte.png",
+    "bytes": 680020,
+    "sha256": "546aa6a3e93c1c961ac0a074dc0cd2e09fbe218d7e8bce09b305077fd78e0913"
+   },
+   {
+    "ruta": "Corazón/Bypass coronario/Láminas/Atlas torácico/Angio-TC · 02 · El árbol alineado.png",
+    "bytes": 672224,
+    "sha256": "18926d04fd1c9e475edc535b7d9b3434c4abcc62c9a5718c719ebfa66ab276c0"
+   },
+   {
+    "ruta": "Corazón/Bypass coronario/Láminas/Atlas torácico/Angio-TC · 03 · La rama y su sección.png",
+    "bytes": 705356,
+    "sha256": "23ee6cb35e6d9661e65653097ff7cc3e2fee81129b53aaf59ee20469a034e13e"
+   },
+   {
+    "ruta": "Corazón/Bypass coronario/Láminas/Atlas torácico/Angio-TC · 04 · Otro árbol coronario.png",
+    "bytes": 666430,
+    "sha256": "6482b0986cd1babb9b971d650336be55687d24ef095d54517d0e55b41f96eaff"
+   },
+   {
+    "ruta": "Corazón/Bypass coronario/Láminas/Atlas torácico/Angio-TC · 05 · Ejercicio sin respuesta.png",
+    "bytes": 659269,
+    "sha256": "455171b935057ca5c3a18f58fd6a3030c2098f025c33d00825fa49f6fb768fd9"
+   },
+   {
+    "ruta": "Corazón/Bypass coronario/Láminas/Atlas torácico/Angio-TC · 06 · Comprobación del ejercicio.png",
+    "bytes": 658262,
+    "sha256": "b632d4baa0a1bf61878629c8901517dfe147edf9bfe78e10a1096071e5d7b784"
+   },
+   {
+    "ruta": "Corazón/Bypass coronario/Láminas/Atlas torácico/Arteria y vena torácicas internas · Buffoli 4.jpg",
+    "bytes": 414218,
+    "sha256": "5bc4e4bba21b7bd4361d66c379ee809a88d9ce43c14b389561a9497d86709c64"
+   },
+   {
+    "ruta": "Corazón/Bypass coronario/Láminas/Atlas torácico/Arteria y vena · Luz y dispersión.json",
+    "bytes": 273313,
+    "sha256": "281fa834c12781bde600e5830cd342b08beb2be2ff4f7b85b8eb19350462a886"
+   },
+   {
+    "ruta": "Corazón/Bypass coronario/Láminas/Atlas torácico/Arteria y vena · Luz y dispersión.png",
+    "bytes": 216585,
+    "sha256": "64b9b46b52ce2e07b0fedc09299c7ba360a918c0f6eaa079d6c3afad29989f50"
+   },
+   {
+    "ruta": "Corazón/Bypass coronario/Láminas/Atlas torácico/Contraste instrumental/Fuentes.json",
+    "bytes": 7513,
+    "sha256": "5b0b747c85ca604c6d9de190692224759f2901f18519b4d70d65794865ecb277"
+   },
+   {
+    "ruta": "Corazón/Bypass coronario/Láminas/Atlas torácico/Contraste instrumental/La arteria que dejó de verse.md",
+    "bytes": 7274,
+    "sha256": "a81714021cdc2d37ac6d36d8ad9f01bcca2238c04647c0d78b8c30a07c62b0ba"
+   },
+   {
+    "ruta": "Corazón/Bypass coronario/Láminas/Atlas torácico/Contraste instrumental/Unreal 02 · Sonda.png",
+    "bytes": 1488621,
+    "sha256": "7bf09b348cf50c0cadd9674ae7dae07947efd62f1da5170f22e67f8009a383ce"
+   },
+   {
+    "ruta": "Corazón/Bypass coronario/Láminas/Atlas torácico/Contraste instrumental/Unreal 03 · Longitudinal.png",
+    "bytes": 1685867,
+    "sha256": "8e2414658ebacf55dcd7b7f4febce98c9efc1342e203d88a01b7422b0fb5319a"
+   },
+   {
+    "ruta": "Corazón/Bypass coronario/Láminas/Atlas torácico/Contraste instrumental/Unreal 04 · Transversal.png",
+    "bytes": 1670265,
+    "sha256": "0be09dee44b91b66e63d824d472f6e919fae021b6cabaac89e624567cdcde687"
+   },
+   {
+    "ruta": "Corazón/Bypass coronario/Láminas/Atlas torácico/Contraste instrumental/Unreal 07 · Cubierta.png",
+    "bytes": 1558349,
+    "sha256": "8a39f4468dd23329eada2d371009d9ec2d2dbf8bfdf99254e311b52e6b41aeff"
+   },
+   {
+    "ruta": "Corazón/Bypass coronario/Láminas/Atlas torácico/Contraste instrumental/Unreal 08 · Apartada.png",
+    "bytes": 1551122,
+    "sha256": "88f525dad59aff9957edca441277c2a66e718b9d1c1c0694ece07411146fe437"
+   },
+   {
+    "ruta": "Corazón/Bypass coronario/Láminas/Atlas torácico/Contraste instrumental/Unreal 09 · Sin marcas.png",
+    "bytes": 1542187,
+    "sha256": "8111bdc0476dada826bb851598b2769bc1bf132d6bacc7595a95000df5cc0303"
+   },
+   {
+    "ruta": "Corazón/Bypass coronario/Láminas/Atlas torácico/Contraste instrumental/ex01.jpg",
+    "bytes": 42233,
+    "sha256": "8866adc1e34388c68a01a32c3aac54cbd4d95cdf19c3bde56f668aa0a2ffbda6"
+   },
+   {
+    "ruta": "Corazón/Bypass coronario/Láminas/Atlas torácico/Contraste instrumental/ex02.jpg",
+    "bytes": 107978,
+    "sha256": "e263b7a254ce1f1568deb5d5452dbf00eff5de0d5a40cdfe37ac6a412eed79e1"
+   },
+   {
+    "ruta": "Corazón/Bypass coronario/Láminas/Atlas torácico/Contraste instrumental/ex03.jpg",
+    "bytes": 127981,
+    "sha256": "9fbc871c15604d826a9f2dd2d79f1c52cd23d16a023d426e7f729cd02032c855"
+   },
+   {
+    "ruta": "Corazón/Bypass coronario/Láminas/Atlas torácico/Contraste instrumental/ex04.jpg",
+    "bytes": 64462,
+    "sha256": "775978ab37c2b2e78ff2f211d3bd4635386e65ce9cf16966302e3f07b727e790"
+   },
+   {
+    "ruta": "Corazón/Bypass coronario/Láminas/Atlas torácico/Estudio 4D/Figura 3 · Wang 2025.jpg",
+    "bytes": 171954,
+    "sha256": "3919ed531fe267f65410b4534cd6f1aa5e956b8c537f2ee0d3bdb299133046a6"
+   },
+   {
+    "ruta": "Corazón/Bypass coronario/Láminas/Atlas torácico/Estudio 4D/Figura 5 · Wang 2025.jpg",
+    "bytes": 97458,
+    "sha256": "9966430976f65950e71132262c09cc4df489eb13ede7ef1fdb81c1e0a38ef00b"
+   },
+   {
+    "ruta": "Corazón/Bypass coronario/Láminas/Atlas torácico/Estudio 4D/Figura 6 · Wang 2025.jpg",
+    "bytes": 238588,
+    "sha256": "178494e33e46a07712247e27b9c1815315f3f98f08c5c8821a7f9c7bbdceff32"
+   },
+   {
+    "ruta": "Corazón/Bypass coronario/Láminas/Atlas torácico/Estudio 4D/Figura 7 · Wang 2025.jpg",
+    "bytes": 114784,
+    "sha256": "8277ffcce373217d63d1df941182ac6f8840c44197c4eac9c4a4d0734a269fc9"
+   },
+   {
+    "ruta": "Corazón/Bypass coronario/Láminas/Atlas torácico/Estudio 4D/Figura 8 · Wang 2025.jpg",
+    "bytes": 127209,
+    "sha256": "11c79a4615a715794c2c55e82dc2d8bd831edc11a9d7a0cf0e2dff0e7916f1b4"
+   },
+   {
+    "ruta": "Corazón/Bypass coronario/Láminas/Atlas torácico/Estudio 4D/Fuentes.json",
+    "bytes": 2113,
+    "sha256": "b707545e4ec7e8b53988d0f96970871e4bbc74b62d76639ef8a3b3fcc8d43785"
+   },
+   {
+    "ruta": "Corazón/Bypass coronario/Láminas/Atlas torácico/Estudio 4D/Guia.md",
+    "bytes": 6332,
+    "sha256": "f29c0faf36c296d4a2e46cf430f71c2b8b58b8290fd3bdda9f4e5c497378577c"
+   },
+   {
+    "ruta": "Corazón/Bypass coronario/Láminas/Atlas torácico/Estudio 4D/Unreal 01 · Pared.png",
+    "bytes": 1718122,
+    "sha256": "c532ae406e4314151e813cc5468bf70888634984cdb5cd9770ba0b738cc2f074"
+   },
+   {
+    "ruta": "Corazón/Bypass coronario/Láminas/Atlas torácico/Estudio 4D/Unreal 02 · Arterias.png",
+    "bytes": 1774249,
+    "sha256": "8043ddc37e05ecafc65647ee77f64b36926f490acd2200cee3d37138b7234193"
+   },
+   {
+    "ruta": "Corazón/Bypass coronario/Láminas/Atlas torácico/Estudio 4D/Unreal 05 · Corte y volumen.png",
+    "bytes": 1552058,
+    "sha256": "9f4257d1fb28eae2b4be79cda8a0f0260d85b51a29114a61552669f955bebe01"
+   },
+   {
+    "ruta": "Corazón/Bypass coronario/Láminas/Atlas torácico/Estudio 4D/Unreal 06 · Pericardio.png",
+    "bytes": 1492651,
+    "sha256": "6d074389010f99a4bb810a80f608da189e7a2cfe29ba1c0b02e108d83a519db2"
+   },
+   {
+    "ruta": "Corazón/Bypass coronario/Láminas/Atlas torácico/Estudio 4D/Unreal 07 · Región.png",
+    "bytes": 1501215,
+    "sha256": "20d42c9a04dffb23dd4ec36f29191c6b0d1664047d3125d0d1f9efbe844a243d"
+   },
+   {
+    "ruta": "Corazón/Bypass coronario/Láminas/Atlas torácico/Estudio 4D/Unreal 08 · Grasa.png",
+    "bytes": 1521079,
+    "sha256": "0a4f5d02a192168462f4ed90d45a68beb1150953ddc435c2744ad11adc72f46a"
+   },
+   {
+    "ruta": "Corazón/Bypass coronario/Láminas/Atlas torácico/Estudio 4D/Unreal 09 · Volumen de grasa.png",
+    "bytes": 1553523,
+    "sha256": "8a5e7c7b1c00512538e483741e3c5460131aa07a73c102e2a591e08c665fbe27"
+   },
+   {
+    "ruta": "Corazón/Bypass coronario/Láminas/Atlas torácico/Estudio 4D/Unreal 10 · Fases.png",
+    "bytes": 1712795,
+    "sha256": "71bb3ea2dd9becf8554dd902915bfe365fa19e767d3bc272d8adf5c5c4b29011"
+   },
+   {
+    "ruta": "Corazón/Bypass coronario/Láminas/Atlas torácico/Estudio 4D/Unreal 14 · Una fase.png",
+    "bytes": 1622075,
+    "sha256": "f9e351a13590178227b7e929962d58e22a17fb6dd8abaa37a5684dda6089a7d5"
+   },
+   {
+    "ruta": "Corazón/Bypass coronario/Láminas/Atlas torácico/Estudio 4D/Unreal 22 · Caja torácica.png",
+    "bytes": 1843527,
+    "sha256": "d001cf9026086c39471d9f515df82c496b331104295a5cab30653c6be743da6b"
+   },
+   {
+    "ruta": "Corazón/Bypass coronario/Láminas/Atlas torácico/Estudio 4D/Unreal 25 · Caso 9.png",
+    "bytes": 1884874,
+    "sha256": "81ba1646b3d5bfa93d555852031523a4cd082de174b0ac5589db13d0d4461b44"
+   },
+   {
+    "ruta": "Corazón/Bypass coronario/Láminas/Atlas torácico/Estudio 4D/Unreal 26 · Angiografía.png",
+    "bytes": 1626660,
+    "sha256": "84a80790007a58b9b007f8eff6972a8826baacbd3c80b92cab8d4d661a3225f2"
+   },
+   {
+    "ruta": "Corazón/Bypass coronario/Láminas/Atlas torácico/Estudio 4D/Unreal 27 · Reconstrucción.png",
+    "bytes": 1665630,
+    "sha256": "853e5d1a5b17d4e79ddab625b7cd9d64e172f07965d16ee3af0b80d72169b75c"
+   },
+   {
+    "ruta": "Corazón/Bypass coronario/Láminas/Atlas torácico/Estudio 4D/Unreal 28 · Operación.png",
+    "bytes": 1774625,
+    "sha256": "8e03325faeedfa127f901e6e16dbdf8243c580589268ad76f982b5a00cfdaacb"
+   },
+   {
+    "ruta": "Corazón/Bypass coronario/Láminas/Atlas torácico/Iluminación · 1 · Contraste.png",
+    "bytes": 2105663,
+    "sha256": "7db58ac031263804b4cdc6b98ea20979bc858b40bc2187f7b3e5da011e459c22"
+   },
+   {
+    "ruta": "Corazón/Bypass coronario/Láminas/Atlas torácico/Iluminación · 2 · Neutra.png",
+    "bytes": 2182740,
+    "sha256": "9469c271cc2b8fb042b3a6fb2ee8dcd49ea84469e40afdc7004bab96520f0e03"
+   },
+   {
+    "ruta": "Corazón/Bypass coronario/Láminas/Atlas torácico/Iluminación · 3 · Oblicua.png",
+    "bytes": 2180391,
+    "sha256": "e4c04239fbd46f39988e9a0b43657865a4db4d8149f5023726be3ce8c11ddef5"
+   },
+   {
+    "ruta": "Corazón/Bypass coronario/Láminas/Atlas torácico/Tronco izquierdo · La bifurcación.png",
+    "bytes": 770083,
+    "sha256": "81240e2f65c4d8920e80934db789023b755b82adf434c67104c097498cbd0dc7"
    },
    {
     "ruta": "Corazón/Bypass coronario/Láminas/Dermis · Del modelo de Astra a la lámina humana.png",
@@ -2282,6 +4257,11 @@
     "sha256": "639f7120d3676810f73d5f3ba1a903a1622d3e50575d9f7b3dbdea8e5978099c"
    },
    {
+    "ruta": "Corazón/Bypass coronario/Subtítulos/Bypass coronario · La arteria entre los tejidos.es.srt",
+    "bytes": 3746,
+    "sha256": "0cad30b2fb0dfc2dac3c04679a577aad25bb67e88642f38700051ab2236aae3f"
+   },
+   {
     "ruta": "Corazón/Bypass coronario/Subtítulos/Bypass coronario · La incisión en dos escalas.srt",
     "bytes": 736,
     "sha256": "2e14b6a8a47f85ebf94911469e2f7e9f349e6a27c981d96d0105acb325917e47"
@@ -2352,5 +4332,6 @@
     "sha256": "bc4af7a0d0a1b43a1d8ba7aaa079f5578cd7ed2650a7fcc8b849c4ce4e8590dc"
    }
   ]
- }
+ },
+ "metodo": "astra-skill-operaciones-10"
 }

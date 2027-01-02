@@ -1,0 +1,2631 @@
+{
+ "edicion": "astra-campo-09",
+ "metodo": "astra-skill-operaciones-08",
+ "ejecutable": "80dcfe667fbf213c3a7bbbaed6d0d0f522ca2b7b4ecef279aa5051e54d1ccd53",
+ "origen_binario": "4c9b88ad3e7952f74a825542ca9818ce958c799cbc09a0771bd579401f40195d",
+ "verificacion": "Control de software, procedencia y consistencia. Sin estudio en personas ni validación clínica.",
+ "control_del_programa": {
+  "comprobaciones": 3121,
+  "fallos": 0,
+  "por_recorrido": {
+   "Entrega18": 117,
+   "Entrega19": 44,
+   "Entrega17": 66,
+   "Entrega04": 22,
+   "Entrega09": 461,
+   "Entrega06": 22,
+   "Entrega10": 40,
+   "Entrega11": 37,
+   "Entrega12": 38,
+   "Entrega13": 57,
+   "Entrega14": 41,
+   "Entrega15": 35,
+   "Entrega16": 25,
+   "Entrega07": 49,
+   "Entrega08": 17,
+   "Entrega00": 15,
+   "EntregaCompleta": 2035
+  }
+ },
+ "anclaje": {
+  "huella": "2b520e5cc5762014fc0fad16af890b0eb94caf4b1b5f01f7f8abd9cb635c9d9e",
+  "malla": "d212ff72685965efe607c0b3a7e18b7183605d70d1c8e56705470d3578678d5b",
+  "anclas": 39988,
+  "caras": 74201,
+  "cobertura": "Aproximación ilustrativa por distancia a vasos del modelo. Sin cuantificación clínica.",
+  "origen": [
+   2.12,
+   2.39,
+   44.43
+  ],
+  "intervalo": [
+   394,
+   31187
+  ],
+  "pesos_validos": true
+ },
+ "entorno": {
+  "piezas": [
+   [
+    142,
+    "musculo",
+    3,
+    2863,
+    5566
+   ],
+   [
+    143,
+    "musculo",
+    3,
+    2865,
+    5553
+   ],
+   [
+    154,
+    "musculo",
+    4,
+    358,
+    718
+   ],
+   [
+    155,
+    "musculo",
+    4,
+    357,
+    712
+   ],
+   [
+    431,
+    "musculo",
+    2,
+    4879,
+    9553
+   ],
+   [
+    2242,
+    "reconstruido",
+    1,
+    5004,
+    10004
+   ],
+   [
+    2243,
+    "reconstruido",
+    1,
+    4133,
+    8262
+   ],
+   [
+    2244,
+    "reconstruido",
+    1,
+    5501,
+    10998
+   ],
+   [
+    2245,
+    "reconstruido",
+    1,
+    6430,
+    12872
+   ],
+   [
+    2246,
+    "reconstruido",
+    1,
+    6792,
+    13580
+   ],
+   [
+    1690,
+    "vena",
+    5,
+    147,
+    290
+   ],
+   [
+    1721,
+    "vena",
+    5,
+    107,
+    210
+   ],
+   [
+    1745,
+    "vena",
+    5,
+    54,
+    104
+   ],
+   [
+    1963,
+    "viscera",
+    6,
+    884,
+    1768
+   ],
+   [
+    2052,
+    "viscera",
+    6,
+    957,
+    1910
+   ],
+   [
+    2054,
+    "viscera",
+    6,
+    1629,
+    3222
+   ]
+  ],
+  "vertices": 42960,
+  "caras": 85322
+ },
+ "angio": [
+  {
+   "estudio": 7,
+   "dominancia_deposito": "R",
+   "dimensiones": [
+    512,
+    512,
+    206
+   ],
+   "espaciado_mm": [
+    0.34375,
+    0.34375,
+    0.5
+   ],
+   "puntos": 1511,
+   "puntos_DA": 300,
+   "etiqueta_correcta": {
+    "LPS_a_RAS": 1511,
+    "sin_conversion": 0,
+    "espejo_izquierda": 24,
+    "espejo_anterior": 0
+   },
+   "voxeles": 32725,
+   "volumen_mascara_mm3": 1933.45947265625,
+   "vertices": 37748,
+   "triangulos": 75488,
+   "aristas": 113232,
+   "aristas_dirigidas_sin_pareja": 0,
+   "componentes": 2,
+   "volumen_malla_mm3": 1873.5990905574981,
+   "diferencia_volumen_pct": -3.096024661769281
+  },
+  {
+   "estudio": 329,
+   "dominancia_deposito": "L",
+   "dimensiones": [
+    512,
+    512,
+    275
+   ],
+   "espaciado_mm": [
+    0.3359375,
+    0.3359375,
+    0.5
+   ],
+   "puntos": 1297,
+   "puntos_DA": 298,
+   "etiqueta_correcta": {
+    "LPS_a_RAS": 1297,
+    "sin_conversion": 0,
+    "espejo_izquierda": 5,
+    "espejo_anterior": 0
+   },
+   "voxeles": 27276,
+   "volumen_mascara_mm3": 1539.1029052734375,
+   "vertices": 33566,
+   "triangulos": 67124,
+   "aristas": 100686,
+   "aristas_dirigidas_sin_pareja": 0,
+   "componentes": 2,
+   "volumen_malla_mm3": 1487.1253450090735,
+   "diferencia_volumen_pct": -3.3771335292963833
+  },
+  {
+   "estudio": 648,
+   "dominancia_deposito": "Co",
+   "dimensiones": [
+    512,
+    512,
+    275
+   ],
+   "espaciado_mm": [
+    0.384765625,
+    0.384765625,
+    0.5
+   ],
+   "puntos": 1045,
+   "puntos_DA": 155,
+   "etiqueta_correcta": {
+    "LPS_a_RAS": 1045,
+    "sin_conversion": 0,
+    "espejo_izquierda": 12,
+    "espejo_anterior": 0
+   },
+   "voxeles": 28968,
+   "volumen_mascara_mm3": 2144.277786254883,
+   "vertices": 31556,
+   "triangulos": 63104,
+   "aristas": 94656,
+   "aristas_dirigidas_sin_pareja": 0,
+   "componentes": 2,
+   "volumen_malla_mm3": 2088.9959671918477,
+   "diferencia_volumen_pct": -2.5781090219466507
+  }
+ ],
+ "enlaces": 32,
+ "sentido_de_la_comparacion": 50,
+ "pruebas_de_informes": {
+  "valido": {
+   "A": "revisado",
+   "B": "revisado",
+   "C": "revisado",
+   "D": "revisado",
+   "E": "revisado",
+   "F": "revisado",
+   "G": "revisado",
+   "I": "revisado",
+   "V": "revisado"
+  },
+  "faltante": {
+   "A": "corregir informe",
+   "B": "revisado",
+   "C": "revisado",
+   "D": "espera",
+   "E": "espera",
+   "F": "espera",
+   "G": "espera",
+   "I": "espera",
+   "V": "espera"
+  },
+  "modificado": {
+   "A": "corregir informe",
+   "B": "revisado",
+   "C": "revisado",
+   "D": "espera",
+   "E": "espera",
+   "F": "espera",
+   "G": "espera",
+   "I": "espera",
+   "V": "espera"
+  },
+  "caducado": {
+   "A": "revisado",
+   "B": "revisado",
+   "C": "revisado",
+   "D": "corregir informe",
+   "E": "corregir informe",
+   "F": "corregir informe",
+   "G": "corregir informe",
+   "I": "espera",
+   "V": "espera"
+  },
+  "ajeno": {
+   "A": "corregir informe",
+   "B": "revisado",
+   "C": "revisado",
+   "D": "espera",
+   "E": "espera",
+   "F": "espera",
+   "G": "espera",
+   "I": "espera",
+   "V": "espera"
+  },
+  "origen": {
+   "A": "revisado",
+   "B": "revisado",
+   "C": "revisado",
+   "D": "corregir informe",
+   "E": "corregir informe",
+   "F": "corregir informe",
+   "G": "corregir informe",
+   "I": "espera",
+   "V": "espera"
+  },
+  "huella": {
+   "A": "corregir informe",
+   "B": "revisado",
+   "C": "revisado",
+   "D": "espera",
+   "E": "espera",
+   "F": "espera",
+   "G": "espera",
+   "I": "espera",
+   "V": "espera"
+  },
+  "doi": {
+   "A": "corregir informe",
+   "B": "revisado",
+   "C": "revisado",
+   "D": "espera",
+   "E": "espera",
+   "F": "espera",
+   "G": "espera",
+   "I": "espera",
+   "V": "espera"
+  },
+  "url": {
+   "A": "corregir informe",
+   "B": "revisado",
+   "C": "revisado",
+   "D": "espera",
+   "E": "espera",
+   "F": "espera",
+   "G": "espera",
+   "I": "espera",
+   "V": "espera"
+  },
+  "sha": {
+   "A": "corregir informe",
+   "B": "revisado",
+   "C": "revisado",
+   "D": "espera",
+   "E": "espera",
+   "F": "espera",
+   "G": "espera",
+   "I": "espera",
+   "V": "espera"
+  },
+  "doi_real": {
+   "A": "revisado",
+   "B": "revisado",
+   "C": "revisado",
+   "D": "corregir informe",
+   "E": "corregir informe",
+   "F": "corregir informe",
+   "G": "corregir informe",
+   "I": "espera",
+   "V": "espera"
+  },
+  "clave": {
+   "A": "corregir informe",
+   "B": "revisado",
+   "C": "revisado",
+   "D": "espera",
+   "E": "espera",
+   "F": "espera",
+   "G": "espera",
+   "I": "espera",
+   "V": "espera"
+  }
+ },
+ "investigaciones": 9,
+ "grafo": {
+  "estructura": 2248,
+  "lamina": 115,
+  "equivalencia": 425,
+  "vaso": 1082,
+  "arista": 3664,
+  "pasaje": 381,
+  "guia": 18,
+  "tarea": 9,
+  "lectura": 23,
+  "angio": 3,
+  "busqueda_e5_rowids": 381
+ },
+ "sha_grafo": "880f3da3afd2809dd72b061ef777cf346d9ac5f2f5aac0eccd36a7f51c4831a9",
+ "contraste_busqueda": {
+  "metodo": "Prueba interna pareada de relevancia de láminas. Los 12 ejemplos de desarrollo guiaron el cambio. Los 18 de contraste se reservaron para esta comparación. Sin participantes.",
+  "huellas": {
+   "laminas.sqlite3": "880f3da3afd2809dd72b061ef777cf346d9ac5f2f5aac0eccd36a7f51c4831a9",
+   "consultar45.py": "7668b9ff246231b8077ffa1179fd0345a9908eb5cd2d335327e0a1c0adcda352",
+   "pruebas_consulta45.json": "9496882923da872bdf64365645d0f3ec79b2c48b0dacbb04e25fd2bc4f519095",
+   "resultado_preguntas45.json": "f8c8dd95a4b15656ff3abeff17ef1bdbfad8d945ff1029a360eae355069a0264",
+   "comprobacion_abierta45.json": "d4dccba4ccffa84d369131657c2b7b218a1db388e19eb652bcaaa81a150e7387"
+  },
+  "grupos": {
+   "control": {
+    "resumen": {
+     "anterior": {
+      "preguntas": 24,
+      "primera": 23,
+      "primeras_tres": 24,
+      "sin_candidato": 0,
+      "ajenas": 3,
+      "descartadas": 3
+     },
+     "con_contexto": {
+      "preguntas": 24,
+      "primera": 23,
+      "primeras_tres": 24,
+      "sin_candidato": 0,
+      "ajenas": 3,
+      "descartadas": 3
+     }
+    },
+    "datos": [
+     {
+      "pregunta": "¿cuál es la vena que acompaña a la mamaria izquierda?",
+      "esperadas": [
+       "to02"
+      ],
+      "anterior": {
+       "ids": [
+        "to02",
+        "to04"
+       ],
+       "primera_esperada": 1,
+       "origen": "figura",
+       "ms": 672.66
+      },
+      "con_contexto": {
+       "ids": [
+        "to02",
+        "to04"
+       ],
+       "primera_esperada": 1,
+       "origen": "figura",
+       "ms": 688.74
+      }
+     },
+     {
+      "pregunta": "¿Qué impide ver la arteria cuando aún está en la pared del pecho?",
+      "esperadas": [
+       "to03",
+       "to04"
+      ],
+      "anterior": {
+       "ids": [
+        "to03",
+        "to04",
+        "to01",
+        "to02",
+        "to11",
+        "tc03"
+       ],
+       "primera_esperada": 1,
+       "origen": "pregunta",
+       "ms": 769.4
+      },
+      "con_contexto": {
+       "ids": [
+        "to03",
+        "to04",
+        "to01",
+        "to02",
+        "to11",
+        "tc03"
+       ],
+       "primera_esperada": 1,
+       "origen": "pregunta",
+       "ms": 736.35
+      }
+     },
+     {
+      "pregunta": "¿cómo se conecta el injerto a la arteria del corazón?",
+      "esperadas": [
+       "to16"
+      ],
+      "anterior": {
+       "ids": [
+        "to16",
+        "to19",
+        "to18",
+        "to17"
+       ],
+       "primera_esperada": 1,
+       "origen": "pregunta",
+       "ms": 559.89
+      },
+      "con_contexto": {
+       "ids": [
+        "to16",
+        "to19",
+        "to18",
+        "to17"
+       ],
+       "primera_esperada": 1,
+       "origen": "pregunta",
+       "ms": 578.88
+      }
+     },
+     {
+      "pregunta": "¿dónde se sitúa la grasa que rodea las venas del corazón?",
+      "esperadas": [
+       "to12",
+       "to13"
+      ],
+      "anterior": {
+       "ids": [
+        "to13",
+        "to12"
+       ],
+       "primera_esperada": 1,
+       "origen": "figura",
+       "ms": 671.42
+      },
+      "con_contexto": {
+       "ids": [
+        "to13",
+        "to12"
+       ],
+       "primera_esperada": 1,
+       "origen": "figura",
+       "ms": 651.58
+      }
+     },
+     {
+      "pregunta": "¿Cómo distingo los vasos por los que pasa la sangre del tubo por donde viaja el aire en el pulmón?",
+      "esperadas": [
+       "to20",
+       "to21"
+      ],
+      "anterior": {
+       "ids": [
+        "to20",
+        "to21",
+        "to24",
+        "to22"
+       ],
+       "primera_esperada": 1,
+       "origen": "figura",
+       "ms": 818.39
+      },
+      "con_contexto": {
+       "ids": [
+        "to20",
+        "to21",
+        "to24",
+        "to22"
+       ],
+       "primera_esperada": 1,
+       "origen": "figura",
+       "ms": 765.13
+      }
+     },
+     {
+      "pregunta": "¿Qué estructura lleva lo que veo desde el ojo hacia el cerebro?",
+      "esperadas": [
+       "ce01",
+       "ce02"
+      ],
+      "anterior": {
+       "ids": [
+        "ce01",
+        "ce30",
+        "ce03",
+        "ce02",
+        "ce17"
+       ],
+       "primera_esperada": 1,
+       "origen": "figura",
+       "ms": 660.24
+      },
+      "con_contexto": {
+       "ids": [
+        "ce01",
+        "ce30",
+        "ce03",
+        "ce02",
+        "ce17"
+       ],
+       "primera_esperada": 1,
+       "origen": "figura",
+       "ms": 636.69
+      }
+     },
+     {
+      "pregunta": "¿Dónde sale la orina del riñón?",
+      "esperadas": [
+       "vi09",
+       "vi10",
+       "vi13"
+      ],
+      "anterior": {
+       "ids": [
+        "vi09",
+        "vi08",
+        "vi13",
+        "vi10",
+        "vi12"
+       ],
+       "primera_esperada": 1,
+       "origen": "figura",
+       "ms": 683.95
+      },
+      "con_contexto": {
+       "ids": [
+        "vi09",
+        "vi08",
+        "vi13",
+        "vi10",
+        "vi12"
+       ],
+       "primera_esperada": 1,
+       "origen": "figura",
+       "ms": 716.31
+      }
+     },
+     {
+      "pregunta": "variante de la vena que rodea la aorta",
+      "esperadas": [
+       "vi12"
+      ],
+      "anterior": {
+       "ids": [
+        "vi12"
+       ],
+       "primera_esperada": 1,
+       "origen": "figura",
+       "ms": 521.41
+      },
+      "con_contexto": {
+       "ids": [
+        "vi12"
+       ],
+       "primera_esperada": 1,
+       "origen": "figura",
+       "ms": 591.71
+      }
+     },
+     {
+      "pregunta": "vena de la pierna para el puente coronario",
+      "esperadas": [
+       "lo23",
+       "to18"
+      ],
+      "anterior": {
+       "ids": [
+        "to18"
+       ],
+       "primera_esperada": 1,
+       "origen": "region",
+       "ms": 713.06
+      },
+      "con_contexto": {
+       "ids": [
+        "to18"
+       ],
+       "primera_esperada": 1,
+       "origen": "region",
+       "ms": 729.2
+      }
+     },
+     {
+      "pregunta": "¿Qué ramas de la arteria coronaria izquierda puedo ver?",
+      "esperadas": [
+       "to14",
+       "to15"
+      ],
+      "anterior": {
+       "ids": [
+        "to14",
+        "to15",
+        "tc08",
+        "ex02",
+        "to18",
+        "to16",
+        "ex03"
+       ],
+       "primera_esperada": 1,
+       "origen": "relaciones",
+       "ms": 639.81
+      },
+      "con_contexto": {
+       "ids": [
+        "to14",
+        "to15",
+        "tc08",
+        "ex02",
+        "to18",
+        "to16",
+        "ex03"
+       ],
+       "primera_esperada": 1,
+       "origen": "relaciones",
+       "ms": 597.33
+      }
+     },
+     {
+      "pregunta": "vasos y nervios al lado del páncreas",
+      "esperadas": [
+       "vi01",
+       "vi03",
+       "vi21"
+      ],
+      "anterior": {
+       "ids": [
+        "vi20",
+        "vi21",
+        "vi02",
+        "vi24",
+        "vi01",
+        "vi03"
+       ],
+       "primera_esperada": 2,
+       "origen": "region",
+       "ms": 642.52
+      },
+      "con_contexto": {
+       "ids": [
+        "vi20",
+        "vi21",
+        "vi02",
+        "vi24",
+        "vi01",
+        "vi03"
+       ],
+       "primera_esperada": 2,
+       "origen": "region",
+       "ms": 552.33
+      }
+     },
+     {
+      "pregunta": "relación entre la cabeza del bíceps y el hombro",
+      "esperadas": [
+       "lo01"
+      ],
+      "anterior": {
+       "ids": [
+        "lo01",
+        "lo03"
+       ],
+       "primera_esperada": 1,
+       "origen": "region",
+       "ms": 570.57
+      },
+      "con_contexto": {
+       "ids": [
+        "lo01",
+        "lo03"
+       ],
+       "primera_esperada": 1,
+       "origen": "region",
+       "ms": 498.58
+      }
+     },
+     {
+      "pregunta": "¿Cómo comparo la descendente anterior en el corte axial de la tomografía y el árbol coronario en tres dimensiones?",
+      "esperadas": [
+       "to14",
+       "to16"
+      ],
+      "anterior": {
+       "ids": [
+        "to14",
+        "to15",
+        "tc08",
+        "tc05",
+        "ex03",
+        "ex02",
+        "to18"
+       ],
+       "primera_esperada": 1,
+       "origen": "angio",
+       "ms": 687.77
+      },
+      "con_contexto": {
+       "ids": [
+        "to14",
+        "to15",
+        "tc08",
+        "tc05",
+        "ex03",
+        "ex02",
+        "to18"
+       ],
+       "primera_esperada": 1,
+       "origen": "angio",
+       "ms": 698.05
+      }
+     },
+     {
+      "pregunta": "¿hay datos 3D de la luz de las arterias del corazón en varios pacientes?",
+      "esperadas": [
+       "to14",
+       "to16"
+      ],
+      "anterior": {
+       "ids": [
+        "to14",
+        "ex04",
+        "ex01",
+        "to12",
+        "ex03",
+        "tc06",
+        "tc08"
+       ],
+       "primera_esperada": 1,
+       "origen": "volumen",
+       "ms": 563.01
+      },
+      "con_contexto": {
+       "ids": [
+        "to14",
+        "ex04",
+        "ex01",
+        "to12",
+        "ex03",
+        "tc06",
+        "tc08"
+       ],
+       "primera_esperada": 1,
+       "origen": "volumen",
+       "ms": 578.86
+      }
+     },
+     {
+      "pregunta": "¿Dónde veo las diferencias de dominancia de las coronarias por angio TC?",
+      "esperadas": [
+       "to14",
+       "to16"
+      ],
+      "anterior": {
+       "ids": [
+        "to14"
+       ],
+       "primera_esperada": 1,
+       "origen": "angio",
+       "ms": 788.15
+      },
+      "con_contexto": {
+       "ids": [
+        "to14"
+       ],
+       "primera_esperada": 1,
+       "origen": "angio",
+       "ms": 822.56
+      }
+     },
+     {
+      "pregunta": "¿cómo veo con ultrasonido el injerto en sentido longitudinal?",
+      "esperadas": [
+       "ex02"
+      ],
+      "anterior": {
+       "ids": [
+        "ex02",
+        "to16",
+        "ex03",
+        "tc07",
+        "ex01",
+        "tc06",
+        "to17"
+       ],
+       "primera_esperada": 1,
+       "origen": "figura",
+       "ms": 891.24
+      },
+      "con_contexto": {
+       "ids": [
+        "ex02",
+        "to16",
+        "ex03",
+        "tc07",
+        "ex01",
+        "tc06",
+        "to17"
+       ],
+       "primera_esperada": 1,
+       "origen": "figura",
+       "ms": 677.63
+      }
+     },
+     {
+      "pregunta": "¿qué equipo obtiene la ecografía sobre el corazón?",
+      "esperadas": [
+       "ex01"
+      ],
+      "anterior": {
+       "ids": [
+        "ex01"
+       ],
+       "primera_esperada": 1,
+       "origen": "instrumento",
+       "ms": 550.23
+      },
+      "con_contexto": {
+       "ids": [
+        "ex01"
+       ],
+       "primera_esperada": 1,
+       "origen": "instrumento",
+       "ms": 476.46
+      }
+     },
+     {
+      "pregunta": "¿Cómo veo la unión de través con la sonda de ultrasonido?",
+      "esperadas": [
+       "ex03"
+      ],
+      "anterior": {
+       "ids": [
+        "ex03",
+        "ex01",
+        "ex02"
+       ],
+       "primera_esperada": 1,
+       "origen": "instrumento",
+       "ms": 523.75
+      },
+      "con_contexto": {
+       "ids": [
+        "ex03",
+        "ex01",
+        "ex02"
+       ],
+       "primera_esperada": 1,
+       "origen": "instrumento",
+       "ms": 532.51
+      }
+     },
+     {
+      "pregunta": "¿cómo se ve una coronaria cubierta por grasa con una cámara térmica?",
+      "esperadas": [
+       "ex04"
+      ],
+      "anterior": {
+       "ids": [
+        "ex04",
+        "tc08"
+       ],
+       "primera_esperada": 1,
+       "origen": "instrumento",
+       "ms": 549.17
+      },
+      "con_contexto": {
+       "ids": [
+        "ex04",
+        "tc08"
+       ],
+       "primera_esperada": 1,
+       "origen": "instrumento",
+       "ms": 531.88
+      }
+     },
+     {
+      "pregunta": "¿Cuándo se alinea el pericardio mientras late el corazón?",
+      "esperadas": [
+       "tc06"
+      ],
+      "anterior": {
+       "ids": [
+        "tc06",
+        "tc05",
+        "tc03",
+        "ex03",
+        "to17"
+       ],
+       "primera_esperada": 1,
+       "origen": "estudio",
+       "ms": 553.58
+      },
+      "con_contexto": {
+       "ids": [
+        "tc06",
+        "tc05",
+        "tc03",
+        "ex03",
+        "to17"
+       ],
+       "primera_esperada": 1,
+       "origen": "estudio",
+       "ms": 626.36
+      }
+     },
+     {
+      "pregunta": "¿Cómo puedo reconstruir la grasa del corazón a partir de cortes de TC?",
+      "esperadas": [
+       "tc05"
+      ],
+      "anterior": {
+       "ids": [
+        "tc05",
+        "to17"
+       ],
+       "primera_esperada": 1,
+       "origen": "recuadro",
+       "ms": 601.88
+      },
+      "con_contexto": {
+       "ids": [
+        "tc05",
+        "to17"
+       ],
+       "primera_esperada": 1,
+       "origen": "recuadro",
+       "ms": 534.36
+      }
+     },
+     {
+      "pregunta": "Quiero ver la angiografía, la reconstrucción y la operación de la misma persona",
+      "esperadas": [
+       "tc08"
+      ],
+      "anterior": {
+       "ids": [
+        "tc08",
+        "tc03",
+        "to17",
+        "tc05",
+        "to16",
+        "ex02",
+        "ex03"
+       ],
+       "primera_esperada": 1,
+       "origen": "estudio",
+       "ms": 465.06
+      },
+      "con_contexto": {
+       "ids": [
+        "tc08",
+        "tc03",
+        "to17",
+        "tc05",
+        "to16",
+        "ex02",
+        "ex03"
+       ],
+       "primera_esperada": 1,
+       "origen": "estudio",
+       "ms": 414.96
+      }
+     },
+     {
+      "pregunta": "¿Dónde se ven las costillas y la mamaria en una reconstrucción en 4D?",
+      "esperadas": [
+       "tc03",
+       "tc07"
+      ],
+      "anterior": {
+       "ids": [
+        "tc03",
+        "tc07"
+       ],
+       "primera_esperada": 1,
+       "origen": "estudio",
+       "ms": 562.21
+      },
+      "con_contexto": {
+       "ids": [
+        "tc03",
+        "tc07"
+       ],
+       "primera_esperada": 1,
+       "origen": "estudio",
+       "ms": 553.95
+      }
+     },
+     {
+      "pregunta": "¿Cómo se ven las capas del tórax en un holograma?",
+      "esperadas": [
+       "tc07"
+      ],
+      "anterior": {
+       "ids": [
+        "tc07"
+       ],
+       "primera_esperada": 1,
+       "origen": "estudio",
+       "ms": 622.96
+      },
+      "con_contexto": {
+       "ids": [
+        "tc07"
+       ],
+       "primera_esperada": 1,
+       "origen": "estudio",
+       "ms": 604.55
+      }
+     },
+     {
+      "pregunta": "quién ganó el mundial de fútbol en 2002",
+      "esperadas": [],
+      "anterior": {
+       "ids": [],
+       "primera_esperada": null,
+       "origen": null,
+       "ms": 12.16
+      },
+      "con_contexto": {
+       "ids": [],
+       "primera_esperada": null,
+       "origen": null,
+       "ms": 11.17
+      }
+     },
+     {
+      "pregunta": "calcular cambio de aceite de la transmisión de un coche",
+      "esperadas": [],
+      "anterior": {
+       "ids": [],
+       "primera_esperada": null,
+       "origen": null,
+       "ms": 10.44
+      },
+      "con_contexto": {
+       "ids": [],
+       "primera_esperada": null,
+       "origen": null,
+       "ms": 11.16
+      }
+     },
+     {
+      "pregunta": "¿cómo programar una válvula neumática?",
+      "esperadas": [],
+      "anterior": {
+       "ids": [],
+       "primera_esperada": null,
+       "origen": null,
+       "ms": 10.45
+      },
+      "con_contexto": {
+       "ids": [],
+       "primera_esperada": null,
+       "origen": null,
+       "ms": 10.44
+      }
+     }
+    ]
+   },
+   "desarrollo": {
+    "resumen": {
+     "anterior": {
+      "preguntas": 12,
+      "primera": 9,
+      "primeras_tres": 9,
+      "sin_candidato": 3,
+      "ajenas": 0,
+      "descartadas": 0
+     },
+     "con_contexto": {
+      "preguntas": 12,
+      "primera": 12,
+      "primeras_tres": 12,
+      "sin_candidato": 0,
+      "ajenas": 0,
+      "descartadas": 0
+     }
+    },
+    "datos": [
+     {
+      "pregunta": "¿Esa vena que va pegada a la mamaria es el conducto del injerto izquierdo?",
+      "esperadas": [
+       "to02"
+      ],
+      "anterior": {
+       "ids": [],
+       "primera_esperada": null,
+       "origen": null,
+       "ms": 613.04
+      },
+      "con_contexto": {
+       "ids": [
+        "to02"
+       ],
+       "primera_esperada": 1,
+       "origen": "evidencia_contextual",
+       "ms": 1479.1
+      }
+     },
+     {
+      "pregunta": "¿Dónde se aprecia la vena compañera de la arteria torácica interna?",
+      "esperadas": [
+       "to02"
+      ],
+      "anterior": {
+       "ids": [
+        "to02",
+        "to08",
+        "to03",
+        "to11"
+       ],
+       "primera_esperada": 1,
+       "origen": "figura",
+       "ms": 847.76
+      },
+      "con_contexto": {
+       "ids": [
+        "to02",
+        "to08",
+        "to03",
+        "to11"
+       ],
+       "primera_esperada": 1,
+       "origen": "figura",
+       "ms": 805.41
+      }
+     },
+     {
+      "pregunta": "¿A qué arteria del corazón va a parar el puente de mamaria?",
+      "esperadas": [
+       "to16",
+       "tc08",
+       "ex02",
+       "ex03"
+      ],
+      "anterior": {
+       "ids": [
+        "to16",
+        "to18",
+        "tc08",
+        "ex02"
+       ],
+       "primera_esperada": 1,
+       "origen": "angio",
+       "ms": 604.98
+      },
+      "con_contexto": {
+       "ids": [
+        "to16",
+        "to18",
+        "tc08",
+        "ex02"
+       ],
+       "primera_esperada": 1,
+       "origen": "angio",
+       "ms": 574.97
+      }
+     },
+     {
+      "pregunta": "¿La arteria mamaria y la descendente anterior ya estaban unidas antes de hacer el bypass?",
+      "esperadas": [
+       "to16",
+       "tc08",
+       "ex02",
+       "ex03"
+      ],
+      "anterior": {
+       "ids": [
+        "tc08",
+        "to16",
+        "ex02",
+        "to19",
+        "ex03"
+       ],
+       "primera_esperada": 1,
+       "origen": "figura",
+       "ms": 570.24
+      },
+      "con_contexto": {
+       "ids": [
+        "tc08",
+        "to16",
+        "ex02",
+        "to19",
+        "ex03"
+       ],
+       "primera_esperada": 1,
+       "origen": "figura",
+       "ms": 584.07
+      }
+     },
+     {
+      "pregunta": "¿La mamaria izquierda sigue naciendo de la subclavia después del puente?",
+      "esperadas": [
+       "to01",
+       "tc03",
+       "to16",
+       "tc07"
+      ],
+      "anterior": {
+       "ids": [],
+       "primera_esperada": null,
+       "origen": null,
+       "ms": 12.31
+      },
+      "con_contexto": {
+       "ids": [
+        "to01",
+        "to16"
+       ],
+       "primera_esperada": 1,
+       "origen": "evidencia_contextual",
+       "ms": 831.63
+      }
+     },
+     {
+      "pregunta": "Si miro la unión del injerto con la sonda atravesada, ¿cuál es el otro corte de esa misma unión?",
+      "esperadas": [
+       "ex02",
+       "ex03"
+      ],
+      "anterior": {
+       "ids": [
+        "ex02",
+        "ex03",
+        "ex01",
+        "to16"
+       ],
+       "primera_esperada": 1,
+       "origen": "figura",
+       "ms": 640.79
+      },
+      "con_contexto": {
+       "ids": [
+        "ex02",
+        "ex03",
+        "ex01",
+        "to16"
+       ],
+       "primera_esperada": 1,
+       "origen": "figura",
+       "ms": 718.7
+      }
+     },
+     {
+      "pregunta": "¿La imagen térmica de la coronaria escondida es del paciente de la ecografía del puente?",
+      "esperadas": [
+       "ex04",
+       "ex03",
+       "ex02"
+      ],
+      "anterior": {
+       "ids": [
+        "ex03",
+        "ex04",
+        "to16",
+        "ex02",
+        "tc08",
+        "ex01",
+        "to14"
+       ],
+       "primera_esperada": 1,
+       "origen": "instrumento",
+       "ms": 606.7
+      },
+      "con_contexto": {
+       "ids": [
+        "ex03",
+        "ex04",
+        "to16",
+        "ex02",
+        "tc08",
+        "ex01",
+        "to14"
+       ],
+       "primera_esperada": 1,
+       "origen": "instrumento",
+       "ms": 634.9
+      }
+     },
+     {
+      "pregunta": "La angiografía del caso 9, ¿tiene fotografía de la misma operación?",
+      "esperadas": [
+       "tc08"
+      ],
+      "anterior": {
+       "ids": [
+        "tc08"
+       ],
+       "primera_esperada": 1,
+       "origen": "estudio",
+       "ms": 582.6
+      },
+      "con_contexto": {
+       "ids": [
+        "tc08"
+       ],
+       "primera_esperada": 1,
+       "origen": "estudio",
+       "ms": 530.37
+      }
+     },
+     {
+      "pregunta": "¿La arteria en la foto de cirugía del caso 9 pertenece al mismo cuerpo que el corazón de Astra?",
+      "esperadas": [
+       "tc08"
+      ],
+      "anterior": {
+       "ids": [
+        "tc08",
+        "tc05",
+        "tc03",
+        "tc07"
+       ],
+       "primera_esperada": 1,
+       "origen": "region",
+       "ms": 604.83
+      },
+      "con_contexto": {
+       "ids": [
+        "tc08",
+        "tc05",
+        "tc03",
+        "tc07"
+       ],
+       "primera_esperada": 1,
+       "origen": "region",
+       "ms": 545.47
+      }
+     },
+     {
+      "pregunta": "¿El volumen de grasa segmentado en la figura 5 es del caso 9 de la operación?",
+      "esperadas": [
+       "tc05",
+       "tc08"
+      ],
+      "anterior": {
+       "ids": [],
+       "primera_esperada": null,
+       "origen": null,
+       "ms": 521.95
+      },
+      "con_contexto": {
+       "ids": [
+        "tc08",
+        "tc05"
+       ],
+       "primera_esperada": 1,
+       "origen": "evidencia_contextual",
+       "ms": 1460.69
+      }
+     },
+     {
+      "pregunta": "La mamaria izquierda, ¿qué músculo la esconde por dentro del pecho?",
+      "esperadas": [
+       "to04",
+       "to03"
+      ],
+      "anterior": {
+       "ids": [
+        "to04",
+        "to03",
+        "to01",
+        "tc03"
+       ],
+       "primera_esperada": 1,
+       "origen": "pregunta",
+       "ms": 512.45
+      },
+      "con_contexto": {
+       "ids": [
+        "to04",
+        "to03",
+        "to01",
+        "tc03"
+       ],
+       "primera_esperada": 1,
+       "origen": "pregunta",
+       "ms": 561.18
+      }
+     },
+     {
+      "pregunta": "¿Con qué equipo se consiguió la ecografía longitudinal de la unión entre el injerto y la coronaria?",
+      "esperadas": [
+       "ex02",
+       "ex01"
+      ],
+      "anterior": {
+       "ids": [
+        "ex02",
+        "ex03",
+        "ex01"
+       ],
+       "primera_esperada": 1,
+       "origen": "figura",
+       "ms": 618.63
+      },
+      "con_contexto": {
+       "ids": [
+        "ex02",
+        "ex03",
+        "ex01"
+       ],
+       "primera_esperada": 1,
+       "origen": "figura",
+       "ms": 583.05
+      }
+     }
+    ]
+   },
+   "contraste": {
+    "resumen": {
+     "anterior": {
+      "preguntas": 12,
+      "primera": 9,
+      "primeras_tres": 12,
+      "sin_candidato": 0,
+      "ajenas": 6,
+      "descartadas": 6
+     },
+     "con_contexto": {
+      "preguntas": 12,
+      "primera": 9,
+      "primeras_tres": 12,
+      "sin_candidato": 0,
+      "ajenas": 6,
+      "descartadas": 6
+     }
+    },
+    "datos": [
+     {
+      "pregunta": "¿Me enseñás dónde quedan las dos arterias con el esternón en medio?",
+      "esperadas": [
+       "to01",
+       "to05",
+       "tc03",
+       "tc07"
+      ],
+      "anterior": {
+       "ids": [
+        "to01",
+        "to02",
+        "to06",
+        "to05",
+        "tc07"
+       ],
+       "primera_esperada": 1,
+       "origen": "figura",
+       "ms": 636.28
+      },
+      "con_contexto": {
+       "ids": [
+        "to01",
+        "to02",
+        "to06",
+        "to05",
+        "tc07"
+       ],
+       "primera_esperada": 1,
+       "origen": "figura",
+       "ms": 777.88
+      }
+     },
+     {
+      "pregunta": "¿Qué foto permite separar la vena torácica de la arteria que tiene a la par?",
+      "esperadas": [
+       "to02"
+      ],
+      "anterior": {
+       "ids": [
+        "to02",
+        "to03",
+        "to05",
+        "to11",
+        "to04",
+        "to01",
+        "tc03"
+       ],
+       "primera_esperada": 1,
+       "origen": "region",
+       "ms": 920.0
+      },
+      "con_contexto": {
+       "ids": [
+        "to02",
+        "to03",
+        "to05",
+        "to11",
+        "to04",
+        "to01",
+        "tc03"
+       ],
+       "primera_esperada": 1,
+       "origen": "region",
+       "ms": 708.95
+      }
+     },
+     {
+      "pregunta": "Quiero ver cuál músculo cubre la mamaria interna por detrás de la pared del tórax",
+      "esperadas": [
+       "to04",
+       "to03"
+      ],
+      "anterior": {
+       "ids": [
+        "to04",
+        "to01",
+        "to03",
+        "tc03",
+        "to05",
+        "to07",
+        "to06"
+       ],
+       "primera_esperada": 1,
+       "origen": "pregunta",
+       "ms": 490.4
+      },
+      "con_contexto": {
+       "ids": [
+        "to04",
+        "to01",
+        "to03",
+        "tc03",
+        "to05",
+        "to07",
+        "to06"
+       ],
+       "primera_esperada": 1,
+       "origen": "pregunta",
+       "ms": 509.94
+      }
+     },
+     {
+      "pregunta": "¿Dónde se ve la bifurcación de la arteria torácica interna del lado derecho?",
+      "esperadas": [
+       "to10"
+      ],
+      "anterior": {
+       "ids": [
+        "to10"
+       ],
+       "primera_esperada": 1,
+       "origen": "region",
+       "ms": 562.84
+      },
+      "con_contexto": {
+       "ids": [
+        "to10"
+       ],
+       "primera_esperada": 1,
+       "origen": "region",
+       "ms": 590.94
+      }
+     },
+     {
+      "pregunta": "¿Se puede ver un corazón en que la coronaria izquierda se divida en tres?",
+      "esperadas": [
+       "to15"
+      ],
+      "anterior": {
+       "ids": [
+        "tc08",
+        "to15",
+        "to14"
+       ],
+       "primera_esperada": 2,
+       "origen": "region",
+       "ms": 599.17
+      },
+      "con_contexto": {
+       "ids": [
+        "tc08",
+        "to15",
+        "to14"
+       ],
+       "primera_esperada": 2,
+       "origen": "region",
+       "ms": 652.95
+      }
+     },
+     {
+      "pregunta": "Quiero ver juntas la foto del bypass y la angiografía en el caso publicado",
+      "esperadas": [
+       "tc08"
+      ],
+      "anterior": {
+       "ids": [
+        "tc08"
+       ],
+       "primera_esperada": 1,
+       "origen": "estudio",
+       "ms": 517.18
+      },
+      "con_contexto": {
+       "ids": [
+        "tc08"
+       ],
+       "primera_esperada": 1,
+       "origen": "estudio",
+       "ms": 519.85
+      }
+     },
+     {
+      "pregunta": "¿Cómo sacaron el volumen amarillo de grasa que recubre al corazón a partir de la tomografía?",
+      "esperadas": [
+       "tc05"
+      ],
+      "anterior": {
+       "ids": [
+        "tc08",
+        "tc05",
+        "to17",
+        "tc06",
+        "ex04",
+        "tc03",
+        "to12"
+       ],
+       "primera_esperada": 2,
+       "origen": "recuadro",
+       "ms": 553.63
+      },
+      "con_contexto": {
+       "ids": [
+        "tc08",
+        "tc05",
+        "to17",
+        "tc06",
+        "ex04",
+        "tc03",
+        "to12"
+       ],
+       "primera_esperada": 2,
+       "origen": "recuadro",
+       "ms": 533.87
+      }
+     },
+     {
+      "pregunta": "¿Qué pasa con el saco del corazón y la grasa durante un latido?",
+      "esperadas": [
+       "tc06"
+      ],
+      "anterior": {
+       "ids": [
+        "tc06",
+        "tc03",
+        "tc05",
+        "to12",
+        "ex04",
+        "tc08"
+       ],
+       "primera_esperada": 1,
+       "origen": "estudio",
+       "ms": 524.35
+      },
+      "con_contexto": {
+       "ids": [
+        "tc06",
+        "tc03",
+        "tc05",
+        "to12",
+        "ex04",
+        "tc08"
+       ],
+       "primera_esperada": 1,
+       "origen": "estudio",
+       "ms": 560.57
+      }
+     },
+     {
+      "pregunta": "¿Cómo se vería de través la unión del injerto si miramos con ecografía?",
+      "esperadas": [
+       "ex03"
+      ],
+      "anterior": {
+       "ids": [
+        "ex02",
+        "ex03",
+        "to16",
+        "ex01",
+        "tc08",
+        "to12",
+        "tc07"
+       ],
+       "primera_esperada": 2,
+       "origen": "instrumento",
+       "ms": 426.83
+      },
+      "con_contexto": {
+       "ids": [
+        "ex02",
+        "ex03",
+        "to16",
+        "ex01",
+        "tc08",
+        "to12",
+        "tc07"
+       ],
+       "primera_esperada": 2,
+       "origen": "instrumento",
+       "ms": 431.63
+      }
+     },
+     {
+      "pregunta": "¿Dónde se ve con una cámara de calor el vaso escondido en el corazón?",
+      "esperadas": [
+       "ex04"
+      ],
+      "anterior": {
+       "ids": [
+        "ex04",
+        "tc05",
+        "ex03",
+        "to12",
+        "ex02",
+        "to16",
+        "to13"
+       ],
+       "primera_esperada": 1,
+       "origen": "figura",
+       "ms": 546.41
+      },
+      "con_contexto": {
+       "ids": [
+        "ex04",
+        "tc05",
+        "ex03",
+        "to12",
+        "ex02",
+        "to16",
+        "to13"
+       ],
+       "primera_esperada": 1,
+       "origen": "figura",
+       "ms": 564.71
+      }
+     },
+     {
+      "pregunta": "¿En qué lámina veo bronquios y vasos al entrar en el pulmón?",
+      "esperadas": [
+       "to20",
+       "to21"
+      ],
+      "anterior": {
+       "ids": [
+        "to20",
+        "to21",
+        "to24",
+        "to22"
+       ],
+       "primera_esperada": 1,
+       "origen": "figura",
+       "ms": 639.23
+      },
+      "con_contexto": {
+       "ids": [
+        "to20",
+        "to21",
+        "to24",
+        "to22"
+       ],
+       "primera_esperada": 1,
+       "origen": "figura",
+       "ms": 624.06
+      }
+     },
+     {
+      "pregunta": "¿Tienen un corte por el tobillo donde pase la safena?",
+      "esperadas": [
+       "lo23"
+      ],
+      "anterior": {
+       "ids": [
+        "lo23"
+       ],
+       "primera_esperada": 1,
+       "origen": "region",
+       "ms": 535.26
+      },
+      "con_contexto": {
+       "ids": [
+        "lo23"
+       ],
+       "primera_esperada": 1,
+       "origen": "region",
+       "ms": 554.87
+      }
+     },
+     {
+      "pregunta": "¿Cómo se conecta la placa de video a la placa madre?",
+      "esperadas": [],
+      "anterior": {
+       "ids": [],
+       "primera_esperada": null,
+       "origen": null,
+       "ms": 15.14
+      },
+      "con_contexto": {
+       "ids": [],
+       "primera_esperada": null,
+       "origen": null,
+       "ms": 10.25
+      }
+     },
+     {
+      "pregunta": "¿Cómo ilumino un puente peatonal de noche?",
+      "esperadas": [],
+      "anterior": {
+       "ids": [],
+       "primera_esperada": null,
+       "origen": null,
+       "ms": 10.44
+      },
+      "con_contexto": {
+       "ids": [],
+       "primera_esperada": null,
+       "origen": null,
+       "ms": 10.06
+      }
+     },
+     {
+      "pregunta": "modelo del motor de la circulación de aceite de una grúa",
+      "esperadas": [],
+      "anterior": {
+       "ids": [],
+       "primera_esperada": null,
+       "origen": null,
+       "ms": 11.42
+      },
+      "con_contexto": {
+       "ids": [],
+       "primera_esperada": null,
+       "origen": null,
+       "ms": 10.83
+      }
+     },
+     {
+      "pregunta": "corte de carne con grasa para la parrilla",
+      "esperadas": [],
+      "anterior": {
+       "ids": [],
+       "primera_esperada": null,
+       "origen": null,
+       "ms": 10.61
+      },
+      "con_contexto": {
+       "ids": [],
+       "primera_esperada": null,
+       "origen": null,
+       "ms": 721.73
+      }
+     },
+     {
+      "pregunta": "¿Cómo reparo una fuga de agua de la tubería que atraviesa la pared?",
+      "esperadas": [],
+      "anterior": {
+       "ids": [],
+       "primera_esperada": null,
+       "origen": null,
+       "ms": 12.33
+      },
+      "con_contexto": {
+       "ids": [],
+       "primera_esperada": null,
+       "origen": null,
+       "ms": 11.27
+      }
+     },
+     {
+      "pregunta": "¿Qué material uso para amortiguar la vibración de una turbina?",
+      "esperadas": [],
+      "anterior": {
+       "ids": [],
+       "primera_esperada": null,
+       "origen": null,
+       "ms": 11.98
+      },
+      "con_contexto": {
+       "ids": [],
+       "primera_esperada": null,
+       "origen": null,
+       "ms": 11.26
+      }
+     }
+    ]
+   }
+  }
+ },
+ "consulta": {
+  "con_respuesta": 24,
+  "primera": 23,
+  "dos_primeras": 24,
+  "descartadas_fuera_de_tema": 3,
+  "preguntas": [
+   {
+    "q": "¿cuál es la vena que acompaña a la mamaria izquierda?",
+    "top": [
+     [
+      "to02",
+      0.86383
+     ],
+     [
+      "to04",
+      0.85004
+     ]
+    ],
+    "esperado": [
+     "to02"
+    ],
+    "puesto": 1
+   },
+   {
+    "q": "¿Qué impide ver la arteria cuando aún está en la pared del pecho?",
+    "top": [
+     [
+      "to03",
+      0.87261
+     ],
+     [
+      "to04",
+      0.86812
+     ],
+     [
+      "to01",
+      0.85831
+     ],
+     [
+      "to02",
+      0.86131
+     ],
+     [
+      "to11",
+      0.85821
+     ],
+     [
+      "tc03",
+      0.85096
+     ]
+    ],
+    "esperado": [
+     "to03",
+     "to04"
+    ],
+    "puesto": 1
+   },
+   {
+    "q": "¿cómo se conecta el injerto a la arteria del corazón?",
+    "top": [
+     [
+      "to16",
+      0.90195
+     ],
+     [
+      "to19",
+      0.88953
+     ],
+     [
+      "to18",
+      0.87392
+     ],
+     [
+      "to17",
+      0.87057
+     ]
+    ],
+    "esperado": [
+     "to16"
+    ],
+    "puesto": 1
+   },
+   {
+    "q": "¿dónde se sitúa la grasa que rodea las venas del corazón?",
+    "top": [
+     [
+      "to13",
+      0.91676
+     ],
+     [
+      "to12",
+      0.90946
+     ]
+    ],
+    "esperado": [
+     "to12",
+     "to13"
+    ],
+    "puesto": 1
+   },
+   {
+    "q": "¿Cómo distingo los vasos por los que pasa la sangre del tubo por donde viaja el aire en el pulmón?",
+    "top": [
+     [
+      "to20",
+      0.87861
+     ],
+     [
+      "to21",
+      0.88509
+     ],
+     [
+      "to24",
+      0.86818
+     ],
+     [
+      "to22",
+      0.86107
+     ]
+    ],
+    "esperado": [
+     "to20",
+     "to21"
+    ],
+    "puesto": 1
+   },
+   {
+    "q": "¿Qué estructura lleva lo que veo desde el ojo hacia el cerebro?",
+    "top": [
+     [
+      "ce01",
+      0.8769
+     ],
+     [
+      "ce30",
+      0.87507
+     ],
+     [
+      "ce03",
+      0.86317
+     ],
+     [
+      "ce02",
+      0.85429
+     ],
+     [
+      "ce17",
+      0.86601
+     ]
+    ],
+    "esperado": [
+     "ce01",
+     "ce02"
+    ],
+    "puesto": 1
+   },
+   {
+    "q": "¿Dónde sale la orina del riñón?",
+    "top": [
+     [
+      "vi09",
+      0.89736
+     ],
+     [
+      "vi08",
+      0.89944
+     ],
+     [
+      "vi13",
+      0.88049
+     ],
+     [
+      "vi10",
+      0.87854
+     ],
+     [
+      "vi12",
+      0.8601
+     ]
+    ],
+    "esperado": [
+     "vi09",
+     "vi10",
+     "vi13"
+    ],
+    "puesto": 1
+   },
+   {
+    "q": "variante de la vena que rodea la aorta",
+    "top": [
+     [
+      "vi12",
+      0.91089
+     ]
+    ],
+    "esperado": [
+     "vi12"
+    ],
+    "puesto": 1
+   },
+   {
+    "q": "vena de la pierna para el puente coronario",
+    "top": [
+     [
+      "to18",
+      0.90592
+     ]
+    ],
+    "esperado": [
+     "lo23",
+     "to18"
+    ],
+    "puesto": 1
+   },
+   {
+    "q": "¿Qué ramas de la arteria coronaria izquierda puedo ver?",
+    "top": [
+     [
+      "to14",
+      0.92411
+     ],
+     [
+      "to15",
+      0.91322
+     ],
+     [
+      "tc08",
+      0.9051
+     ],
+     [
+      "ex02",
+      0.89313
+     ],
+     [
+      "to18",
+      0.89435
+     ],
+     [
+      "to16",
+      0.88944
+     ],
+     [
+      "ex03",
+      0.89726
+     ]
+    ],
+    "esperado": [
+     "to14",
+     "to15"
+    ],
+    "puesto": 1
+   },
+   {
+    "q": "vasos y nervios al lado del páncreas",
+    "top": [
+     [
+      "vi20",
+      0.88207
+     ],
+     [
+      "vi21",
+      0.88327
+     ],
+     [
+      "vi02",
+      0.86951
+     ],
+     [
+      "vi24",
+      0.87712
+     ],
+     [
+      "vi01",
+      0.87992
+     ],
+     [
+      "vi03",
+      0.88657
+     ]
+    ],
+    "esperado": [
+     "vi01",
+     "vi03",
+     "vi21"
+    ],
+    "puesto": 2
+   },
+   {
+    "q": "relación entre la cabeza del bíceps y el hombro",
+    "top": [
+     [
+      "lo01",
+      0.90157
+     ],
+     [
+      "lo03",
+      0.87488
+     ]
+    ],
+    "esperado": [
+     "lo01"
+    ],
+    "puesto": 1
+   },
+   {
+    "q": "¿Cómo comparo la descendente anterior en el corte axial de la tomografía y el árbol coronario en tres dimensiones?",
+    "top": [
+     [
+      "to14",
+      0.89063
+     ],
+     [
+      "to15",
+      0.8702
+     ],
+     [
+      "tc08",
+      0.87836
+     ],
+     [
+      "tc05",
+      0.88025
+     ],
+     [
+      "ex03",
+      0.86718
+     ],
+     [
+      "ex02",
+      0.86558
+     ],
+     [
+      "to18",
+      0.86417
+     ]
+    ],
+    "esperado": [
+     "to14",
+     "to16"
+    ],
+    "puesto": 1
+   },
+   {
+    "q": "¿hay datos 3D de la luz de las arterias del corazón en varios pacientes?",
+    "top": [
+     [
+      "to14",
+      0.88067
+     ],
+     [
+      "ex04",
+      0.88095
+     ],
+     [
+      "ex01",
+      0.86938
+     ],
+     [
+      "to12",
+      0.86812
+     ],
+     [
+      "ex03",
+      0.87105
+     ],
+     [
+      "tc06",
+      0.8709
+     ],
+     [
+      "tc08",
+      0.86617
+     ]
+    ],
+    "esperado": [
+     "to14",
+     "to16"
+    ],
+    "puesto": 1
+   },
+   {
+    "q": "¿Dónde veo las diferencias de dominancia de las coronarias por angio TC?",
+    "top": [
+     [
+      "to14",
+      0.89979
+     ]
+    ],
+    "esperado": [
+     "to14",
+     "to16"
+    ],
+    "puesto": 1
+   },
+   {
+    "q": "¿cómo veo con ultrasonido el injerto en sentido longitudinal?",
+    "top": [
+     [
+      "ex02",
+      0.86056
+     ],
+     [
+      "to16",
+      0.85095
+     ],
+     [
+      "ex03",
+      0.85108
+     ],
+     [
+      "tc07",
+      0.84379
+     ],
+     [
+      "ex01",
+      0.8429
+     ],
+     [
+      "tc06",
+      0.83652
+     ],
+     [
+      "to17",
+      0.83568
+     ]
+    ],
+    "esperado": [
+     "ex02"
+    ],
+    "puesto": 1
+   },
+   {
+    "q": "¿qué equipo obtiene la ecografía sobre el corazón?",
+    "top": [
+     [
+      "ex01",
+      0.90606
+     ]
+    ],
+    "esperado": [
+     "ex01"
+    ],
+    "puesto": 1
+   },
+   {
+    "q": "¿Cómo veo la unión de través con la sonda de ultrasonido?",
+    "top": [
+     [
+      "ex03",
+      0.88138
+     ],
+     [
+      "ex01",
+      0.85713
+     ],
+     [
+      "ex02",
+      0.85049
+     ]
+    ],
+    "esperado": [
+     "ex03"
+    ],
+    "puesto": 1
+   },
+   {
+    "q": "¿cómo se ve una coronaria cubierta por grasa con una cámara térmica?",
+    "top": [
+     [
+      "ex04",
+      0.9104
+     ],
+     [
+      "tc08",
+      0.88943
+     ]
+    ],
+    "esperado": [
+     "ex04"
+    ],
+    "puesto": 1
+   },
+   {
+    "q": "¿Cuándo se alinea el pericardio mientras late el corazón?",
+    "top": [
+     [
+      "tc06",
+      0.88009
+     ],
+     [
+      "tc05",
+      0.86605
+     ],
+     [
+      "tc03",
+      0.85658
+     ],
+     [
+      "ex03",
+      0.84515
+     ],
+     [
+      "to17",
+      0.8506
+     ]
+    ],
+    "esperado": [
+     "tc06"
+    ],
+    "puesto": 1
+   },
+   {
+    "q": "¿Cómo puedo reconstruir la grasa del corazón a partir de cortes de TC?",
+    "top": [
+     [
+      "tc05",
+      0.89033
+     ],
+     [
+      "to17",
+      0.87653
+     ]
+    ],
+    "esperado": [
+     "tc05"
+    ],
+    "puesto": 1
+   },
+   {
+    "q": "Quiero ver la angiografía, la reconstrucción y la operación de la misma persona",
+    "top": [
+     [
+      "tc08",
+      0.8792
+     ],
+     [
+      "tc03",
+      0.86519
+     ],
+     [
+      "to17",
+      0.86251
+     ],
+     [
+      "tc05",
+      0.85649
+     ],
+     [
+      "to16",
+      0.85195
+     ],
+     [
+      "ex02",
+      0.8509
+     ],
+     [
+      "ex03",
+      0.85293
+     ]
+    ],
+    "esperado": [
+     "tc08"
+    ],
+    "puesto": 1
+   },
+   {
+    "q": "¿Dónde se ven las costillas y la mamaria en una reconstrucción en 4D?",
+    "top": [
+     [
+      "tc03",
+      0.87701
+     ],
+     [
+      "tc07",
+      0.84457
+     ]
+    ],
+    "esperado": [
+     "tc03",
+     "tc07"
+    ],
+    "puesto": 1
+   },
+   {
+    "q": "¿Cómo se ven las capas del tórax en un holograma?",
+    "top": [
+     [
+      "tc07",
+      0.89583
+     ]
+    ],
+    "esperado": [
+     "tc07"
+    ],
+    "puesto": 1
+   },
+   {
+    "q": "quién ganó el mundial de fútbol en 2002",
+    "top": [],
+    "esperado": [],
+    "puesto": null
+   },
+   {
+    "q": "calcular cambio de aceite de la transmisión de un coche",
+    "top": [],
+    "esperado": [],
+    "puesto": null
+   },
+   {
+    "q": "¿cómo programar una válvula neumática?",
+    "top": [],
+    "esperado": [],
+    "puesto": null
+   }
+  ]
+ },
+ "versionado": {
+  "sha_paquete": "1fff43a567d60209417ed7f0fb73273d91121a309c826d57bf7cc6414bc1f2c7",
+  "parche": {
+   "AnatomyAstra-Windows_45_P.utoc": "2a42893736678f9ae37c7d471d52fb3d71c82b681a8a2175977b63e0cc9366be",
+   "AnatomyAstra-Windows_45_P.ucas": "f734b47b1e5abd8f892287c15ec632e7fa52d0a9c1d6d600ac2e288e8b28f63a",
+   "AnatomyAstra-Windows_45_P.pak": "b83ceee394ac0d3ebb08f140437db41cf7b6172c0273d717cee300a8dea9ead9"
+  },
+  "material": {
+   "sha": "fb4068598a2b1c96f9093f6def3f1e8a22b11ceac1e67cbcfee764a7ddcd408a",
+   "codigo": "7ff8a0c804a02090d87ccd0b8f760bb15bb1c6a375828b77df84d8b1db979e52",
+   "archivo": "Content\\Astra\\M_AstraCampo.uasset",
+   "bytes": 87619
+  },
+  "imagenes_reutilizadas": 4
+ },
+ "video": {
+  "archivo": "Corazón/Bypass coronario/Extractos/Bypass coronario · La arteria entre los tejidos.mp4",
+  "sha256": "ed6bf62cac1b3a317faba75bd68ad0e746aedb92355f1e66a84a47f657d96ff3",
+  "subtitulo_sha256": "0cad30b2fb0dfc2dac3c04679a577aad25bb67e88642f38700051ab2236aae3f",
+  "informe": "Corazón/Bypass coronario/Evidencia/Realismo45-guia.json"
+ },
+ "archivos_de_medicina": 168
+}

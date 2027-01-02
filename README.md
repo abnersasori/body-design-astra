@@ -40,6 +40,7 @@ Cada etapa quirúrgica parte de una ficha contractual verificable (`Documentacio
   - *Piel y hemostasia · Por qué sangra al abrir el pecho*.
   - *Bypass coronario · De la incisión al capilar*.
   - *Bypass coronario · Las arterias de la pared torácica*.
+- **Ampliación `2027-01-02` (`Capítulos 44–46`: Campo Quirúrgico, Contraste Instrumental, Estudio 4D y Atlas Visual de Disecciones)**: integración de `Coordinacion/Laminas/laminas.sqlite3`, `Content/Astra/M_AstraCampo.uasset`, `Astra44..46` (`Astra46_disecciones.md`, `Astra45_campo.md`), estudio 4D del Caso 9 / Wang 2025, película *Bypass coronario · La arteria entre los tejidos*, `Atlas visual de disecciones.pdf` y paquete `anatomy-astra-operaciones` con `92` archivos verificados por `SHA-256` (`verificar_vinculos.py`).
 - **Skill portátil `anatomy-astra-operaciones` v2** (`Guiones/skills/anatomy-astra-operaciones/`): grafo E5 `384-D` ampliado con vectores verificados por `SHA-256` para `operacion`, `criterios`, `piel`, `borde` y `pared`.
 
 ---

@@ -31,10 +31,10 @@
     },
     {
       "zip_name": "body-design-astra-win64-app-part3.zip",
-      "zip_bytes": 644942291,
-      "zip_sha256": "13a3747369df9b4154585d61ec01162c3bbc474caace468566a4113418425858",
-      "check_file": "Salida_Astra3/Windows/AnatomyAstra/Content/Paks/AnatomyAstra-Windows_43_P.pak",
-      "check_size": 11296840
+      "zip_bytes": 679225991,
+      "zip_sha256": "df320f0093424cb5486a3097ecc8c6bffee3a1416a32c0024c5803ea749bf1b7",
+      "check_file": "Salida_Astra3/Windows/AnatomyAstra/Content/Paks/AnatomyAstra-Windows_45_P.pak",
+      "check_size": 34323031
     },
     {
       "zip_name": "body-design-astra-dependencias-coordinacion.zip",
@@ -114,13 +114,6 @@
       "check_size": 748498751
     },
     {
-      "zip_name": "body-design-astra-dependencias-update-20261231.zip",
-      "zip_bytes": 102433052,
-      "zip_sha256": "9a3594c49d4448361feab4ae4ee2119523f4514ec0bdad749d5b27c9ab25b61a",
-      "check_file": "Coordinacion/CardioGrafo/pared.sqlite3",
-      "check_size": 966656
-    },
-    {
       "zip_name": "body-design-astra-video-del-torax-al-corazon.zip",
       "zip_bytes": 1106623243,
       "zip_sha256": "264c2c5640cc55b850202ea965d52c34225da23efd98d7033dd05cb97b0891d3",
@@ -133,6 +126,20 @@
       "zip_sha256": "156390cb0f0416eef83dba0ee9b7654fabcb1dd7b48372cd74a2cab894590b09",
       "check_file": "Videos/Bypass_Coronario/Extractos/Injerto coronario · Desde 10-41 hasta la unión y el flujo.mp4",
       "check_size": 250895938
+    },
+    {
+      "zip_name": "body-design-astra-dependencias-update-20270102.zip",
+      "zip_bytes": 160946375,
+      "zip_sha256": "d3a8ca7d0d3f8cf329fbea8293a52db9df3c1b584425605b49953009953a8fdb",
+      "check_file": "Coordinacion/Laminas/laminas.sqlite3",
+      "check_size": 2670592
+    },
+    {
+      "zip_name": "body-design-astra-atlas-disecciones-estudio4d-20270102.zip",
+      "zip_bytes": 371286083,
+      "zip_sha256": "8e7f90fdec480802f5c58ce3a540b04937dcc1d2572d273998281f870124a608",
+      "check_file": "Videos/Medicina/Corazón/Bypass coronario/Extractos/Bypass coronario · La arteria entre los tejidos.mp4",
+      "check_size": 156642809
     }
   ]
 }

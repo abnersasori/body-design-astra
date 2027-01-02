@@ -1,3 +1,4 @@
+#include "AstraCampo45.h"
 #include "AstraTriplano.h"
 #include "Materials/MaterialInterface.h"
 #include "AstraParedVascular.h"
@@ -82,6 +83,7 @@ void ACirculacion::VerificarAtlas(){
 if(PruebaPuente){
     if(F==15)AbreAtlas(TEXT("inicio"));
     if(F<23)return;
+#include "AstraEnsayo45.inl"
 #if UE_BUILD_SHIPPING
     // Carta de control del material. Compara 19 encuadres de cine con el editor y
     // otros cuatro desde el visor normal. El lote solo admite acciones enumeradas.

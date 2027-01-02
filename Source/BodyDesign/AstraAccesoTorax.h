@@ -15,6 +15,7 @@ namespace AstraAccesoTorax
     bool AtlasParedListo();
     void Cayado(FAstraDibujo& E);
     void HombroIzquierdo(FAstraDibujo& E);
+    void VentanaCampo(FAstraDibujo& e,double segundos);
     FVector MamariaOriginal(double Z);
     FVector DorsoEsternon(double Z);
     // Punto sobre los músculos intercostales del mismo modelo. X y Z antes de abrir.

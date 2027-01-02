@@ -33,6 +33,8 @@ namespace AstraInjerto
     FVector RecorridoMamaria(double Pulso,double Libre,double U,double& Radio);
     void MuestrearMamaria(double Pulso,double Libre,TConstArrayView<double> U,TArray<FVector>& Puntos,TArray<double>& Radios);
     // El mismo corazón y raíz de la aorta antes de que llegue la torácica.
+    bool BifurcacionIzquierda(FAstraDibujo& E,int32 objetivo,bool otras,bool marcar);
+    void CampoDeTorax(FAstraDibujo& E,double Segundos,bool unido,bool detalle);
     void AntesDeConectar(FAstraDibujo& E,double Segundos);
     FVector PuntoDA(double Segundos,double S,double Radio=.07);
     void EnTorax(FAstraDibujo& E,double Segundos,bool ConPuente,double Pulso=-1.,bool RamasAltas=false);

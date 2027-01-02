@@ -1,0 +1,241 @@
+{
+ "figuras": [
+  {
+   "id": "ex01",
+   "region": "Corazón",
+   "titulo": "La sonda que forma la imagen",
+   "tipo": "Esquema del equipo",
+   "pieza": 1081,
+   "vecinos": [
+    893,
+    1139,
+    1500
+   ],
+   "estructura": "Descendente anterior",
+   "pista": "La pieza blanca es el transductor. Emite pulsos de sonido y recoge ecos. La base del dibujo es el soporte del equipo publicado.",
+   "relacion": "La dirección de la sonda define el plano de lectura. En el modelo, seguí el plano turquesa a través de la unión.",
+   "limite": "El símbolo 3D indica la orientación. El dibujo original muestra las medidas del aparato.",
+   "marca": [
+    0.407,
+    0.38,
+    0.068
+   ],
+   "giro": -115.0,
+   "elevacion": 13.0,
+   "estacion": 3,
+   "pares": [
+    "ex02",
+    "ex03",
+    "to16",
+    "to02",
+    "ex04"
+   ],
+   "archivo": "ex01.jpg",
+   "autor": "Andreasen y cols.",
+   "anio": "2019",
+   "figura": "Fig. 1",
+   "obra": "A case report on epicardial ultrasonography of coronary anastomoses using a stabilizing device without the use of ultrasound gel",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6415339/#Fig1",
+   "doi": "10.1186/s13019-019-0882-2",
+   "licencia": "CC BY 4.0",
+   "url_licencia": "https://creativecommons.org/licenses/by/4.0/",
+   "original": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6415339.1/13019_2019_882_Fig1_HTML.jpg",
+   "sha256": "8866adc1e34388c68a01a32c3aac54cbd4d95cdf19c3bde56f668aa0a2ffbda6",
+   "revista": "Journal of Cardiothoracic Surgery",
+   "apellidos": [
+    "Andreasen",
+    "Nøhr",
+    "Jørgensen"
+   ],
+   "origen_carpeta": "instrumentos",
+   "w": 788,
+   "h": 555
+  },
+  {
+   "id": "ex02",
+   "region": "Corazón",
+   "titulo": "Dos vasos a lo largo de la unión",
+   "tipo": "Ecografía longitudinal",
+   "pieza": 1081,
+   "vecinos": [
+    893,
+    1139,
+    1500
+   ],
+   "estructura": "Descendente anterior",
+   "pista": "Arriba, LAD señala la coronaria y LIMA el injerto. Abajo, buscá la sonda blanca apoyada en el campo. Ambas imágenes son del caso publicado.",
+   "relacion": "El plano sigue el eje de la coronaria. Compará la longitud visible con el otro corte del mismo caso.",
+   "limite": "El plano del modelo ilustra la orientación. No está registrado con la ecografía publicada.",
+   "marca": [
+    0.449,
+    0.128,
+    0.042
+   ],
+   "giro": -115.0,
+   "elevacion": 13.0,
+   "estacion": 3,
+   "pares": [
+    "ex03",
+    "ex01",
+    "to16",
+    "to18",
+    "ex04"
+   ],
+   "archivo": "ex02.jpg",
+   "autor": "Andreasen y cols.",
+   "anio": "2019",
+   "figura": "Fig. 3",
+   "obra": "A case report on epicardial ultrasonography of coronary anastomoses using a stabilizing device without the use of ultrasound gel",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6415339/#Fig3",
+   "doi": "10.1186/s13019-019-0882-2",
+   "licencia": "CC BY 4.0",
+   "url_licencia": "https://creativecommons.org/licenses/by/4.0/",
+   "original": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6415339.1/13019_2019_882_Fig3_HTML.jpg",
+   "sha256": "e263b7a254ce1f1568deb5d5452dbf00eff5de0d5a40cdfe37ac6a412eed79e1",
+   "revista": "Journal of Cardiothoracic Surgery",
+   "apellidos": [
+    "Andreasen",
+    "Nøhr",
+    "Jørgensen"
+   ],
+   "origen_carpeta": "instrumentos",
+   "w": 709,
+   "h": 773
+  },
+  {
+   "id": "ex03",
+   "region": "Corazón",
+   "titulo": "La misma unión de través",
+   "tipo": "Ecografía transversal",
+   "pieza": 1081,
+   "vecinos": [
+    893,
+    1139,
+    1500
+   ],
+   "estructura": "Descendente anterior",
+   "pista": "LAD y LIMA vuelven a señalar los dos vasos. Esta vez el plano los atraviesa de lado. Abajo, fijate en la orientación de la sonda.",
+   "relacion": "La apariencia cambia al girar el plano. Un perfil corto puede corresponder al mismo vaso que antes se veía alargado.",
+   "limite": "Esta imagen aislada no mide el caudal. El modelo muestra otro corazón.",
+   "marca": [
+    0.526,
+    0.086,
+    0.054
+   ],
+   "giro": -115.0,
+   "elevacion": 13.0,
+   "estacion": 3,
+   "pares": [
+    "ex02",
+    "ex01",
+    "to16",
+    "to14",
+    "ex04"
+   ],
+   "archivo": "ex03.jpg",
+   "autor": "Andreasen y cols.",
+   "anio": "2019",
+   "figura": "Fig. 4",
+   "obra": "A case report on epicardial ultrasonography of coronary anastomoses using a stabilizing device without the use of ultrasound gel",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6415339/#Fig4",
+   "doi": "10.1186/s13019-019-0882-2",
+   "licencia": "CC BY 4.0",
+   "url_licencia": "https://creativecommons.org/licenses/by/4.0/",
+   "original": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6415339.1/13019_2019_882_Fig4_HTML.jpg",
+   "sha256": "9fbc871c15604d826a9f2dd2d79f1c52cd23d16a023d426e7f729cd02032c855",
+   "revista": "Journal of Cardiothoracic Surgery",
+   "apellidos": [
+    "Andreasen",
+    "Nøhr",
+    "Jørgensen"
+   ],
+   "origen_carpeta": "instrumentos",
+   "w": 709,
+   "h": 841
+  },
+  {
+   "id": "ex04",
+   "region": "Corazón",
+   "titulo": "La señal bajo la grasa",
+   "tipo": "Termografía",
+   "pieza": 1081,
+   "vecinos": [
+    1139,
+    1500
+   ],
+   "estructura": "Descendente anterior",
+   "pista": "Las flechas rojas siguen el rastro oscuro de la descendente anterior. La amarilla indica el extremo del instrumento.",
+   "relacion": "La cámara detecta una diferencia de temperatura en la superficie. El cambio térmico ayuda a localizar una arteria cubierta.",
+   "limite": "No es una fotografía directa de la arteria. La temperatura no mide el flujo en mL/min.",
+   "marca": [
+    0.625,
+    0.444,
+    0.055
+   ],
+   "giro": -115.0,
+   "elevacion": 13.0,
+   "estacion": 2,
+   "pares": [
+    "to12",
+    "to14",
+    "ex02",
+    "to13",
+    "ex03"
+   ],
+   "archivo": "ex04.jpg",
+   "autor": "Gerrah y cols.",
+   "anio": "2023",
+   "figura": "Fig. 3",
+   "obra": "Localization of coronary bypass targets in hard-to-see coronary arteries",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10571272/#Fig3",
+   "doi": "10.1186/s13019-023-02399-8",
+   "licencia": "CC BY 4.0",
+   "url_licencia": "https://creativecommons.org/licenses/by/4.0/",
+   "original": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10571272.1/13019_2023_2399_Fig3_HTML.jpg",
+   "sha256": "775978ab37c2b2e78ff2f211d3bd4635386e65ce9cf16966302e3f07b727e790",
+   "revista": "Journal of Cardiothoracic Surgery",
+   "apellidos": [
+    "Gerrah",
+    "Lipe",
+    "Vlahakes"
+   ],
+   "origen_carpeta": "instrumentos",
+   "w": 744,
+   "h": 730
+  }
+ ],
+ "documentacion": {
+  "TC_CAMPO": [
+   "Yokoyama y cols. · TC, grasa y campo del mismo caso",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC12450634/#fig0003"
+  ],
+  "TC_OBJETIVO": [
+   "Yokoyama y cols. · El tramo oculto y su identificación",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC12450634/#fig0004"
+  ],
+  "ECO": [
+   "Andreasen y cols. · Dos planos ecográficos de una unión",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC6415339/#Fig3"
+  ],
+  "TERMO": [
+   "Gerrah y cols. · Señal térmica del trayecto",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC10571272/#Fig3"
+  ],
+  "APRENDER": [
+   "Prueba de reconocimiento y examen de anatomía cardíaca",
+   "https://pubmed.ncbi.nlm.nih.gov/28082159/"
+  ],
+  "EDU3D": [
+   "Prueba de comprensión espacial en cardiología",
+   "https://pubmed.ncbi.nlm.nih.gov/39517006/"
+  ],
+  "CLDICE": [
+   "Líneas centrales y continuidad de vasos",
+   "https://arxiv.org/abs/2003.07311"
+  ],
+  "METRICAS": [
+   "Selección de métricas para imágenes biomédicas",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC11182665/"
+  ]
+ }
+}

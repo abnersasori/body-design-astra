@@ -1,0 +1,81 @@
+{
+ "app": "astra-corazon-07",
+ "metodo": "astra-skill-operaciones-08",
+ "anterior": "53de908d8d1d33ca17a4925d5149dfcd120abb073315ddc5ccda2699bf58ddae",
+ "zip": "2703575003c3ee706f5c474acfb0a40a6f8589ee0d310d821e829e8a4245822a",
+ "bytes": 4918680,
+ "archivos": 59,
+ "rutas": 1109,
+ "indice": {
+  "vinculos_de_orientacion": 68,
+  "subtitulos_completa": 433,
+  "marcas_de_borde": 25,
+  "vectores_de_borde": 125,
+  "aristas_de_borde": 125,
+  "entradas_a_borde": 25,
+  "vectores_de_base": 3706,
+  "fichas": 204,
+  "revision_de_aula": "b771d494361fb3ce9907650c94233d1f40c4057ac2e446a40f3d2c8dbc0f8441",
+  "marcas_de_pared": 22,
+  "vectores_de_pared": 180,
+  "aristas_de_pared": 110,
+  "entradas_a_pared": 62,
+  "comparaciones": 11,
+  "figuras": 4,
+  "relaciones_con_borde": 2,
+  "preguntas_de_observacion": 122,
+  "marcas_de_piel": 26,
+  "preguntas_de_aula": 252,
+  "vistas_de_aula": 635,
+  "vecinos_por_vista": [
+   16,
+   17,
+   18
+  ],
+  "puntos_de_lectura": 43,
+  "preguntas_de_video": 82,
+  "capitulos_integrados": 45,
+  "instantes": 332,
+  "modelo": "intfloat/multilingual-e5-small",
+  "vectores": 4011,
+  "dimensiones": 384,
+  "escenas": 54,
+  "frases": 634,
+  "entidades": 1378,
+  "relaciones": 3572,
+  "destinos_docentes": 456,
+  "citas": 431,
+  "temas": 64,
+  "escenas_con_criterios": 54,
+  "frases_con_criterios_propios": 177
+ },
+ "autor": {
+  "documentos": 18,
+  "citas": 431,
+  "temas": 64,
+  "vectores": 564,
+  "huella": "83330f4542dc421491ccfc3526ed2187fb16ff5784bce98cb7b5e5a917443602"
+ },
+ "contraste": {
+  "fuente": "656b3fcb45e76b9c6e95f303d78e89099d1119f47d80f4ebf291418352e7053f",
+  "combinaciones": 12159,
+  "pulsos": 21,
+  "exposiciones": 3,
+  "muestreo": 193,
+  "error_maximo_centro_cm": 5.720999821501463e-14,
+  "error_maximo_radio_cm": 4.996003610813204e-16,
+  "sintaxis": "C++17",
+  "alcance": "Cuerpos C++ extraídos con adaptador de vectores y funciones matemáticas. Sin render, sin paciente."
+ },
+ "vistas": {
+  "montajes": 2,
+  "planos_compartidos": 22,
+  "subtitulos": 508,
+  "bordes": 88
+ },
+ "transferencia": {
+  "ejercicios_independientes": 3,
+  "fallos_controlados": 16,
+  "alcance": "Las capturas nativas corresponden al ejecutable 07. El método 08 conserva el binario de referencia."
+ }
+}

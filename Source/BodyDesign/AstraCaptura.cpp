@@ -18,6 +18,7 @@
 #endif
 
 #if !UE_BUILD_SHIPPING
+bool AstraFilmar45(FAstraAtlas& a,double instante);
 struct FAstraGrabador {
     struct FPlano {FString Key,Panel,Nombre,Taller,Paseo,Narracion,Marcas,EstadoPrevio; double Frac=0,Fin=0,Muestra=0;bool Pelicula=false,Limpio=false;};
     TArray<FPlano> Planos;int32 Actual=-1,Espera=14,Cuadro=0,Total=0,FPS=24;
@@ -135,7 +136,7 @@ void FAstraAtlas::Ensayar(double Dt){
     }
     const auto& Toma=B.Planos[B.Actual];
     const double Instante=Toma.Muestra+double(B.Cuadro)/B.FPS;
-    if(Toma.Paseo.Len()&&!(Toma.Paseo.StartsWith(TEXT("proteina_"))?
+    if(Toma.Paseo.Len()&&!(Toma.Paseo==TEXT("campo45")?AstraFilmar45(*this,Instante):Toma.Paseo.StartsWith(TEXT("proteina_"))?
         FAstraProteinas::Filmar(*this,Toma.Paseo,Instante):Toma.Paseo.StartsWith(TEXT("corte_"))?
         FAstraTriplano::Filmar(*this,Toma.Paseo,Instante):AstraPaseos::Filmar(*this,Toma.Paseo,Instante))){
         UE_LOG(LogTemp,Error,TEXT("ASTRA Guía no disponible %s"),*Toma.Paseo);

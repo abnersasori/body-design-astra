@@ -1,3 +1,4 @@
+#include "AstraCampo45.h"
 #include "AstraPantalla.h"
 #include "AstraOperacion.h"
 #include "AstraEstudioCorazon.h"
@@ -87,6 +88,10 @@ FReply SAstraPantalla::OnMouseButtonDown(const FGeometry& G,const FPointerEvent&
         const auto R=A->Areas[i].Caja;
         if(Cursor.X>=R.Left&&Cursor.X<=R.Right&&Cursor.Y>=R.Top&&Cursor.Y<=R.Bottom){
             EnUso=A->Areas[i].Codigo;RectActivo=R;
+            if(A->Operacion&&A->Operacion->Campo45&&EnUso==TEXT("op.45.modelo")){
+                A->Operacion->Campo45->Toque(*A,Cursor,0);
+                return FReply::Handled().SetUserFocus(SharedThis(this)).CaptureMouse(SharedThis(this));
+            }
             if(!A->Vista&&AstraArbol::Mover(*A,EnUso,Cursor,FVector2D::ZeroVector))return FReply::Handled().SetUserFocus(SharedThis(this)).CaptureMouse(SharedThis(this));
             if(EnUso==TEXT("ra.confirmar")){
                 if(M.GetEffectingButton()==EKeys::LeftMouseButton)AstraRealidad::AlPulsarCamara(*A);
@@ -126,6 +131,7 @@ FReply SAstraPantalla::OnMouseButtonDoubleClick(const FGeometry& G,const FPointe
     return OnMouseButtonDown(G,M);
 }
 FReply SAstraPantalla::OnMouseButtonUp(const FGeometry&,const FPointerEvent&){
+    if(auto A=Atlas.Pin())if(A->Operacion&&A->Operacion->Campo45&&EnUso==TEXT("op.45.modelo"))A->Operacion->Campo45->Toque(*A,Cursor,2);
     if(auto A=Atlas.Pin()){if(!A->Vista&&!A->Proteinas)AstraMicroRenal::Soltar(*A,Cursor);A->Arrastre=false;}
     EnUso.Reset();return FReply::Handled().ReleaseMouseCapture();
 }
@@ -162,7 +168,9 @@ FReply SAstraPantalla::OnMouseMove(const FGeometry& G,const FPointerEvent& M){
     auto A=Atlas.Pin();if(A&&FAstraCaminos::Activo(*A))return FReply::Handled();if(A&&HasMouseCapture()){
         if(FAstraOperacion::Activa(*A)){
             const double fr=FMath::Clamp((Cursor.X-RectActivo.Left)/FMath::Max(.01,double(RectActivo.Right-RectActivo.Left)),0.,1.);
-            FAstraOperacion::Arrastrar(*A,EnUso,fr,Cursor-Ultimo);Ultimo=Cursor;return FReply::Handled();
+            if(A->Operacion&&A->Operacion->Campo45&&EnUso==TEXT("op.45.modelo"))A->Operacion->Campo45->Toque(*A,Cursor,1);
+            else FAstraOperacion::Arrastrar(*A,EnUso,fr,Cursor-Ultimo);
+            Ultimo=Cursor;return FReply::Handled();
         }
         if(A->Proteinas){
             if(EnUso==TEXT("pr.girar"))A->Proteinas->Girar(Cursor-Ultimo);

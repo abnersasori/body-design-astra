@@ -1184,6 +1184,22 @@ static void Rotular(FAstraDibujo& e,const FEstado& s)
 
 namespace AstraAccesoTorax
 {
+// La cubierta visual y el separador comparten la misma apertura del lecho óseo.
+void VentanaCampo(FAstraDibujo& e,double segundos){
+    using namespace Pared;
+    auto& g=e.Piel[0];const int capa=e.Capa;e.Capa=0;
+    FEstado s(2,1.,segundos);
+    for(int j:{-1,1})Superficie(g,s,j);
+    FEstado pericardio(7,1.,segundos);
+    const int inicioSaco=g.V.Num();Saco(e,pericardio);
+    for(int i=inicioSaco;i<g.V.Num();++i){
+        auto& p=g.V[i];
+        g.C[i]=FColor(199,uint8(112.+41.*FMath::Cos(p.X*2.57)*FMath::Sin(p.Z*4.06)),125,148);
+    }
+    const int inicioSeparador=g.V.Num();Separador(e,g,s);
+    HerramientaQ(g,inicioSeparador,s);
+    e.Capa=capa;
+}
 FVector MamariaOriginal(double Z){return Pared::Mamaria(Z);}
 FVector DorsoEsternon(double Z){return FVector(-.25,Pared::Esternon(Z).Fondo,Z);}
 FVector ParedProfunda(double X,double Z,double Apertura)

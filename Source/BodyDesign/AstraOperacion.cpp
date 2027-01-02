@@ -1,3 +1,4 @@
+#include "AstraCampo45.h"
 #include "AstraOperacion.h"
 #include "AstraPreguntas.h"
 #include "AstraClaseVinculo.h"
@@ -191,6 +192,11 @@ bool OP::Activa(const A& a){
 }
 bool OP::Abrir(A& a,const FString& orden){
     FString k=AstraNormaliza(orden);
+    if(FAstraCampo45::Comando(k)){
+        if(!Cargar(a))return false;
+        if(!Activa(a))a.Operacion->Cambiar(a,TEXT("inicio"));
+        return Activa(a)&&FAstraCampo45::Entrar(a,k);
+    }
     if(k==TEXT("inicio")||k==TEXT("portada"))k=TEXT("inicio");
     else if(k==TEXT("bypass")||k==TEXT("operacion")||k==TEXT("cirugia coronaria"))k=TEXT("cuerpo");
     else if(k==TEXT("manga gastrica")||k==TEXT("gastrectomia")||k==TEXT("obesidad")||k==TEXT("cirugia gastrica"))k=TEXT("quirofano");
@@ -302,6 +308,7 @@ void OP::MaterialNormal(A& a){
     }
 }
 void OP::Preparar(A& a){
+    if(Campo45){auto previo=Campo45;previo->Salir(a);}
     Enlace=-1;NotasRed=false;VueltaRed=-1.;CifraFija=CifraBajoCursor=-1;
     Prediccion={};DesdePrediccion={};Meseta={};Lector.Paso=-1;Lector.Foto=false;
     Visitando=false;PruebaManual=false;MantenerEncuadre=false;CorteRed=false;
@@ -481,6 +488,8 @@ bool OP::Orden(A& a,const FString& c,double f){
     auto& o=*a.Operacion;
     if(o.Visitando&&c==TEXT("op.retorno")){o.Regresar(a);return true;}
     if(!Activa(a))return false;
+    if(o.Campo45){auto activo=o.Campo45;return activo->Orden(a,c,f);}
+    if(c.StartsWith(TEXT("op.45.")))return FAstraCampo45::Entrar(a,c.Mid(6));
     if(c==TEXT("op.buscar")){o.Menu(a,TEXT("buscar"));return true;}
     if(c==TEXT("op.cerrar")&&o.Panel==TEXT("buscar")){o.Menu(a,TEXT(""));return true;}
     if(FAstraPreguntas::Mandar(o,a,c))return true;
@@ -539,6 +548,7 @@ bool OP::Orden(A& a,const FString& c,double f){
         o.Propuesta=c==TEXT("op.propuesta");o.Visible=0;
         if(!o.Propuesta){
             const FString consulta=AstraNormaliza(o.Texto);
+            if(FAstraCampo45::Comando(consulta)&&FAstraCampo45::Entrar(a,consulta)){o.Texto.Reset();return true;}
             const bool prefijo=consulta.StartsWith(TEXT("bypass "));
             const FString marca=prefijo?consulta.Mid(7).TrimStartAndEnd():consulta;
             if(AstraPeliculaCoronaria::PareceMarca(marca)){
@@ -652,6 +662,9 @@ bool OP::Tecla(A& a,FKey k,bool ctrl){
     if(o.Visitando&&(k==EKeys::F2||k==EKeys::Escape)){o.Regresar(a);return true;}
     if(!Activa(a))return false;
     auto c=[&](const TCHAR* nombre){return Orden(a,nombre,.5);};
+    if(o.Campo45){auto activo=o.Campo45;return activo->Tecla(a,k,ctrl);}
+    if(o.Panel.IsEmpty()&&(o.Portada()||o.ClasePared)&&k==EKeys::J)return c(TEXT("op.45.campo"));
+    if(o.Panel.IsEmpty()&&(o.Portada()||o.ClasePared)&&k==EKeys::I)return c(TEXT("op.45.disecciones"));
     if(FAstraPreguntas::Tecla(o,a,k,ctrl))return true;
     if(k==EKeys::F4&&o.Panel.IsEmpty()&&(o.ClaseEco||o.Demostracion))return c(TEXT("op.buscar"));
     if(k==EKeys::V&&o.Panel.IsEmpty()&&o.PanelPared())
@@ -788,11 +801,13 @@ bool OP::Tecla(A& a,FKey k,bool ctrl){
 bool OP::Letra(A& a,TCHAR c){
     if(!Activa(a))return false;
     auto& o=*a.Operacion;
+    if(o.Campo45)return o.Campo45->Letra(c);
     if(o.Panel==TEXT("buscar")&&FAstraPreguntas::Editando(o)&&c>=32&&o.Texto.Len()<195)o.Texto.AppendChar(c);
     return true;
 }
 bool OP::Rueda(A& a,double paso,FVector2D cursor){
     if(!Activa(a))return false;
+    if(a.Operacion->Campo45)return a.Operacion->Campo45->Rueda(a,paso,cursor);
     if(a.Operacion->Panel==TEXT("figuras")&&paso!=0.)return Orden(a,paso>0.?TEXT("op.fig.anterior"):TEXT("op.fig.siguiente"),.5);
     if((a.Operacion->Panel.IsEmpty()||a.Operacion->EfectosActivos())&&cursor.X<a.Operacion->PW)Orden(a,paso>0.?TEXT("zoom+"):TEXT("zoom-"),.5);
     return true;
@@ -800,6 +815,7 @@ bool OP::Rueda(A& a,double paso,FVector2D cursor){
 void OP::Arrastrar(A& a,const FString& uso,double f,FVector2D d){
     if(!Activa(a))return;
     auto& o=*a.Operacion;
+    if(o.Campo45){o.Campo45->Arrastre(a,uso,f,d);return;}
     if(uso==TEXT("op.tiempo")||uso==TEXT("op.q.t")||uso==TEXT("op.t.t")||uso==TEXT("op.p.t")||uso==TEXT("op.p.nivel")||uso.StartsWith(TEXT("op.var.")))Orden(a,uso,f);
     else if(!o.NotasRed&&(o.Panel.IsEmpty()||o.EfectosActivos())&&uso==TEXT("op.rotar")&&!o.Portada()){
         a.Giro+=d.X*.19;a.Elevacion=FMath::Clamp(a.Elevacion-d.Y*.17,-70.,70.);
@@ -965,6 +981,7 @@ void OP::Actualizar(A& a,double dt){
     if(Busca.Actualizar()){Visible=0;Estado=Busca.Error.IsEmpty()?Busca.Aviso:Busca.Error;}
     dt=FMath::Clamp(dt,0.,.18);
     const bool cine=a.Grabador.IsValid();
+    if(Campo45){Campo45->Paso(a,dt);return;}
     if(Lector.Activa()&&!cine&&!ClaseEco){
         if(EsEco()){Eco.Tick(dt);Lector.Reloj=Eco.Vista.Atlas;}
         else if(GrupoEstudio()){Estudio.Tick(dt);Lector.Reloj=Estudio.Reloj();}

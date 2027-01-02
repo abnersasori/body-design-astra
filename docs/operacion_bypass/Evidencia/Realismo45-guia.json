@@ -1,0 +1,244 @@
+{
+ "archivo": "Bypass coronario · La arteria entre los tejidos.mp4",
+ "sha256": "ed6bf62cac1b3a317faba75bd68ad0e746aedb92355f1e66a84a47f657d96ff3",
+ "bytes": 156642809,
+ "fps": 24,
+ "ancho": 1920,
+ "alto": 1080,
+ "cuadros": 3883,
+ "duracion": 161.79166666666666,
+ "codificacion": "H.264 y AAC, 24 kHz mono",
+ "voz": "Voz sintética em_santa",
+ "guion": "9779bc8189559c976a58c1fe61b0c95fb51216c4dd4ebaa9ae65a2fa662a3415",
+ "capitulos": [
+  {
+   "inicio": 0.0,
+   "titulo": "Una arteria que ya estaba en el tórax"
+  },
+  {
+   "inicio": 20.291666666666668,
+   "titulo": "Reconocer el vaso entre sus cubiertas"
+  },
+  {
+   "inicio": 62.75,
+   "titulo": "Qué cambia de lugar y qué queda unido"
+  },
+  {
+   "inicio": 91.70833333333333,
+   "titulo": "Encontrar la coronaria que recibe el puente"
+  },
+  {
+   "inicio": 121.375,
+   "titulo": "Reconocer la unión"
+  },
+  {
+   "inicio": 149.20833333333334,
+   "titulo": "Prueba de reconocimiento"
+  }
+ ],
+ "comprobacion": "Decodificación completa. Delta absoluto medio de luminancia en el panel de anatomía reducido a 103 × 71. Cambio si supera 0,025 niveles. Correlación de la locución con la referencia sin desplazar el audio.",
+ "minimo_luminosidad": 37.86982086694927,
+ "contraste_minimo": 20.525695105021313,
+ "maximo_cuadros_sin_cambio": 25,
+ "planos": [
+  {
+   "escena": 1,
+   "titulo": "¿De dónde viene este vaso?",
+   "foto": "to05",
+   "inicio": 0.0,
+   "fin": 9.791666666666666,
+   "cuadros": 235,
+   "cambios": 234,
+   "delta": 0.5839,
+   "correlacion_voz": 0.99993
+  },
+  {
+   "escena": 2,
+   "titulo": "El origen sigue conectado",
+   "foto": "to01",
+   "inicio": 9.791666666666666,
+   "fin": 20.291666666666668,
+   "cuadros": 252,
+   "cambios": 251,
+   "delta": 0.3567,
+   "correlacion_voz": 0.99991
+  },
+  {
+   "escena": 3,
+   "titulo": "Antes del puente",
+   "foto": "to01",
+   "inicio": 20.291666666666668,
+   "fin": 31.75,
+   "cuadros": 275,
+   "cambios": 260,
+   "delta": 1.1265,
+   "correlacion_voz": 0.99993
+  },
+  {
+   "escena": 4,
+   "titulo": "¿Qué esconde el trayecto?",
+   "foto": "to03",
+   "inicio": 31.75,
+   "fin": 40.833333333333336,
+   "cuadros": 218,
+   "cambios": 206,
+   "delta": 0.6043,
+   "correlacion_voz": 0.99994
+  },
+  {
+   "escena": 5,
+   "titulo": "Una arteria y una vena",
+   "foto": "to02",
+   "inicio": 40.833333333333336,
+   "fin": 51.458333333333336,
+   "cuadros": 255,
+   "cambios": 246,
+   "delta": 0.8702,
+   "correlacion_voz": 0.99993
+  },
+  {
+   "escena": 6,
+   "titulo": "Cómo leer la disección",
+   "foto": "to02",
+   "inicio": 51.458333333333336,
+   "fin": 62.75,
+   "cuadros": 271,
+   "cambios": 254,
+   "delta": 0.367,
+   "correlacion_voz": 0.99993
+  },
+  {
+   "escena": 7,
+   "titulo": "La arteria también alimenta la pared",
+   "foto": "to06",
+   "inicio": 62.75,
+   "fin": 71.25,
+   "cuadros": 204,
+   "cambios": 196,
+   "delta": 5.6057,
+   "correlacion_voz": 0.99993
+  },
+  {
+   "escena": 8,
+   "titulo": "Una rama y el tronco principal",
+   "foto": "to07",
+   "inicio": 71.25,
+   "fin": 81.5,
+   "cuadros": 246,
+   "cambios": 243,
+   "delta": 2.4084,
+   "correlacion_voz": 0.99993
+  },
+  {
+   "escena": 9,
+   "titulo": "Un extremo queda libre",
+   "foto": "to01",
+   "inicio": 81.5,
+   "fin": 91.70833333333333,
+   "cuadros": 245,
+   "cambios": 192,
+   "delta": 8.381,
+   "correlacion_voz": 0.99995
+  },
+  {
+   "escena": 10,
+   "titulo": "Ahora mirá la superficie del corazón",
+   "foto": "to13",
+   "inicio": 91.70833333333333,
+   "fin": 103.33333333333333,
+   "cuadros": 279,
+   "cambios": 271,
+   "delta": 1.5256,
+   "correlacion_voz": 0.99994
+  },
+  {
+   "escena": 11,
+   "titulo": "La arteria que recibe el puente",
+   "foto": "to14",
+   "inicio": 103.33333333333333,
+   "fin": 113.25,
+   "cuadros": 238,
+   "cambios": 230,
+   "delta": 2.4306,
+   "correlacion_voz": 0.99992
+  },
+  {
+   "escena": 12,
+   "titulo": "La punta cambia de destino",
+   "foto": "to16",
+   "inicio": 113.25,
+   "fin": 121.375,
+   "cuadros": 195,
+   "cambios": 167,
+   "delta": 2.3025,
+   "correlacion_voz": 0.99995
+  },
+  {
+   "escena": 13,
+   "titulo": "Por dónde cuesta pasar",
+   "foto": "to16",
+   "inicio": 121.375,
+   "fin": 125.20833333333333,
+   "cuadros": 92,
+   "cambios": 91,
+   "delta": 2.1486,
+   "correlacion_voz": 0.99993
+  },
+  {
+   "escena": 14,
+   "titulo": "Por qué la unión está más abajo",
+   "foto": "to16",
+   "inicio": 125.20833333333333,
+   "fin": 130.25,
+   "cuadros": 121,
+   "cambios": 120,
+   "delta": 5.7175,
+   "correlacion_voz": 0.99994
+  },
+  {
+   "escena": 15,
+   "titulo": "La unión entre los dos vasos",
+   "foto": "to16",
+   "inicio": 130.25,
+   "fin": 140.625,
+   "cuadros": 249,
+   "cambios": 248,
+   "delta": 3.6153,
+   "correlacion_voz": 0.99993
+  },
+  {
+   "escena": 16,
+   "titulo": "Dos caminos para la sangre",
+   "foto": "to16",
+   "inicio": 140.625,
+   "fin": 149.20833333333334,
+   "cuadros": 206,
+   "cambios": 205,
+   "delta": 1.971,
+   "correlacion_voz": 0.99994
+  },
+  {
+   "escena": 17,
+   "titulo": "Seguí el vaso sin los rótulos",
+   "foto": "to16",
+   "inicio": 149.20833333333334,
+   "fin": 152.20833333333334,
+   "cuadros": 72,
+   "cambios": 71,
+   "delta": 2.7585,
+   "correlacion_voz": 0.99993
+  },
+  {
+   "escena": 18,
+   "titulo": "Seguí el vaso sin los rótulos",
+   "foto": "to01",
+   "inicio": 152.20833333333334,
+   "fin": 161.79166666666666,
+   "cuadros": 230,
+   "cambios": 228,
+   "delta": 0.24,
+   "correlacion_voz": 0.99994
+  }
+ ],
+ "subtitulos": "0cad30b2fb0dfc2dac3c04679a577aad25bb67e88642f38700051ab2236aae3f"
+}

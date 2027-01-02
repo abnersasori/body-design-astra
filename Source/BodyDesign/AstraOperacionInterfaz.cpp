@@ -1,3 +1,4 @@
+#include "AstraCampo45.h"
 #include "AstraOperacionTinta.h"
 #include "AstraPreguntas.h"
 #include "AstraSensorACT.h"
@@ -45,7 +46,7 @@ void OP::Inicio(P& p){
     }else tarjeta(m+42.,true);
     p.Boton(x,m+229.,260.,43.,TEXT("Mapa de la operación     Tab"),TEXT("op.mapa"),false,12.,ambar);
     p.Boton(x+274.,m+229.,w-274.,43.,TEXT("Buscar en el atlas     F4"),TEXT("op.buscar"),false,12.,agua);
-    if(!FichasPiel.IsEmpty())p.Boton(x,m+291.,w,44.,TEXT("Piel y hemostasia    ·    ¿Por qué sangra al abrir el pecho?     H"),TEXT("op.piel"),false,13.1,agua);
+    FAstraCampo45::BotonesInicio(p,x,m+291.,w);
     p.Parrafo(x,Al-76.,w,TEXT("Para estudiar anatomía y fisiología. Las simulaciones ilustran principios generales y requieren supervisión docente para su uso clínico."),11.,tenue,2);
 }
 void OP::Modelo(P& p){
@@ -68,7 +69,7 @@ void OP::Modelo(P& p){
                 lista.Add(Eti{i,pt.Y-alto,pt});
             }
             lista.StableSort([](const Eti& i,const Eti& j){return i.A.Y<j.A.Y;});
-            const double tope=baseY-25.,min=arriba+31.,sep=FMath::Min(48.,(tope-min)/FMath::Max(1,lista.Num()-1));
+            const double tope=baseY-(Campo45?(Campo45->Vista==FAstraCampo45::Coleccion?112.:84.):25.),min=arriba+(Campo45?(Campo45->Vista==FAstraCampo45::Coleccion?101.:92.):31.),sep=FMath::Min(48.,(tope-min)/FMath::Max(1,lista.Num()-1));
             double prev=min-sep;
             for(int j=0;j<lista.Num();j++){
                 auto& dato=lista[j];
@@ -79,7 +80,7 @@ void OP::Modelo(P& p){
                 const double ancho=FMath::Clamp(p.Mide(rot.Texto,t,true)+24.,58.,PW*.304);
                 const double x=iz?16.:PW-ancho-16.;
                 const uint32 color=rot.Color?rot.Color:agua;
-                const bool activo=Pieza==dato.I||(!cine&&Dentro(p,x,yt-18.,ancho,36.));
+                const bool activo=(!Campo45&&Pieza==dato.I)||(!cine&&Dentro(p,x,yt-18.,ancho,36.));
                 const double hasta=iz?x+ancho:x;
                 p.Linea2(a.X,a.Y,hasta,yt,0x01070A,2.5,.61f);
                 p.Linea2(a.X,a.Y,hasta,yt,color,activo?1.9:1.1,.93f);
@@ -91,7 +92,7 @@ void OP::Modelo(P& p){
             }
         }
     }
-    if(ClaseQ||ClaseT||ClasePiel)return;
+    if(ClaseQ||ClaseT||ClasePiel||Campo45)return;
     if(Anclas.Num()==regs.Num()+6){
         int indice=EcoAbierta()?Eco.Vista.Parte:Parte;
         if(indice<0&&Es(TEXT("plano")))indice=Frase<4?0:Frase==4?1:Frase==5?2:3;
@@ -175,6 +176,7 @@ void OP::Modelo(P& p){
 void OP::Trazar(P& p){
     using namespace TintaPuente;
     if(!Pasos.IsValidIndex(Actual))return;
+    if(Campo45){Campo45->Pintar(p);return;}
     if(ClasePiel){MostrarPiel(p);return;}
     if(ClaseT){MostrarTrayecto(p);return;}
     if(ClaseQ){MostrarQuirofano(p);return;}

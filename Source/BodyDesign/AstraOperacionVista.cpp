@@ -1,3 +1,4 @@
+#include "AstraCampo45.h"
 #include "AstraOperacion.h"
 #include "AstraAbdomenRespira.h"
 #include "AstraSensorACT.h"
@@ -20,13 +21,16 @@ using OP=FAstraOperacion;
 void OP::Capas(A& a,bool mixto){
     // El atlas tiene dos pases de material por nivel. No se inventa un cuerpo para la apertura.
     static constexpr int32 Off[]={0,432,722,1356,1759,1903,2182,2224,2230,2247,2248};
-    const bool cuerpo=Enlace<0&&Es(TEXT("cuerpo"));
+    const bool cuerpo=!Campo45&&Enlace<0&&Es(TEXT("cuerpo"));
     const double pelar=cuerpo?FMath::SmoothStep(1.56,2.57,Local):0.;
     const double acercar=cuerpo?FMath::SmoothStep(3.11,4.75,Local):0.;
     const int32 velo=FMath::RoundToInt32((1.-pelar)*9.),fugas=FMath::RoundToInt32((1.-acercar)*14.);
     TArray<int32> nueva=a.E.Organos;
+    if(Campo45)nueva.Add(-40000-Campo45->Seleccion());
     nueva.Add(-100-(mixto?500:0)-(Portada()?400:0)-velo*16-fugas);
-    if(a.UltimaCapa==nueva)return;
+    // Al abrir desde la portada, el destino de la máscara puede redimensionarse
+    // después del primer envío. Reponer solo los 2248 píxeles de las fichas.
+    if(a.UltimaCapa==nueva&&(!Campo45||Campo45->Vista!=FAstraCampo45::Coleccion))return;
     a.UltimaCapa=MoveTemp(nueva);
     TArray<FColor> col;col.Init(FColor(0,0,0,255),a.NumeroDePiezasFoco());
     bool opaco[10]={},eco[10]={};
@@ -37,8 +41,12 @@ void OP::Capas(A& a,bool mixto){
             if(firme)opaco[j]=true;else eco[j]=true;break;
         }
     };
-    for(int32 id:a.E.Organos)capa(id,!(mixto&&id>=2242&&id<=2246),78,mixto?15:2);
-    if(Portada()||cuerpo){
+    for(int32 id:a.E.Organos){
+        const bool galeria=Campo45&&Campo45->Vista==FAstraCampo45::Coleccion;
+        if(galeria)capa(id,id==Campo45->Seleccion(),91,id==Campo45->Seleccion()?3:0);
+        else capa(id,!(mixto&&id>=2242&&id<=2246),78,mixto?15:2);
+    }
+    if((Portada()&&!Campo45)||cuerpo){
         if(velo==9){
             for(int32 i=0;i<2247;i++)capa(i,true,0);
         }else if(velo>0){
@@ -69,13 +77,14 @@ void OP::Geometria(A& a){
     const bool cine=a.Grabador&&a.VistaLimpia;
     auto& e=a.E;
     const auto& paso=N();
-    const bool portada=Portada();
+    const bool portada=Portada()&&!Campo45;
     const bool cortina=Enlace>=0?Enlace==2:paso.Modelo==TEXT("organos")&&!paso.Fase;
     PW=An*(portada?.461: .546);PH=Al-(portada?94.:cine?157.:251.);
     PX=PW*.5;PY=PH*.5+(portada?43.:cine?69.:92.);
     FVector centro(0.,0.,2.);
     double alto=202.,giro=-90.,eleva=0.;
-    if(ClasePiel){
+    if(Campo45){Campo45->Modelo(a,centro,alto,giro,eleva);}
+    else if(ClasePiel){
         PW=An*.586;PX=PW*.5;
         GeometriaPiel(e,centro,alto,giro,eleva);
     }else if(ClaseT){
@@ -229,8 +238,8 @@ void OP::Geometria(A& a){
             alto*=.885;
         }
     }
-    if(Enlace<0&&Es(TEXT("territorio")))alto*=1.+.128*(1.-FMath::SmoothStep(.10,.48,U));
-    if(Enlace<0&&(EcoAbierta()?Eco.Vista.Plano==1:Es(TEXT("plano")))){
+    if(!Campo45&&Enlace<0&&Es(TEXT("territorio")))alto*=1.+.128*(1.-FMath::SmoothStep(.10,.48,U));
+    if(!Campo45&&Enlace<0&&(EcoAbierta()?Eco.Vista.Plano==1:Es(TEXT("plano")))){
         const int indice=EcoAbierta()?Eco.Vista.Parte:Parte>=0?Parte:Frase<4?0:Frase==4?1:Frase==5?2:3;
         if(indice>=2){
             for(auto& r:e.Rotulos)if(r.Texto==TEXT("Aurícula izquierda")){
@@ -253,11 +262,12 @@ void OP::Geometria(A& a){
     const double distancia=focal*AltoCM/PH;
     const FVector ojo=centro-(frente+der*((PX-.5*An)/focal)+arr*((.5*Al-PY)/focal))*distancia;
     const double esc=e.Organos.IsEmpty()&&!portada&&!Es(TEXT("cuerpo"))&&AltoCM<18.?31./AltoCM:1.;
-    if(DobleBorde())InsertarBorde(e,ojo,frente,der,arr,focal,distancia);
+    if(Campo45)Campo45->GuardarCamara(a,ojo,frente,der,arr,focal);
+    else if(DobleBorde())InsertarBorde(e,ojo,frente,der,arr,focal,distancia);
     else if(PanelPared()&&!FotoPared())InsertarPared(e,ojo,frente,der,arr,focal,distancia);
     auto* mesh=a.Malla.Get();
     // La cámara no arrastra el patrón del tejido durante el zoom.
-    const bool pared=ClasePared||(ClasePiel&&!ClaseBorde&&!PruebaPiel&&(Frase==1||Frase==2||Frase>=21))||
+    const bool pared=Campo45||ClasePared||(ClasePiel&&!ClaseBorde&&!PruebaPiel&&(Frase==1||Frase==2||Frase>=21))||
         (ClaseT&&Frase>=4&&Frase<=15)||Es(TEXT("mamaria"))||Es(TEXT("conducto"))||Es(TEXT("esternon"))||Es(TEXT("separador"));
     const FVector origenTextura=pared?FVector(0.,7.,46.):centro;
     const auto* reposoPared=e.Piel[0].MapaLocal.IsEmpty()?nullptr:&e.Piel[0].MapaLocal;
@@ -272,7 +282,7 @@ void OP::Geometria(A& a){
     };
     Anclas.Reset();
     for(const auto& r:e.Rotulos)Anclas.Add(proyectar(r.Ancla));
-    if(ClasePiel)return;
+    if(ClasePiel||Campo45)return;
     if(ClaseQ){
         for(const auto& r:Q.Vista.Nombres)Q.Vista.Imagen.Add(proyectar(r.Punto));
         for(const auto& r:Q.Vista.Puntos)Q.Vista.Imagen.Add(proyectar(r));

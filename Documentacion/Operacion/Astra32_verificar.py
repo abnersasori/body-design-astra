@@ -41,7 +41,7 @@ def revisar(app,videos,completo=False,acceso=False):
     raices={'solucion':app.resolve(),'medicina':videos.resolve()}
     doc=resolver(raices['solucion'],'Documentacion/Operacion/Astra32_inventario.json')
     inventario=leer(doc)
-    if inventario.get('formato')!=1 or inventario.get('version')!='astra-corazon-07':
+    if inventario.get('formato')!=1 or inventario.get('version')!='astra-campo-09':
         raise ValueError('Edición desconocida')
     vistos=set()
     calculados={}

@@ -2591,6 +2591,92 @@ void PlanoETE(FAstraDibujo& E,double Segundos)
     GeometriaPuente::Corazon(E.Piel[0],GeometriaPuente::Estado(6,0.,Segundos),7.7);
     GeometriaPuente::ViaPosterior(E.Piel[0]);
 }
+// Misma fuente de superficies, pulso y unión. El campo omite las flechas de caudal.
+void CampoDeTorax(FAstraDibujo& E,double Segundos,bool unido,bool detalle)
+{
+    using namespace GeometriaPuente;
+    Estado v(unido?5:0,.36,Segundos);
+    v.flujo=v.abrirDA=v.abrirUnion=v.riesgo=v.resaltar=0.;
+    v.acabadoPared=true;
+    Piel& g=E.Piel[0];
+    const int32 base=g.V.Num();
+    const auto& datos=CF::Archivo();
+    if(!datos.Listo)return;
+    Corazon(g,v);
+    if(g.MapaLocal.Num()==base)for(auto& punto:datos.Puntos)g.MapaLocal.Add(punto.P);
+    Principal(g,v);
+    if(!unido){ContinuarArco(g,base);return;}
+    const Encuentro b(v.pulso);
+    const Ruta r=b.Trayecto(false,0.);
+    Injerto(g,v,b,r);
+    if(detalle){
+        int32 desde=g.V.Num();
+        Sutura(g,v,b,2.3);
+        for(int32 i=desde;i<g.C.Num();++i)g.C[i].A=155;
+    }
+    ContextoSuperior(E,v,r,V(0.,1.,0.),3.,base);
+}
+
+// Tres piezas de la reconstrucción coronaria de la clase. Las etiquetas se
+// anclan a vértices de las mallas, sin atribuirles coordenadas de la foto.
+bool BifurcacionIzquierda(FAstraDibujo& E,int32 objetivo,bool otras,bool marcar)
+{
+    using namespace GeometriaPuente;
+    const auto& datos=CF::Archivo();
+    if(!datos.Listo||!(objetivo==1081||objetivo==1139))return false;
+    E.Id=TEXT("by_pared");
+    auto& m=E.Piel[0];
+    TArray<int32> remapa;
+    remapa.Init(INDEX_NONE,datos.Puntos.Num());
+    const bool tronco=objetivo==1139;
+    const V referencia[3]={V(2.82,2.01,47.74),tronco?V(4.56,3.26,46.52):V(4.84,6.42,44.62),V(4.29,.81,46.5)};
+    int32 ancla[]={-1,-1,-1};
+    double minima[]={1.e9,1.e9,1.e9};
+    for(int32 j=0;j<datos.Puntos.Num();++j){
+        const auto& p=datos.Puntos[j];
+        const int rama=p.Pieza==1139?0:p.Pieza==1081?1:p.Pieza==1099?2:-1;
+        if(rama<0||(!otras&&p.Pieza!=objetivo))continue;
+        int32 id=m.V.Num();
+        remapa[j]=id;
+        const double d=(p.P-referencia[rama]).SizeSquared();
+        if(d<minima[rama]){minima[rama]=d;ancla[rama]=id;}
+        const FColor c=marcar&&p.Pieza==objetivo?FColor(255,0,0,168):
+            (marcar&&rama==1?FColor(0,238,0,168):FColor(0,0,0,168));
+        m.Vertice(p.P,p.N,c);
+    }
+    if(m.V.IsEmpty())return false;
+    // Solo se suavizan las facetas de los dos segmentos de baja resolución.
+    // No se sueldan piezas ni se unen extremos que no están conectados.
+    TMap<uint64,int32> medios;
+    auto medio=[&](int32 i,int32 j){
+        const uint64 par=(uint64(FMath::Min(i,j))<<32)|uint64(FMath::Max(i,j));
+        if(const int32* anterior=medios.Find(par))return *anterior;
+        const int32 k=m.V.Num();
+        const V a=m.V[i],b=m.V[j],n=m.N[i],h=m.N[j];
+        const V suma=(n+h).GetSafeNormal();
+        const V desvio=((h*((b-a)|h)-n*((b-a)|n))*.125).GetClampedToMaxSize(.014);
+        const FColor c=m.C[i];
+        m.Vertice((a+b)*.5+((n|h)>.25?desvio:V::ZeroVector),suma.IsNearlyZero()?n:suma,c);
+        medios.Add(par,k);return k;
+    };
+    auto dividir=[&](int32 i,int32 j,int32 k){
+        const int32 ij=medio(i,j),jk=medio(j,k),ki=medio(k,i);
+        m.Cara(i,ij,ki);m.Cara(ij,j,jk);m.Cara(ki,jk,k);m.Cara(ij,jk,ki);
+    };
+    for(int32 p=0;p+2<datos.Indices.Num();p+=3){
+        const int32 i=remapa[datos.Indices[p]],j=remapa[datos.Indices[p+1]],k=remapa[datos.Indices[p+2]];
+        if(i<0||j<0||k<0)continue;
+        if(datos.Puntos[datos.Indices[p]].Pieza==1081){m.Cara(i,j,k);continue;}
+        const int32 ij=medio(i,j),jk=medio(j,k),ki=medio(k,i);
+        dividir(i,ij,ki);dividir(ij,j,jk);dividir(ki,jk,k);dividir(ij,jk,ki);
+    }
+    if(marcar){
+        if(ancla[0]>=0)E.Rotulo(m.V[ancla[0]],TEXT("Tronco izquierdo"),-1,.36,tronco?Calido:Blanco);
+        if(ancla[1]>=0)E.Rotulo(m.V[ancla[1]],TEXT("Descendente anterior"),-1,-.41,tronco?Cian:Calido);
+        if(ancla[2]>=0)E.Rotulo(m.V[ancla[2]],TEXT("Circunfleja"),1,-.24,Blanco);
+    }
+    return !m.I.IsEmpty();
+}
 void AntesDeConectar(FAstraDibujo& E,double Segundos)
 {
     using namespace GeometriaPuente;

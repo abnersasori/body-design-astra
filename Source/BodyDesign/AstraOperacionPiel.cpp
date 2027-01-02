@@ -420,6 +420,10 @@ void OP::MostrarPiel(P& p){
         p.Caja(cx-px*.5,bajo-22.,px,1.5,papel);for(double j:{-.5,.5})p.Caja(cx+px*j,bajo-28.,1.4,7.,papel);
     }
     if(!cine){
+        if(ClasePared){
+            p.Boton(16.,y+12.,173.,37.,TEXT("Campo realista    J"),TEXT("op.45.campo"),false,12.8,ambar);
+            p.Boton(199.,y+12.,152.,37.,TEXT("Disecciones    I"),TEXT("op.45.disecciones"),false,12.8,agua);
+        }
         if(!FichasBorde.IsEmpty()&&!PruebaPiel&&!ClaseBorde&&!ClasePared)
             p.Boton(14.,y+12.,257.,37.,TEXT("Ver la incisión en contexto    B"),TEXT("op.borde"),false,12.6,agua);
         p.Boton(PW-240.,bajo-49.,113.,37.,TEXT("Rótulos   N"),TEXT("op.rotulos"),false,12.2,Etiquetas?agua:gris);

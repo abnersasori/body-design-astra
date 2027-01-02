@@ -1,5 +1,5 @@
 {
- "version": "astra-corazon-07",
+ "version": "astra-campo-09",
  "geometria": {
   "referencia": "BodyParts3D · CC BY 4.0",
   "sha256": "072da5e5bc7e2b2f84d5bdc5a7eb2ed7bb9a80ba4d93c2161ae5eba59eacc935",
@@ -1041,6 +1041,233 @@
     "distancia_normalizada": 0.000127627,
     "altura_relativa": 0.99999863
    }
+  },
+  "Entrega18": {
+   "plan": "mira18",
+   "tipo": "instalado",
+   "correctas": 117,
+   "fallos": 0,
+   "sha256": "b5ae07af50b2fed91b9db0f1fb6183e68272f4fe68cc3d3bd583cb8a6d22962f",
+   "imagen": [
+    1920,
+    1080
+   ],
+   "capturas": 18
+  },
+  "Entrega19": {
+   "plan": "mira19",
+   "tipo": "instalado",
+   "correctas": 44,
+   "fallos": 0,
+   "sha256": "f5af3824c9ca11462a310ba2fc80f7c1021e3e701c583a5021b38395af478dc9",
+   "imagen": [
+    1366,
+    768
+   ],
+   "capturas": 13
+  },
+  "Entrega17": {
+   "plan": "mira17",
+   "tipo": "acceso",
+   "correctas": 66,
+   "fallos": 0,
+   "sha256": "d9e3bcdeb7dcfe84af965750db797054529e802b55818c920c895c56052a05ca",
+   "imagen": [
+    1920,
+    1080
+   ],
+   "capturas": 16
+  },
+  "Entrega04": {
+   "plan": "mira4",
+   "tipo": "instalado",
+   "correctas": 22,
+   "fallos": 0,
+   "sha256": "d91e20bd9b178bc4e6f6ca49b754f36e1e0eae2c14b3a7a1a6655fcd339c8e56",
+   "imagen": [
+    1920,
+    1080
+   ],
+   "capturas": 7
+  },
+  "Entrega09": {
+   "plan": "mira9",
+   "tipo": "instalado",
+   "correctas": 461,
+   "fallos": 0,
+   "sha256": "35ee6367f035505d907b5d08812a3a24652d68c57d4006a94ab12f66ded8f82e",
+   "imagen": [
+    1280,
+    720
+   ],
+   "capturas": 0
+  },
+  "Entrega06": {
+   "plan": "mira6",
+   "tipo": "instalado",
+   "correctas": 22,
+   "fallos": 0,
+   "sha256": "47194786f34097d3f8a795411323f857b860a778881e2f80af4076880b4f8b2d",
+   "imagen": [
+    1366,
+    768
+   ],
+   "capturas": 8
+  },
+  "Entrega10": {
+   "plan": "mira10",
+   "tipo": "instalado",
+   "correctas": 40,
+   "fallos": 0,
+   "sha256": "c31e85bee38bf52086f5b4fb8168376cba8abfae9eba30da20590e6a6c73ff69",
+   "imagen": [
+    1920,
+    1080
+   ],
+   "capturas": 10
+  },
+  "Entrega11": {
+   "plan": "mira11",
+   "tipo": "instalado",
+   "correctas": 37,
+   "fallos": 0,
+   "sha256": "1fa37f85c54f8d32049de400c6b5e893c2e4405dfd56758e0c073353dc37a150",
+   "imagen": [
+    1600,
+    900
+   ],
+   "capturas": 12
+  },
+  "Entrega12": {
+   "plan": "mira12",
+   "tipo": "instalado",
+   "correctas": 38,
+   "fallos": 0,
+   "sha256": "20277750bf50e6098f2150925241f30291364ca678ff3c26fd58462f29a35e70",
+   "imagen": [
+    1366,
+    768
+   ],
+   "capturas": 12
+  },
+  "Entrega13": {
+   "plan": "mira13",
+   "tipo": "instalado",
+   "correctas": 57,
+   "fallos": 0,
+   "sha256": "b9f491bbd65d05367698860c1cd2763f60019d4d7489135032ac6e229b19ebbf",
+   "imagen": [
+    1920,
+    1080
+   ],
+   "capturas": 15
+  },
+  "Entrega14": {
+   "plan": "mira14",
+   "tipo": "instalado",
+   "correctas": 41,
+   "fallos": 0,
+   "sha256": "51360ecb9ff1e1558ce22575ac00fbb873e1754a68c0bf3e1cbcefcdb86aeaff",
+   "imagen": [
+    1600,
+    900
+   ],
+   "capturas": 8
+  },
+  "Entrega15": {
+   "plan": "mira15",
+   "tipo": "instalado",
+   "correctas": 35,
+   "fallos": 0,
+   "sha256": "8c87bfc3012f1e708fa70f48bde8ec5b29d52c0c00f81953bcaaf5eea4dfeb42",
+   "imagen": [
+    1366,
+    768
+   ],
+   "capturas": 10
+  },
+  "Entrega16": {
+   "plan": "mira16",
+   "tipo": "instalado",
+   "correctas": 25,
+   "fallos": 0,
+   "sha256": "bacafd7c966f6cdb56df86c706f46bf3b89ecdfd458a2afbaac8f136675037e9",
+   "imagen": [
+    1600,
+    900
+   ],
+   "capturas": 12
+  },
+  "Entrega07": {
+   "plan": "mira7",
+   "tipo": "instalado",
+   "correctas": 49,
+   "fallos": 0,
+   "sha256": "3e54e122a25afe7333b28cf2229cd4794f70280e153da1882472507d951f8e20",
+   "imagen": [
+    1366,
+    768
+   ],
+   "capturas": 12
+  },
+  "Entrega08": {
+   "plan": "mira8",
+   "tipo": "instalado",
+   "correctas": 17,
+   "fallos": 0,
+   "sha256": "43bdedac0aa2b944d47dc2d4fbe60c87dbc40d0af61d8c7ad76d57f6a1b2d98a",
+   "imagen": [
+    1366,
+    768
+   ],
+   "capturas": 8
+  },
+  "Entrega00": {
+   "plan": "mira0",
+   "tipo": "instalado",
+   "correctas": 15,
+   "fallos": 0,
+   "sha256": "85ff41185be9bacaaf1c996cb765c885ba0ec0ce7b9299e7c3bd2467c9f65ec7",
+   "imagen": [
+    1280,
+    720
+   ],
+   "capturas": 7
+  },
+  "EntregaCompleta": {
+   "plan": "ensayo",
+   "tipo": "acceso",
+   "correctas": 2035,
+   "fallos": 0,
+   "sha256": "ee0f3bfaf275e6f9e11398c1691c66e954d65fb4d73e897d4d132e96fece135a",
+   "imagen": [
+    1920,
+    1080
+   ],
+   "capturas": 0,
+   "pared": 68,
+   "lector_ms": [
+    1291.2,
+    11701.9,
+    1239.1,
+    1217.6,
+    11321.6,
+    10406.6,
+    11233.0
+   ],
+   "estado_lector": [
+    "destino_exacto",
+    "material_relacionado",
+    "destino_exacto",
+    "material_relacionado",
+    "sin_coincidencia_firme",
+    "sin_coincidencia_firme",
+    "material_relacionado"
+   ],
+   "continuidad": {
+    "distancia_normalizada": 0.000127627,
+    "altura_relativa": 0.99999863
+   }
   }
  },
  "repeticion_35": {
@@ -1050,7 +1277,7 @@
   ],
   "comprobacion": "El fotograma 132 evalúa a la vez el fin de la animación, el retorno de la presión de referencia, el estado de comparación y los dos caudales. La siguiente prueba captura las vistas durante y después del retorno."
  },
- "ejecutable": "4c9b88ad3e7952f74a825542ca9818ce958c799cbc09a0771bd579401f40195d",
+ "ejecutable": "80dcfe667fbf213c3a7bbbaed6d0d0f522ca2b7b4ecef279aa5051e54d1ccd53",
  "paquete": {
   "pak": "2ffce0fbc9221a3ca3abaf9185954b4cb5b43be8010166244c3848ba4f424119",
   "montaje": "../../../AnatomyAstra/Content/Datos/Astra/",
@@ -1083,7 +1310,8 @@
   "astra-corazon-04",
   "astra-corazon-05",
   "astra-corazon-06",
-  "astra-corazon-07"
+  "astra-corazon-07",
+  "astra-campo-09"
  ],
  "lectura_del_injerto": {
   "version": "astra-corazon-04",
@@ -5060,5 +5288,36 @@
    "criterio": "Control independiente, 13 preguntas más cinco cambios de tema. Índices desde cero."
   },
   "alcance": "Verificación técnica de una recreación educativa. Se separan las rutas directas de la búsqueda por similitud y la prueba en el modelo de la medición clínica."
+ },
+ "retorno_09_a_07": {
+  "ruta": "Documentacion/Operacion/Versiones/astra-corazon-07/AnatomyAstra-07-desde-09.zst",
+  "sha256": "ea85b54b1188bf313616e7e4d38a2abea32bbeea76150db5dafce8fbc65e2eac",
+  "base": "80dcfe667fbf213c3a7bbbaed6d0d0f522ca2b7b4ecef279aa5051e54d1ccd53",
+  "recuperada": "4c9b88ad3e7952f74a825542ca9818ce958c799cbc09a0771bd579401f40195d"
+ },
+ "campo_45": {
+  "archivo": "Astra45_control.json",
+  "sha256": "38ed20d8af2924c15cb9932470c7dca9114d6542f3e9992db7c8597c3865b7ac",
+  "comprobaciones": 3121,
+  "fallos": 0,
+  "por_recorrido": {
+   "Entrega18": 117,
+   "Entrega19": 44,
+   "Entrega17": 66,
+   "Entrega04": 22,
+   "Entrega09": 461,
+   "Entrega06": 22,
+   "Entrega10": 40,
+   "Entrega11": 37,
+   "Entrega12": 38,
+   "Entrega13": 57,
+   "Entrega14": 41,
+   "Entrega15": 35,
+   "Entrega16": 25,
+   "Entrega07": 49,
+   "Entrega08": 17,
+   "Entrega00": 15,
+   "EntregaCompleta": 2035
+  }
  }
 }

@@ -46,3 +46,4 @@ Usá [contratos y reloj](references/contratos-y-reloj.md) al tocar datos, relaci
 
 Cuando el detalle se produce durante la acción, seguí [Del gesto al detalle](references/vista-del-gesto-al-detalle.md). Mostrá qué componente entra en contacto, qué cambia localmente y qué permanece intacto. Vinculá las cámaras por un mismo reloj. Conservá el entorno suficiente para volver a identificar el lugar. Si el equipo retira algo, seguí el recorrido hasta el depósito o la salida y distinguí lo medido de lo inferido.
 - [Reconstruir una pieza desde imágenes reales y conservar su apoyo](references/vista-material-y-apoyo.md) cuando importa la apariencia, el recorrido en 3D o la relación con una disección.
+- [Conservar el lado del paciente al cambiar de cámara](references/vista-orientacion-y-lateralidad.md) para comprobar la raíz fija, el apoyo del vaso y la unión durante el latido.
